@@ -113,6 +113,8 @@ ainda sem comando.
   - A promessa central fecha **até 0:30**, sem preâmbulo sobre o próprio vídeo.
   - Entre **2:00 e 3:00** entra um gancho de retomada (antecipação forte ou pergunta nova) ou a virada prática.
   - Depois de uma pausa de aviso (CVV, saúde) vem um micro-gancho, antes do próximo bloco.
+  - Até ~1:45, o roteiro do vídeo cabe em uma frase (nada de "vou passar por três partes"), e nos primeiros 75 s cada
+    plano ilustra a fala (emenda de 2026-12-02 da ADR 061, só ensaio longo; teste com evidência fraca, só `atenção`).
   - O roteirista marca o papel das cenas em `beat` (`promise`, `rehook`, `turn`, `pause`); o `vp check` confere
     pelo texto e, depois do `vp voice`, pela voz real, e mostra o que falhar como `atenção` para o gate 2.
 - **Shorts cortados de um longo (dono, 2026-11-09):** abrem com a pergunta de um personagem do kit e fecham com o

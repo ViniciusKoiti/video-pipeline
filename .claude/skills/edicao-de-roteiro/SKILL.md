@@ -112,6 +112,16 @@ sem entregar nada novo.
   gancho, antes do próximo bloco. Leia os pontos de `atenção` do `vp check` (linhas "relógio") e confira se as cenas
   certas têm `beat` (`promise`, `rehook`, `turn`, `pause`). Relógio que falha vira nota `ABERTURA` (promessa) ou
   `TENSÃO` (gancho), com o texto proposto.
+- **Roteiro do vídeo em uma frase** (emenda de 2026-12-02 da ADR 061, só ensaio longo): até ~1:45, confira se o
+  roteiro enumera as partes ("vou passar por três partes") ou dá spoiler em bloco. Se dá, vira nota `CORTE`, com a
+  frase única proposta no lugar e o tempo que a troca economiza. Não conta como roteiro a pausa de aviso (CVV, saúde)
+  nem a frase única que promete a recompensa. Se o mapa é necessário para entender a pergunta, a nota fica como
+  `atenção` para o dono, sem cortar. É teste com evidência fraca (`docs/pesquisa/retencao-vidiq-2026-12-02.md`):
+  não bloqueia o roteiro.
+- **Sugestões por episódio, nunca como regra** (mesma emenda): abrir com uma cena concreta de ~15 s e a promessa
+  logo depois; contexto e recap só quando a frase seguinte precisa deles, com poucos nomes nos primeiros 60 s;
+  definição abstrata fora dos primeiros ~2:00. Só proponha onde o roteiro realmente sofre disso e diga o que muda. Não
+  proponha mexer no ritmo de corte: não há padrão que sustente.
 - **Não cobre como regra o que não se confirmou:** "cena de perigo na abertura segura mais" e "explicação derruba".
   Se o roteiro testa um deles como mudança declarada, a nota preserva a variável. A promessa até 0:30 não entra
   nesta lista: é regra do dono, mesmo sem prova nas curvas.

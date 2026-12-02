@@ -40,6 +40,11 @@ citação (quadros da obra).
      vídeo continua entre planos e cenas). Foi o que o dono escolheu no `death-note-fins-meios`. Tornar isso o padrão
      do formato depende da ADR 031, partes B–E; até lá, pergunte ao dono se vai textura por trecho ou foto por plano.
    - **Foto pontual de banco:** só onde a fala pede um objeto concreto (o anel de Giges, a balança).
+   - **Primeiros 75 s do longo** (emenda de 2026-12-02 da ADR 061): é onde se perde a maior parte do público, então
+     cada plano dessa janela ilustra o que a frase diz naquele momento. Textura genérica que não ilustra a frase
+     ("pessoa pensando", "cidade ao fundo") vira foto pontual, cena do kit ou, se faltar, imagem gerada dentro do
+     teto de 12 por episódio. Na validação com o dono, mostre essa janela à parte. É teste com evidência fraca
+     (`docs/pesquisa/retencao-vidiq-2026-12-02.md`), então fica como ponto de decisão, não como bloqueio.
 3. **Validar com o dono antes de baixar** (regra do dono). Mostre o plano por trecho, com a contagem do que já existe,
    do que reusar e do que buscar, e as decisões em aberto, numa pergunta só. Provedor externo (bancos, Commons,
    YouTube) só com pedido do dono na sessão.
