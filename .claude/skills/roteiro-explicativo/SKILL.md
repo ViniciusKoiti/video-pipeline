@@ -58,8 +58,18 @@ próxima. Cada minuto entrega conteúdo de verdade (um fato, uma ideia, uma vira
   Marque o papel dessas cenas no `scenes.json`, no campo `beat`: `promise` (a cena que fecha a promessa), `rehook`,
   `turn` e `pause`. O `vp check` confere o relógio pela estimativa do texto e, depois do `vp voice`, pela voz real; o
   que falhar sai como ponto de `atenção` para o gate 2.
+- **Roteiro do vídeo em uma frase** (emenda de 2026-12-02 da ADR 061, só ensaio longo): até ~1:45 não enumere as
+  partes ("vou passar por três partes", "primeiro X, depois Y") nem dê spoiler em bloco. Uma frase que promete a
+  recompensa basta. A pausa de aviso obrigatória (CVV, saúde) fica e não conta como roteiro. Em 7 de 11 longos o
+  bloco existia, e os que o tinham perderam mais entre 30 e 75 s (sinal fraco, n=8: `docs/pesquisa/retencao-vidiq-2026-12-02.md`).
+  Teste, não prova: se a pergunta pede um mapa para ser entendida, deixe o mapa e diga no `outline.md` por quê.
+- **Imagem dos primeiros 75 s** (mesma emenda): ao escrever os planos, o `visual_need` e a `anchor` de cada plano
+  descrevem o que a frase diz naquele momento. Plano genérico ("pessoa pensando", "cidade ao fundo") que não ilustra
+  a frase não entra nessa janela; o `plano-de-imagens` confere.
 - **Ainda não comprovado; não use como regra:** "cena de perigo na abertura segura mais" e "explicação derruba". Pode
   testar um deles, se for a mudança declarada. A promessa até 0:30 é regra do dono, mesmo sem prova nas curvas.
+  Também não são regra: abrir com cena concreta de ~15 s, cortar recap e contexto, tirar definição antes de 2:00 e
+  mexer no ritmo de corte. O editor pode sugerir os três primeiros por episódio.
 - **A primeira cena entrega o que o título e a capa prometem.** O clique pesa mais que tudo isso: com a mesma
   retenção, o vídeo de CTR 4,2% teve 2,6 vezes mais cliques por impressão.
 

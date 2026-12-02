@@ -47,11 +47,14 @@ para roteiro, texto e fontes, e isso vai no item de limites.
 ## O que avaliar, nesta ordem
 
 1. **Abertura (primeiros 30 s).** A promessa fecha até 0:30 (ADR 061; a cena com `beat: promise`)? Há gancho
-   concreto ou só apresentação?
+   concreto ou só apresentação? Até ~1:45, o roteiro do vídeo vem em uma frase ou em bloco ("vou passar por três
+   partes", spoiler)? Bloco é ponto de atenção (emenda de 2026-12-02 da ADR 061; evidência fraca).
 2. **Estrutura.** A tese ou a pergunta se sustenta do começo ao fim? Há blocos que repetem a mesma ideia? Onde a
    atenção provavelmente cai? No vídeo longo, um gancho de retomada ou uma virada toca a janela de 2:00 a 3:00, e
    depois de uma pausa de aviso (CVV, saúde) vem um gancho; as linhas "relógio" do `vp check` dizem o que falhou.
 3. **Ritmo visual.** Planos longos sem mudança, sequências de B-roll genérico, ilustração que não acrescenta nada.
+   Nos primeiros 75 s do longo, cada plano ilustra a frase daquele momento, ou é B-roll genérico (emenda de
+   2026-12-02 da ADR 061)? Ritmo de corte rápido ou lento, sozinho, não é defeito: não há dado que o sustente.
 4. **Texto na tela.** Número, nome e data conferem com o roteiro e com a fonte? Há texto cortado, pequeno ou fora
    da área segura?
 5. **Narração.** Frases longas, tom de leitura, ênfase fora do lugar, pronúncia de nomes e números. Todo termo
