@@ -1,0 +1,665 @@
+{
+ "total_ms": 60908,
+ "cenas": [
+  {
+   "n": 1,
+   "inicio": 1400,
+   "fim": 7983,
+   "palavras": [
+    {
+     "text": "Eu",
+     "start_ms": 1400,
+     "end_ms": 1520
+    },
+    {
+     "text": "achei",
+     "start_ms": 1520,
+     "end_ms": 1780
+    },
+    {
+     "text": "que",
+     "start_ms": 1780,
+     "end_ms": 1940
+    },
+    {
+     "text": "uma",
+     "start_ms": 1940,
+     "end_ms": 2060
+    },
+    {
+     "text": "parede",
+     "start_ms": 2060,
+     "end_ms": 2400
+    },
+    {
+     "text": "de",
+     "start_ms": 2400,
+     "end_ms": 2540
+    },
+    {
+     "text": "palha",
+     "start_ms": 2540,
+     "end_ms": 3020
+    },
+    {
+     "text": "ia",
+     "start_ms": 3020,
+     "end_ms": 3200
+    },
+    {
+     "text": "me",
+     "start_ms": 3200,
+     "end_ms": 3380
+    },
+    {
+     "text": "esconder.",
+     "start_ms": 3380,
+     "end_ms": 4640
+    },
+    {
+     "text": "Só",
+     "start_ms": 4640,
+     "end_ms": 5381
+    },
+    {
+     "text": "esqueci",
+     "start_ms": 5381,
+     "end_ms": 5961
+    },
+    {
+     "text": "que",
+     "start_ms": 5961,
+     "end_ms": 6141
+    },
+    {
+     "text": "a",
+     "start_ms": 6141,
+     "end_ms": 6261
+    },
+    {
+     "text": "onça",
+     "start_ms": 6261,
+     "end_ms": 6581
+    },
+    {
+     "text": "enxerga",
+     "start_ms": 6581,
+     "end_ms": 7141
+    },
+    {
+     "text": "no",
+     "start_ms": 7141,
+     "end_ms": 7301
+    },
+    {
+     "text": "escuro.",
+     "start_ms": 7301,
+     "end_ms": 7981
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "inicio": 8333,
+   "fim": 26274,
+   "palavras": [
+    {
+     "text": "Ela",
+     "start_ms": 8333,
+     "end_ms": 8473
+    },
+    {
+     "text": "tinha",
+     "start_ms": 8473,
+     "end_ms": 8673
+    },
+    {
+     "text": "matado",
+     "start_ms": 8673,
+     "end_ms": 9093
+    },
+    {
+     "text": "meu",
+     "start_ms": 9213,
+     "end_ms": 9253
+    },
+    {
+     "text": "gado",
+     "start_ms": 9253,
+     "end_ms": 9553
+    },
+    {
+     "text": "na",
+     "start_ms": 9553,
+     "end_ms": 9773
+    },
+    {
+     "text": "noite",
+     "start_ms": 9773,
+     "end_ms": 10033
+    },
+    {
+     "text": "anterior.",
+     "start_ms": 10033,
+     "end_ms": 10923
+    },
+    {
+     "text": "Nove",
+     "start_ms": 11173,
+     "end_ms": 11482
+    },
+    {
+     "text": "da",
+     "start_ms": 11482,
+     "end_ms": 11702
+    },
+    {
+     "text": "noite.",
+     "start_ms": 11702,
+     "end_ms": 12776
+    },
+    {
+     "text": "O",
+     "start_ms": 12870,
+     "end_ms": 12936
+    },
+    {
+     "text": "pasto",
+     "start_ms": 12936,
+     "end_ms": 13536
+    },
+    {
+     "text": "ficou",
+     "start_ms": 13536,
+     "end_ms": 13816
+    },
+    {
+     "text": "mudo.",
+     "start_ms": 13816,
+     "end_ms": 14933
+    },
+    {
+     "text": "Ninguém",
+     "start_ms": 15093,
+     "end_ms": 15353
+    },
+    {
+     "text": "escuta",
+     "start_ms": 15353,
+     "end_ms": 16013
+    },
+    {
+     "text": "a",
+     "start_ms": 16013,
+     "end_ms": 16293
+    },
+    {
+     "text": "pisada",
+     "start_ms": 16293,
+     "end_ms": 17013
+    },
+    {
+     "text": "de",
+     "start_ms": 17013,
+     "end_ms": 17273
+    },
+    {
+     "text": "uma",
+     "start_ms": 17273,
+     "end_ms": 17453
+    },
+    {
+     "text": "onça…",
+     "start_ms": 17453,
+     "end_ms": 19388
+    },
+    {
+     "text": "o",
+     "start_ms": 19529,
+     "end_ms": 19688
+    },
+    {
+     "text": "único",
+     "start_ms": 19688,
+     "end_ms": 19948
+    },
+    {
+     "text": "aviso",
+     "start_ms": 19948,
+     "end_ms": 20428
+    },
+    {
+     "text": "que",
+     "start_ms": 20428,
+     "end_ms": 20648
+    },
+    {
+     "text": "eu",
+     "start_ms": 20648,
+     "end_ms": 20848
+    },
+    {
+     "text": "tive",
+     "start_ms": 20848,
+     "end_ms": 21068
+    },
+    {
+     "text": "foi",
+     "start_ms": 21068,
+     "end_ms": 21408
+    },
+    {
+     "text": "o",
+     "start_ms": 21408,
+     "end_ms": 21568
+    },
+    {
+     "text": "rabo",
+     "start_ms": 21568,
+     "end_ms": 21928
+    },
+    {
+     "text": "dela",
+     "start_ms": 21928,
+     "end_ms": 22208
+    },
+    {
+     "text": "batendo",
+     "start_ms": 22208,
+     "end_ms": 22788
+    },
+    {
+     "text": "no",
+     "start_ms": 22788,
+     "end_ms": 23028
+    },
+    {
+     "text": "capim",
+     "start_ms": 23028,
+     "end_ms": 23548
+    },
+    {
+     "text": "seco.",
+     "start_ms": 23548,
+     "end_ms": 24388
+    },
+    {
+     "text": "E",
+     "start_ms": 24388,
+     "end_ms": 25517
+    },
+    {
+     "text": "o",
+     "start_ms": 25517,
+     "end_ms": 25597
+    },
+    {
+     "text": "estalo.",
+     "start_ms": 25597,
+     "end_ms": 26257
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "inicio": 26724,
+   "fim": 35807,
+   "palavras": [
+    {
+     "text": "Quando",
+     "start_ms": 26724,
+     "end_ms": 26904
+    },
+    {
+     "text": "acendi",
+     "start_ms": 26904,
+     "end_ms": 27284
+    },
+    {
+     "text": "a",
+     "start_ms": 27284,
+     "end_ms": 27464
+    },
+    {
+     "text": "lanterna,",
+     "start_ms": 27464,
+     "end_ms": 28444
+    },
+    {
+     "text": "ela",
+     "start_ms": 28444,
+     "end_ms": 28724
+    },
+    {
+     "text": "já",
+     "start_ms": 28724,
+     "end_ms": 28884
+    },
+    {
+     "text": "estava",
+     "start_ms": 28884,
+     "end_ms": 29164
+    },
+    {
+     "text": "olhando",
+     "start_ms": 29164,
+     "end_ms": 29464
+    },
+    {
+     "text": "direto",
+     "start_ms": 29464,
+     "end_ms": 30124
+    },
+    {
+     "text": "pra",
+     "start_ms": 30124,
+     "end_ms": 30344
+    },
+    {
+     "text": "mim.",
+     "start_ms": 30344,
+     "end_ms": 31412
+    },
+    {
+     "text": "Apaguei",
+     "start_ms": 31572,
+     "end_ms": 32112
+    },
+    {
+     "text": "a",
+     "start_ms": 32112,
+     "end_ms": 32192
+    },
+    {
+     "text": "luz",
+     "start_ms": 32192,
+     "end_ms": 32372
+    },
+    {
+     "text": "no",
+     "start_ms": 32372,
+     "end_ms": 32612
+    },
+    {
+     "text": "susto…",
+     "start_ms": 32612,
+     "end_ms": 33613
+    },
+    {
+     "text": "e",
+     "start_ms": 33814,
+     "end_ms": 33933
+    },
+    {
+     "text": "aí",
+     "start_ms": 33933,
+     "end_ms": 34233
+    },
+    {
+     "text": "o",
+     "start_ms": 34233,
+     "end_ms": 34813
+    },
+    {
+     "text": "barulho",
+     "start_ms": 34813,
+     "end_ms": 35233
+    },
+    {
+     "text": "parou.",
+     "start_ms": 35233,
+     "end_ms": 35793
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "inicio": 36507,
+   "fim": 49602,
+   "palavras": [
+    {
+     "text": "Ela",
+     "start_ms": 36507,
+     "end_ms": 36687
+    },
+    {
+     "text": "não",
+     "start_ms": 36687,
+     "end_ms": 36887
+    },
+    {
+     "text": "fugiu.",
+     "start_ms": 36887,
+     "end_ms": 38071
+    },
+    {
+     "text": "Ela",
+     "start_ms": 38160,
+     "end_ms": 38351
+    },
+    {
+     "text": "saiu",
+     "start_ms": 38351,
+     "end_ms": 38971
+    },
+    {
+     "text": "do",
+     "start_ms": 38971,
+     "end_ms": 39131
+    },
+    {
+     "text": "pasto…",
+     "start_ms": 39131,
+     "end_ms": 40051
+    },
+    {
+     "text": "e",
+     "start_ms": 40207,
+     "end_ms": 40810
+    },
+    {
+     "text": "veio",
+     "start_ms": 40810,
+     "end_ms": 41090
+    },
+    {
+     "text": "rodear",
+     "start_ms": 41090,
+     "end_ms": 41870
+    },
+    {
+     "text": "a",
+     "start_ms": 41870,
+     "end_ms": 42050
+    },
+    {
+     "text": "choça.",
+     "start_ms": 42050,
+     "end_ms": 43096
+    },
+    {
+     "text": "Tão",
+     "start_ms": 43421,
+     "end_ms": 43523
+    },
+    {
+     "text": "perto",
+     "start_ms": 43523,
+     "end_ms": 43903
+    },
+    {
+     "text": "que",
+     "start_ms": 43903,
+     "end_ms": 44203
+    },
+    {
+     "text": "eu",
+     "start_ms": 44203,
+     "end_ms": 44283
+    },
+    {
+     "text": "sentia",
+     "start_ms": 44283,
+     "end_ms": 44823
+    },
+    {
+     "text": "o",
+     "start_ms": 44823,
+     "end_ms": 44983
+    },
+    {
+     "text": "bicho",
+     "start_ms": 44983,
+     "end_ms": 45283
+    },
+    {
+     "text": "farejando",
+     "start_ms": 45283,
+     "end_ms": 46263
+    },
+    {
+     "text": "do",
+     "start_ms": 46263,
+     "end_ms": 47361
+    },
+    {
+     "text": "outro",
+     "start_ms": 47361,
+     "end_ms": 47761
+    },
+    {
+     "text": "lado",
+     "start_ms": 47761,
+     "end_ms": 48181
+    },
+    {
+     "text": "da",
+     "start_ms": 48181,
+     "end_ms": 48441
+    },
+    {
+     "text": "palha.",
+     "start_ms": 48441,
+     "end_ms": 49601
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "inicio": 50002,
+   "fim": 58508,
+   "palavras": [
+    {
+     "text": "Ela",
+     "start_ms": 50002,
+     "end_ms": 50122
+    },
+    {
+     "text": "foi",
+     "start_ms": 50122,
+     "end_ms": 50342
+    },
+    {
+     "text": "embora",
+     "start_ms": 50342,
+     "end_ms": 50702
+    },
+    {
+     "text": "porque",
+     "start_ms": 50702,
+     "end_ms": 51062
+    },
+    {
+     "text": "quis.",
+     "start_ms": 51062,
+     "end_ms": 52482
+    },
+    {
+     "text": "E",
+     "start_ms": 52709,
+     "end_ms": 52802
+    },
+    {
+     "text": "quando",
+     "start_ms": 52802,
+     "end_ms": 53042
+    },
+    {
+     "text": "eu",
+     "start_ms": 53042,
+     "end_ms": 53242
+    },
+    {
+     "text": "tive",
+     "start_ms": 53242,
+     "end_ms": 53402
+    },
+    {
+     "text": "coragem",
+     "start_ms": 53402,
+     "end_ms": 53862
+    },
+    {
+     "text": "de",
+     "start_ms": 53862,
+     "end_ms": 54022
+    },
+    {
+     "text": "acender",
+     "start_ms": 54022,
+     "end_ms": 54402
+    },
+    {
+     "text": "a",
+     "start_ms": 54402,
+     "end_ms": 54582
+    },
+    {
+     "text": "luz",
+     "start_ms": 54582,
+     "end_ms": 54742
+    },
+    {
+     "text": "de",
+     "start_ms": 54742,
+     "end_ms": 54922
+    },
+    {
+     "text": "novo…",
+     "start_ms": 54922,
+     "end_ms": 55882
+    },
+    {
+     "text": "vi",
+     "start_ms": 55882,
+     "end_ms": 56489
+    },
+    {
+     "text": "que",
+     "start_ms": 56489,
+     "end_ms": 56649
+    },
+    {
+     "text": "ela",
+     "start_ms": 56649,
+     "end_ms": 56809
+    },
+    {
+     "text": "não",
+     "start_ms": 56809,
+     "end_ms": 57009
+    },
+    {
+     "text": "estava",
+     "start_ms": 57009,
+     "end_ms": 57489
+    },
+    {
+     "text": "sozinha.",
+     "start_ms": 57489,
+     "end_ms": 58503
+    }
+   ]
+  }
+ ]
+}

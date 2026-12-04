@@ -1,0 +1,789 @@
+{
+ "cenas": [
+  {
+   "n": 1,
+   "dur_ms": 6391,
+   "ouvido": "Eu achei que uma parede de palha ia me esconder, só esqueci que a onça enxerga no escuro.",
+   "palavras": [
+    {
+     "text": "Eu",
+     "start_ms": 0,
+     "end_ms": 120,
+     "matched": true
+    },
+    {
+     "text": "achei",
+     "start_ms": 120,
+     "end_ms": 380,
+     "matched": true
+    },
+    {
+     "text": "que",
+     "start_ms": 380,
+     "end_ms": 540,
+     "matched": true
+    },
+    {
+     "text": "uma",
+     "start_ms": 540,
+     "end_ms": 660,
+     "matched": true
+    },
+    {
+     "text": "parede",
+     "start_ms": 660,
+     "end_ms": 1000,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 1000,
+     "end_ms": 1140,
+     "matched": true
+    },
+    {
+     "text": "palha",
+     "start_ms": 1140,
+     "end_ms": 1620,
+     "matched": true
+    },
+    {
+     "text": "ia",
+     "start_ms": 1620,
+     "end_ms": 1800,
+     "matched": true
+    },
+    {
+     "text": "me",
+     "start_ms": 1800,
+     "end_ms": 1980,
+     "matched": true
+    },
+    {
+     "text": "esconder.",
+     "start_ms": 1980,
+     "end_ms": 3240,
+     "matched": true
+    },
+    {
+     "text": "Só",
+     "start_ms": 3240,
+     "end_ms": 3780,
+     "matched": true
+    },
+    {
+     "text": "esqueci",
+     "start_ms": 3780,
+     "end_ms": 4360,
+     "matched": true
+    },
+    {
+     "text": "que",
+     "start_ms": 4360,
+     "end_ms": 4540,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 4540,
+     "end_ms": 4660,
+     "matched": true
+    },
+    {
+     "text": "onça",
+     "start_ms": 4660,
+     "end_ms": 4980,
+     "matched": true
+    },
+    {
+     "text": "enxerga",
+     "start_ms": 4980,
+     "end_ms": 5540,
+     "matched": true
+    },
+    {
+     "text": "no",
+     "start_ms": 5540,
+     "end_ms": 5700,
+     "matched": true
+    },
+    {
+     "text": "escuro.",
+     "start_ms": 5700,
+     "end_ms": 6380,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "dur_ms": 22406,
+   "ouvido": "Ela tinha matado o meu gado na noite anterior, nove da noite, o pasto ficou mudo, ninguém escuta a pisada de uma onça, o único aviso que eu tive foi o rabo dela batendo no capim seco e o estalo.",
+   "palavras": [
+    {
+     "text": "Ela",
+     "start_ms": 0,
+     "end_ms": 140,
+     "matched": true
+    },
+    {
+     "text": "tinha",
+     "start_ms": 140,
+     "end_ms": 340,
+     "matched": true
+    },
+    {
+     "text": "matado",
+     "start_ms": 340,
+     "end_ms": 760,
+     "matched": true
+    },
+    {
+     "text": "meu",
+     "start_ms": 880,
+     "end_ms": 920,
+     "matched": true
+    },
+    {
+     "text": "gado",
+     "start_ms": 920,
+     "end_ms": 1220,
+     "matched": true
+    },
+    {
+     "text": "na",
+     "start_ms": 1220,
+     "end_ms": 1440,
+     "matched": true
+    },
+    {
+     "text": "noite",
+     "start_ms": 1440,
+     "end_ms": 1700,
+     "matched": true
+    },
+    {
+     "text": "anterior.",
+     "start_ms": 1700,
+     "end_ms": 3140,
+     "matched": true
+    },
+    {
+     "text": "Nove",
+     "start_ms": 3140,
+     "end_ms": 4160,
+     "matched": true
+    },
+    {
+     "text": "da",
+     "start_ms": 4160,
+     "end_ms": 4380,
+     "matched": true
+    },
+    {
+     "text": "noite.",
+     "start_ms": 4380,
+     "end_ms": 6660,
+     "matched": true
+    },
+    {
+     "text": "O",
+     "start_ms": 6660,
+     "end_ms": 6820,
+     "matched": true
+    },
+    {
+     "text": "pasto",
+     "start_ms": 6820,
+     "end_ms": 7420,
+     "matched": true
+    },
+    {
+     "text": "ficou",
+     "start_ms": 7420,
+     "end_ms": 7700,
+     "matched": true
+    },
+    {
+     "text": "mudo.",
+     "start_ms": 7700,
+     "end_ms": 9940,
+     "matched": true
+    },
+    {
+     "text": "Ninguém",
+     "start_ms": 9940,
+     "end_ms": 10360,
+     "matched": true
+    },
+    {
+     "text": "escuta",
+     "start_ms": 10360,
+     "end_ms": 11020,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 11020,
+     "end_ms": 11300,
+     "matched": true
+    },
+    {
+     "text": "pisada",
+     "start_ms": 11300,
+     "end_ms": 12020,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 12020,
+     "end_ms": 12280,
+     "matched": true
+    },
+    {
+     "text": "uma",
+     "start_ms": 12280,
+     "end_ms": 12460,
+     "matched": true
+    },
+    {
+     "text": "onça…",
+     "start_ms": 12460,
+     "end_ms": 15100,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 15100,
+     "end_ms": 15400,
+     "matched": true
+    },
+    {
+     "text": "único",
+     "start_ms": 15400,
+     "end_ms": 15660,
+     "matched": true
+    },
+    {
+     "text": "aviso",
+     "start_ms": 15660,
+     "end_ms": 16140,
+     "matched": true
+    },
+    {
+     "text": "que",
+     "start_ms": 16140,
+     "end_ms": 16360,
+     "matched": true
+    },
+    {
+     "text": "eu",
+     "start_ms": 16360,
+     "end_ms": 16560,
+     "matched": true
+    },
+    {
+     "text": "tive",
+     "start_ms": 16560,
+     "end_ms": 16780,
+     "matched": true
+    },
+    {
+     "text": "foi",
+     "start_ms": 16780,
+     "end_ms": 17120,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 17120,
+     "end_ms": 17280,
+     "matched": true
+    },
+    {
+     "text": "rabo",
+     "start_ms": 17280,
+     "end_ms": 17640,
+     "matched": true
+    },
+    {
+     "text": "dela",
+     "start_ms": 17640,
+     "end_ms": 17920,
+     "matched": true
+    },
+    {
+     "text": "batendo",
+     "start_ms": 17920,
+     "end_ms": 18500,
+     "matched": true
+    },
+    {
+     "text": "no",
+     "start_ms": 18500,
+     "end_ms": 18740,
+     "matched": true
+    },
+    {
+     "text": "capim",
+     "start_ms": 18740,
+     "end_ms": 19260,
+     "matched": true
+    },
+    {
+     "text": "seco.",
+     "start_ms": 19260,
+     "end_ms": 20100,
+     "matched": true
+    },
+    {
+     "text": "E",
+     "start_ms": 20100,
+     "end_ms": 21640,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 21640,
+     "end_ms": 21720,
+     "matched": true
+    },
+    {
+     "text": "estalo.",
+     "start_ms": 21720,
+     "end_ms": 22380,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "dur_ms": 9558,
+   "ouvido": "Quando acendi a lanterna, ela já estava olhando direto para mim. Apaguei a luz no susto, e aí o barulho parou.",
+   "palavras": [
+    {
+     "text": "Quando",
+     "start_ms": 0,
+     "end_ms": 180,
+     "matched": true
+    },
+    {
+     "text": "acendi",
+     "start_ms": 180,
+     "end_ms": 560,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 560,
+     "end_ms": 740,
+     "matched": true
+    },
+    {
+     "text": "lanterna,",
+     "start_ms": 740,
+     "end_ms": 1720,
+     "matched": true
+    },
+    {
+     "text": "ela",
+     "start_ms": 1720,
+     "end_ms": 2000,
+     "matched": true
+    },
+    {
+     "text": "já",
+     "start_ms": 2000,
+     "end_ms": 2160,
+     "matched": true
+    },
+    {
+     "text": "estava",
+     "start_ms": 2160,
+     "end_ms": 2440,
+     "matched": true
+    },
+    {
+     "text": "olhando",
+     "start_ms": 2440,
+     "end_ms": 2740,
+     "matched": true
+    },
+    {
+     "text": "direto",
+     "start_ms": 2740,
+     "end_ms": 3400,
+     "matched": true
+    },
+    {
+     "text": "pra",
+     "start_ms": 3400,
+     "end_ms": 3620,
+     "matched": false
+    },
+    {
+     "text": "mim.",
+     "start_ms": 3620,
+     "end_ms": 4760,
+     "matched": true
+    },
+    {
+     "text": "Apaguei",
+     "start_ms": 4920,
+     "end_ms": 5460,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 5460,
+     "end_ms": 5540,
+     "matched": true
+    },
+    {
+     "text": "luz",
+     "start_ms": 5540,
+     "end_ms": 5720,
+     "matched": true
+    },
+    {
+     "text": "no",
+     "start_ms": 5720,
+     "end_ms": 5960,
+     "matched": true
+    },
+    {
+     "text": "susto…",
+     "start_ms": 5960,
+     "end_ms": 7160,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 7160,
+     "end_ms": 7480,
+     "matched": true
+    },
+    {
+     "text": "aí",
+     "start_ms": 7480,
+     "end_ms": 7780,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 7780,
+     "end_ms": 8560,
+     "matched": true
+    },
+    {
+     "text": "barulho",
+     "start_ms": 8560,
+     "end_ms": 8980,
+     "matched": true
+    },
+    {
+     "text": "parou.",
+     "start_ms": 8980,
+     "end_ms": 9540,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "dur_ms": 15974,
+   "ouvido": "Ela não fugiu, ela saiu do pasto e veio rodear a choça, tão perto que eu sentia o bicho farejando do outro lado da palha.",
+   "palavras": [
+    {
+     "text": "Ela",
+     "start_ms": 0,
+     "end_ms": 180,
+     "matched": true
+    },
+    {
+     "text": "não",
+     "start_ms": 180,
+     "end_ms": 380,
+     "matched": true
+    },
+    {
+     "text": "fugiu.",
+     "start_ms": 380,
+     "end_ms": 2160,
+     "matched": true
+    },
+    {
+     "text": "Ela",
+     "start_ms": 2160,
+     "end_ms": 2440,
+     "matched": true
+    },
+    {
+     "text": "saiu",
+     "start_ms": 2440,
+     "end_ms": 3060,
+     "matched": true
+    },
+    {
+     "text": "do",
+     "start_ms": 3060,
+     "end_ms": 3220,
+     "matched": true
+    },
+    {
+     "text": "pasto…",
+     "start_ms": 3220,
+     "end_ms": 4140,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 4140,
+     "end_ms": 5860,
+     "matched": true
+    },
+    {
+     "text": "veio",
+     "start_ms": 5860,
+     "end_ms": 6140,
+     "matched": true
+    },
+    {
+     "text": "rodear",
+     "start_ms": 6140,
+     "end_ms": 6920,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 6920,
+     "end_ms": 7100,
+     "matched": true
+    },
+    {
+     "text": "choça.",
+     "start_ms": 7100,
+     "end_ms": 8720,
+     "matched": true
+    },
+    {
+     "text": "Tão",
+     "start_ms": 9640,
+     "end_ms": 9820,
+     "matched": true
+    },
+    {
+     "text": "perto",
+     "start_ms": 9820,
+     "end_ms": 10200,
+     "matched": true
+    },
+    {
+     "text": "que",
+     "start_ms": 10200,
+     "end_ms": 10500,
+     "matched": true
+    },
+    {
+     "text": "eu",
+     "start_ms": 10500,
+     "end_ms": 10580,
+     "matched": true
+    },
+    {
+     "text": "sentia",
+     "start_ms": 10580,
+     "end_ms": 11120,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 11120,
+     "end_ms": 11280,
+     "matched": true
+    },
+    {
+     "text": "bicho",
+     "start_ms": 11280,
+     "end_ms": 11580,
+     "matched": true
+    },
+    {
+     "text": "farejando",
+     "start_ms": 11580,
+     "end_ms": 12560,
+     "matched": true
+    },
+    {
+     "text": "do",
+     "start_ms": 12560,
+     "end_ms": 13720,
+     "matched": true
+    },
+    {
+     "text": "outro",
+     "start_ms": 13720,
+     "end_ms": 14120,
+     "matched": true
+    },
+    {
+     "text": "lado",
+     "start_ms": 14120,
+     "end_ms": 14540,
+     "matched": true
+    },
+    {
+     "text": "da",
+     "start_ms": 14540,
+     "end_ms": 14800,
+     "matched": true
+    },
+    {
+     "text": "palha.",
+     "start_ms": 14800,
+     "end_ms": 15960,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "dur_ms": 8672,
+   "ouvido": "Ela foi embora porque quis. E quando eu tive coragem de acender a luz de novo, vi que ela não estava sozinha.",
+   "palavras": [
+    {
+     "text": "Ela",
+     "start_ms": 0,
+     "end_ms": 120,
+     "matched": true
+    },
+    {
+     "text": "foi",
+     "start_ms": 120,
+     "end_ms": 340,
+     "matched": true
+    },
+    {
+     "text": "embora",
+     "start_ms": 340,
+     "end_ms": 700,
+     "matched": true
+    },
+    {
+     "text": "porque",
+     "start_ms": 700,
+     "end_ms": 1060,
+     "matched": true
+    },
+    {
+     "text": "quis.",
+     "start_ms": 1060,
+     "end_ms": 2540,
+     "matched": true
+    },
+    {
+     "text": "E",
+     "start_ms": 2760,
+     "end_ms": 2860,
+     "matched": true
+    },
+    {
+     "text": "quando",
+     "start_ms": 2860,
+     "end_ms": 3100,
+     "matched": true
+    },
+    {
+     "text": "eu",
+     "start_ms": 3100,
+     "end_ms": 3300,
+     "matched": true
+    },
+    {
+     "text": "tive",
+     "start_ms": 3300,
+     "end_ms": 3460,
+     "matched": true
+    },
+    {
+     "text": "coragem",
+     "start_ms": 3460,
+     "end_ms": 3920,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 3920,
+     "end_ms": 4080,
+     "matched": true
+    },
+    {
+     "text": "acender",
+     "start_ms": 4080,
+     "end_ms": 4460,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 4460,
+     "end_ms": 4640,
+     "matched": true
+    },
+    {
+     "text": "luz",
+     "start_ms": 4640,
+     "end_ms": 4800,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 4800,
+     "end_ms": 4980,
+     "matched": true
+    },
+    {
+     "text": "novo…",
+     "start_ms": 4980,
+     "end_ms": 5940,
+     "matched": true
+    },
+    {
+     "text": "vi",
+     "start_ms": 5940,
+     "end_ms": 6340,
+     "matched": true
+    },
+    {
+     "text": "que",
+     "start_ms": 6340,
+     "end_ms": 6500,
+     "matched": true
+    },
+    {
+     "text": "ela",
+     "start_ms": 6500,
+     "end_ms": 6660,
+     "matched": true
+    },
+    {
+     "text": "não",
+     "start_ms": 6660,
+     "end_ms": 6860,
+     "matched": true
+    },
+    {
+     "text": "estava",
+     "start_ms": 6860,
+     "end_ms": 7340,
+     "matched": true
+    },
+    {
+     "text": "sozinha.",
+     "start_ms": 7340,
+     "end_ms": 8660,
+     "matched": true
+    }
+   ]
+  }
+ ]
+}

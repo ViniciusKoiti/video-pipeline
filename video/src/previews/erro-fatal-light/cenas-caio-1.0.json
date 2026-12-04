@@ -1,0 +1,9 @@
+{
+  "nota": "Início das cenas do longo na voz do Caio, velocidade 1,0 (coordenador, 2026-11-18). Provisório: o dono ainda escolhe entre 1,0 e 1,1. Trocar este arquivo (ou pôr palavras.words.json na pasta do episódio) e rodar deixas.mjs.",
+  "voz": "caio-1.0",
+  "fps": 30,
+  "inicio": {"S01": 0, "S02": 5.0, "S03": 13.2, "S04": 20.3, "S05": 24.4, "S06": 30.3, "S10": 61.8, "S11": 74.2, "S12": 87.5,
+    "S13": 96.3, "S14": 109.0, "S15": 122.2, "S16": 130.6, "S17": 141.2, "S18": 150.0, "S43": 431.7, "S44": 441.8, "S47": 475.0,
+    "S48": 486.4, "S49": 502.3, "S58": 549.5, "S59": 564.3},
+  "fim": 577.6
+}

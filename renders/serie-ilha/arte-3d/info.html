@@ -1,0 +1,16 @@
+<!doctype html><html><head><script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script></head><body><script type="module">
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { FBXLoader } from "three/addons/loaders/FBXLoader.js";
+import * as THREE from "three";
+const Q = "./pacotes/quaternius/Ultimate%20Animated%20Character%20Pack%20-%20Nov%202019/FBX/";
+const K = "./pacotes/kaykit/adv/addons/kaykit_character_pack_adventures/Characters/gltf/";
+const r = {};
+const k = await new GLTFLoader().loadAsync(K + "Barbarian.glb");
+r.kay = { clips: k.animations.map(a => a.name), nos: [] }; k.scene.traverse(o => { if (o.isMesh) r.kay.nos.push(o.name); });
+const q = await new FBXLoader().loadAsync(Q + "Casual_Male.fbx");
+r.quat = { clips: q.animations.map(a => a.name), nos: [] }; q.traverse(o => { if (o.isMesh) r.quat.nos.push(o.name + " :: " + [].concat(o.material).map(m => m.name + "#" + m.color.getHexString()).join(",")); });
+r.quat.alt = new THREE.Box3().setFromObject(q).getSize(new THREE.Vector3()).toArray();
+const m = await new GLTFLoader().loadAsync("./mini/chars/character-male-a.glb");
+r.mini = { clips: m.animations.map(a => a.name) };
+window.r = r;
+</script></body></html>

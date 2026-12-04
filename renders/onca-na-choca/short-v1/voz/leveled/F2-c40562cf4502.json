@@ -1,0 +1,10 @@
+{
+  "source": "/home/viniciusk/projetos/auto-play/renders/onca-na-choca/short-v1/voz/F2.wav",
+  "source_sha256": "7c0eb1935584a7a42646353abf0812f19cbf401ec97dee0869dafd84b23a0c78",
+  "wav_sha256": "a39d9fac1d08a834c9c348405332d17d447dedf4c09007833d75045450f1d2dc",
+  "policy": "loudnorm-v1:-16.0:-1.5:11:48000",
+  "target_lufs": -16.0,
+  "input_lufs": -18.71,
+  "output_lufs": -16.09,
+  "true_peak_dbtp": -1.5
+}

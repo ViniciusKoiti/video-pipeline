@@ -1,0 +1,6 @@
+{
+ "modelo": "stabilityai/stable-diffusion-xl-base-1.0",
+ "A": "a jaguar, three-quarter side view, golden fur with black rosette spots, stocky powerful muscular body, very broad head, short thick legs, large paws, expressive yellow eyes, head turned toward the camera, thick tail curved, stylized 3D animated feature film animal, soft clay-like materials, full body visible nose to tail, standing on all four legs, centered, plain flat light grey background, soft even studio lighting, single subject",
+ "B": "a jaguar with classic jaguar rosettes: black open rings with a dot in the center all over a golden-orange coat, cream belly, stocky powerful body, broad head, stylized 3D animated feature film animal, soft clay-like materials, full body visible nose to tail, standing on all four legs, centered, plain flat light grey background, soft even studio lighting, single subject",
+ "negativo": "cheetah, leopard, tiger, stripes, slim, long legs, small head, solid round dots, humanoid, clothes, standing upright, cropped, text, watermark, busy background, blurry"
+}

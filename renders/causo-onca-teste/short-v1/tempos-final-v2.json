@@ -1,0 +1,565 @@
+{
+ "total_ms": 46774,
+ "cenas": [
+  {
+   "n": 1,
+   "inicio": 250,
+   "fim": 4440,
+   "palavras": [
+    {
+     "text": "Eu",
+     "start_ms": 250,
+     "end_ms": 431
+    },
+    {
+     "text": "juro:",
+     "start_ms": 431,
+     "end_ms": 813
+    },
+    {
+     "text": "uma",
+     "start_ms": 813,
+     "end_ms": 1232
+    },
+    {
+     "text": "onça",
+     "start_ms": 1232,
+     "end_ms": 1560
+    },
+    {
+     "text": "comeu",
+     "start_ms": 1560,
+     "end_ms": 1905
+    },
+    {
+     "text": "minha",
+     "start_ms": 1905,
+     "end_ms": 2032
+    },
+    {
+     "text": "janta",
+     "start_ms": 2032,
+     "end_ms": 2396
+    },
+    {
+     "text": "e",
+     "start_ms": 2396,
+     "end_ms": 2796
+    },
+    {
+     "text": "ainda",
+     "start_ms": 2796,
+     "end_ms": 3087
+    },
+    {
+     "text": "saiu",
+     "start_ms": 3087,
+     "end_ms": 3632
+    },
+    {
+     "text": "com",
+     "start_ms": 3632,
+     "end_ms": 3778
+    },
+    {
+     "text": "o",
+     "start_ms": 3778,
+     "end_ms": 3905
+    },
+    {
+     "text": "meu",
+     "start_ms": 3905,
+     "end_ms": 3905
+    },
+    {
+     "text": "chapéu.",
+     "start_ms": 3905,
+     "end_ms": 4414
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "inicio": 4580,
+   "fim": 21948,
+   "palavras": [
+    {
+     "text": "Eu",
+     "start_ms": 4580,
+     "end_ms": 4779
+    },
+    {
+     "text": "vinha",
+     "start_ms": 4779,
+     "end_ms": 4998
+    },
+    {
+     "text": "da",
+     "start_ms": 4998,
+     "end_ms": 5198
+    },
+    {
+     "text": "roça,",
+     "start_ms": 5198,
+     "end_ms": 6139
+    },
+    {
+     "text": "boquinha",
+     "start_ms": 6139,
+     "end_ms": 6558
+    },
+    {
+     "text": "da",
+     "start_ms": 6558,
+     "end_ms": 6740
+    },
+    {
+     "text": "noite,",
+     "start_ms": 6740,
+     "end_ms": 7747
+    },
+    {
+     "text": "com",
+     "start_ms": 7747,
+     "end_ms": 8213
+    },
+    {
+     "text": "um",
+     "start_ms": 8213,
+     "end_ms": 8716
+    },
+    {
+     "text": "embornal",
+     "start_ms": 8716,
+     "end_ms": 9207
+    },
+    {
+     "text": "cheio",
+     "start_ms": 9207,
+     "end_ms": 9661
+    },
+    {
+     "text": "de",
+     "start_ms": 9661,
+     "end_ms": 9807
+    },
+    {
+     "text": "linguiça.",
+     "start_ms": 9807,
+     "end_ms": 10570
+    },
+    {
+     "text": "Aí,",
+     "start_ms": 10725,
+     "end_ms": 11107
+    },
+    {
+     "text": "no",
+     "start_ms": 11107,
+     "end_ms": 11307
+    },
+    {
+     "text": "meio",
+     "start_ms": 11307,
+     "end_ms": 11507
+    },
+    {
+     "text": "da",
+     "start_ms": 11507,
+     "end_ms": 11689
+    },
+    {
+     "text": "trilha,",
+     "start_ms": 11689,
+     "end_ms": 12351
+    },
+    {
+     "text": "ela:",
+     "start_ms": 12443,
+     "end_ms": 12980
+    },
+    {
+     "text": "uma",
+     "start_ms": 13090,
+     "end_ms": 13497
+    },
+    {
+     "text": "onça",
+     "start_ms": 13497,
+     "end_ms": 13915
+    },
+    {
+     "text": "pintada,",
+     "start_ms": 13915,
+     "end_ms": 14932
+    },
+    {
+     "text": "cheirando",
+     "start_ms": 15041,
+     "end_ms": 15560
+    },
+    {
+     "text": "o",
+     "start_ms": 15560,
+     "end_ms": 15760
+    },
+    {
+     "text": "ar.",
+     "start_ms": 15760,
+     "end_ms": 17379
+    },
+    {
+     "text": "Ela",
+     "start_ms": 17851,
+     "end_ms": 18015
+    },
+    {
+     "text": "cheirou",
+     "start_ms": 18015,
+     "end_ms": 18488
+    },
+    {
+     "text": "a",
+     "start_ms": 18488,
+     "end_ms": 18633
+    },
+    {
+     "text": "linguiça.",
+     "start_ms": 18633,
+     "end_ms": 20142
+    },
+    {
+     "text": "Eu",
+     "start_ms": 20706,
+     "end_ms": 20797
+    },
+    {
+     "text": "cheirei",
+     "start_ms": 20797,
+     "end_ms": 21215
+    },
+    {
+     "text": "o",
+     "start_ms": 21215,
+     "end_ms": 21306
+    },
+    {
+     "text": "perigo.",
+     "start_ms": 21306,
+     "end_ms": 21924
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "inicio": 22088,
+   "fim": 31091,
+   "palavras": [
+    {
+     "text": "Larguei",
+     "start_ms": 22088,
+     "end_ms": 22560
+    },
+    {
+     "text": "o",
+     "start_ms": 22560,
+     "end_ms": 22633
+    },
+    {
+     "text": "embornal",
+     "start_ms": 22633,
+     "end_ms": 23288
+    },
+    {
+     "text": "e",
+     "start_ms": 23288,
+     "end_ms": 23589
+    },
+    {
+     "text": "subi",
+     "start_ms": 23589,
+     "end_ms": 23880
+    },
+    {
+     "text": "num",
+     "start_ms": 23880,
+     "end_ms": 23971
+    },
+    {
+     "text": "pé",
+     "start_ms": 23971,
+     "end_ms": 24208
+    },
+    {
+     "text": "de",
+     "start_ms": 24208,
+     "end_ms": 24317
+    },
+    {
+     "text": "jabuticaba.",
+     "start_ms": 24317,
+     "end_ms": 25217
+    },
+    {
+     "text": "A",
+     "start_ms": 25371,
+     "end_ms": 25426
+    },
+    {
+     "text": "onça",
+     "start_ms": 25426,
+     "end_ms": 25717
+    },
+    {
+     "text": "comeu",
+     "start_ms": 25717,
+     "end_ms": 26135
+    },
+    {
+     "text": "a",
+     "start_ms": 26135,
+     "end_ms": 26208
+    },
+    {
+     "text": "linguiça",
+     "start_ms": 26208,
+     "end_ms": 26644
+    },
+    {
+     "text": "toda,",
+     "start_ms": 26644,
+     "end_ms": 27375
+    },
+    {
+     "text": "deitou",
+     "start_ms": 27375,
+     "end_ms": 27684
+    },
+    {
+     "text": "embaixo",
+     "start_ms": 27684,
+     "end_ms": 28011
+    },
+    {
+     "text": "da",
+     "start_ms": 28011,
+     "end_ms": 28229
+    },
+    {
+     "text": "árvore",
+     "start_ms": 28229,
+     "end_ms": 28593
+    },
+    {
+     "text": "e",
+     "start_ms": 28593,
+     "end_ms": 28960
+    },
+    {
+     "text": "dormiu,",
+     "start_ms": 28960,
+     "end_ms": 29641
+    },
+    {
+     "text": "roncando.",
+     "start_ms": 29695,
+     "end_ms": 31038
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "inicio": 31231,
+   "fim": 41044,
+   "palavras": [
+    {
+     "text": "Passei",
+     "start_ms": 32375,
+     "end_ms": 32575
+    },
+    {
+     "text": "a",
+     "start_ms": 32575,
+     "end_ms": 32666
+    },
+    {
+     "text": "noite",
+     "start_ms": 32666,
+     "end_ms": 32866
+    },
+    {
+     "text": "lá",
+     "start_ms": 32866,
+     "end_ms": 33084
+    },
+    {
+     "text": "em",
+     "start_ms": 33084,
+     "end_ms": 33230
+    },
+    {
+     "text": "cima.",
+     "start_ms": 33230,
+     "end_ms": 33731
+    },
+    {
+     "text": "Quando",
+     "start_ms": 33841,
+     "end_ms": 34010
+    },
+    {
+     "text": "o",
+     "start_ms": 34010,
+     "end_ms": 34228
+    },
+    {
+     "text": "sol",
+     "start_ms": 34228,
+     "end_ms": 34337
+    },
+    {
+     "text": "nasceu,",
+     "start_ms": 34337,
+     "end_ms": 35103
+    },
+    {
+     "text": "ela",
+     "start_ms": 35212,
+     "end_ms": 35373
+    },
+    {
+     "text": "acordou,",
+     "start_ms": 35373,
+     "end_ms": 36151
+    },
+    {
+     "text": "me",
+     "start_ms": 36260,
+     "end_ms": 36380
+    },
+    {
+     "text": "olhou,",
+     "start_ms": 36380,
+     "end_ms": 36974
+    },
+    {
+     "text": "bocejou…",
+     "start_ms": 37083,
+     "end_ms": 37737
+    },
+    {
+     "text": "e",
+     "start_ms": 37737,
+     "end_ms": 38132
+    },
+    {
+     "text": "foi",
+     "start_ms": 38132,
+     "end_ms": 38296
+    },
+    {
+     "text": "embora,",
+     "start_ms": 38296,
+     "end_ms": 38678
+    },
+    {
+     "text": "com",
+     "start_ms": 38678,
+     "end_ms": 39137
+    },
+    {
+     "text": "o",
+     "start_ms": 39137,
+     "end_ms": 39246
+    },
+    {
+     "text": "meu",
+     "start_ms": 39246,
+     "end_ms": 39355
+    },
+    {
+     "text": "chapéu",
+     "start_ms": 39355,
+     "end_ms": 39991
+    },
+    {
+     "text": "na",
+     "start_ms": 39991,
+     "end_ms": 40354
+    },
+    {
+     "text": "cabeça.",
+     "start_ms": 40354,
+     "end_ms": 41009
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "inicio": 41244,
+   "fim": 45474,
+   "palavras": [
+    {
+     "text": "Onça",
+     "start_ms": 41244,
+     "end_ms": 41516
+    },
+    {
+     "text": "boa",
+     "start_ms": 41516,
+     "end_ms": 41825
+    },
+    {
+     "text": "é",
+     "start_ms": 41825,
+     "end_ms": 42134
+    },
+    {
+     "text": "onça",
+     "start_ms": 42134,
+     "end_ms": 42480
+    },
+    {
+     "text": "de",
+     "start_ms": 42480,
+     "end_ms": 42625
+    },
+    {
+     "text": "barriga",
+     "start_ms": 42625,
+     "end_ms": 43007
+    },
+    {
+     "text": "cheia.",
+     "start_ms": 43007,
+     "end_ms": 43425
+    },
+    {
+     "text": "E",
+     "start_ms": 43425,
+     "end_ms": 43753
+    },
+    {
+     "text": "linguiça,",
+     "start_ms": 43753,
+     "end_ms": 44316
+    },
+    {
+     "text": "só",
+     "start_ms": 44316,
+     "end_ms": 44794
+    },
+    {
+     "text": "no",
+     "start_ms": 44794,
+     "end_ms": 44903
+    },
+    {
+     "text": "bolso.",
+     "start_ms": 44903,
+     "end_ms": 45449
+    }
+   ]
+  }
+ ]
+}

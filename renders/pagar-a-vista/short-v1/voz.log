@@ -1,0 +1,37 @@
+F1 gerada
+F2 gerada
+F3 gerada
+F4 gerada
+F5 gerada
+F6 gerada
+F7 gerada
+F8 gerada
+F1.wav: ganho direto de 5.1 dB (medido -21.1 LUFS)
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]Loading weights:  10%|▉         | 47/479 [00:00<00:00, 467.96it/s]Loading weights:  21%|██        | 101/479 [00:00<00:00, 505.31it/s]Loading weights:  32%|███▏      | 154/479 [00:00<00:00, 516.45it/s]Loading weights:  44%|████▍     | 212/479 [00:00<00:00, 539.62it/s]Loading weights:  56%|█████▌    | 266/479 [00:00<00:00, 494.14it/s]Loading weights:  66%|██████▌   | 316/479 [00:00<00:00, 465.55it/s]Loading weights: 100%|██████████| 479/479 [00:00<00:00, 717.26it/s]
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on it's own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+[transformers] Passing `generation_config` together with generation-related arguments=({'begin_suppress_tokens', 'suppress_tokens'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+1 2431 | ouvido: Pagar a vista pode te fazer perder dinheiro.
+    Pagar@0 à@260 vista@440 pode@740 te@1080 fazer@1320 perder@1560 dinheiro.@1900
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on it's own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+2 7202 | ouvido: O forno custa mil e duzentos, de um lado tudo hoje, do outro, doze de cem sem juros.
+    O@0 forno@120 custa@520 mil@960 e@1180 duzentos.@1320 De@2400 um@2680 lado,@2780 tudo@3060 hoje.@3380 Do@4280 outro,@4500 doze@5320 de@5820 cem@5980 sem@6300 juros.@6540
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on it's own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+3 5105 | ouvido: Parcelando, o dinheiro fica rendendo no pote, que paga 100 por mês.
+    Parcelando,@0 o@1140 dinheiro@1260 fica@1520 rendendo@1820 no@2440 pote,@2780 que@3480 paga@3680 cem@4000 por@4360 mês.@4580
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on it's own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+4 4319 | ouvido: Rendendo 0 ,8 % ao mês, sobram R $ 66.
+    Rendendo@0 zero@320 vírgula@516 oito@830 por@1027 cento@1184 ao@1420 mês,@1740 sobram@2220 sessenta@2500 e@3211 seis@3369 reais.@3765
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on it's own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+5 5307 | ouvido: volta com 10 % desconto você economiza 120, aí a vista ganha.
+    Volta.@0 Com@340 dez@900 por@1027 cento@1154 de@1344 desconto,@1440 você@1880 economiza@2140 cento@2780 e@3340 vinte.@3526 Aí,@4180 à@4480 vista@4600 ganha.@4760
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on it's own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+6 6298 | ouvido: Nesse exemplo, perto de 5 % empata, abaixo, parcelar, ganha.
+    Nesse@0 exemplo,@280 perto@1160 de@1520 cinco@1780 por@1997 cento@2142 empata.@2360 Abaixo,@3560 parcelar@4660 ganha.@5560
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on it's own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+7 4234 | ouvido: Mas se gastar o pote ou atrasar, a vantagem pode sumir.
+    Mas@0 se@320 gastar@600 o@940 pote@1100 ou@1420 atrasar,@1700 a@2840 vantagem@3020 pode@3540 sumir.@3760
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on it's own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+8 3629 | ouvido: Antes de pagar, pergunte. Quanto sai à vista?
+    Antes@0 de@300 pagar,@500 pergunte:@1000 quanto@2360 sai@2580 à@2900 vista?@3080
+soma das falas (ms): 38525

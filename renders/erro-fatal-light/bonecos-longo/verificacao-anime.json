@@ -1,0 +1,180 @@
+{
+  "stills": [
+    {
+      "still": "a01-s06-nome",
+      "frame": 1164,
+      "seconds": 38.8,
+      "scene": "S06",
+      "label": "S06 · nome",
+      "moment": "animeA"
+    },
+    {
+      "still": "a02-s07-condenado",
+      "frame": 1324,
+      "seconds": 44.13,
+      "scene": "S07",
+      "label": "S07 · condenado",
+      "moment": "animeA"
+    },
+    {
+      "still": "a03-s07-mensagem",
+      "frame": 1405,
+      "seconds": 46.83,
+      "scene": "S07",
+      "label": "S07 · mensagem",
+      "moment": "animeA"
+    },
+    {
+      "still": "a04-s08-inacreditavel",
+      "frame": 1614,
+      "seconds": 53.8,
+      "scene": "S08",
+      "label": "S08 · inacreditável",
+      "moment": "animeA"
+    },
+    {
+      "still": "a05-s08-kanto",
+      "frame": 1823,
+      "seconds": 60.77,
+      "scene": "S08",
+      "label": "S08 · Kanto",
+      "moment": "animeA"
+    },
+    {
+      "still": "a06-s10-jura",
+      "frame": 1929,
+      "seconds": 64.3,
+      "scene": "S10",
+      "label": "S10 · jura",
+      "moment": "animeA"
+    },
+    {
+      "still": "a07-s10-depois",
+      "frame": 2202,
+      "seconds": 73.4,
+      "scene": "S10",
+      "label": "S10 · depois",
+      "moment": "animeA"
+    },
+    {
+      "still": "a08-s11-computador",
+      "frame": 2506,
+      "seconds": 83.53,
+      "scene": "S11",
+      "label": "S11 · computador",
+      "moment": "animeA"
+    },
+    {
+      "still": "a09-s12-quarenta",
+      "frame": 2745,
+      "seconds": 91.5,
+      "scene": "S12",
+      "label": "S12 · quarenta (40)",
+      "moment": "animeA"
+    },
+    {
+      "still": "a10-s13-policia",
+      "frame": 3256,
+      "seconds": 108.53,
+      "scene": "S13",
+      "label": "S13 · polícia",
+      "moment": "animeA"
+    },
+    {
+      "still": "a11-s14-sequestrar",
+      "frame": 3415,
+      "seconds": 113.83,
+      "scene": "S14",
+      "label": "S14 · sequestrar",
+      "moment": "animeA"
+    },
+    {
+      "still": "a12-s14-agente",
+      "frame": 3625,
+      "seconds": 120.83,
+      "scene": "S14",
+      "label": "S14 · agente",
+      "moment": "animeA"
+    },
+    {
+      "still": "a13-s15-mata",
+      "frame": 3878,
+      "seconds": 129.27,
+      "scene": "S15",
+      "label": "S15 · mata todos",
+      "moment": "animeA"
+    },
+    {
+      "still": "a14-s24-policia",
+      "frame": 6836,
+      "seconds": 227.87,
+      "scene": "S24",
+      "label": "S24 · polícia",
+      "moment": "animeB"
+    },
+    {
+      "still": "a15-s25-seguia",
+      "frame": 7267,
+      "seconds": 242.23,
+      "scene": "S25",
+      "label": "S25 · seguia",
+      "moment": "animeB"
+    },
+    {
+      "still": "a16-s26-distintivo",
+      "frame": 7551,
+      "seconds": 251.7,
+      "scene": "S26",
+      "label": "S26 · distintivo",
+      "moment": "animeB"
+    },
+    {
+      "still": "a17-s27-escreve",
+      "frame": 7890,
+      "seconds": 263,
+      "scene": "S27",
+      "label": "S27 · escreve",
+      "moment": "animeB"
+    },
+    {
+      "still": "a18-s28-parado",
+      "frame": 8013,
+      "seconds": 267.1,
+      "scene": "S28",
+      "label": "S28 · parado",
+      "moment": "animeB"
+    },
+    {
+      "still": "a19-s53-kanto",
+      "frame": 15964,
+      "seconds": 532.13,
+      "scene": "S53",
+      "label": "S53 · Kanto",
+      "moment": "animeC"
+    },
+    {
+      "still": "a20-s54-escapar",
+      "frame": 16089,
+      "seconds": 536.3,
+      "scene": "S54",
+      "label": "S54 · escapar",
+      "moment": "animeC"
+    },
+    {
+      "still": "a21-s55-baleado",
+      "frame": 16271,
+      "seconds": 542.37,
+      "scene": "S55",
+      "label": "S55 · baleado (fora de quadro)",
+      "moment": "animeC"
+    },
+    {
+      "still": "a22-s55-cardiaco",
+      "frame": 16464,
+      "seconds": 548.8,
+      "scene": "S55",
+      "label": "S55 · cardíaco",
+      "moment": "animeC"
+    }
+  ]
+}

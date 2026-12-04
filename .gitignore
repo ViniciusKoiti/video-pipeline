@@ -59,3 +59,6 @@ renders/**/out/
 renders/*/demo/classes/
 renders/short-concorrencia/demo/contador
 **/.lock
+# saídas dos Shorts 3D, Flow e LTX (vídeo, quadros de teste, eventos) e camadas ProRes: refeitas pelos scripts
+renders/**/saida/
+*.mov

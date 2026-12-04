@@ -1,0 +1,106 @@
+{
+  "fps": 30,
+  "deixas": "caio-1.0 (ffprobe + Whisper)",
+  "janelas": [
+    {
+      "file": "janela-1-abertura-4444.mov",
+      "momento": "abertura",
+      "telaCheia": true,
+      "entradaSegundos": 0,
+      "saidaSegundos": 30.267,
+      "quadroInicial": 0,
+      "quadros": 908,
+      "renderSegundos": 600
+    },
+    {
+      "file": "janela-2-animeA-4444.mov",
+      "momento": "animeA",
+      "telaCheia": true,
+      "entradaSegundos": 30.267,
+      "saidaSegundos": 130.567,
+      "quadroInicial": 908,
+      "quadros": 3009,
+      "renderSegundos": 1369
+    },
+    {
+      "file": "janela-3-canto-4444.mov",
+      "momento": "canto",
+      "telaCheia": false,
+      "entradaSegundos": 130.567,
+      "saidaSegundos": 141.167,
+      "quadroInicial": 3917,
+      "quadros": 318,
+      "renderSegundos": 85
+    },
+    {
+      "file": "janela-3-retomada-4444.mov",
+      "momento": "retomada",
+      "telaCheia": true,
+      "entradaSegundos": 141.167,
+      "saidaSegundos": 147.667,
+      "quadroInicial": 4235,
+      "quadros": 195,
+      "reaproveitada": true
+    },
+    {
+      "file": "janela-5-animeB-4444.mov",
+      "momento": "animeB",
+      "telaCheia": true,
+      "entradaSegundos": 219.1,
+      "saidaSegundos": 267.833,
+      "quadroInicial": 6573,
+      "quadros": 1462,
+      "renderSegundos": 771
+    },
+    {
+      "file": "janela-4-larga-4444.mov",
+      "momento": "larga",
+      "telaCheia": true,
+      "entradaSegundos": 439.733,
+      "saidaSegundos": 441.8,
+      "quadroInicial": 13192,
+      "quadros": 62,
+      "reaproveitada": true
+    },
+    {
+      "file": "janela-5-giz-4444.mov",
+      "momento": "giz",
+      "telaCheia": true,
+      "entradaSegundos": 487.167,
+      "saidaSegundos": 502.3,
+      "quadroInicial": 14615,
+      "quadros": 454,
+      "reaproveitada": true
+    },
+    {
+      "file": "janela-8-animeC-4444.mov",
+      "momento": "animeC",
+      "telaCheia": true,
+      "entradaSegundos": 526.167,
+      "saidaSegundos": 549.467,
+      "quadroInicial": 15785,
+      "quadros": 699,
+      "renderSegundos": 238
+    },
+    {
+      "file": "janela-9-pergunta-4444.mov",
+      "momento": "pergunta",
+      "telaCheia": true,
+      "entradaSegundos": 549.467,
+      "saidaSegundos": 552.5,
+      "quadroInicial": 16484,
+      "quadros": 91,
+      "renderSegundos": 75
+    },
+    {
+      "file": "janela-7-lupa-4444.mov",
+      "momento": "lupa",
+      "telaCheia": true,
+      "entradaSegundos": 564.167,
+      "saidaSegundos": 572.633,
+      "quadroInicial": 16925,
+      "quadros": 254,
+      "reaproveitada": true
+    }
+  ]
+}

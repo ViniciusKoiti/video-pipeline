@@ -1,0 +1,10 @@
+{
+  "source": "/home/viniciusk/projetos/auto-play/renders/causo-onca-teste/short-v1/voz-v2/F5.wav",
+  "source_sha256": "d489014299eb2545e2eda3c4ff56cff36e046385f5bf212b07fb04bc6d3b04b7",
+  "wav_sha256": "b9d86c710866f1ff60995bd794fe068cc3940a55897c27de8be00dee573862f8",
+  "policy": "loudnorm-v1:-16.0:-1.5:11:48000",
+  "target_lufs": -16.0,
+  "input_lufs": -17.13,
+  "output_lufs": -16.32,
+  "true_peak_dbtp": -1.5
+}

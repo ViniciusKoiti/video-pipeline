@@ -1,0 +1,25 @@
+127.0.0.1 - - [01/Dec/2026 00:38:00] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 00:38:01] "GET /cena.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 00:38:01] "GET /vendor/three/examples/jsm/loaders/GLTFLoader.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 00:38:01] "GET /vendor/three/examples/jsm/utils/BufferGeometryUtils.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 00:38:01] "GET /vendor/three/build/three.module.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 00:38:01] "GET /fonte.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 00:38:01] "GET /tempos-final.json HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 00:38:01] "GET /chars/character-male-d.glb HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 00:38:01] "GET /chars/Textures/colormap.png HTTP/1.1" 200 -
+quadro 0/1305 (3 s)
+quadro 100/1305 (82 s)
+quadro 200/1305 (155 s)
+quadro 300/1305 (233 s)
+quadro 400/1305 (314 s)
+quadro 500/1305 (398 s)
+quadro 600/1305 (481 s)
+quadro 700/1305 (561 s)
+quadro 800/1305 (635 s)
+quadro 900/1305 (721 s)
+quadro 1000/1305 (807 s)
+quadro 1100/1305 (884 s)
+quadro 1200/1305 (934 s)
+quadro 1300/1305 (1024 s)
+{'quadros': 1305, 'total': 1305, 'render_s': 1027.8, 's_por_quadro': 0.788}
+/home/viniciusk/projetos/auto-play/renders/banco-vila-paes/short-v1/saida/v1.mp4 | efeitos: 89

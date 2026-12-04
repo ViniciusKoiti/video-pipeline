@@ -1,0 +1,19 @@
+[
+ {
+  "id": "e6",
+  "prompt": "Create one illustration for a picture book, vertical 9:16. The first attached image is the character sheet: draw the capybara exactly like it (same face, small solid dark oval eyes with no white around them, thick dark eyebrows, mustard-yellow t-shirt, blue shorts, bare feet, brown tool belt). The second attached image is a reference for the painting style, the wooden posts and the flooded background; use a new composition.\n\nScene: a close view at the height of the post tops. A row of thick wooden posts stands upright out of the muddy flood water. Two long wooden planks already rest flat across the tops of the posts, side by side, starting a floor. The capybara stands in the water just behind the posts and holds a third long plank horizontally with both hands, slightly above the posts, about to set it down next to the other two. Exactly one wooden mallet on the belt. Focused, content look.\n\nStyle: characters in flat solid colors with a thick dark navy outline; background hand-painted in gouache with soft brush strokes and muted colors, rainy grey light. No text or logos. Draw only the characters described. Keep the main subject in the center and leave the bottom of the picture simple.",
+  "refs": [
+   "imagens/ficha.png",
+   "imagens/e5-v2.png"
+  ]
+ },
+ {
+  "id": "e8",
+  "prompt": "Create one illustration for a picture book, vertical 9:16. The first attached image is the character sheet: draw the capybara exactly like it (same face, small solid dark oval eyes with no white around them, thick dark eyebrows, mustard-yellow t-shirt, blue shorts, bare feet, brown tool belt). The second attached image shows the house on stilts and the third shows the white heron; keep the same house and the same heron.\n\nScene: a wide view in heavy rain. The finished hut with a complete golden straw roof stands on its wooden platform on tall posts, and the brown flood river rushes high underneath without touching the floor. The capybara sits dry on the porch of the platform, under the edge of the straw roof, holding a small steaming cup, eyes closed and smiling calmly. Beside it, on the porch, there is a woven basket with a handle full of carrots and one green cabbage. The white heron stands in the water next to the posts, its long thin legs clearly visible. No ladder.\n\nStyle: characters in flat solid colors with a thick dark navy outline; background hand-painted in gouache with soft brush strokes and muted colors, rainy grey light. No text or logos. Draw only the characters described. Keep the main subject in the center and leave the bottom of the picture simple.",
+  "refs": [
+   "imagens/ficha.png",
+   "imagens/e7.png",
+   "imagens/e4.png"
+  ]
+ }
+]

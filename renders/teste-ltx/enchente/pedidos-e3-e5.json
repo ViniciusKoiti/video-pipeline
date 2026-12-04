@@ -1,0 +1,26 @@
+[
+ {
+  "id": "e3",
+  "prompt": "Create one illustration for a picture book, vertical 9:16. The first attached image is the character sheet: draw the capybara exactly like it (same face, small solid dark oval eyes with no white around them, thick dark eyebrows, mustard-yellow t-shirt, blue shorts, bare feet, brown tool belt). The second attached image is only a reference for the painting style, colors and the hut.\n\nScene: outdoors, seen from the side. On the left, the front of a small hut with light-brown plank walls, a golden straw roof and a plain wooden door. In front of the door there is a low wall of loose grey stones, about waist high. On the right side of the wall, muddy brown flood water presses against it, much higher than the ground on the other side. On the left side, between the door and the wall, the capybara stands in a shallow puddle and places one more stone on top of the wall with both hands. Worried but determined look.\n\nStyle: characters in flat solid colors with a thick dark navy outline; background hand-painted in gouache with soft brush strokes and muted colors, rainy grey light. No text or logos. Draw only the characters described. Keep the main subject in the center and leave the bottom of the picture simple.",
+  "refs": [
+   "imagens/ficha.png",
+   "imagens/e2.png"
+  ]
+ },
+ {
+  "id": "e4",
+  "prompt": "Create one illustration for a picture book, vertical 9:16. The first attached image is the character sheet: draw the capybara exactly like it (same face, small solid dark oval eyes with no white around them, thick dark eyebrows, mustard-yellow t-shirt, blue shorts, bare feet, brown tool belt). The second attached image is only a reference for the painting style, colors and the hut.\n\nScene: a flooded field on a rainy day, with muddy brown water. On the left, the capybara, wet and tired, sits on a small pile of grey stones, ears low, looking to the right. On the right, a tall white heron with very long thin dark legs and a long orange beak stands calmly in the water: the water flows between its legs and its body stays completely dry, high above the water. The long legs must be clearly visible, with open space between them and under the body.\n\nStyle: characters in flat solid colors with a thick dark navy outline; background hand-painted in gouache with soft brush strokes and muted colors, rainy grey light. No text or logos. Draw only the characters described. Keep the main subject in the center and leave the bottom of the picture simple.",
+  "refs": [
+   "imagens/ficha.png",
+   "imagens/e2.png"
+  ]
+ },
+ {
+  "id": "e5",
+  "prompt": "Create one illustration for a picture book, vertical 9:16. The first attached image is the character sheet: draw the capybara exactly like it (same face, small solid dark oval eyes with no white around them, thick dark eyebrows, mustard-yellow t-shirt, blue shorts, bare feet, brown tool belt). The second attached image is only a reference for the painting style, colors and the hut.\n\nScene: a close shot in muddy shallow flood water. The capybara holds a wooden mallet with both hands, raised high above a thick wooden post that stands upright in the water right in front of it. Behind, three other thick wooden posts already stand upright in a straight row, all the same height. Because the mallet is in the hands, there is no second mallet on the belt. Focused look.\n\nStyle: characters in flat solid colors with a thick dark navy outline; background hand-painted in gouache with soft brush strokes and muted colors, rainy grey light. No text or logos. Draw only the characters described. Keep the main subject in the center and leave the bottom of the picture simple.",
+  "refs": [
+   "imagens/ficha.png",
+   "imagens/e2.png"
+  ]
+ }
+]

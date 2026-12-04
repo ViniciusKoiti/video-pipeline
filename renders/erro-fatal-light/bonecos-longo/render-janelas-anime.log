@@ -1,0 +1,15 @@
+(node:4056593) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/viniciusk/projetos/auto-play/video/src/previews/erro-fatal-light/timing.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/viniciusk/projetos/auto-play/video/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+janela-1-abertura-4444.mov: entra em 0.00 s, 908 quadros
+janela-2-animeA-4444.mov: entra em 30.27 s, 3009 quadros
+janela-3-canto-4444.mov: entra em 130.57 s, 318 quadros
+janela-3-retomada-4444.mov: reaproveitada (retomada)
+janela-5-animeB-4444.mov: entra em 219.10 s, 1462 quadros
+janela-4-larga-4444.mov: reaproveitada (larga)
+janela-5-giz-4444.mov: reaproveitada (giz)
+janela-8-animeC-4444.mov: entra em 526.17 s, 699 quadros
+janela-9-pergunta-4444.mov: entra em 549.47 s, 91 quadros
+janela-7-lupa-4444.mov: reaproveitada (lupa)
+saida=0

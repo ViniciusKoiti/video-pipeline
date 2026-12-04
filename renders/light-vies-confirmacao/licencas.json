@@ -1,0 +1,63 @@
+{
+  "stage": "piloto visual; não aprovado para produção",
+  "assets": [
+    {
+      "id": "bonecos",
+      "path": "video/vendor/viniciuskoitin-motion-kit-0.9.0.tgz",
+      "license": "MIT",
+      "credit": "@viniciuskoitin/motion-kit 0.9.0",
+      "usage_notes": "Personagens simbólicos InkFigure; nenhuma imagem do anime.",
+      "sha256": "39ac75a77398d0e24a23fafc43bb3e03ba702dd707620f2afae109c29f2d6937"
+    },
+    {
+      "id": "mapa",
+      "path": "video/src/geo/world-110m.json",
+      "license": "PD",
+      "credit": "Natural Earth 1:110m; procedência em video/src/geo/README.md",
+      "usage_notes": "Contorno do Japão; círculo ilustrativo, sem fronteira administrativa de Kanto.",
+      "sha256": "cc350f802d4d0baca3cacf92ba795af12e0f6ae8420489a71c0447494ec25b94"
+    },
+    {
+      "id": "fonte",
+      "path": "video/src/fonts/InterVariable.woff2",
+      "license": "SIL-OFL-1.1",
+      "credit": "Inter; licença em video/src/fonts/Inter-OFL.txt",
+      "usage_notes": "Fonte local, sem consulta à rede.",
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    }
+  ],
+  "composition_license": "Original",
+  "composition_notes": "TV, caderno, setas e composição originais deste estudo; sem áudio nem quadros da obra.",
+  "output": {
+    "path": "renders/light-vies-confirmacao/piloto-light-v1.mp4",
+    "license": "Original",
+    "sha256": "42248395b92e8328f3425e623a6b562b36d505887fd375e69aafd5e7023a5b6b",
+    "usage_notes": "Piloto visual de 30 segundos, sem áudio, não aprovado como episódio."
+  },
+  "source_files": [
+    {
+      "path": "video/src/previews/light-vies-confirmacao/check.mjs",
+      "sha256": "e2199af9bba7ee919f5535bc05f765311145cadb47db120647d6fbb379fa4a6c"
+    },
+    {
+      "path": "video/src/previews/light-vies-confirmacao/index.tsx",
+      "sha256": "94f756296eeea53c0eb2aa318199d48ab6c82099e2abd81bd1e88c42f141626f"
+    },
+    {
+      "path": "video/src/previews/light-vies-confirmacao/paths-compat.mjs",
+      "sha256": "46dd526ee86e26eed0ff01f8551d587c30330179a3619a4cbfd5f39415202155"
+    },
+    {
+      "path": "video/src/previews/light-vies-confirmacao/render.mjs",
+      "sha256": "1ae785eff66dac17509af0aea1c19692287b486360657a7de6ac03fdf7866cf3"
+    },
+    {
+      "path": "video/src/previews/light-vies-confirmacao/stage.tsx",
+      "sha256": "1e239e4ceb5218df925e1114cfa18cc7636c77d8223167b0725fba529eb4b0c8"
+    },
+    {
+      "path": "video/src/previews/light-vies-confirmacao/timing.ts",
+      "sha256": "3e8cac17cef720bccd969667591a323406d198da69110e098bd93d3d74289dae"
+    }
+  ]
+}

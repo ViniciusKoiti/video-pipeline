@@ -1,0 +1,445 @@
+{
+ "total_ms": 31606,
+ "cenas": [
+  {
+   "n": 1,
+   "inicio": 0,
+   "fim": 5413,
+   "ouvido": "Sua casa tem sete janelas e uma delas precisa sumir.",
+   "palavras": [
+    {
+     "text": "Sua",
+     "start_ms": 0,
+     "end_ms": 160,
+     "matched": true
+    },
+    {
+     "text": "casa",
+     "start_ms": 160,
+     "end_ms": 380,
+     "matched": true
+    },
+    {
+     "text": "tem",
+     "start_ms": 380,
+     "end_ms": 640,
+     "matched": true
+    },
+    {
+     "text": "sete",
+     "start_ms": 640,
+     "end_ms": 1020,
+     "matched": true
+    },
+    {
+     "text": "janelas.",
+     "start_ms": 1020,
+     "end_ms": 1500,
+     "matched": true
+    },
+    {
+     "text": "E",
+     "start_ms": 1500,
+     "end_ms": 3260,
+     "matched": true
+    },
+    {
+     "text": "uma",
+     "start_ms": 3260,
+     "end_ms": 3440,
+     "matched": true
+    },
+    {
+     "text": "delas",
+     "start_ms": 3440,
+     "end_ms": 4000,
+     "matched": true
+    },
+    {
+     "text": "precisa",
+     "start_ms": 4000,
+     "end_ms": 4720,
+     "matched": true
+    },
+    {
+     "text": "sumir.",
+     "start_ms": 4720,
+     "end_ms": 5400,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "inicio": 5553,
+   "fim": 11536,
+   "ouvido": "Inglaterra, 1 .766, imposto por janela e 7 já entrou na conta.",
+   "palavras": [
+    {
+     "text": "Inglaterra,",
+     "start_ms": 5553,
+     "end_ms": 6533,
+     "matched": true
+    },
+    {
+     "text": "1766.",
+     "start_ms": 6533,
+     "end_ms": 8573,
+     "matched": false
+    },
+    {
+     "text": "Imposto",
+     "start_ms": 8573,
+     "end_ms": 9013,
+     "matched": true
+    },
+    {
+     "text": "por",
+     "start_ms": 9013,
+     "end_ms": 9233,
+     "matched": true
+    },
+    {
+     "text": "janela,",
+     "start_ms": 9233,
+     "end_ms": 9653,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 9653,
+     "end_ms": 9793,
+     "matched": true
+    },
+    {
+     "text": "sete",
+     "start_ms": 9793,
+     "end_ms": 10153,
+     "matched": false
+    },
+    {
+     "text": "já",
+     "start_ms": 10153,
+     "end_ms": 10613,
+     "matched": true
+    },
+    {
+     "text": "entram",
+     "start_ms": 10613,
+     "end_ms": 10873,
+     "matched": false
+    },
+    {
+     "text": "na",
+     "start_ms": 10873,
+     "end_ms": 10973,
+     "matched": true
+    },
+    {
+     "text": "conta.",
+     "start_ms": 10973,
+     "end_ms": 11513,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "inicio": 11676,
+   "fim": 13980,
+   "ouvido": "Pagar, que nada, tijolo nela.",
+   "palavras": [
+    {
+     "text": "Pagar?",
+     "start_ms": 11676,
+     "end_ms": 12296,
+     "matched": true
+    },
+    {
+     "text": "Que",
+     "start_ms": 12296,
+     "end_ms": 12416,
+     "matched": true
+    },
+    {
+     "text": "nada.",
+     "start_ms": 12416,
+     "end_ms": 13056,
+     "matched": true
+    },
+    {
+     "text": "Tijolo",
+     "start_ms": 13056,
+     "end_ms": 13436,
+     "matched": true
+    },
+    {
+     "text": "nela.",
+     "start_ms": 13436,
+     "end_ms": 13956,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "inicio": 14120,
+   "fim": 17777,
+   "ouvido": "Pronto, com seis janelas você escapa dessa cobrança.",
+   "palavras": [
+    {
+     "text": "Pronto.",
+     "start_ms": 14120,
+     "end_ms": 14840,
+     "matched": true
+    },
+    {
+     "text": "Com",
+     "start_ms": 14840,
+     "end_ms": 15000,
+     "matched": true
+    },
+    {
+     "text": "seis",
+     "start_ms": 15000,
+     "end_ms": 15260,
+     "matched": true
+    },
+    {
+     "text": "janelas,",
+     "start_ms": 15260,
+     "end_ms": 15700,
+     "matched": true
+    },
+    {
+     "text": "você",
+     "start_ms": 15700,
+     "end_ms": 16120,
+     "matched": true
+    },
+    {
+     "text": "escapa",
+     "start_ms": 16120,
+     "end_ms": 16780,
+     "matched": true
+    },
+    {
+     "text": "dessa",
+     "start_ms": 16780,
+     "end_ms": 17000,
+     "matched": true
+    },
+    {
+     "text": "cobrança.",
+     "start_ms": 17000,
+     "end_ms": 17760,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "inicio": 17917,
+   "fim": 23777,
+   "ouvido": "E não foi só você, o número de casas com sete anelas caiu quase dois terços.",
+   "palavras": [
+    {
+     "text": "E",
+     "start_ms": 17917,
+     "end_ms": 18037,
+     "matched": true
+    },
+    {
+     "text": "não",
+     "start_ms": 18037,
+     "end_ms": 18137,
+     "matched": true
+    },
+    {
+     "text": "foi",
+     "start_ms": 18137,
+     "end_ms": 18297,
+     "matched": true
+    },
+    {
+     "text": "só",
+     "start_ms": 18297,
+     "end_ms": 18477,
+     "matched": true
+    },
+    {
+     "text": "você:",
+     "start_ms": 18477,
+     "end_ms": 19077,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 19077,
+     "end_ms": 19217,
+     "matched": true
+    },
+    {
+     "text": "número",
+     "start_ms": 19217,
+     "end_ms": 19477,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 19477,
+     "end_ms": 19717,
+     "matched": true
+    },
+    {
+     "text": "casas",
+     "start_ms": 19717,
+     "end_ms": 20217,
+     "matched": true
+    },
+    {
+     "text": "com",
+     "start_ms": 20217,
+     "end_ms": 20397,
+     "matched": true
+    },
+    {
+     "text": "sete",
+     "start_ms": 20397,
+     "end_ms": 20737,
+     "matched": true
+    },
+    {
+     "text": "janelas",
+     "start_ms": 20737,
+     "end_ms": 21077,
+     "matched": false
+    },
+    {
+     "text": "caiu",
+     "start_ms": 21077,
+     "end_ms": 22197,
+     "matched": true
+    },
+    {
+     "text": "quase",
+     "start_ms": 22197,
+     "end_ms": 22597,
+     "matched": true
+    },
+    {
+     "text": "dois",
+     "start_ms": 22597,
+     "end_ms": 22977,
+     "matched": true
+    },
+    {
+     "text": "terços.",
+     "start_ms": 22977,
+     "end_ms": 23757,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "inicio": 23917,
+   "fim": 27961,
+   "ouvido": "O imposto acabou. Alguns tijolos continuam lá.",
+   "palavras": [
+    {
+     "text": "O",
+     "start_ms": 23917,
+     "end_ms": 24017,
+     "matched": true
+    },
+    {
+     "text": "imposto",
+     "start_ms": 24017,
+     "end_ms": 24297,
+     "matched": true
+    },
+    {
+     "text": "acabou.",
+     "start_ms": 24297,
+     "end_ms": 25137,
+     "matched": true
+    },
+    {
+     "text": "Alguns",
+     "start_ms": 25137,
+     "end_ms": 25577,
+     "matched": true
+    },
+    {
+     "text": "tijolos",
+     "start_ms": 25577,
+     "end_ms": 26117,
+     "matched": true
+    },
+    {
+     "text": "continuam",
+     "start_ms": 26117,
+     "end_ms": 26697,
+     "matched": true
+    },
+    {
+     "text": "lá.",
+     "start_ms": 26697,
+     "end_ms": 27937,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "inicio": 28101,
+   "fim": 30706,
+   "ouvido": "Você taparia a sua? Te jolou o janela?",
+   "palavras": [
+    {
+     "text": "Você",
+     "start_ms": 28101,
+     "end_ms": 28281,
+     "matched": true
+    },
+    {
+     "text": "taparia",
+     "start_ms": 28281,
+     "end_ms": 28641,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 28641,
+     "end_ms": 28841,
+     "matched": true
+    },
+    {
+     "text": "sua?",
+     "start_ms": 28841,
+     "end_ms": 29421,
+     "matched": true
+    },
+    {
+     "text": "Tijolo",
+     "start_ms": 29421,
+     "end_ms": 29855,
+     "matched": false
+    },
+    {
+     "text": "ou",
+     "start_ms": 29855,
+     "end_ms": 30041,
+     "matched": false
+    },
+    {
+     "text": "janela?",
+     "start_ms": 30041,
+     "end_ms": 30681,
+     "matched": true
+    }
+   ]
+  }
+ ]
+}

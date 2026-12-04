@@ -1,0 +1,104 @@
+{
+  "titulo": "A enchente (piloto da capivara construtora, sem fala)",
+  "situacao": "Quadros aprovados pelo dono e clipes gerados em 2026-11-30; rascunho out/enchente-v2.mp4 à espera dele. Ficção.",
+  "num_frames": 201,
+  "estilo": "2D animated storybook, flat-colored character with a thick dark outline over a hand-painted gouache background. Keep the character design, clothes, colors, house and background exactly as in the first frame. No text, no new characters, no scene cuts. No dialogue, no music.",
+  "blocos": {
+    "ESTILO": "2D storybook animation frame. Characters in flat solid colors with a thick uniform dark navy outline; background hand-painted in gouache with soft brush strokes and muted colors, so the character stands out. Overcast grey-blue rainy light. No text, no letters, no logos, no watermarks. Vertical 9:16, main subject in the central third, nothing important in the bottom fifth.",
+    "CAPIVARA": "The capybara (same character as in the attached character sheet): terracotta-brown fur (#A8593C), darker rounded muzzle (#8C4532), small round ears, small solid dark oval eyes with no white around them, thick dark expressive eyebrows, big head, short legs, mustard-yellow short-sleeve t-shirt (#E0B13B), petrol-blue shorts (#2F6178), bare feet, a simple brown leather tool belt.",
+    "CASA": "The hut: small, light-brown plank walls, golden straw roof, one round window with a plain wooden frame and a wooden cross (not a metal porthole), plain wooden door.",
+    "CESTA": "The basket: woven, full of orange carrots and one green cabbage.",
+    "GARCA": "The heron: tall, white, very long thin dark legs, long orange beak."
+  },
+  "ficha": "Character sheet based on the attached drawing of a capybara: terracotta-brown fur (#A8593C), darker rounded muzzle (#8C4532), small round ears, small solid dark oval eyes with no white around them, thick dark expressive eyebrows, big head, short legs, mustard-yellow short-sleeve t-shirt (#E0B13B), petrol-blue shorts (#2F6178), bare feet. Three full-body views side by side, front, side and three-quarter, same height and same ground line, neutral standing pose, plain cream background, flat solid colors, thick uniform dark navy outline, no shadows, no text. Keep the proportions of the attached drawing; the only new item is a simple brown leather tool belt holding a small wooden mallet.",
+  "cenas": [
+    {
+      "id": "E1",
+      "tempo": "0–3 s",
+      "quadro": "E1.png",
+      "imagem": "Medium close shot seen from just outside the open door of the hut. Inside, brown flood water already reaches the capybara's knees. The basket floats toward the viewer, just out of reach. The capybara stretches one arm toward it, eyebrows raised in alarm.",
+      "prompt": "The water ripples and flows into the room, the basket drifts slowly toward the camera and the capybara reaches further, eyes widening. Static camera. Sound of splashing water.",
+      "elementos": [
+        "CAPIVARA",
+        "CASA",
+        "CESTA"
+      ]
+    },
+    {
+      "id": "E2",
+      "tempo": "3–9 s",
+      "quadro": "E2.png",
+      "imagem": "Wide shot with no characters. A heavy dark rain cloud pours over a mountain; a swollen brown river runs down from the mountain straight toward the hut in the foreground, with water spreading around its walls.",
+      "prompt": "Heavy rain falls from the cloud, the river flows quickly down toward the hut and the water around the walls rises. The camera slowly pulls back. Sound of heavy rain and distant thunder.",
+      "elementos": [
+        "CASA"
+      ]
+    },
+    {
+      "id": "E3",
+      "tempo": "9–17 s",
+      "quadro": "E3.png",
+      "imagem": "Medium shot in front of the hut door. The capybara places one more stone on top of a low wall of loose grey stones built across the doorway. Muddy water presses against the outer side of the wall.",
+      "prompt": "Water pushes through the gaps between the stones, one stone slides off and the water rushes past the capybara's feet. The capybara's ears droop. Static camera. Sound of rushing water and a stone splashing.",
+      "elementos": [
+        "CAPIVARA",
+        "CASA"
+      ]
+    },
+    {
+      "id": "E4",
+      "tempo": "17–22 s",
+      "quadro": "E4.png",
+      "imagem": "On the left, the capybara, wet, sits on a pile of stones and looks to the right. On the right, the heron stands calmly in the flood: the water flows between its legs and its body stays completely dry above it.",
+      "prompt": "The water flows between the legs of the heron, which stays still. The capybara lifts its head, its eyebrows rise and its eyes widen with an idea. Slow push in toward the capybara's face. Gentle sound of flowing water.",
+      "elementos": [
+        "CAPIVARA",
+        "GARCA"
+      ]
+    },
+    {
+      "id": "E5",
+      "tempo": "22–29 s",
+      "quadro": "E5.png",
+      "imagem": "Close shot. The capybara holds a wooden mallet raised above a thick wooden post standing upright in muddy shallow water. Three other posts already stand in a row behind it.",
+      "prompt": "The capybara swings the mallet down and hits the top of the post twice; the post sinks a little deeper each time and water splashes. Static camera. Sound of two heavy wooden knocks.",
+      "elementos": [
+        "CAPIVARA"
+      ]
+    },
+    {
+      "id": "E6",
+      "tempo": "29–36 s",
+      "quadro": "E6.png",
+      "imagem": "Close shot at the height of the post tops. The capybara holds a long wooden plank with both hands just above a row of wooden posts standing out of the water. Two planks already rest on the posts.",
+      "prompt": "The capybara lowers the plank it is holding onto the open posts, next to the planks already laid, and presses it down with both hands. Slight camera tilt up. Sound of a wooden plank settling.",
+      "elementos": [
+        "CAPIVARA"
+      ]
+    },
+    {
+      "id": "E7",
+      "tempo": "36–43 s",
+      "quadro": "E7.png",
+      "imagem": "Medium wide shot. The hut now stands on a wooden platform on tall posts above the flood. The capybara, standing on a ladder, holds the last bundle of golden straw over the roof.",
+      "prompt": "The capybara lays the last bundle of straw on the roof and pats it into place while the water keeps flowing below, between the posts. The camera slowly pulls back to show the whole house on stilts. Sound of rustling straw and flowing water.",
+      "elementos": [
+        "CAPIVARA",
+        "CASA"
+      ]
+    },
+    {
+      "id": "E8",
+      "tempo": "43–51 s",
+      "quadro": "E8.png",
+      "imagem": "Wide shot in heavy rain. The hut stands on its tall posts while the river flows high underneath without touching the floor. The capybara sits dry on the porch holding a small steaming cup, with the basket beside it. The heron stands in the water next to the posts.",
+      "prompt": "Rain falls and the water rushes under the house without touching it. The capybara takes a calm sip from the cup, closes its eyes and smiles. The heron stays still. Very slow push in. Sound of rain, rushing water and one distant thunder.",
+      "elementos": [
+        "CAPIVARA",
+        "CASA",
+        "CESTA",
+        "GARCA"
+      ]
+    }
+  ]
+}

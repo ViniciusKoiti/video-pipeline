@@ -1,0 +1,72 @@
+{
+  "fps": 30,
+  "durationSec": 38.7,
+  "slug": "caio",
+  "source": {
+    "episode": "data/episodes/erro-fatal-light-short-caio-pt",
+    "content": "content.voz.json",
+    "words": "palavras.words.json"
+  },
+  "scenes": [
+    {
+      "id": "tv",
+      "kit": "s01",
+      "start": 0,
+      "end": 5
+    },
+    {
+      "id": "light",
+      "kit": "s02",
+      "start": 5,
+      "end": 11.8
+    },
+    {
+      "id": "mapa",
+      "kit": "s03",
+      "start": 11.8,
+      "end": 20.4
+    },
+    {
+      "id": "close",
+      "kit": "s04",
+      "start": 20.4,
+      "end": 25.6
+    },
+    {
+      "id": "buraco",
+      "kit": "s05",
+      "start": 25.6,
+      "end": 31.6
+    },
+    {
+      "id": "lupa",
+      "kit": "fecho",
+      "start": 31.6,
+      "end": 38.7
+    }
+  ],
+  "cues": {
+    "balloon": 2.54,
+    "raiva": 7.76,
+    "escreve": 8.82,
+    "rabiscoFim": 10.9,
+    "regiao": 15.82,
+    "pior": 23.56,
+    "cava": 29.16,
+    "fundo": 30.54,
+    "pistas": 32.88,
+    "embaixo": 37.26
+  },
+  "cueWords": {
+    "balloon": "alguém",
+    "raiva": "raiva",
+    "escreve": "escreve",
+    "rabiscoFim": "mata",
+    "regiao": "região",
+    "pior": "pior",
+    "cava": "cava",
+    "fundo": "fundo",
+    "pistas": "pistas",
+    "embaixo": "embaixo"
+  }
+}

@@ -1,0 +1,18 @@
+<!doctype html><html><head><script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script></head><body><script type="module">
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import * as THREE from "three";
+const M = "./pacotes/kenney-mini/Models/GLB%20format/";
+const g = await new GLTFLoader().loadAsync(M + "character-male-f.glb");
+const r = { arvore: [], escuros: [] };
+g.scene.updateMatrixWorld(true);
+g.scene.traverse(o => { const b = o.isMesh ? new THREE.Box3().setFromObject(o) : null; r.arvore.push([o.type, o.name, o.parent?.name, o.isMesh ? [o.geometry.attributes.position.count, b.min.toArray().map(v=>+v.toFixed(3)), b.max.toArray().map(v=>+v.toFixed(3))] : o.getWorldPosition(new THREE.Vector3()).toArray().map(v=>+v.toFixed(3))]); });
+let head; g.scene.traverse(o => { if (o.isMesh && /head/i.test(o.name)) head = o; });
+if (head) {
+  const img = head.material.map.image, c = document.createElement("canvas"); c.width = img.width; c.height = img.height; const x = c.getContext("2d"); x.drawImage(img, 0, 0);
+  const p = head.geometry.attributes.position, uv = head.geometry.attributes.uv, idx = head.geometry.index;
+  const cor = i => { const d = x.getImageData(Math.min(img.width-1, Math.floor(((uv.getX(i)%1+1)%1)*img.width)), Math.min(img.height-1, Math.floor(((uv.getY(i)%1+1)%1)*img.height)),1,1).data; return [d[0],d[1],d[2]]; };
+  const n = idx ? idx.count : p.count;
+  for (let t = 0; t < n; t += 3) { const v = [0,1,2].map(k => idx ? idx.getX(t+k) : t+k); const q = v.map(i => new THREE.Vector3().fromBufferAttribute(p, i)); const m = q[0].clone().add(q[1]).add(q[2]).divideScalar(3); const nor = q[1].clone().sub(q[0]).cross(q[2].clone().sub(q[0])).normalize(); if (nor.z > 0.8 && m.z > 0) r.escuros.push([+m.x.toFixed(3), +m.y.toFixed(3), +m.z.toFixed(3), cor(v[0]).join(",")]); }
+}
+window.r = r;
+</script></body></html>

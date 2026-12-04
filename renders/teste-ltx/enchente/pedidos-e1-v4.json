@@ -1,0 +1,10 @@
+[
+ {
+  "id": "e1-v4",
+  "prompt": "Edit the first attached image and keep everything else exactly the same (composition, pose, colors, water, basket, door, rain, painting style, vertical 9:16). Make only two changes:\n1. The capybara's eye must be a small solid dark oval with no white around it, exactly like in the character sheet (second attached image).\n2. Replace the metal porthole with a simple round window with a plain wooden frame and a wooden cross, no metal and no rivets.",
+  "refs": [
+   "imagens/e1-v3.png",
+   "imagens/ficha.png"
+  ]
+ }
+]

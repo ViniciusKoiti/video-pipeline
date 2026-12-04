@@ -1,0 +1,54 @@
+{
+  "titulo": "Por que a Muralha da China foi feita assim",
+  "situacao": "Teste de gerador de vídeo (2026-11-29). Não é episódio aprovado nem material para publicar.",
+  "num_frames": 201,
+  "estilo_t1": "Usado em M1-t1, depois do prompt da cena (saiu fotorrealista): Style: hand-painted storybook illustration, soft gouache texture, muted earth palette (ochre, olive, brown, grey-blue), gentle film grain. Not photorealistic. No text, no letters, no logos, no modern objects. No dialogue, no music, only quiet ambient sound. Vertical 9:16 composition, subject in the central third.",
+  "estilo": "2D animated storybook illustration, hand-painted in gouache, visible brush strokes, flat painted shapes with soft dark outlines, paper texture, muted earth palette (ochre, olive, brown, grey-blue). No text, no letters, no logos, no modern objects. No dialogue, no music, only quiet ambient sound. Vertical 9:16 composition, subject in the central third.",
+  "cenas": [
+    {
+      "id": "M1",
+      "fala": "A Muralha da China não é uma parede só. São muitos trechos, erguidos ao longo de séculos contra invasores vindos do norte.",
+      "fontes": ["W-trechos", "N-seculos", "N-norte"],
+      "prompt": "Wide aerial view of untouched mountains with three separate short stretches of ancient Chinese defensive wall, each on a different ridge, each stretch ending abruptly, with wide empty green-brown valleys between them. A few square watchtowers. Morning mist. The camera flies slowly forward. Sound of strong wind."
+    },
+    {
+      "id": "M2",
+      "fala": "Nos tempos antigos, levar material era difícil. Usava-se o que havia: pedra nas montanhas, terra socada nas planícies.",
+      "fontes": ["W-local", "N-terra"],
+      "prompt": "Medium close view on a flat yellow plain. Four workers in plain brown tunics stand on top of a low earth wall held between two long wooden boards. They raise heavy wooden tamping poles high and slam them down onto loose yellow soil again and again, in rhythm, and dust puffs up with every blow. Horizontal layers of compacted earth are visible in the wall. Slow push in. Sound of heavy rhythmic thuds."
+    },
+    {
+      "id": "M3",
+      "fala": "Séculos depois, na dinastia Ming, entrou o tijolo: mais fácil de trabalhar, apressava a obra e durava mais que a terra socada.",
+      "fontes": ["W-tijolo", "W-base"],
+      "prompt": "Medium close view on a mountain ridge. Two masons in simple blue-grey Ming dynasty clothing kneel on an unfinished wall and lay large grey bricks one by one, pressing each brick into white mortar with their hands. Under the grey bricks there is a foundation of large rectangular cut stone blocks. A stack of grey bricks beside them. The wall climbs the ridge behind them. Slow sideways camera movement. Sound of bricks being set down."
+    },
+    {
+      "id": "M4",
+      "fala": "Para unir os tijolos, a cal recebia sopa de arroz grudento. Essa argamassa era mais forte e resistia melhor à água que a de cal pura.",
+      "fontes": ["A-mistura", "A-forca", "H-ming"],
+      "prompt": "Close view of a single worker in Ming dynasty Chinese clothing who pours a thin, smooth, milky rice soup with a ladle from a steaming iron pot into a shallow wooden box full of white lime powder, then stirs it with a wooden paddle into a thick smooth white paste like plaster. A small stack of grey bricks beside the box. Only one person in the frame. Slow push in on the white paste. Sound of liquid pouring and stirring."
+    },
+    {
+      "id": "M5",
+      "fala": "No alto dos morros, torres de sinal usavam fumaça ou fogo para chamar reforço. Mais que um muro, era um sistema de defesa.",
+      "fontes": ["W-torres", "W-reforco", "W-sinal"],
+      "prompt": "Dusk. A square grey brick signal tower on top of a high hill along the wall. Two guards in Ming-era armour light a fire on the tower roof and a thick column of smoke rises into a purple sky. Far away on another hilltop a second tower is visible. The camera slowly circles the tower."
+    }
+  ],
+  "citacoes": {
+    "W-trechos": {"url": "https://en.wikipedia.org/wiki/Great_Wall_of_China", "texto": "The defensive lines contain multiple stretches of ramparts, trenches and ditches, as well as individual fortresses"},
+    "W-local": {"url": "https://en.wikipedia.org/wiki/Great_Wall_of_China", "texto": "stone was used in montane areas, while rammed earth was used while building in the plains"},
+    "W-tijolo": {"url": "https://en.wikipedia.org/wiki/Great_Wall_of_China", "texto": "bricks could bear more weight and endure better than rammed earth"},
+    "W-base": {"url": "https://en.wikipedia.org/wiki/Great_Wall_of_China", "texto": "stones cut into rectangular shapes were used for the foundation"},
+    "W-torres": {"url": "https://en.wikipedia.org/wiki/Great_Wall_of_China", "texto": "Signal towers were built upon hill tops or other high points along the wall for their visibility"},
+    "W-reforco": {"url": "https://en.wikipedia.org/wiki/Great_Wall_of_China", "texto": "the ability to call reinforcements and warn garrisons of enemy movements"},
+    "W-sinal": {"url": "https://en.wikipedia.org/wiki/Great_Wall_of_China", "texto": "signaling capabilities through the means of smoke or fire"},
+    "N-seculos": {"url": "https://education.nationalgeographic.org/resource/great-wall-china/", "texto": "was built over centuries by China’s emperors to protect their territory"},
+    "N-norte": {"url": "https://education.nationalgeographic.org/resource/great-wall-china/", "texto": "instituted wall-building projects to protect the land from northern, nomadic invaders"},
+    "N-terra": {"url": "https://education.nationalgeographic.org/resource/great-wall-china/", "texto": "rammed earth and wood made up most of the wall"},
+    "A-mistura": {"url": "https://www.sciencedaily.com/releases/2010/05/100530093704.htm", "texto": "developed sticky rice mortar about 1,500 years ago by mixing sticky rice soup with the standard mortar ingredient"},
+    "A-forca": {"url": "https://www.sciencedaily.com/releases/2010/05/100530093704.htm", "texto": "The mortar was stronger and more resistant to water than pure lime mortar"},
+    "H-ming": {"url": "https://www.world-archaeology.com/world/asia/china/sticky-rice-porridge-and-the-great-wall-of-china/", "texto": "was added to slaked lime as a crucial ingredient in the mortar used in Ming dynasty buildings"}
+  }
+}

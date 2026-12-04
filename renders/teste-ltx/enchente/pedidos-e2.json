@@ -1,0 +1,9 @@
+[
+ {
+  "id": "e2",
+  "prompt": "Create one illustration for a picture book, vertical 9:16. The attached image shows the inside of our hut; use it only as a reference for the painting style, colors, wood, round window and door. Do not draw that room and do not draw any character or animal.\n\nScene: a wide outdoor view on a rainy day. At the top, a heavy dark rain cloud pours rain over a green mountain. A swollen brown muddy river runs down from the mountain, straight toward a small hut in the foreground, and the water spreads all around the hut's walls. The hut has light-brown plank walls, a golden straw roof, one round window with a wooden frame and cross, and a plain wooden door. The eye should follow the cloud, then the river, then the hut.\n\nStyle: hand-painted gouache with soft brush strokes and muted colors; the hut with a thin dark outline. No text or logos. Keep the hut in the center and leave the bottom of the picture simple.",
+  "refs": [
+   "quadros/E1.png"
+  ]
+ }
+]
