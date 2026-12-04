@@ -401,6 +401,9 @@ O estágio vem da pauta ou do dono, como o objetivo; se não veio, pergunte. Ele
 
   Sem `engagement`, o `vp check` marca o ponto como atenção para o gate 2.
 - **Short e Reel:** um pedido só (ADR 028). Pedir para seguir, salvar e comentar no mesmo fim curto dilui os três.
+  Siga também a forma comum de todo Short em `docs/forma-do-short.md`: abertura clara com o conflito na primeira
+  cena, ritmo da voz, trilha, legenda na área segura, ressalva no rodapé, pergunta com dois lados e fim na última
+  palavra.
 - No fundo, nesta fase, a oferta é grátis: preço e venda não entram no roteiro sem decisão do dono.
 - No `outline.md`, logo depois do objetivo: o estágio e a chamada.
 

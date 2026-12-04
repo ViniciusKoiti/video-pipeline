@@ -8,7 +8,8 @@ description: >
 
 # Short de tecnologia sobre o que o dono construiu
 
-Leia [CLAUDE.md](../../../CLAUDE.md) e o método em [shorts-tec](../../../.claude/skills/shorts-tec/SKILL.md).
+Leia [CLAUDE.md](../../../CLAUDE.md), o método em [shorts-tec](../../../.claude/skills/shorts-tec/SKILL.md)
+e a forma comum de todo Short em [forma-do-short](../../../docs/forma-do-short.md).
 Episódio do Cena e Conceito segue [`$vp-roteiro`](../vp-roteiro/SKILL.md); Reel de pauta,
 [`$vp-pauta`](../vp-pauta/SKILL.md). A frase do Short é "eu construí", nunca "eu achei":
 conteúdo original ([CLAUDE.md](../../../CLAUDE.md) §12).
