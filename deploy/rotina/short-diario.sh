@@ -8,7 +8,7 @@ mkdir -p data/rotina
 LOG="data/rotina/$(date +%F).log"
 exec 9>"data/rotina/.lock"
 if ! flock -n 9; then echo "$(date -Iseconds) já há uma execução em andamento" >>"$LOG"; exit 0; fi
-PROBE=$(.venv/bin/python -c "from app.pipeline.bench import cpu_probe; print(cpu_probe())")
+PROBE=$(.venv/bin/python -c "from app.pipeline.bench.runner import cpu_probe; print(cpu_probe())")
 echo "$(date -Iseconds) cpu_probe $PROBE" >>"$LOG"
 if awk -v p="$PROBE" 'BEGIN{exit !(p>0.3)}'; then
   echo "$(date -Iseconds) máquina limitada: não roda hoje" >>"$LOG"; exit 0

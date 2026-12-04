@@ -27,6 +27,7 @@ from __future__ import annotations
 import argparse
 import base64
 import contextlib
+import subprocess
 import sys
 import time
 import tomllib
@@ -88,6 +89,25 @@ class SemImagem(PipelineError, RuntimeError):
     """O pedido não rendeu imagem: registra a falha e segue para o próximo."""
 
 
+class EnvioPerdido(SemImagem):
+    """O site aceitou o clique de envio, esvaziou a caixa e não abriu a conversa."""
+
+
+def reduzir(ref: Path) -> Path:
+    """Cópia JPEG de até 1024 px da referência: com o PNG de 1,5 MB o envio ficava preso (2026-11-28)."""
+    if ref.stat().st_size < 400_000:
+        return ref
+    destino = Path("data/cache/refs-reduzidas") / f"{fila.sha256(ref.read_bytes())[:16]}.jpg"
+    if not destino.exists():
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(
+            ["ffmpeg", "-v", "error", "-y", "-i", str(ref), "-vf", "scale='min(1024,iw)':-2", "-q:v", "3"]
+            + [str(destino)],
+            check=True,
+        )
+    return destino.resolve()
+
+
 class Site(Protocol):
     nome: str
 
@@ -128,6 +148,19 @@ class SiteDeConversa:
         escolha.value.set_files(arquivos)
 
     def gerar(self, pedido: fila.Pedido, espera_s: int) -> bytes:
+        try:
+            return self._gerar(pedido, espera_s)
+        except EnvioPerdido as error:  # caixa vazia e nenhuma conversa aberta: nova tentativa na hora
+            print(f"  {pedido.id}: {error}; reenviando", file=sys.stderr)
+            return self._gerar(pedido, espera_s)
+
+    def _foto(self, pedido: fila.Pedido) -> Path:
+        foto = Path("data/cache/falhas-imagens") / f"{pedido.id}-{time.strftime('%H%M%S')}.png"
+        foto.parent.mkdir(parents=True, exist_ok=True)
+        self.page.screenshot(path=str(foto))  # a tela no momento da falha, para ver o que o site mostrava
+        return foto
+
+    def _gerar(self, pedido: fila.Pedido, espera_s: int) -> bytes:
         page, cfg = self.page, self.cfg
         self.escutar_rede()
         page.goto(cfg["url"], wait_until="domcontentloaded")
@@ -148,19 +181,47 @@ class SiteDeConversa:
                 continue
             alvo.click()
             page.wait_for_timeout(800)
-        if pedido.refs:
-            self.anexar(pedido.refs)
+        refs = tuple(reduzir(r) for r in pedido.refs)
+        if refs:
+            self.anexar(refs)
             page.wait_for_timeout(3_000)
         antes = page.locator(cfg["imagem"]).count()
         self.desde = len(self.respostas)  # só respostas depois do envio: nunca o anexo de referência
-        self.refs_sha = {fila.sha256(r.read_bytes()) for r in pedido.refs}
+        self.refs_sha = {fila.sha256(r.read_bytes()) for r in (*pedido.refs, *refs)}
         caixa.click()
+        page.keyboard.press("Control+A")  # o site recupera rascunho antigo na caixa: apaga antes de escrever
+        page.keyboard.press("Delete")
         page.keyboard.insert_text(pedido.prompt)
-        if cfg["enviar"]:
-            page.locator(cfg["enviar"]).first.click()
+        for _ in range(10):  # sem repetir o texto: inserir duas vezes embaralha o pedido
+            if (caixa.inner_text() or "").strip():
+                break
+            page.wait_for_timeout(1_000)
         else:
-            page.keyboard.press("Enter")
+            raise SemImagem(f"o texto do pedido não entrou na caixa; tela {self._foto(pedido)}")
+        # Com referência anexada o envio fica desligado até o upload terminar: insiste até a caixa esvaziar.
+        for _ in range(20):
+            if cfg["enviar"]:
+                botao = page.locator(cfg["enviar"]).first
+                if botao.count() and botao.get_attribute("aria-disabled") != "true":
+                    # o botão pode desligar entre a conferência e o clique: a volta seguinte tenta de novo
+                    with contextlib.suppress(Exception):
+                        botao.click(timeout=3_000)
+            else:
+                page.keyboard.press("Enter")
+            page.wait_for_timeout(3_000)
+            if not (caixa.inner_text() or "").strip():
+                break
+        else:
+            raise SemImagem("o pedido não foi enviado em 60 s (anexo ainda subindo ou envio desligado)")
+        if cfg.get("pergunta"):  # o pedido tem de aparecer na conversa; às vezes o site o perde
+            for _ in range(10):
+                if page.locator(cfg["pergunta"]).count():
+                    break
+                page.wait_for_timeout(2_000)
+            else:
+                raise EnvioPerdido(f"o site não abriu a conversa depois do envio; tela {self._foto(pedido)}")
         limite = time.monotonic() + espera_s
+        parado = 0  # checagens seguidas com o site ocioso e sem imagem: desiste cedo em vez de esperar o teto
         while time.monotonic() < limite:
             page.wait_for_timeout(2_000)
             self.conferir_bloqueio()
@@ -168,7 +229,17 @@ class SiteDeConversa:
             if not ocupado and page.locator(cfg["imagem"]).count() > antes:
                 print(f"  conversa: {page.url}", file=sys.stderr)  # para reabrir a imagem depois, se preciso
                 return self.baixar()
-        raise SemImagem(f"sem imagem nova em {espera_s} s")
+            parado = 0 if ocupado or not cfg["ocupado"] else parado + 1
+            if parado >= 15:  # ~30 s ocioso: o site respondeu só com texto, ou nem recebeu o pedido
+                break
+        visto = page.evaluate(
+            "() => [...document.querySelectorAll('model-response')].map(e => (e.innerText || '').trim()"
+            ".slice(0, 200) + ' [img=' + e.querySelectorAll('img').length + ']').join(' / ')"
+        )
+        foto = self._foto(pedido)
+        raise SemImagem(
+            f"sem imagem nova (teto {espera_s} s); tela {foto}; conversa {page.url}; resposta: {visto!r}"
+        )
 
     def baixar(self) -> bytes:
         page, cfg = self.page, self.cfg
