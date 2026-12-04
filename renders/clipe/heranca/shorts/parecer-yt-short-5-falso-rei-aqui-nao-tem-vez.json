@@ -1,0 +1,13 @@
+{
+ "veredito": "segue",
+ "riscos": [
+  "Horário: segunda 07/12/2026, 12h30 de Brasília.",
+  "Canal: Nabote Songs no YouTube (cmv0aqe3y0001l98g6judbt6l); o Instagram homônimo tem outro id. Mídia com mesmo id, path e sha256 no upload, no pacote e no post.json; o revisor não abriu o MP4.",
+  "Legenda sem erro, link ou menção; aviso de IA (Suno e Google Flow) presente; o rótulo de conteúdo sintético no Studio é manual.",
+  "Visibilidade 'public': sai na hora, sem janela para conferir processamento, direitos e Content ID. Maior risco aceitável.",
+  "Sem link do clipe longo na legenda (o longo sai 03/12 às 10h); fixar um comentário com o link depois de publicado.",
+  "Licença do Suno: plano não registrado em LICENCAS.md; em vídeo público e monetizável, o dono confirma que o plano permite uso comercial.",
+  "Gate 4: sem episódio; só o dono viu o vídeo. Sem duplicata na fila do YouTube."
+ ],
+ "revisor": "duvida-cega"
+}

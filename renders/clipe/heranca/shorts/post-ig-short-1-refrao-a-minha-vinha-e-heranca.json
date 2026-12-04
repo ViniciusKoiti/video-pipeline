@@ -1,0 +1,28 @@
+{
+ "type": "schedule",
+ "date": "2026-12-03T12:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmv9rspfe000dl2864bagp1hs"
+   },
+   "value": [
+    {
+     "content": "Refrão de \"Minha Vinha é Herança\" — Nabote.\nEnquanto a raiz tocar o chão, a minha vinha é herança.\nMúsica e cenas geradas com IA (Suno e Google Flow).\n#Nabote #MinhaVinhaÉHerança #RapDeProtesto #CordelBrasil",
+     "image": [
+      {
+       "id": "e495280f-d205-441b-8a12-d5a867792b58",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/02/7731dd171b8bea986b7d256b129bfefc.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "instagram-standalone",
+    "post_type": "post"
+   }
+  }
+ ]
+}

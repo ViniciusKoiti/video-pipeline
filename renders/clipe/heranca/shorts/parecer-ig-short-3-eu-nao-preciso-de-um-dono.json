@@ -1,0 +1,11 @@
+{
+ "veredito": "segue",
+ "riscos": [
+  "Horário: 04/12/2026 12h30 de Brasília; confere com o pacote. O short-2 sai depois do short-3 (05/12): confirmar que a ordem é intencional.",
+  "Canal: Instagram Nabote Songs (@nabote.songs), instagram-standalone, post_type 'post'.",
+  "Mídia: id, path e sha256 do upload batem com o pacote; conteúdo do vídeo não conferido pelo revisor.",
+  "Legenda com quebras de linha no JSON e espaços no pacote; confere a defesa de hash no vp postiz duvida. Sem erro, link ou menção; aviso de IA presente; marcar conteúdo sintético à mão.",
+  "Gate 4: sem episódio; só o dono viu o vídeo. Sem duplicata; mais de 1 dia para desfazer."
+ ],
+ "revisor": "duvida-cega"
+}

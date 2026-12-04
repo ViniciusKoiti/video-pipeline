@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-06T12:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmv0aqe3y0001l98g6judbt6l"
+   },
+   "value": [
+    {
+     "content": "Pode vir com coroa e lei, pode vir com promessa vã: a minha vinha não se entrega ao leviatã.\n\nTrecho de \"Minha Vinha é Herança\" — clipe completo no canal.\nMúsica gerada com IA (Suno); cenas geradas com IA (Google Flow).\n#shorts #Nabote #MinhaVinhaÉHerança #RapDeProtesto #CordelBrasil",
+     "image": [
+      {
+       "id": "73180e8b-9cbb-4be5-8347-d21b96fb6bbd",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/02/a8f1668a1fa671b024e77374a22b7b13.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "PODE VIR COM COROA E LEI: A MINHA VINHA NÃO SE ENTREGA",
+    "type": "public",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "Nabote",
+      "label": "Nabote"
+     },
+     {
+      "value": "rap de protesto",
+      "label": "rap de protesto"
+     },
+     {
+      "value": "Minha Vinha é Herança",
+      "label": "Minha Vinha é Herança"
+     },
+     {
+      "value": "cordel",
+      "label": "cordel"
+     },
+     {
+      "value": "música gerada com IA",
+      "label": "música gerada com IA"
+     }
+    ]
+   }
+  }
+ ]
+}

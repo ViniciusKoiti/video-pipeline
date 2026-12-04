@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-03T12:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmv0aqe3y0001l98g6judbt6l"
+   },
+   "value": [
+    {
+     "content": "Enquanto a raiz tocar o chão, a minha vinha é herança.\n\nTrecho de \"Minha Vinha é Herança\" — clipe completo no canal.\nMúsica gerada com IA (Suno); cenas geradas com IA (Google Flow).\n#shorts #Nabote #MinhaVinhaÉHerança #RapDeProtesto #CordelBrasil",
+     "image": [
+      {
+       "id": "e495280f-d205-441b-8a12-d5a867792b58",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/02/7731dd171b8bea986b7d256b129bfefc.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "ENQUANTO A RAIZ TOCAR O CHÃO, A MINHA VINHA É HERANÇA",
+    "type": "public",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "Nabote",
+      "label": "Nabote"
+     },
+     {
+      "value": "rap de protesto",
+      "label": "rap de protesto"
+     },
+     {
+      "value": "Minha Vinha é Herança",
+      "label": "Minha Vinha é Herança"
+     },
+     {
+      "value": "cordel",
+      "label": "cordel"
+     },
+     {
+      "value": "música gerada com IA",
+      "label": "música gerada com IA"
+     }
+    ]
+   }
+  }
+ ]
+}

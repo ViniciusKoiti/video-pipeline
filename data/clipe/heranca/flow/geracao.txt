@@ -1,0 +1,79 @@
+Clipes do Flow para "Minha Vinha é Herança" (teste de 3 clipes, autorizado pelo dono em 2026-12-02: 30 créditos, 360p).
+Projeto no Flow: https://flow.google.com/project/e27c54d0-f125-43fa-a28f-632b7533f220 (conta PRO do dono). Saldo antes: 970 créditos.
+Ingredientes: ficha-teste-curto.png (Nabote) e ficha-estado-unico.png (o Estado), enviados pelo "Fazer upload" do chat do agente
+(diálogo "Direitos de uso desta imagem" confirmado com o "pode" do dono). Roteiro: video/src/clipe/heranca/flow-teste-roteiro.md.
+
+clipe-4.mp4 (entra em 121,0 s da música) — 2026-12-02 ~09:48, Omni 1.2 Flash, 16:9, 10 s, 640x360, 24 fps (download "360p Tamanho
+  original"), áudio AAC do Flow (será descartado), 1 tentativa, ingrediente: ficha do Nabote. Créditos: 10 (confirmação do agente).
+  Prompt: roteiro "Clipe 4" + bloco fixo, sem a frase do Estado.
+  Conferido nos quadros: cortes em ~3 s e ~6 s como pedido; xilogravura mantida nas 3 cenas (acentos dourado e vermelho);
+  Nabote reconhecível (chapéu de palha, camisa, calça remendada); nenhum texto na tela.
+  Defeito: na cena 1 (0 a 3 s) a moldura da ficha aparece como um retângulo em volta do Nabote e dos cactos.
+3d5b52df7325b2e9f8262634f0c2f968c151f7bbd4659a683c8cdd36f4f5f2c0  clipe-4.mp4
+
+clipe-5.mp4 (entra em 141,0 s) — 2026-12-02 ~10:05, Omni 1.2 Flash, 16:9, 10 s, 640x360, 24 fps (download "360p Tamanho original"), áudio AAC do
+  Flow (será descartado), 1 tentativa, ingredientes: ficha do Nabote e ficha do Estado. Créditos: 10 (confirmação do agente).
+  Prompt: roteiro "Clipe 5" + bloco fixo, com a frase nova "desenhe-os soltos na cena, sem a moldura, a borda nem o fundo das imagens anexas".
+  Conferido nos quadros: cortes em 2,96 s e 6,00 s; xilogravura mantida; Nabote e o Estado reconhecíveis (coroa, manto, enxada); o Estado vira
+  silhueta preta e se afasta na cena 3; nenhum texto na tela; sem a moldura da ficha (o defeito do clipe 4 não se repetiu).
+  Ressalva: na cena 2 a mão aberta de Nabote fica sob o pergaminho do Estado, o que pode ler como "receber" em vez de "recusar".
+  e83b1bca3888d2e8d1c4678241822a5fccae884c166c6decef50e010a0bb7e9b
+
+clipe-8.mp4 (entra em 222,4 s) — 2026-12-02 ~10:20, Omni 1.2 Flash, 16:9, 10 s, 640x360, 24 fps (download "360p Tamanho original"), áudio AAC do
+  Flow (será descartado), 1 tentativa, ingrediente: ficha do Nabote. Créditos: 10 (confirmação do agente).
+  Prompt: roteiro "Clipe 8" + bloco fixo, sem a frase do Estado e com "sem a moldura, a borda nem o fundo da imagem anexa".
+  Conferido nos quadros: cortes em 3,00 s e 5,96 s; nenhum texto na tela; sem a moldura da ficha; Nabote reconhecível (chapéu de palha,
+  camisa, calça remendada, sandálias, enxada) na cena 3.
+  Defeito: o estilo deriva. A cena 1 (amanhecer) é xilogravura em sépia; a cena 2 (cachos) é ilustração digital colorida e sombreada, sem
+  hachura entalhada; na cena 3 Nabote aparece colorido (camisa vermelha, calça cinza-azulada), mais "ilustração digital com contorno" do que xilogravura.
+  924e2b15aa73c61a637944b32b0b07ae68d99d9acf668aad39f84de28e4d11ba
+
+Total do teste: 3 clipes, 30 créditos, 3 tentativas (nenhuma repetida). Nada publicado; o áudio do Flow não entra no clipe.
+
+--- 7 clipes restantes (autorizados pelo dono em 2026-12-02: 70 créditos, 360p; saldo 940 -> 870) ---
+Prompt: roteiro do storyboard + bloco fixo reforçado ("xilogravura em todas as cenas, inclusive nos closes; só preto e papel com acentos; sem cor realista, sem sombreado digital")
+e "sem a moldura, a borda nem o fundo da imagem anexa". Cada clipe: 1 tentativa, nada refeito.
+
+clipe-1.mp4 (entra em 0,0 s) — 2026-12-02, Omni 1.2 Flash, 16:9, 10 s, 640x360, 24 fps (download "360p Tamanho original"), áudio AAC do Flow (será descartado), 1 tentativa, 10 créditos (confirmação do agente).
+  Ingredientes: ficha do Nabote.
+  Conferido nos quadros: cortes em 2,96 s e 5,96 s; xilogravura mantida nas 3 cenas; a sombra do palácio cobre a vinha na cena 3; nenhum texto.
+  Defeito: Nabote de costas aparece com barba curta (a ficha não tem barba).
+  b38d4544be83571d35d661681195ff998e2ca579e77000dc63b362b87815787c
+
+clipe-2.mp4 (entra em 40,6 s) — 2026-12-02, Omni 1.2 Flash, 16:9, 10 s, 640x360, 24 fps (download "360p Tamanho original"), áudio AAC do Flow (será descartado), 1 tentativa, 10 créditos (confirmação do agente).
+  Ingredientes: ficha do Estado.
+  Conferido nos quadros: cortes em 3,08 s e 6,08 s; xilogravura pura (a mais fiel das 10); o Estado na muralha e a vinha vista de cima; nenhum texto.
+  Defeito: nenhum relevante.
+  450c4dc9996a4d9a4adaba5207247473e56c49da8142938509ce9bb386f0fbd9
+
+clipe-3.mp4 (entra em 50,6 s) — 2026-12-02, Omni 1.2 Flash, 16:9, 10 s, 640x360, 24 fps (download "360p Tamanho original"), áudio AAC do Flow (será descartado), 1 tentativa, 10 créditos (confirmação do agente).
+  Ingredientes: fichas do Nabote e do Estado.
+  Conferido nos quadros: cortes em 3,00 s e 5,96 s; o Estado desce a estrada com pergaminho (selo dourado e fita vermelha), chega ao portão e Nabote o encara de braços cruzados; nenhum texto.
+  Defeito: na cena 3 o portão cobre parte do Estado.
+  c9444f064a1ce50e6763c994d0c73d11ff7a127169de73051592d29c169be7a5
+
+clipe-6.mp4 (entra em 183,0 s) — 2026-12-02, Omni 1.2 Flash, 16:9, 10 s, 640x360, 24 fps (download "360p Tamanho original"), áudio AAC do Flow (será descartado), 1 tentativa, 10 créditos (confirmação do agente).
+  Ingredientes: ficha do Nabote.
+  Conferido nos quadros: cortes em 3,00 s e 6,13 s; cenas 1 e 2 boas (tribunal encapuzado; duas testemunhas apontando); nenhum texto.
+  Defeito: na cena 3 (6 a 10 s) a ficha inteira do Nabote aparece como um cartaz emoldurado no meio da sala, com cactos e borda: a instrução "sem a moldura" foi ignorada. Candidato a refazer (10 créditos).
+  652a64d0d5cc5ae380f859776a5878b923f57febbda131df05d793e47d2e5f7f
+
+clipe-7.mp4 (entra em 204,4 s) — 2026-12-02, Omni 1.2 Flash, 16:9, 10 s, 640x360, 24 fps (download "360p Tamanho original"), áudio AAC do Flow (será descartado), 1 tentativa, 10 créditos (confirmação do agente).
+  Ingredientes: nenhuma.
+  Conferido nos quadros: cortes em 2,96 s e 5,96 s; relâmpago sobre o palácio, vinha sob a chuva, vinha de pé sob céu limpo; nenhum texto.
+  Defeito: no fim o palácio aparece nítido, não em silhueta como no roteiro.
+  bd5aafb29334df17c70349998d585a873b3fe3adb81131d8aab779ce38419e0f
+
+clipe-9.mp4 (entra em 242,4 s) — 2026-12-02, Omni 1.2 Flash, 16:9, 10 s, 640x360, 24 fps (download "360p Tamanho original"), áudio AAC do Flow (será descartado), 1 tentativa, 10 créditos (confirmação do agente).
+  Ingredientes: ficha do Nabote.
+  Conferido nos quadros: cortes em 2,96 s e 6,00 s; cenas 1 e 3 boas (o povo se juntando; todos de frente ao nascer do sol); nenhum texto.
+  Defeito: na cena 2 (3 a 6 s) a ficha do Nabote entra como um painel com borda preta ao lado do povo. Candidato a refazer (10 créditos).
+  7d6acb66e4471e347976bbbab728e41f1634f0692cb52b3e7f238328f599f073
+
+clipe-10.mp4 (entra em 276,0 s) — 2026-12-02, Omni 1.2 Flash, 16:9, 10 s, 640x360, 24 fps (download "360p Tamanho original"), áudio AAC do Flow (será descartado), 1 tentativa, 10 créditos (confirmação do agente).
+  Ingredientes: ficha do Nabote.
+  Conferido nos quadros: cortes em 3,08 s e 6,08 s; pôr do sol, Nabote sentado sob a latada, vinha ao anoitecer com estrelas; nenhum texto.
+  Defeito: na cena 3 aparece uma borda escura em volta do quadro; o zoom de 5% do Clipe.tsx corta só parte.
+  ddb1ee261e57a8d9fd6c3897a35ee1468ab5a33717ff234866407d298ee9f13e
+
+Total do teste + 7 clipes: 10 clipes, 100 créditos, 10 tentativas.

@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-05T12:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmv0aqe3y0001l98g6judbt6l"
+   },
+   "value": [
+    {
+     "content": "\"Entrega a chave da tua terra que eu te trago a paz.\" — \"Pode guardar tua promessa, eu não me vendo por teto!\"\n\nTrecho de \"Minha Vinha é Herança\" — clipe completo no canal.\nMúsica gerada com IA (Suno); cenas geradas com IA (Google Flow).\n#shorts #Nabote #MinhaVinhaÉHerança #RapDeProtesto #CordelBrasil",
+     "image": [
+      {
+       "id": "7c5bd291-39ed-4cf9-a8fc-192ff1e47dba",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/02/b0f1439489c44faae1010131f37ff856a8.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "ENTREGA A CHAVE DA TUA TERRA, DIZ O ESTADO. NABOTE RESPONDE",
+    "type": "public",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "Nabote",
+      "label": "Nabote"
+     },
+     {
+      "value": "rap de protesto",
+      "label": "rap de protesto"
+     },
+     {
+      "value": "Minha Vinha é Herança",
+      "label": "Minha Vinha é Herança"
+     },
+     {
+      "value": "cordel",
+      "label": "cordel"
+     },
+     {
+      "value": "música gerada com IA",
+      "label": "música gerada com IA"
+     }
+    ]
+   }
+  }
+ ]
+}

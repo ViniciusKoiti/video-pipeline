@@ -23,7 +23,13 @@ SECOES = {
     "Intro": "intro", "Verse 1": "verso", "Verse 2": "verso", "Pre-Chorus": "pre", "Chorus": "refrao",
     "Final Chorus": "refrao", "Bridge": "ponte", "Breakdown": "quebra", "Outro": "outro",
     "Post-Chorus": "pos", "Break": "fala", "Spoken": "fala",
+    # Trechos sem letra (só a faixa) e o diálogo falado entre duas vozes.
+    "Beat Drop": "quebra", "Guitar & Sanfona Solo": "quebra", "Interlude": "fala",
 }
+# Separa a seção da indicação de estilo: "[Chorus: Explosive]", "[Chorus - Calm]" ou "[Chorus — Punk]".
+SEPARADOR = re.compile(r":| - | — | – ")
+# Quem canta: "[Male Vocal 1: Nabote]" sozinho ou no estilo da seção ("[Verse 1 - Rap, Male Vocal 1: X]").
+VOZ = re.compile(r"Vocal\s*\d*\s*:\s*([^,\]]+)")
 LONGA = 1.5  # s; nenhuma palavra cantada dura isso
 # Início (s) de versos ajustado de ouvido, por índice do verso na letra. Vazio até a escuta do dono.
 AJUSTES: dict[int, float] = {}
@@ -34,6 +40,32 @@ def norm(word: str) -> str:
     return re.sub(r"[^a-z0-9]", "", "".join(c for c in decomposed if unicodedata.category(c) != "Mn"))
 
 
+def parse_lyrics(text: str) -> list[dict]:
+    """Versos da letra com a seção e a vez dela; `voz` só aparece quando um marcador diz quem canta."""
+    lines: list[dict] = []
+    section, voz, counts = "", None, {}
+    for raw in text.splitlines():
+        raw = raw.strip()
+        if not raw:
+            continue
+        if raw.startswith("["):
+            inner = raw.strip("[]")
+            head = SEPARADOR.split(inner)[0].strip()
+            found = VOZ.search(inner)
+            if head in SECOES:
+                section = SECOES[head]
+                counts[section] = counts.get(section, 0) + 1
+                voz = found.group(1).strip() if found else None
+            elif found:
+                voz = found.group(1).strip()
+            elif not head.lower().startswith("fade out"):
+                raise SystemExit(f"marcador desconhecido: {raw!r}; acrescente a seção em SECOES")
+            continue
+        line = {"secao": section, "vez": counts[section], "texto": raw}
+        lines.append({**line, "voz": voz} if voz else line)
+    return lines
+
+
 def read_lyrics(mp3: Path) -> tuple[list[dict], float]:
     probe = subprocess.run(
         ["ffprobe", "-v", "error", "-show_entries", "format=duration:format_tags", "-of", "json", str(mp3)],
@@ -41,19 +73,7 @@ def read_lyrics(mp3: Path) -> tuple[list[dict], float]:
     )
     fmt = json.loads(probe.stdout)["format"]
     text = next(v for k, v in fmt["tags"].items() if k.lower().startswith("lyrics"))
-    lines, section, counts = [], "", {}
-    for raw in text.splitlines():
-        raw = raw.strip()
-        if not raw:
-            continue
-        if raw.startswith("["):
-            # A indicação de estilo vem depois de ":" ("[Chorus: Explosive]"), de " - " ("[Chorus - Calm]")
-            # ou de um travessão ("[Chorus — Explosive Punk]").
-            section = SECOES[re.split(r":| - | — | – ", raw.strip("[]"))[0].strip()]
-            counts[section] = counts.get(section, 0) + 1
-            continue
-        lines.append({"secao": section, "vez": counts[section], "texto": raw})
-    return lines, float(fmt["duration"])
+    return parse_lyrics(text), float(fmt["duration"])
 
 
 def read_recognized(paths: list[Path]) -> list[dict]:
@@ -85,9 +105,28 @@ def read_recognized(paths: list[Path]) -> list[dict]:
     return sorted(words, key=lambda w: w["ini"])
 
 
+def respace_adjusted(result: list[dict], adjusted: set[int]) -> None:
+    """Versos ajustados mantinham a duração antiga das palavras: reparte-as até o início do verso seguinte."""
+    for i in sorted(adjusted):
+        line, words = result[i], result[i]["palavras"]
+        following = result[i + 1]["ini"] if i + 1 < len(result) else line["ini"] + 6.0
+        span = max(0.8, min(following - 0.15 - line["ini"], 0.7 * len(words) + 0.4))
+        weights = [len(norm(w["t"])) + 2 for w in words]
+        done = 0
+        for word, weight in zip(words, weights, strict=True):
+            word["ini"] = round(line["ini"] + (span - 0.4) * done / sum(weights), 2)
+            done += weight
+        line["fim"] = round(line["ini"] + span, 2)
+        print(f"ajuste aplicado: verso {i} em {line['ini']:.2f} s: {line['texto']}")
+
+
 def main() -> None:
     mp3, out, sources = Path(sys.argv[1]), Path(sys.argv[2]), [Path(p) for p in sys.argv[3:]]
     lines, duration = read_lyrics(mp3)
+    # Ajustes de ouvido ou estimados desta música: `ajustes.json` ao lado da saída, {"verso": início em s}.
+    extra = out.with_name("ajustes.json")
+    if extra.exists():
+        AJUSTES.update({int(k): v for k, v in json.loads(extra.read_text()).items()})
     recognized = read_recognized(sources)
     tokens = [(i, w) for i, line in enumerate(lines) for w in line["texto"].split() if norm(w)]
     heard = [norm(w["w"]) for w in recognized]
@@ -112,7 +151,8 @@ def main() -> None:
         hi = pairs[after] if after is not None else len(recognized)
         first = before + 1 if before is not None else 0
         span = (after if after is not None else len(tokens)) - first
-        if hi > lo:
+        # Poucas palavras ouvidas no vão (coro, rap sob o beat) amontoariam os versos no mesmo instante.
+        if hi > lo and (hi - lo) * 2 >= span:
             starts.append(recognized[lo + (k - first) * (hi - lo) // span]["ini"])
         elif before is None or after is None:
             starts.append(times[after]["ini"] if before is None else times[before]["fim"])
@@ -133,6 +173,7 @@ def main() -> None:
         if not words[0]["ok"]:
             print(f"início interpolado: verso {i} em {words[0]['ini']:.2f} s: {line['texto']}")
 
+    respace_adjusted(result, set(AJUSTES) & set(range(len(result))))
     out.write_text(json.dumps({"duracao": duration, "linhas": result}, ensure_ascii=False, indent=1) + "\n")
     hits = sum(1 for k in range(len(tokens)) if k in times)
     print(f"{len(lines)} versos, {hits}/{len(tokens)} palavras casadas -> {out}")

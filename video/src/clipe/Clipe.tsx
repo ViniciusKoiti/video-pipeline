@@ -1,6 +1,7 @@
 import React, {useEffect, useState} from "react";
 import {
-  AbsoluteFill, Audio, continueRender, delayRender, Img, random, Sequence, staticFile, useCurrentFrame, useVideoConfig,
+  AbsoluteFill, Audio, continueRender, delayRender, Img, OffthreadVideo, random, Sequence, staticFile, useCurrentFrame,
+  useVideoConfig,
 } from "remotion";
 import antonUrl from "./fonts/Anton-Regular.ttf";
 import cinzelUrl from "./fonts/Cinzel.ttf";
@@ -138,9 +139,41 @@ export const Clipe: React.FC<ClipeProps> = (props) => {
   const k = height / 1920;
   // No vertical o brasão ocupa uma faixa no alto da área segura; no horizontal cabe na margem do canto.
   const faixa = retrato ? 150 * k : 0;
+  // Com clipe de vídeo atrás, no horizontal a letra desce para o terço de baixo e o vídeo ocupa o quadro; no vertical o
+  // clipe (16:9, 360p) fica numa faixa nítida sobre uma cópia borrada e escura, e a letra segue abaixo da faixa.
+  const fundoVideo = m.fundos?.find((f) => t >= f.ini && t < f.fim) ?? null;
+  const faixaVideo = {top: 300 * k, height: (width * 9) / 16};
   const caixa = retrato
-    ? {top: 288 * k + faixa, bottom: 500 * k, left: 60 * k, right: 140 * k}
-    : {top: height * 0.08, bottom: height * 0.08, left: width * 0.08, right: width * 0.08};
+    ? fundoVideo
+      ? {top: faixaVideo.top + faixaVideo.height + 18 * k, bottom: 500 * k, left: 60 * k, right: 140 * k}
+      : {top: 288 * k + faixa, bottom: 500 * k, left: 60 * k, right: 140 * k}
+    : fundoVideo
+      ? {top: height * 0.66, bottom: height * 0.06, left: width * 0.08, right: width * 0.08}
+      : {top: height * 0.08, bottom: height * 0.08, left: width * 0.08, right: width * 0.08};
+  const videoDeFundo = fundoVideo && (
+    <Sequence from={quadro(fundoVideo.ini) - quadro(inicio)} durationInFrames={quadro(fundoVideo.fim - fundoVideo.ini)}>
+      {/* Zoom de 5%: os clipes do Flow às vezes trazem uma borda de papel nas pontas do quadro. */}
+      {retrato ? (
+        <AbsoluteFill>
+          <OffthreadVideo src={staticFile(fundoVideo.arquivo)} muted playbackRate={fundoVideo.ritmo ?? 1}
+            style={{width: "100%", height: "100%", objectFit: "cover", transform: "scale(1.4)",
+              filter: "blur(36px) brightness(0.42)"}} />
+          <div style={{position: "absolute", left: 0, width, ...faixaVideo, overflow: "hidden"}}>
+            <OffthreadVideo src={staticFile(fundoVideo.arquivo)} muted playbackRate={fundoVideo.ritmo ?? 1}
+              style={{width: "100%", height: "100%", objectFit: "cover", transform: "scale(1.05)"}} />
+          </div>
+        </AbsoluteFill>
+      ) : (
+        <OffthreadVideo src={staticFile(fundoVideo.arquivo)} muted playbackRate={fundoVideo.ritmo ?? 1}
+          style={{width: "100%", height: "100%", objectFit: "cover", transform: "scale(1.05)"}} />
+      )}
+    </Sequence>
+  );
+  const veu = fundoVideo && (
+    <AbsoluteFill style={{background: retrato
+      ? "linear-gradient(to bottom, rgba(10,11,14,0) 55%, rgba(10,11,14,0.6) 80%)"
+      : "linear-gradient(to bottom, rgba(10,11,14,0) 40%, rgba(10,11,14,0.86) 100%)"}} />
+  );
   // O SVG do brasão tem margem própria (o desenho ocupa ~2/3 do quadro), por isso a caixa é maior que o desenho.
   const lado = retrato ? 210 * k : height * 0.15;
   const fecho = retrato ? (width - 200 * k) * 1.05 : (height * 0.84) * 0.66; // brasão da tela final
@@ -199,13 +232,19 @@ export const Clipe: React.FC<ClipeProps> = (props) => {
   const fechoEm = !fechando && m.fim.tipo === "titulo" ? quadro(m.fim.fechoEm) - quadro(inicio) : null;
   const tela = fechando && local >= corteLocal ? telaDe(corteLocal, true)
     : fechoEm !== null && local >= fechoEm ? telaDe(fechoEm, false) : null;
-  if (!linha || !visivel) return <AbsoluteFill style={{background: COR.preto}}>{som}{selo}{tela}</AbsoluteFill>;
+  if (!linha || !visivel) {
+    return <AbsoluteFill style={{background: COR.preto}}>{videoDeFundo}{som}{selo}{tela}</AbsoluteFill>;
+  }
 
   const lf = frame - quadro(linha.ini);
   const mono = monoEm(m, linha) && !ultima;
-  const fx = efeito(m, linha);
+  // Verso da voz do poder (o Estado, nos diálogos): inteiro na serifada dourada.
+  const estado = Boolean(m.vozPoder && linha.voz === m.vozPoder) && !mono && !ultima;
+  // Sobre o vídeo o contorno (só o traço) não se lê: o verso sai com o texto cheio.
+  const fx = fundoVideo && efeito(m, linha) === "contorno" ? null : efeito(m, linha);
   const final = linha.secao === "refrao" && linha.vez === 3;
-  const cores = paleta(m, linha, indice);
+  // Sobre o vídeo a letra é sempre clara (tema escuro) e sem fundo próprio, para o clipe aparecer.
+  const cores = fundoVideo ? {...TEMA.escuro, bg: "transparent"} : paleta(m, linha, indice);
   const anterior = indice > 0 ? LINHAS[indice - 1] : null;
   // No pré-refrão a tarja cobre a tela no 4º quadro: até lá o fundo ainda é o do verso anterior.
   const tarja = linha.secao === "pre" && lf < 8;
@@ -233,7 +272,7 @@ export const Clipe: React.FC<ClipeProps> = (props) => {
   const largura = (row: number[]) => row.reduce((sum, i) => {
     const chave = norm(linha.palavras[i].t);
     const tachada = corteTacha > 0 && i < corteTacha;
-    const peso = chave === "stf" || m.destaque?.has(chave) ? 1.9 : tachada ? 1.7 : m.poder.has(chave) ? 1.25 : 1;
+    const peso = estado ? 1.6 : chave === "stf" || m.destaque?.has(chave) ? 1.9 : tachada ? 1.7 : m.poder.has(chave) ? 1.25 : 1;
     return sum + linha.palavras[i].t.length * peso;
   }, row.length - 1);
   const teto = boxH * (ultima ? 0.26 : linha.secao === "refrao" ? 0.42 : 0.3);
@@ -264,7 +303,7 @@ export const Clipe: React.FC<ClipeProps> = (props) => {
     const p = linha.palavras[i];
     const wf = frame - quadro(p.ini);
     const chave = norm(p.t);
-    const poder = !mono && !ultima && (m.poder.has(chave) || (corteTacha > 0 && i < corteTacha));
+    const poder = !mono && !ultima && (estado || m.poder.has(chave) || (corteTacha > 0 && i < corteTacha));
     const fachada = chave === "stf" || Boolean(m.destaque?.has(chave));
     const tachada = corteTacha > 0 && i < corteTacha ? clamp((frame - quadro(linha.palavras[corteTacha].ini)) / 5) : 0;
     let transform = `scale(${wf < 0 ? 1 : 1.25 - 0.25 * saida(wf / POP)})`;
@@ -274,9 +313,10 @@ export const Clipe: React.FC<ClipeProps> = (props) => {
       opacity: wf < 0 ? 0 : 1 - 0.5 * tachada, transform,
       fontFamily: mono ? MONO : poder ? CINZEL : ANTON,
       fontWeight: poder ? 700 : 400,
-      fontSize: poder ? (fachada ? "1em" : tachada > 0 || (corteTacha > 0 && i < corteTacha) ? "0.84em" : "0.62em") : undefined,
+      fontSize: poder ? (estado ? "0.8em" : fachada ? "1em" : tachada > 0 || (corteTacha > 0 && i < corteTacha) ? "0.84em" : "0.62em") : undefined,
       letterSpacing: poder ? "0.06em" : mono ? 0 : "0.01em",
       color: m.sangue.has(chave) ? cores.forte : poder ? cores.poder : cores.fg,
+      textShadow: fundoVideo ? "0 0 14px rgba(10,11,14,0.85), 0 2px 4px rgba(10,11,14,0.75)" : undefined,
     };
     if (fx === "contorno") {
       style.color = "transparent";
@@ -301,7 +341,9 @@ export const Clipe: React.FC<ClipeProps> = (props) => {
   const revelada = (i: number) => frame >= quadro(linha.palavras[i].ini);
   const cursor = mono && Math.floor(lf / 8) % 2 === 0;
   return (
-    <AbsoluteFill style={{background: fundo, overflow: "hidden"}}>
+    <AbsoluteFill style={{background: fundoVideo ? COR.preto : fundo, overflow: "hidden"}}>
+      {videoDeFundo}
+      {veu}
       {som}
       {mosaico !== null && (
         <AbsoluteFill style={{display: "flex", flexWrap: "wrap", alignContent: "flex-start", fontFamily: CINZEL,
