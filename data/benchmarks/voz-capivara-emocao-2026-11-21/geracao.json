@@ -1,0 +1,58 @@
+[
+ {
+  "versao": "caio-com-marcas",
+  "cena": "S06",
+  "entrega": "neutral",
+  "texto": "<empolgacao>Eu sou uma capivara economista e só confio em conta feita.</empolgacao> Hoje, a mesma cesta custa novecentos e cinquenta e um reais.",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Caio:MAI-Voice-2.1\"><mstts:express-as style=\"excited\">Eu sou uma capivara economista e só confio em conta feita.</mstts:express-as> Hoje, a mesma cesta custa novecentos e cinquenta e um reais.</voice></speak>"
+ },
+ {
+  "versao": "caio-com-marcas",
+  "cena": "S07",
+  "entrega": "neutral",
+  "texto": "Cem reais pagam hoje pouco mais de um décimo dela. Em julho de 1994, ela custava sessenta e sete e quarenta. <surpresa>De lá para cá, o preço dela multiplicou mais de catorze vezes.</surpresa>",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Caio:MAI-Voice-2.1\">Cem reais pagam hoje pouco mais de um décimo dela. Em julho de 1994, ela custava sessenta e sete e quarenta. <mstts:express-as style=\"surprised\">De lá para cá, o preço dela multiplicou mais de catorze vezes.</mstts:express-as></voice></speak>"
+ },
+ {
+  "versao": "caio-com-marcas",
+  "cena": "S61",
+  "entrega": "neutral",
+  "texto": "Na minha leitura, o Brasil realmente se enriqueceu, <firme>mas todo o resto do mundo se enriqueceu muito mais,</firme> e isso faz com que a nossa comparação seja tão complicada.",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Caio:MAI-Voice-2.1\">Na minha leitura, o Brasil realmente se enriqueceu, <mstts:express-as style=\"determined\">mas todo o resto do mundo se enriqueceu muito mais,</mstts:express-as> e isso faz com que a nossa comparação seja tão complicada.</voice></speak>"
+ },
+ {
+  "versao": "caio-com-marcas",
+  "cena": "S71",
+  "entrega": "invite",
+  "texto": "<acolhedor>Nos comentários: <short pause> qual comparação você acha mais justa, o Brasil com ele mesmo ou com o mundo?</acolhedor> Se quiser mais contas como esta, se inscreve no canal.",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Caio:MAI-Voice-2.1\"><mstts:express-as style=\"softvoice\"><prosody rate=\"0.92\">Nos comentários:<break time=\"250ms\"/>qual comparação você acha mais justa, o Brasil com ele mesmo ou com o mundo?</prosody></mstts:express-as> <prosody rate=\"0.92\">Se quiser mais contas como esta, se inscreve no canal.</prosody></voice></speak>"
+ },
+ {
+  "versao": "caio-sem-marcas",
+  "cena": "S06",
+  "entrega": "neutral",
+  "texto": "Eu sou uma capivara economista e só confio em conta feita. Hoje, a mesma cesta custa novecentos e cinquenta e um reais.",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Caio:MAI-Voice-2.1\">Eu sou uma capivara economista e só confio em conta feita. Hoje, a mesma cesta custa novecentos e cinquenta e um reais.</voice></speak>"
+ },
+ {
+  "versao": "caio-sem-marcas",
+  "cena": "S07",
+  "entrega": "neutral",
+  "texto": "Cem reais pagam hoje pouco mais de um décimo dela. Em julho de 1994, ela custava sessenta e sete e quarenta. De lá para cá, o preço dela multiplicou mais de catorze vezes.",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Caio:MAI-Voice-2.1\">Cem reais pagam hoje pouco mais de um décimo dela. Em julho de 1994, ela custava sessenta e sete e quarenta. De lá para cá, o preço dela multiplicou mais de catorze vezes.</voice></speak>"
+ },
+ {
+  "versao": "caio-sem-marcas",
+  "cena": "S61",
+  "entrega": "neutral",
+  "texto": "Na minha leitura, o Brasil realmente se enriqueceu, mas todo o resto do mundo se enriqueceu muito mais, e isso faz com que a nossa comparação seja tão complicada.",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Caio:MAI-Voice-2.1\">Na minha leitura, o Brasil realmente se enriqueceu, mas todo o resto do mundo se enriqueceu muito mais, e isso faz com que a nossa comparação seja tão complicada.</voice></speak>"
+ },
+ {
+  "versao": "caio-sem-marcas",
+  "cena": "S71",
+  "entrega": "invite",
+  "texto": "Nos comentários: <short pause> qual comparação você acha mais justa, o Brasil com ele mesmo ou com o mundo? Se quiser mais contas como esta, se inscreve no canal.",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Caio:MAI-Voice-2.1\"><prosody rate=\"0.92\">Nos comentários:<break time=\"250ms\"/>qual comparação você acha mais justa, o Brasil com ele mesmo ou com o mundo? Se quiser mais contas como esta, se inscreve no canal.</prosody></voice></speak>"
+ }
+]

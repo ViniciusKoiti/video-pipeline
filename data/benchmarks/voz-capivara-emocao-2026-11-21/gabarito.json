@@ -1,0 +1,17 @@
+{
+ "X": {
+  "versao": "antonio-atual",
+  "lufs_antes": -20.4,
+  "ganho_db": 4.4
+ },
+ "Y": {
+  "versao": "caio-sem-marcas",
+  "lufs_antes": -20.5,
+  "ganho_db": 4.5
+ },
+ "Z": {
+  "versao": "caio-com-marcas",
+  "lufs_antes": -20.6,
+  "ganho_db": 4.6
+ }
+}

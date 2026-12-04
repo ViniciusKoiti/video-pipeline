@@ -1,0 +1,35 @@
+{
+  "voz": "pt-BR-AntonioNeural",
+  "falas": [
+    {
+      "cena": "s01",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-AntonioNeural\"><prosody rate=\"1.05\">Numa transmissão para o mundo todo, alguém anuncia a prisão de Kira.</prosody></voice></speak>"
+    },
+    {
+      "cena": "s02",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-AntonioNeural\"><prosody rate=\"1.05\">Light é Kira. Com raiva, escreve o nome dessa pessoa no caderno que mata.</prosody></voice></speak>"
+    },
+    {
+      "cena": "s03",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-AntonioNeural\"><prosody rate=\"1.05\">Era uma armadilha do L. A transmissão só passou numa região do Japão, e Kira mora lá.</prosody></voice></speak>"
+    },
+    {
+      "cena": "s04",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-AntonioNeural\"><prosody rate=\"1.05\">Esse primeiro erro, eu chamo de ego. Mas não foi o pior.</prosody></voice></speak>"
+    },
+    {
+      "cena": "s05",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-AntonioNeural\"><prosody rate=\"1.05\">Por que gente esperta, depois de errar, cava ainda mais fundo?</prosody></voice></speak>"
+    },
+    {
+      "cena": "fecho",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-AntonioNeural\"><prosody rate=\"1.05\">Eu abri todas as pistas, e o que dá para tentar, no vídeo completo aqui embaixo.</prosody></voice></speak>"
+    }
+  ]
+}

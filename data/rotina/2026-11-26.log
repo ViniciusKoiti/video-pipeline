@@ -1,0 +1,35 @@
+2026-11-26T06:00:04-03:00 cpu_probe 0.052
+2026-11-26T06:23:58-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 2.2511137 | turnos 97 | modelos ['claude-sonnet-5-5'] | duracao_s 1428
+A rotina de hoje produziu o Short do **garbage collector em Java** até o roteiro e os números, e parou no passo 5 porque o comando liberado do motion-kit continua falhando (`ERR_UNKNOWN_FILE_EXTENSION: .ts`). **Não há vídeo, voz nem pacote do Postiz.**
+
+Escolhi este tema por ser a única pauta Java aprovada ainda sem produção, tirando o consistent hashing, que já tem material e espera decisões suas.
+
+**Medição** (15 rodadas por coletor, medianas):
+
+| | G1 | ZGC |
+| --- | --- | --- |
+| Requisição típica | 0,20 ms | 0,21 ms |
+| p99 | 0,42 ms | 0,38 ms |
+| p99,9 (1 em cada 1000) | 16,8 ms | 0,48 ms |
+| Maior parada por rodada | 23,8 ms | 0,035 ms |
+
+- **O p99 praticamente não mudou:** a diferença aparece no p99,9 e na maior parada. Descartei o título alternativo "o p99 mudou".
+- **Custo do ZGC:** a CPU ficou parecida e não medi vazão. O "um pouco de vazão" da fala vem do guia da Oracle, e a tela precisa dizer isso.
+- **Limites do teste:** carga sintética em memória, heap de 2 GB e coletores sem ajuste.
+
+**Pronto:** fontes, roteiro, plano de animação e narração em português e inglês. A música está planejada, com a mistura pendente. `vp short checar`, `vp medicao` e `vp traducao` passaram; o `vp medicao` avisa que alguns números ainda não aparecem na fala nem na tela. Revisei o texto pelas regras do humanizer sem carregar a skill, e estimo cerca de 45 s, no teto da pauta.
+
+**Preciso de duas decisões suas:**
+
+1. **Como destravar o passo 5:**
+   - liberar no `settings.local.json` o motion-kit do worktree (`motion-kit-rebase`) e o script do Whisper local (as duas linhas exatas estão no registro do dia); ou
+   - terminar em uma sessão com você, como no HashMap e no Cache.
+
+   Recomendo liberar, para a rotina não parar sempre no mesmo ponto.
+2. **Formato:** fazer o garbage collector no formato atual agora, ou guardar para a série "lousa" em 14/12? Medição, fontes e texto servem aos dois.
+
+**Achado à parte:** `cpu_probe` mudou para `app.pipeline.bench.runner`. O `medir.sh` do Cache e a regra de permissão no `settings.local.json` ainda usam o caminho antigo; não mexi neles.
+
+O registro completo está em `data/rotina/2026-11-26.md`, e o material em `renders/short-garbage-collector-java/`.
+2026-11-26T06:23:59-03:00 fim

@@ -1,0 +1,41 @@
+2026-11-18T06:00:49-03:00 cpu_probe 0.077
+2026-11-18T06:18:32-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 2.491716309999999 | turnos 128 | modelos ['claude-sonnet-5-5', 'claude-haiku-5-5'] | duracao_s 1054
+A rotina de hoje, **Cache em Java**, parou no passo 5 porque o kit continua bloqueado nesta sessão. Não há vídeo, SFX, post nem gate, e a versão não está pronta. Ficaram prontos a medição, as fontes, o roteiro, o plano e a voz em português; nada foi commitado, empurrado ou enviado ao Postiz.
+
+**Pauta.** Escolhi Cache por ser a próxima aprovada no plano de novembro, depois do HashMap. A sonda de CPU deu 0,077 (limite 0,3).
+
+**Medição** (15 rodadas, banco simulado, 1000 requisições simultâneas, OpenJDK 25.0.5):
+
+| Modo | Consultas ao banco | p99 |
+| --- | --- | --- |
+| Sem cache | 1000 | 987,7 ms |
+| Cache válido | 0 | 0,0 ms |
+| Cache expira, sem proteção | 1000 | 986,8 ms |
+| Cache expira, uma recarrega e as outras esperam | 1 | 58,5 ms |
+
+- **Defeito no `Demo.java` que corrigi antes de medir:** no modo "cache válido" a validade de 300 ms vencia durante o preparo e dava 1000 consultas. Agora usa 60 s.
+- **Expiração sem proteção:** a mediana é 1000 consultas, mas 2 das 15 rodadas deram 959 e 573. Isso está no `medicao.json`.
+
+**Texto e voz.**
+- **Fontes:** Javadoc do `ConcurrentHashMap` e do `CompletableFuture`, baixados do `docs.oracle.com`.
+- **Roteiro e plano:** o roteiro traz a lição dita na fala. O plano tem a música planejada (`ytal-spirit-of-fire`), mas a mistura continua pendente.
+- **Números e tradução:** `vp medicao` e `vp traducao` passam sem problemas.
+- **Voz pt:** 40,0 s de fala, nivelada a cerca de −16 LUFS, usando 8 chamadas ao Modal.
+  - O fecho curto não passou no nivelamento, então alonguei o texto.
+  - Achei uma pausa de 0,59 s numa vírgula da primeira fala, tirei a vírgula e refiz só essa fala.
+
+**O que travou.**
+- **Kit:** o Node do sistema falha com `ERR_UNKNOWN_FILE_EXTENSION .ts`, e o Node do nvm não está liberado no `settings.local.json`.
+- **Whisper:** o `palavras.py` precisa de `.venv/bin/python` ou `uv`, que também não estão liberados.
+- **Consequência:** sem os tempos das palavras não escrevi as animações. Não usei `dangerouslyDisableSandbox` nem nenhum desvio, e não gravei a voz em inglês porque o texto ainda pode mudar na escuta.
+
+**Lacuna de fonte.** Não há texto primário sobre o nome "cache stampede": a leitura do artigo da VLDB foi bloqueada e nada foi citado de memória. A fala não define o termo; ele só aparece no título provisório.
+
+**Para destravar** (detalhes em `data/rotina/2026-11-18.md`):
+1. Liberar o Node do nvm e o worktree `motion-kit-rebase`, mais o `palavras.py`, ou continuar numa sessão interativa como no HashMap de ontem.
+2. Ouvir a voz pt, principalmente como soa "cache" (glossário "quéche"), antes de eu gravar o inglês.
+3. Opcional: liberar `vldb.org` se quiser o termo "cache stampede" com fonte.
+
+Os gates pendentes do HashMap e de 05 a 08/11 seguem com você. As regras de Write e Edit do allowlist são relativas ao diretório do shell, então precisei voltar à raiz do projeto antes de cada escrita. Atualizei também a linha do Cache em `fila.md`.
+2026-11-18T06:18:32-03:00 fim

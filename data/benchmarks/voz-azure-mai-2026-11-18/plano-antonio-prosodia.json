@@ -1,0 +1,108 @@
+[
+ [
+  "s01",
+  [
+   [
+    null,
+    "Numa transmissão para o mundo todo, alguém anuncia a prisão de Kira.",
+    {
+     "rate": "0.98",
+     "pitch": "-3%"
+    }
+   ]
+  ]
+ ],
+ [
+  "s02",
+  [
+   [
+    null,
+    "Light é Kira.",
+    {
+     "rate": "1.0"
+    }
+   ],
+   [
+    null,
+    "Com raiva, escreve o nome dessa pessoa no caderno que mata.",
+    {
+     "rate": "1.12",
+     "pitch": "+6%",
+     "volume": "+15%"
+    }
+   ]
+  ]
+ ],
+ [
+  "s03",
+  [
+   [
+    null,
+    "Era uma armadilha do L.",
+    {
+     "rate": "0.95",
+     "pitch": "-2%",
+     "volume": "+10%"
+    }
+   ],
+   [
+    null,
+    "A transmissão só passou numa região do Japão, e Kira mora lá.",
+    {
+     "rate": "0.9",
+     "pitch": "-6%",
+     "volume": "-25%"
+    }
+   ]
+  ]
+ ],
+ [
+  "s04",
+  [
+   [
+    null,
+    "Esse primeiro erro, eu chamo de ego.",
+    {
+     "rate": "0.95",
+     "pitch": "-4%"
+    }
+   ],
+   [
+    null,
+    "Mas não foi o pior.",
+    {
+     "rate": "0.85",
+     "pitch": "+8%",
+     "volume": "+10%"
+    }
+   ]
+  ]
+ ],
+ [
+  "s05",
+  [
+   [
+    null,
+    "Por que gente esperta, depois de errar, cava ainda mais fundo?",
+    {
+     "rate": "0.9",
+     "pitch": "-5%",
+     "volume": "-10%"
+    }
+   ]
+  ]
+ ],
+ [
+  "fecho",
+  [
+   [
+    null,
+    "Eu abri todas as pistas, e o que dá para tentar, no vídeo completo aqui embaixo.",
+    {
+     "rate": "1.0",
+     "pitch": "+3%"
+    }
+   ]
+  ]
+ ]
+]

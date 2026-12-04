@@ -1,0 +1,19 @@
+2026-11-25T06:00:39-03:00 cpu_probe 0.058
+2026-11-25T06:01:31-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.400282 | turnos 11 | modelos ['claude-sonnet-5-5'] | duracao_s 43
+Não produzi nada novo hoje: a rotina parou no passo 5 (animações e render) do Short "Cache em Java". É o 4º dia seguido parada no mesmo ponto. O registro está em `data/rotina/2026-11-25.md`.
+
+- **Sonda de CPU:** 0,058 s, abaixo do limite de 0,3 s.
+- **Pauta:** o Cache em Java segue como a produção em curso. Medição, fontes, roteiro, plano e voz em português já estavam prontos desde 18/11 e não refiz nada. O Bloom filter da série "lousa" está só proposto, sem aprovação, então não o escolhi.
+- **Bloqueio:** o comando do kit liberado no `settings.local.json` ainda falha com `ERR_UNKNOWN_FILE_EXTENSION: .ts` no Node do sistema. `uv` e `npx` seguem fora do PATH. O kit com `flow` (no worktree `motion-kit-rebase`) e o Whisper local não estão liberados no `settings.local.json`. Não tentei contornar isso.
+- **Não gerado:** sem as palavras da voz e as animações, também ficaram sem fazer o JSON de conteúdo, os tempos, o render, os efeitos sonoros, a junção do áudio, a conferência de áudio, o `post.json` e o pacote do Postiz. A voz em inglês também não foi gravada.
+- **Estado do vídeo:** a versão não está pronta. A data prevista de 23/11 já passou.
+
+## O que preciso de você
+
+1. Liberar no `settings.local.json` o kit com `flow` e o `palavras.py`, ou rodar o passo 5 numa sessão interativa como no HashMap de 17/11.
+2. Ouvir a voz em português em `data/episodes/short-cache-java-pt/voice/leveled/` e dizer se mantém o texto antes de gravar o inglês.
+3. Definir a nova data de publicação do Cache e se o Bloom filter entra antes ou depois dele.
+
+Como o dia não teve MP4 nem pacote, nenhum gate foi preparado. Seguem pendentes os gates de 05 a 08/11, o fechamento do HashMap e a conferência do rate limiter no Studio. A lista completa está no `.md`.
+2026-11-25T06:01:31-03:00 fim

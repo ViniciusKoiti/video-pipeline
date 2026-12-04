@@ -1,0 +1,25 @@
+2026-11-27T06:00:25-03:00 cpu_probe 0.044
+2026-11-27T06:02:39-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.7303480000000001 | turnos 38 | modelos ['claude-sonnet-5-5'] | duracao_s 129
+**Rotina de 27/11: o Garbage collector em Java segue parado no passo 5 (motion-kit), antes da voz.** É a sexta rotina parada nesse passo (18, 19, 20, 25, 26 e 27/11). Não há voz, render nem pacote, e o vídeo não está pronto.
+
+O comando liberado do kit continua falhando com `ERR_UNKNOWN_FILE_EXTENSION: .ts`, e `npx` e `uv` estão fora do PATH. O `settings.local.json` ainda não libera o kit com Node do nvm nem o `palavras.py`. Não contornei o bloqueio.
+
+**Feito hoje** (sonda de CPU em 0,044, sem chamada ao Modal):
+- **Humanizer na narração**, que tinha ficado pendente ontem. Só a abertura mudou:
+  - Em português, "para por 24 milissegundos" virou "**pode ficar 24 milissegundos parado**".
+  - Em inglês, "stops" virou "**can stop**".
+  - O motivo é que 24 ms é a maior parada medida em cada rodada (mediana), não a duração de toda parada.
+- **Correção:** a narração da pasta do Instagram estava em português e agora está em inglês.
+- **Roteiro e plano de animação** atualizados com a frase nova.
+- **Conferências:** `vp short checar` (pt, en), `vp medicao` (pt, en) e `vp traducao` passaram. O `vp medicao` mantém avisos de números ainda não usados, porque não há tela.
+
+**Decisão sua.** Pela fila e pelos registros, a rotina não tem mais o que adiantar sem uma destas:
+1. **Recomendo:** liberar no `settings.local.json` o kit e o `palavras.py` (as duas linhas estão no relatório).
+2. Fazer o passo 5 em uma sessão interativa, como no HashMap e no Cache.
+3. Desligar o `short-diario.timer` até decidir, para não gastar cota.
+
+Também segue aberto se o GC sai no formato atual ou na série "lousa" (14/12).
+
+Nada foi aprovado, agendado ou commitado. O relatório completo está em `data/rotina/2026-11-27.md`.
+2026-11-27T06:02:39-03:00 fim

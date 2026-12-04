@@ -1,0 +1,19 @@
+2026-11-20T06:00:49-03:00 cpu_probe 0.043
+2026-11-20T06:01:13-03:00 passo 5 bloqueado (kit .ts no Node do sistema; Whisper/uv fora do allowlist); registro em 2026-11-20.md
+2026-11-20T06:01:19-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.33064779999999994 | turnos 9 | modelos ['claude-sonnet-5-5'] | duracao_s 25
+A rotina de hoje parou no passo 5 e nada novo foi produzido. O bloqueio é o mesmo de 18 e 19/11.
+
+**Pauta:** continua **Cache em Java**, aprovada em 03/11, com publicação prevista para segunda, 23/11. O estado de 18/11 está intacto: medição, fontes, roteiro, plano e voz em português prontos. `cpu_probe` deu 0,043, abaixo do limite de 0,3.
+
+**O que trava:** o kit do `motion-video` falha com `ERR_UNKNOWN_FILE_EXTENSION: .ts` no Node do sistema. O Node 22 do nvm e o worktree `~/projetos/motion-kit-rebase` (onde está o `flow`) ficam fora do que esta sessão acessa. O mesmo vale para o Whisper local (`.venv/bin/python`), e `uv` e `npx` não estão no PATH. Sem isso não dá para rodar o `palavras.py`, nem gerar o `gerar.py` e o `content.*.json`, nem seguir para `tempos` e render. Não usei nenhum desvio de sandbox.
+
+**O que eu preciso de você:**
+1. Liberar no `.claude/settings.local.json` o kit com `flow` e o Whisper local, ou rodar do passo 5 em diante numa sessão interativa, como no HashMap de 17/11. Os comandos exatos estão no registro do dia. Para publicar na segunda, isso precisa acontecer até domingo.
+2. Ouvir a voz em português em `data/episodes/short-cache-java-pt/voice/leveled/` (como soa "cache" e as falas `expira`, `unica` e `decisao`) e dizer se o texto fica. A voz em inglês só será gravada depois disso.
+3. Opcional: liberar `vldb.org` (Vattani et al., 2015) ou colar o trecho, se quiser "cache stampede" com fonte.
+
+**Pendências antigas:** os gates do HashMap, que publica amanhã (sáb 21/11), continuam abertos em `renders/short-hashmap-colisoes-java/posts/README.md`, assim como os de 05 a 08/11. Do rate limiter, publicado ontem, faltam Studio, rótulo de conteúdo sintético e fixado.
+
+O registro completo está em `data/rotina/2026-11-20.md`.
+2026-11-20T06:01:19-03:00 fim

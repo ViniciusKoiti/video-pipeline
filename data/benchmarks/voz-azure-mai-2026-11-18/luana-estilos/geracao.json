@@ -1,0 +1,35 @@
+{
+  "voz": "pt-BR-Luana:MAI-Voice-2.1",
+  "falas": [
+    {
+      "cena": "s01",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Luana:MAI-Voice-2.1\"><mstts:express-as style=\"fearful\">Numa transmissão para o mundo todo, alguém anuncia a prisão de Kira.</mstts:express-as></voice></speak>"
+    },
+    {
+      "cena": "s02",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Luana:MAI-Voice-2.1\">Light é Kira.<break time=\"250ms\"/><mstts:express-as style=\"angry\">Com raiva, escreve o nome dessa pessoa no caderno que mata.</mstts:express-as></voice></speak>"
+    },
+    {
+      "cena": "s03",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Luana:MAI-Voice-2.1\"><mstts:express-as style=\"determined\">Era uma armadilha do L.</mstts:express-as><break time=\"250ms\"/><mstts:express-as style=\"whispering\">A transmissão só passou numa região do Japão, e Kira mora lá.</mstts:express-as></voice></speak>"
+    },
+    {
+      "cena": "s04",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Luana:MAI-Voice-2.1\"><mstts:express-as style=\"regretful\">Esse primeiro erro, eu chamo de ego.</mstts:express-as><break time=\"250ms\"/><mstts:express-as style=\"surprised\">Mas não foi o pior.</mstts:express-as></voice></speak>"
+    },
+    {
+      "cena": "s05",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Luana:MAI-Voice-2.1\"><mstts:express-as style=\"sad\">Por que gente esperta, depois de errar, cava ainda mais fundo?</mstts:express-as></voice></speak>"
+    },
+    {
+      "cena": "fecho",
+      "ok": true,
+      "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"pt-BR\"><voice name=\"pt-BR-Luana:MAI-Voice-2.1\"><mstts:express-as style=\"hopeful\">Eu abri todas as pistas, e o que dá para tentar, no vídeo completo aqui embaixo.</mstts:express-as></voice></speak>"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+2026-11-19T09:01:27-03:00 cpu_probe 0.144
+2026-11-19T09:02:25-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.3577544999999999 | turnos 13 | modelos ['claude-sonnet-5-5'] | duracao_s 36
+A rotina de hoje parou no passo 5 e não produziu nada novo. O Cache em Java continua no ponto de ontem.
+
+- **Máquina:** `cpu_probe` deu 0,144, abaixo do limite de 0,3, então a máquina estava livre.
+- **Pauta:** segui com o Cache em Java, que já estava aprovado e em produção. Medição, fontes, roteiro, plano e voz pt estão prontos desde 18/11, e não refiz nada disso.
+- **Kit:** `video.mjs` do kit falha com `ERR_UNKNOWN_FILE_EXTENSION: .ts` no Node do sistema.
+- **Ferramentas:** `npx` e `uv` não estão no PATH. Por isso o `palavras.py` (Whisper local) também não roda, e sem ele não dá para escrever o `gerar.py` das animações.
+- **Permissões:** o `settings.local.json` é o mesmo de ontem. Ele não cobre o Node 22 do `nvm`, o worktree `~/projetos/motion-kit-rebase` nem `.venv/bin/python`.
+- **O que ficou sem fazer:**
+  - o `gerar.py`;
+  - os `content.*.json` e o render;
+  - os SFX e o `juntar`;
+  - o `vp audio` e o `post.json`;
+  - o gate e o Postiz;
+  - a voz em inglês.
+- **Estado:** a versão não está pronta. A música está planejada, com a mistura pendente.
+
+O registro do dia está em `data/rotina/2026-11-19.md`. Para destravar, você precisa fazer estas coisas:
+
+1. **Liberar o kit e o Whisper:** liberar no `settings.local.json` o Node 22 com o `dist/video.mjs` do worktree `motion-kit-rebase` e o `.venv/bin/python` do `palavras.py`. A outra saída é rodar numa sessão interativa, como no HashMap de 17/11.
+2. **Ouvir a voz pt:** ouvir `data/episodes/short-cache-java-pt/voice/leveled/`, principalmente como soa "cache" ("quéche"), e dizer se o texto fica antes de eu gravar o inglês.
+3. **Cache stampede (opcional):** liberar `vldb.org` ou colar o trecho, se quiser o termo "cache stampede" com fonte.
+
+O rate limiter está agendado para hoje às 12h. Depois de publicar, faltam o Studio, o rótulo de conteúdo sintético e o fixado.
+2026-11-19T09:02:25-03:00 fim
