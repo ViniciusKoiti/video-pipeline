@@ -1,0 +1,22 @@
+# divergencia: Hitler não invade a União Soviética em 1941 (testada em três variantes: Inglaterra, sul, adiamento)
+# tipo_divergencia: decisao
+# estilo: explicado
+# alcance: não chega ao presente (fica na guerra, 1941-1942)
+00:06	PROMESSA		exercício de criatividade histórica sobre a Barbarossa
+00:23	REAL		Europa ocupada, Inglaterra sozinha e os motivos de Hitler
+01:39	REAL		o custo brutal da frente leste na história real
+01:50	DIVERGENCIA		e se ele não atacasse a URSS
+01:54	BIFURCACAO	b1	abre caminhos: derrotar a Inglaterra antes ou ir a outras regiões
+02:04	CONSEQUENCIA	b1	um ano extra para tentar de novo a invasão britânica
+02:30	RESSALVA	b1	marinha inferior, RAF reforçada e Lend-Lease tornam a invasão improvável
+03:37	BIFURCACAO	b1	segundo caminho: concentrar o esforço no sul
+03:43	CONSEQUENCIA	b1	Rommel reforçado, pressão sobre Franco e Gibraltar tomada
+04:10	CONSEQUENCIA	b1	Suez, petróleo do Iraque e Irã, Luftwaffe toda no Mediterrâneo
+05:14	BIFURCACAO	b1	terceiro caminho: só adiar a Barbarossa para 1942
+05:19	CONSEQUENCIA	b1	Wehrmacht com mais tempo para rearmar e explorar o oeste
+05:39	CUSTO	b1	o atraso deixaria soviéticos com T-34 e oficiais repostos
+06:17	CONSEQUENCIA	b1	campanha menos desastrosa para a URSS e pressão aliada no oeste
+06:51	CONSEQUENCIA		resumo: guerra diferente, mais longa, Inglaterra talvez caindo
+07:28	RESSALVA		admite que tudo fica no campo da especulação
+07:32	OPINIAO		a decisão real selou o destino da Alemanha e do mundo
+07:51	FIM		

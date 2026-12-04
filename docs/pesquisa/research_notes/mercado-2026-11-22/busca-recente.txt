@@ -1,0 +1,212 @@
+# Busca pública do YouTube (hl=pt, gl=BR), filtros 'este ano' e 'este mês' ordenados por views, 2026-11-22.
+# Até 8 vídeos por consulta, só com até 365 dias. * = canal de referência do banco. [en]/[es] = título original em outra língua (oEmbed); o YouTube mostrou traduzido.
+# Títulos coletados com hl=pt. Consultas que voltaram vazias no filtro 'ano': 'sem vontade de nada', 'autoconhecimento' (a página só trouxe prateleiras que o coleta.py não lê).
+
+## sem vontade de nada
+     12,707  38 min  há 11 dias    @N7_DOMDEDEUS  2DLKmBRWY8o  DISCIPLINA OU NADA | RAP GOSPEL PESADO PARA TREINAR 2026 | N7 DOM DE DEUS
+     12,331   9 min  há 3 sem.     @nicolaslima6936  YCPsAC6WGZc  🤯😡TIME FROUXO! RIDÍCULO: SEM VONTADE DE NADA! RESPEITEM A TORCIDA! INACEITÁVEL O QUE VIMOS HOJE 
+      6,780  14 min  há 6 dias     @GigiGlowz [es]  2IV-fAzNrEY  Se você está há semanas sem vontade de fazer nada, assista a isto
+      3,099 112 min  Transmitido há 5 dias @aranchaysumundo  d76td2OiI6I  COMEÇAMOS A SEGUNDA-FEIRA COM FRIO E SEM VONTADE DE NADA 😵‍💫
+        446   5 min  há 3 sem.     @despertandocomrafaelmotta  CZYxaAIJSZc  Por Que Você Vive Cansado e Sem Vontade de Fazer Nada? Sua Mente Esconde Algo!
+        406  11 min  há 4 dias     @FabianamarianoFreitas  LUiA93iy4mA  Dia foi produtivo,sem vontade de fazer nada...mas fui assim mesmo @jessica Tavares 
+        303  25 min  há 2 sem.     @OdiáriodaJéh  -pubffKD5lE  UMA NOITE MUITO QUENTE: PRECISEI FAZER A JANTA MESMO SEM  VONTADE/ O OLHO DELA INCHOU DO NADA
+
+## vazio existencial
+    272,358  59 min  há 2 meses    @studio.osubconsciente  kFYcneogFy0  REFLEXÕES SOBRE A VIDA E O VAZIO POR TRÁS DA FELICIDADE | MARIO SERGIO CORTELLA
+     24,763  51 min  há 7 meses    @cafefilosofico_cpfl  umnep7OJrP0  CAFÉ FILOSÓFICO | 05/04/2026 | O SELF DIGITAL E O VAZIO EXISTENCIAL – SILVIO MEIRA
+     18,195  66 min  há 3 sem.     @AJornadaContinuaEvangelho  GgyiVCxWarQ  Vazio Existencial e Medo: Como Recomeçar Quando Tudo Parece Perdido?
+     14,650  44 min  Transmitido há 11 meses @ItaloMarsiliOficial  YFd2m9Q3ok0  Vazio Existencial | Eixo Experience - Doenças do Espírito
+     12,425  32 min  há 2 meses    @canalmamba  bGRPmPQOO-U  Você esta passando por uma CRISE ou VAZIO EXISTENCIAL? - Diálogos - Ep. 122
+      9,592   3 min  há 4 meses    @Toxiclegendas  -sCn3yFBJNE  o vazio existencial que essa música tem é surreal... | Toxic音楽
+      7,357  86 min  há 6 meses    @AJornadaContinuaEvangelho  qX0Uecc4KmA  Divaldo Franco | Vencendo o Vazio Existencial, Desânimo e a Tristeza.
+      6,700  43 min  há 2 sem.     @EpifaniaDisruptiva69  mg5iEOxMVUU  O HOMEM MODERNO USA MULHERES PARA TAMPAR SEU VAZIO EXISTENCIAL
+
+## me sinto perdido na vida
+  2,092,967  21 min  há 7 meses    @canto-de-fe-online  73z1HAncE-g  QUANDO NADA FAZ SENTIDO | Uma Canção Para Quem Precisa de Esperança | Adoração Intimista
+    262,024   7 min  há 1 mês      @VocêemDesenvolvimento  islXk7ckFaQ  SE VOCÊ SE SENTE PERDIDO NA VIDA, OUÇA ISSO l Clóvis de Barros
+    237,231  10 min  há 3 meses    @seuantonio-i8n  iR4bbO1I6Ls  Se Você Se Sente Perdido na Vida, Ouça Isso Antes de Desistir | Seu Antônio 
+    143,979  14 min  há 7 meses    @luanacarolina.s  IxuAYh2VlWI  A solução definitiva para quem está perdido
+    134,444   2 min  há 11 meses   @Sadstation  QeFo__oGvac  EMIVE - Me Sinto Tão Perdido (prod. Kabutin)
+     79,992  12 min  há 2 sem.     @khandelwal.vishal [en]  6kcRzTmZfzU  Leia este livro de 100 anos se você se sente perdido na vida
+     44,295  17 min  há 8 meses    @davilariu  4aJ2djr0Kg0  terminei o ensino médio e me sinto perdido
+     24,695  13 min  há 8 meses    @barbaraferreira.a  zU1lWFTIIjw  se vc está se sentindo perdido, assista esse video.
+
+## sentido da vida filosofia
+  2,309,641  49 min  há 10 meses   @AprendemosJuntos  bvkczCmZwr8  El verdadero motor de la vida | Gabriel Rolón, psicoanalista y escritor
+  1,036,945  38 min  há 10 meses   @Confucioemcasa  AZfQccXlf18  4 princípios de Confúcio que farão a velhice feliz | Filosofia e Psicologia
+    949,466  61 min  há 5 meses    @OlivrosagradoYT  ICLuzEMzCVM  ECLESIASTES | Filme Completo | A Voz do Pregador e o Sentido da Vida 4K
+    769,919 103 min  há 6 meses    @filmplusemotion  G1eUVo_QlL8  O Sentido da Vida // Filme Completo Dublado // Drama // Film Plus Emotion
+    737,341  16 min  há 7 meses    @DelirioHub  dD4XlSeEQkk  Schopenhauer explica la vida en 20 minutos — Lo que todos evitan saber
+    727,436  65 min  há 4 meses    @JMZunzu  DuU-k2b6pJY  Os Significados Sagrados na Odisseia
+    613,751  17 min  há 11 meses   @leiturareflexiva  avhcASoGhko  Maquiavel Explica a Vida em 17 Minutos — Assista Até o Fim
+    549,648  26 min  há 11 meses   @A_Psique*  S8qslYHwi1A  A Filosofia de Dostoiévski: o homem que compreendeu a vida melhor do que ninguém
+
+## filosofia ansiedade
+    372,055  15 min  há 4 meses    @carol.morgana  62Z4ggkyq9k  7 Leis Estoicas que Vão Matar Sua Ansiedade Pela Raiz (método estoico para nunca mais sofrer)
+    123,072  18 min  há 6 meses    @FilosofiaInfinita  XHbHsKOqCRw  Não é depressão e ansiedade, é capitalismo
+    120,160  22 min  há 6 meses    @filosofatosx*  g0VhO-EvBrk  como lidar com pensamentos ansiosos e depressão?   (pra ouvir enquanto faz outra coisa)
+     51,938  56 min  há 3 sem.     @ValorEstoico  2pDQcrGwUds  SOLTE O QUE VOCÊ NÃO PODE CONTROLAR E A ANSIEDADE IRÁ EMBORA SOZINHA | 10 LIÇÕES DE ESTOICISMO
+     19,913 120 min  há 3 sem.     @EstoicismoModernobr  h55mtTCT1iA  A Ansiedade Está Dominando Sua Vida? Faça Isto | Estoicismo
+     14,077  18 min  há 2 dias     @menteabissalOficial  ODZPaLP_-js  Quando você PARA de se importar, tudo FLUI – A FILOSOFIA de Montaigne.
+      8,996  66 min  há 4 meses    @piradigmas  2tTgyzOf0yE  Sua mente está te enganando? A verdade sobre a ansiedade
+      6,541  22 min  há 3 meses    @istonaoefilosofia  j-CpjIxzT_I  A ditadura da ansiedade | Henri Bergson (Aula aberta)
+
+## desânimo
+    396,345  12 min  há 1 mês      @SBTNews  Js7ujLWbM_A  Resultado das urnas gera “preocupação e desânimo” no PT | #NewsPrimeiraEdição
+    176,171  59 min  há 9 meses    @HernandesDiasLopesOficial  HIPTZgTvVDs  COMO VENCER O DESÂNIMO E RENOVAR SUA FÉ - HERNANDES DIAS LOPES
+    153,910  28 min  há 9 meses    @MulheresCatolicas  -BOKKlB80PQ  Dívidas, Desânimo e Ansiedade: A Fé Que Te Sustenta| Dra Filó
+    137,962  35 min  há 5 meses    @EvoluindoConsienteMente625  nGPMnTYvN0o  O DESÂNIMO NÃO COMEÇA NO CORPO — COMEÇA NA MENTE
+    136,724  36 min  há 7 meses    @EvoluindoComAção  Ts6P12i6aMY  Como Vencer o Desânimo: A História Real que Vai Inspirar Você a Não Desistir
+    134,593  64 min  há 4 meses    @Organizaçãotransformação  OprqKRLyGEU  COMO ORGANIZAR TODA A CASA AOS POUCOS | SEM DESÂNIMO E SEM EXAGERO.
+    131,055  28 min  há 1 mês      @RaianeCoutoOficial  DgWVNOwXyMo  Desânimo Espiritual: entenda o porquê você está perdendo a vontade de buscar a Deus.
+    121,773  18 min  Transmitido há 5 meses @FabioTeruel  a4WOGX1kE9s  Oração da Manhã - O cansaço e o desânimo vão embora HOJE
+
+## crise dos 20 anos
+    729,019  11 min  há 7 meses    @barbaraferreira.a  YsRACED1kLs  eu tenho 37 anos, se vc está nos seus 20 assista isso.
+    671,495  20 min  há 7 meses    @primorico  HEFngcQ3mSA  FIQUE RICO COM AS ELEIÇÕES EM 2026 | Onde investir durante a CRISE?
+    353,201  18 min  há 7 meses    @dyllanjohnny  02Nq6W6W_yg  O que Aprendi quando Parei de forçar Disciplina aos 20 anos
+    347,852  14 min  há 4 meses    @aroldouchoaoficial  mZ8cmbCCuzw  O que eu faria se tivesse 20 anos de idade
+    302,375  24 min  há 5 meses    @rafaelgratta  w4Uyy1IFIFU  15 anos de tratamento de ansiedade em 20 minutos
+    181,273  48 min  há 7 meses    @obraabertapodcast  9on6uQ_mTYI  a crise dos 20
+    150,737  43 min  há 1 mês      @jubeneduzi  pNclLEo0uYk  um novo jeito de olhar para a crise dos 20 - e para a vida
+     93,169  13 min  há 7 meses    @amandako  _qqXniyUwNQ  morando sozinha vlog: crise dos 20, dias produtivos, organizando o quarto, produtos de skincare, etc
+
+## crise dos 30 anos
+    405,942  11 min  há 4 meses    @CanaldoEslen  r_zImvSQhy4  Se você tem 30 anos, assista a isto...
+    259,635  21 min  há 11 meses   @cortesdocastrinho  tngVYc2u9s0  por que os 25 a 30 anos são os PIORES ANOS de UM HOMEM | CORTES do CASTRINHO
+    181,273  48 min  há 7 meses    @obraabertapodcast  9on6uQ_mTYI  a crise dos 20
+    150,737  43 min  há 1 mês      @jubeneduzi  pNclLEo0uYk  um novo jeito de olhar para a crise dos 20 - e para a vida
+     90,894 168 min  Transmitido há 6 meses @DonPodcastOficial  HUWRTC4_J78  CRISE DOS 30 ANOS! 😵 – ft Kamuz e Neto – DON #132
+     56,168   2 min  há 4 meses    @antiotariopro  w19cAg8uCOU  O erro fatal dos homens que passaram dos 30 anos e não aceitam.
+     38,090  44 min  há 6 meses    @duncanmackinder  2f0tgx7mgT4  crise dos 30, depressão & se sentindo estagnado na vida | Papo de Vinho (EP.1)
+     36,917  13 min  há 6 meses    @gianzao  GEDLcMkhGEg  acho que tô na crise dos 30
+
+## solidão filosofia
+    376,374  31 min  há 9 meses    @espelho_da_mente  s45QYBLm-hU  Se você estiver sozinho, assista a isto – Maquiavel
+    156,149  21 min  há 10 meses   @filosofatosx*  y2W_Ec-KOhA  Se Você Está Sozinho, Isso Não É Um Erro. É Um Sinal
+    139,789  89 min  há 9 meses    @PhilosophyOriginsPortuguê  _iavCAa_d8s  SCHOPENHAUER: Por Que a Inteligência Leva à Solidão - Documentário
+     16,796  31 min  há 11 meses   @FilosofiaVermelha  91CF6ovxv2U  A solidão como falta e modo de vida
+     12,656  33 min  há 11 meses   @piradigmas  BsRWTGVqIao  A solidão vicia? O conforto que te destrói aos poucos | Filosofia & Psicologia
+      6,123  18 min  há 3 meses    @marcusbruzzo  PlCTaiIVU74  FILOSOFIA da SOLIDÃO - Aristóteles, Agostinho, Adorno, Hume, Kant, Hannah Arendt
+      2,042 135 min  Transmitido há 9 dias @GuilhermeAngra  H6z7FdVYA08  A solidão só é problema pra quem está sozinho dentro dela | #070
+      1,003  51 min  há 2 sem.     @ToobaRajpoot-d5l  EDN5wd7gjAI  QUEM DOMINA A SOLIDÃO NUNCA FICA FRACO  ESTOICISMO 🏛️
+
+## cansaço mental
+    425,974  74 min  há 4 meses    @SonsdaEzperança  JpuNWku4Nds  Música para Limpar a Mente e Aliviar o Cansaço Mental | Melodias Calmantes | Alívio Emocional
+    372,220  63 min  há 5 meses    @cortesdointeligencia  x9W74dWxOb0  Como IDENTIFICAR a EXAUSTÃO EMOCIONAL? ANDREA VERMONT - MELHORES MOMENTOS
+    348,640   8 min  há 10 meses   @NeurologiaePsiquiatria  uh9vL1ZrjbY  RECUPERE O PRAZER DE VIVER: A cura para o Esgotamento Mental - ANEDONIA
+    289,281  62 min  há 10 dias    @hotmart  j0yVgUcW7Ck  As DIFERENÇAS entre Cansaço, Estresse, Ansiedade e Burnout!
+    195,607  41 min  há 3 meses    @MelodiasAlmaZen  TTjqipbZRNg  Música para Aliviar o Cansaço Mental e Recuperar a Serenidade | Guzheng Suave | Alívio Emocional!
+     83,171  68 min  há 5 meses    @Simplesmente_Paz  6xqQsB50SVQ  Música para Aliviar o Cansaço Mental e Encontrar Paz | Instrumental Suave | Relaxamento Profundo
+     66,573  69 min  há 2 meses    @MusicadeSerenidade  aWqslJStyLM  Música para Aliviar o Cansaço Mental e Encontrar Paz | Instrumental Suave | Relaxamento Profundo
+     36,539 183 min  há 6 meses    @ASMRLáNasAlturas  soad7CPUL4M  ASMR para Pessoas Cansadas 💗 Alívio do Cansaço Mental e Emocional & Sons de Natureza para Dormir
+
+## estoicismo
+  1,575,817  22 min  há 8 meses    @EstoIcismo-dr  NGAYMKBiIwQ  Trabalhe em Silêncio e Deixe Seus Resultados Falarem | Filosofia Prática
+  1,230,435  22 min  há 9 meses    @elmagedelestoico_77  AUX76U3poPY  Si juegan sucio, usa estos 10 trucos psicológicos de Maquiavelo #estoicismo #maquiavelo
+  1,141,742  49 min  há 6 meses    @caféconestoicismo  9aoI2-wArIU  Si ESCUCHAS 1 MAÑANA tendrás EL MEJOR DÍA DE TU VIDA - MENTALIDAD ESTOICA
+    789,498  31 min  há 7 meses    @CanalArtétipos  Dvt8ZcZ6MdE  Quando Você Para de se Importar, Tudo Começa a Dar Certo - Filosofia do SOLTAR
+    640,771 121 min  há 7 meses    @SabedoriadeDentroLuz  CwZqOtSfPwM  2 HORAS de Ensinamentos Estoicos Para Dormir Melhor | ESTOICISMO
+    635,085  43 min  há 8 meses    @TheStoicLens-t5e  Kvh5yChJzuk  10 Leis Estoicas do Dinheiro Que Ninguém Te Ensinou | Filosofia Estoica para Riqueza e Prosperidade
+    617,694  60 min  há 10 meses   @MentalidadEstoica-c5u  BzxSQQlTjBg  Os 5 PODERES que toda MULHER tem para dominar a energia do dinheiro sem esforço | Estoicismo
+    591,140  31 min  há 10 meses   @OEstoicoSabio  FSrVJaVtp0g  ESTUDE, TREINE, CALE-SE: Torne-se IRRECONHECÍVEL | Estoicismo
+
+## Nietzsche
+  1,964,690   9 min  há 8 meses    @henrygreyearls [en]  Okp-dG1TczI  Clavicular é aquilo sobre o qual Nietzsche nos alertou.
+  1,070,663  53 min  há 1 mês      @PrazerKarnal  bpdk-G4u4g4  Assim falou Zaratustra: o livro que Nietzsche nunca autorizou
+    966,331   7 min  há 1 mês      @Globe-Theory [en]  GIKWABG7mWs  Jack Doherty é aquilo sobre o que Nietzsche nos alertou
+    548,484 100 min  há 5 dias     @dateunvlog  RI9Zm4CB9GI  E se não houve Big Bang? | NIETZSCHE E O ETERNO RETORNO
+    503,247  31 min  há 2 meses    @tinocandotv  j6T03da1jO4  os ANOS de LOUCURA de NIETZSCHE
+    417,810  21 min  há 8 dias     @Parafantástico  X_gTA5rSSy4  CONSEGUI o DEBATE do SÉCULO: Nietzsche vs Tomás de Aquino
+    394,478  15 min  há 5 meses    @VoidPhilosophy-n3i  0O5hSaqen0g  Você nunca deve perdoar estes 9 atos de desrespeito – Friedrich Nietzsche
+    337,381  23 min  há 4 meses    @filosofatosx*  d3VxGiFa-aE  Eren Yeager é o Super-Homem do Nietzsche — e é por isso que ele é o vilão #filosofia
+
+## Schopenhauer
+  1,732,912  25 min  há 3 meses    @KaitWillett [en]  iO503gY9N7E  Schopenhauer estava certo sobre as mulheres o tempo todo
+  1,707,227  25 min  há 10 meses   @ThoughtArchitectt  Sb1zmkZLiNg  Why ‘Idiots’ Think They're Intelligent - Schopenhauer
+  1,245,908  31 min  há 3 meses    @NOSCETEIPSUM-k3k [es]  gKpzLYW-nik  Como pessoas inteligentes interagem com tolos: a filosofia de Schopenhauer
+    903,373  12 min  há 10 meses   @SercanBaylan  EWA8rj498gw  NEDEN YALNIZSIN? | KİRPİ TEORİSİ - SCHOPENHAUER
+    783,624  29 min  há 1 mês      @biblioteca5656  o4FLpx9gB9s  NUNCA respondas a estas 5 preguntas - Schopenhauer
+    737,341  16 min  há 7 meses    @DelirioHub  dD4XlSeEQkk  Schopenhauer explica la vida en 20 minutos — Lo que todos evitan saber
+    682,444  24 min  há 9 meses    @Psycor00  1qoZ8UAcfV8  ¿Por qué existe la gente estúpida? — Schopenhauer
+    593,448  14 min  há 10 meses   @PhiloNauticaa  i-zg3lEIYiU  Como as pessoas inteligentes devem lidar com as pessoas estúpidas | Schopenhauer
+
+## Camus absurdo
+    441,965  44 min  há 6 meses    @ViajeroFueradelTiempo  JezIg-_1SiE  Albert Camus: El problema de buscar sentido en todo
+    337,227  28 min  há 5 meses    @tinocandotv  QXKekuz_O64  um TOUR pelo EXISTENCIALISMO
+    324,788  19 min  há 9 meses    @RodrigoLa  8W8Hf1Ke8BM  Dr. House y el Arte de Vivir en el Absurdo
+    241,356   4 min  há 1 mês      @ContraVaz  MoN2xdQfiXk  Como ser Absurdista según Camus
+    178,875  43 min  há 8 meses    @ViajeroFueradelTiempo  7KQzX0_pYW0  La paradoja de la existencia | Albert Camus
+    105,762  27 min  há 2 meses    @DanielGontijo  R5sNJoyPEOI  VALE A PENA VIVER? O ATEU E O MITO DE SÍSIFO (ALBERT CAMUS)
+    102,725  17 min  há 6 meses    @PolicarpoEs  JWUczWyN1Ro  ALBERT CAMUS: El Pensador del Absurdo
+     91,899  53 min  há 13 dias    @Bookscamander  pv6HqDK1cPY  ALBERT CAMUS: TODO LO QUE DEBES SABER
+
+## Kierkegaard
+    517,660  22 min  há 7 dias     @tinocandotv  2miuOEwTv1Q  por que EU ACREDITO em DEUS?
+    426,021   8 min  há 2 meses    @QuotesLibrary786  sRqrEd3CNvY  To shut any fool's mouth, just ASK him three questions || Soren Kierkegaard Wisdom Quotes 
+    337,227  28 min  há 5 meses    @tinocandotv  QXKekuz_O64  um TOUR pelo EXISTENCIALISMO
+    311,641  34 min  há 8 meses    @Khabargaon  baJqtD5O4yU  Soren Kierkegaard:  Father of Existentialism | Philosophy Hindi Explained | MimansaE4
+    244,220 109 min  há 2 meses    @cauesantospodcast  ZX82gnWNbvU  Kierkegaard: o Homem que Desvendou o Sentido da Vida [Especialista EXPLICA]- Natalia Mendes | EP 205
+    207,468   9 min  há 3 meses    @senkronyt  BOQ6wAwCGM8  Neyi Seçersen Seç Pişman Olacaksın! | Søren Kierkegaard ve Kaygı Felsefesi
+    177,211  30 min  há 8 meses    @ApertureThinking  tswqCgoflQk  If You Meet the Buddha on the Road, Kill Him: The Last Level of Belief
+     85,558  20 min  há 10 meses   @CorvoSeco  8lqdm9nK_jo  Søren Kierkegaard - A Pureza de Coração
+
+## Dostoiévski
+  1,034,825  23 min  há 8 meses    @A_Psique*  7dcqp1zuZd4  O Paradoxo de Ser uma Boa Pessoa | O Alerta de Dostoiévski para a Sociedade
+    982,372  35 min  há 2 meses    @tinocandotv  OgMgl1gag3E  DOSTOIÉVSKI: o HOMEM que COMPREENDEU a VIDA
+    549,648  26 min  há 11 meses   @A_Psique*  S8qslYHwi1A  A Filosofia de Dostoiévski: o homem que compreendeu a vida melhor do que ninguém
+    343,632  12 min  há 10 meses   @DrJordanBPetersonClips  1fg93ti72k4  Comece com Dostoiévski
+    343,020  65 min  há 5 meses    @ClubedeLiteraturaClássica  hXnPh8vtCI0  Eu li pra você - “O Jogador”, de Dostoiévski
+    275,652  20 min  há 2 meses    @AOdisseia_Interior  di4XUBcr954  O IDIOTA de Dostoiévski: Por Que Pessoas Boas São Humilhadas?
+    275,359  31 min  há 10 meses   @TheTemporalNomad  94TJUpt-CcU  Dostoevsky: How We Ruin Our Own Lives
+    265,728  23 min  há 3 sem.     @VoiceofDhaka  HH6AcyCCo9k  ফিওদর দস্তয়েভস্কি: ঈশ্বর ও অপরাধ | Fyodor Dostoevsky | Monologue
+
+## Carl Jung sombra
+  1,600,000  49 min  há 11 meses   @CanalArtétipos  aTKX0sy_3FE  Torne-se quem você tem medo de ser | A filosofia de Carl Jung
+  1,300,000  22 min  há 5 meses    @CACHETADA [es]  PHjQ6SIHj28  Os 12 ARQUÉTIPOS de Jung que MOLDAM a sua vida
+  1,000,000  27 min  há 8 meses    @Psycor00  -shjp-8osDk  Cuando Empiezas a Enfocarte Solo en Ti, Todo Cambia – Carl Jung
+    757,000  36 min  há 11 meses   @ElnuevoPODERDELINCONSCIENTE  wE-F01yiuCA  3 Señales Secretas que Solo las Mujeres con Auras Poderosas Tienen – Jung Tenía Razón
+    682,408  43 min  há 3 sem.     @JungProfundo9 [es]  m4Abiqz-urY  Se este vídeo te encontrou, novembro mudará tudo | Carl Jung
+    668,837  19 min  há 3 sem.     @codigos_de_riqueza [es]  dVU_i_ewjQM  Carl Jung fala sobre Deus: A entrevista que surpreendeu o mundo
+    639,000  23 min  há 11 meses   @AlmaeternaESP  VPGVho2GKPg  Carl Jung y el Amor Destinado: Cómo Saber Si Esa Persona Es Para Ti
+    561,000  58 min  há 11 meses   @ConexiónInconsciente  QL0MZsKHXxY  Di estas palabras secretas y su INCONSCIENTE te buscará aunque no quiera | Carl Jung | Arquetipo
+
+## procrastinação psicologia
+    982,512  19 min  há 6 meses    @Dr.GabrielTortella  vlYtGFTQjVE  Neurocientista explica: A MELHOR técnica para agir mesmo sem vontade
+    722,827  12 min  há 6 meses    @CanaldoEslen  GjKW0iG63NM  Como parar de procrastinar e aumentar sua produtividade
+    397,538   8 min  há 2 sem.     @BygonePhilosophy [en]  v90SZKGbMRo  Você nunca mais vai procrastinar depois de assistir a este vídeo
+    298,001  48 min  há 3 meses    @podcologaspodcast  FH18TX46uu0  É assim que transforma ansiedade e procrastinação em ação! (CIÊNCIA DA MOTIVAÇÃO) | Podcólogas #135
+    197,499  20 min  há 7 meses    @Dr.GabrielTortella  zni_alxTMrM  Neurocientista explica: as MELHORES técnicas contra PROCRASTINAÇÃO
+     29,007   8 min  há 7 meses    @tudo.explicadim  VX_VGTNUSZI  Como parar de PROCRASTINAR - 5 TRUQUES | Tudo Explicadim
+      8,442   8 min  há 8 meses    @Dr.GabrielTortella  fXNIRWF3Jq8  O que a Neurociência descobriu sobre quem Procrastina todo dia
+      2,354  30 min  há 10 dias    @MindSciencesOfficial  IADG8Ue8s5M  Por que procrastinamos? A psicologia por trás do ato de adiar as coisas | Mind, Actually EP 13
+
+## comparação redes sociais
+    488,276   0 min  há 2 sem.     @DireitaBrasilNoticias  M2XWnRRZrlw  🚨 LULINHA E FLÁVIO BOLSONARO: COMPARAÇÃO EXPLOSIVA GERA REVOLTA E AGITA A POLÍTICA!
+    272,273  16 min  há 8 meses    @canalmatheuskise  scS6TZEeG54  RayBan Meta Original vs Óculos da Shopee de R$300 – tem COMPARAÇÃO?
+    216,320   1 min  há 2 sem.     @paiquerefm98.9  iON4PxE0b2E  Menina de 3 anos apresenta patinho como filho e diverte com comparação
+    138,898   1 min  há 12 dias    @DoradoCritico  JFlI3F9jlxE  😂 JESSI URIBE TEM MÃOS HORRÍVEIS! A COMPARAÇÃO COM PAOLA JARA VIRALIZOU.
+    105,007   0 min  há 1 dia      @DireitaBrasilNoticias  IPeVTFixsiw  🔥 LULA SURPREENDE COM APARÊNCIA EM 2026 E COMPARAÇÃO COM FOTO ANTIGA VIRALIZA NAS REDES!
+     94,289   0 min  há 3 sem.     @DireitaBrasilNoticias  yK1ph1SOdLc  🚨 MADURO FEZ O MESMO NA VENEZUELA? COMPARAÇÃO COM O BRASIL GERA POLÊMICA! 🇧🇷⚠️
+     71,199   0 min  há 7 dias     @DIREITADVALORfala  j4jycxmfy4I  🚨 **nova pesquisa sobre lula provoca debate e comparação com resultado eleitoral**
+     36,267   1 min  há 2 sem.     @exemplo.motivacional  5YoZAh8hzgM  Quem compara demais, soma de menos. 🧠 #comparacao #crescimento #maturidade
+
+## como era a vida na idade média
+    797,413  23 min  há 7 meses    @ReconstruçãoHistórica  2dqGsuQrxeM  Como Era a Vida em um Castelo Medieval no Ano de 1200 — Antes da Guerra Chegar aos Portões
+    553,852  26 min  há 5 meses    @ReconstruçãoHistórica  qQCi9Gmk0tg  Assim Era Sobreviver a Uma Noite numa Taverna Medieval | Por Que Você Imploraria por Comida Moderna
+    328,612  39 min  há 9 meses    @DurmanoPassado  pu4VOIeP6ys  COMO era SOBREVIVER ao INVERNO na IDADE MÉDIA (FRIO e MUITA DIFICULDADE) | Durma no Passado
+    195,405  14 min  há 7 meses    @Mistérios.Medievais  iKzegZ4NFt0  1315: Sem Água Potável, Sem Geladeira – Comer na Idade Média
+    165,805  20 min  há 8 meses    @ReconstruçãoHistórica  qHg7fm_MGnQ  Vida na Inglaterra no Século XIII: Sem Quartos, Sem Privacidade, Famílias Dormiam em Um Único Cômodo
+     93,914  22 min  há 2 meses    @fatosdesconhecidos  hCN2wL_GFfc  Você sobreviveria a 24 Horas na Idade Média?
+     89,065 114 min  há 2 meses    @DurmaComHistoriaChata  lncPyKPsFu4  Como um Camponês Sobrevivia ao INVERNO Medieval
+     82,193  27 min  há 1 mês      @NoitesdoPassado  b_wUWeilK3s  Por que DORMIR no INVERNO era tão DIFÍCIL na Idade Média? | Noites do Passado
+
+## filosofia anime
+  1,500,000  83 min  há 11 meses   @filosofatosx*  aY3IMJfBCpw  As Ideias Mais Importantes da Filosofia (pra ouvir enquanto estuda ou trabalha)
+    380,000  20 min  há 10 meses   @AdictosalaFilosofía  4MXXaSu61Ts  NO TIENES ENEMIGOS | La Filosofía de Vinland Saga
+    337,000  23 min  há 4 meses    @filosofatosx*  d3VxGiFa-aE  Eren Yeager é o Super-Homem do Nietzsche — e é por isso que ele é o vilão #filosofia
+    329,000  15 min  há 9 meses    @kenichhi6719  ZuIp7pkepJs  La filosofía que te enseña a llevar una mejor vida.
+    293,000  13 min  há 7 meses    @AwakeDiego [es]  jcqFktMJrIE  O perigo de ser uma "boa pessoa" | Higuruma | Anatomia
+    232,000  23 min  há 1 mês      @filosofatosx*  r5JSeYAveiw  Um anime que te ensina como fazer as pazes com o PASSADO (pra ouvir enquanto faz outra coisa)
+    215,000  37 min  há 3 meses    @filosofatosx*  OE68vznO5c0  frases de animes que a gente só entende tarde demais.
+    209,000  26 min  há 7 meses    @ManoBíblico  je36TUfAQHc  O que KAORU HANA Entende Sobre o AMOR(e outros Animes de romance Não)

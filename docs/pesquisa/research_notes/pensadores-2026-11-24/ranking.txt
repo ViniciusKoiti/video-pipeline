@@ -1,0 +1,83 @@
+
+### psique.tsv  longos=133 mediana=40,000  mediana_40_recentes=18,000
+Montaigne        n=  2 recentes= 1 mediana=1,557,000 (38.9x)  max=3,100,000
+Bonhoeffer       n=  2 recentes= 0 mediana=  428,000 (10.7x)  max=614,000
+Dunning-Kruger   n=  1 recentes= 0 mediana=  311,000 (7.8x)  max=311,000
+Kierkegaard      n=  1 recentes= 0 mediana=  190,000 (4.8x)  max=190,000
+Tolstói          n=  2 recentes= 1 mediana=  176,000 (4.4x)  max=319,000
+Schopenhauer     n=  5 recentes= 1 mediana=  118,000 (3.0x)  max=310,000
+Dostoiévski      n=  6 recentes= 5 mediana=   99,000 (2.5x)  max=1,000,000
+Nietzsche        n= 13 recentes= 4 mediana=   85,000 (2.1x)  max=404,000
+Jung             n= 23 recentes= 5 mediana=   80,000 (2.0x)  max=1,300,000
+Huxley           n=  3 recentes= 0 mediana=   72,000 (1.8x)  max=631,000
+Orwell           n=  2 recentes= 1 mediana=   51,000 (1.3x)  max=71,000
+Frankl           n=  1 recentes= 0 mediana=   29,000 (0.7x)  max=29,000
+Hesse            n=  1 recentes= 1 mediana=   28,000 (0.7x)  max=28,000
+Spinoza          n=  1 recentes= 1 mediana=   25,000 (0.6x)  max=25,000
+Sartre           n=  1 recentes= 1 mediana=   21,000 (0.5x)  max=21,000
+Kafka            n=  1 recentes= 0 mediana=   20,000 (0.5x)  max=20,000
+Bauman           n=  1 recentes= 0 mediana=   15,000 (0.4x)  max=15,000
+Platão           n=  1 recentes= 1 mediana=   13,000 (0.3x)  max=13,000
+
+### filosofatos.tsv  longos=226 mediana=121,500  mediana_40_recentes=160,500
+Musashi          n=  1 recentes= 0 mediana=  787,000 (6.5x)  max=787,000
+Maquiavel        n=  1 recentes= 0 mediana=  751,000 (6.2x)  max=751,000
+Epicteto         n=  1 recentes= 0 mediana=  631,000 (5.2x)  max=631,000
+Buda/budismo     n=  1 recentes= 0 mediana=  369,000 (3.0x)  max=369,000
+Kierkegaard      n=  1 recentes= 0 mediana=  353,000 (2.9x)  max=353,000
+Montaigne        n=  1 recentes= 0 mediana=  322,000 (2.7x)  max=322,000
+Estoicismo       n=  6 recentes= 0 mediana=  312,000 (2.6x)  max=1,400,000
+Marco Aurélio    n=  3 recentes= 1 mediana=  239,000 (2.0x)  max=417,000
+Lao Tsé/Tao      n=  2 recentes= 0 mediana=  195,500 (1.6x)  max=361,000
+Sócrates         n=  1 recentes= 0 mediana=  173,000 (1.4x)  max=173,000
+Jung             n=  5 recentes= 1 mediana=  161,000 (1.3x)  max=198,000
+Nietzsche        n=  4 recentes= 0 mediana=  143,500 (1.2x)  max=341,000
+Platão           n=  1 recentes= 1 mediana=   91,000 (0.7x)  max=91,000
+Heidegger        n=  1 recentes= 0 mediana=   67,000 (0.6x)  max=67,000
+Schopenhauer     n=  4 recentes= 0 mediana=   61,500 (0.5x)  max=282,000
+Aristóteles      n=  1 recentes= 0 mediana=   56,000 (0.5x)  max=56,000
+Alan Watts       n=  1 recentes= 0 mediana=   55,000 (0.5x)  max=55,000
+Diógenes         n=  1 recentes= 0 mediana=   40,000 (0.3x)  max=40,000
+
+### odisseia.tsv  longos=308 mediana=16,000  mediana_40_recentes=30,500
+Orwell           n=  2 recentes= 0 mediana=  119,000 (7.4x)  max=184,000
+Epicuro          n=  3 recentes= 1 mediana=   96,000 (6.0x)  max=183,000
+Buda/budismo     n=  4 recentes= 0 mediana=   51,250 (3.2x)  max=836,000
+Huxley           n=  4 recentes= 0 mediana=   43,000 (2.7x)  max=428,000
+Marco Aurélio    n=  3 recentes= 1 mediana=   39,000 (2.4x)  max=62,000
+Camus            n=  4 recentes= 2 mediana=   38,500 (2.4x)  max=178,000
+Pessoa           n=  1 recentes= 0 mediana=   30,000 (1.9x)  max=30,000
+Spinoza          n=  7 recentes= 2 mediana=   29,000 (1.8x)  max=109,000
+Diógenes         n=  4 recentes= 0 mediana=   29,000 (1.8x)  max=58,000
+Cioran           n=  3 recentes= 1 mediana=   28,000 (1.8x)  max=30,000
+Dostoiévski      n= 10 recentes= 1 mediana=   26,500 (1.7x)  max=276,000
+Platão           n=  4 recentes= 0 mediana=   26,000 (1.6x)  max=39,000
+Montaigne        n=  3 recentes= 0 mediana=   23,000 (1.4x)  max=55,000
+Epicteto         n=  2 recentes= 0 mediana=   21,900 (1.4x)  max=35,000
+Sartre           n=  3 recentes= 0 mediana=   21,000 (1.3x)  max=114,000
+Tolstói          n=  2 recentes= 1 mediana=   18,000 (1.1x)  max=19,000
+Sócrates         n=  3 recentes= 0 mediana=   18,000 (1.1x)  max=507,000
+Schopenhauer     n= 30 recentes= 1 mediana=   18,000 (1.1x)  max=235,000
+Jung             n= 22 recentes= 0 mediana=   15,000 (0.9x)  max=1,100,000
+Nietzsche        n= 28 recentes= 2 mediana=   14,000 (0.9x)  max=235,000
+Kierkegaard      n=  1 recentes= 0 mediana=   14,000 (0.9x)  max=14,000
+Freud            n=  3 recentes= 0 mediana=   14,000 (0.9x)  max=70,000
+Maquiavel        n=  8 recentes= 0 mediana=   13,500 (0.8x)  max=305,000
+Kafka            n=  4 recentes= 0 mediana=   12,000 (0.8x)  max=429,000
+Lao Tsé/Tao      n=  5 recentes= 1 mediana=   11,000 (0.7x)  max=17,000
+Aristóteles      n=  7 recentes= 1 mediana=   10,000 (0.6x)  max=34,000
+Sêneca           n=  4 recentes= 1 mediana=    8,800 (0.6x)  max=29,000
+Byung-Chul Han   n=  2 recentes= 0 mediana=    5,400 (0.3x)  max=8,600
+Bauman           n=  1 recentes= 0 mediana=    3,500 (0.2x)  max=3,500
+
+### espelho.tsv  longos=293 mediana=22,000  mediana_40_recentes=32,500
+Diógenes         n=  1 recentes= 1 mediana=   32,000 (1.5x)  max=32,000
+Maquiavel        n=155 recentes= 9 mediana=   30,000 (1.4x)  max=2,300,000
+Jung             n= 42 recentes=10 mediana=   22,000 (1.0x)  max=618,000
+Schopenhauer     n=  6 recentes= 1 mediana=   18,500 (0.8x)  max=52,000
+Lao Tsé/Tao      n=  6 recentes= 1 mediana=   17,250 (0.8x)  max=187,000
+Nietzsche        n=  8 recentes= 0 mediana=   11,500 (0.5x)  max=50,000
+Camus            n=  1 recentes= 1 mediana=   10,000 (0.5x)  max=10,000
+Platão           n=  1 recentes= 0 mediana=    8,500 (0.4x)  max=8,500
+Marco Aurélio    n=  1 recentes= 0 mediana=    8,400 (0.4x)  max=8,400
+Alan Watts       n=  7 recentes= 0 mediana=    6,500 (0.3x)  max=77,000

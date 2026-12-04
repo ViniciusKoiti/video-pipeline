@@ -1,0 +1,39 @@
+# Aba Shorts dos canais de referência (yt-dlp --flat-playlist, até 80 por canal), 2026-11-22.
+# Filosofatos e A Psique: 'This channel does not have a shorts tab'. Views da leitura padrão; título da leitura lang=pt.
+
+## NeuroVox: 72 Shorts lidos | mediana 43,000 | mediana dos 20 mais recentes 84,500
+   1,300,000  posição   4 (0 = mais recente)  1HKxRMsqQIU  A melhor vingança… #Shorts
+     490,000  posição  11 (0 = mais recente)  jBXiFF8mzQ8  Poder e falta de caráter... #Shorts
+     363,000  posição  17 (0 = mais recente)  G783cEEmGiQ  Ser gentil é poderoso… #Shorts
+     349,000  posição  19 (0 = mais recente)  rOmhUJNAuFg  Cuidado com quem você admira… #Shorts
+     254,000  posição  20 (0 = mais recente)  H2AH3g7b4UQ  Pare de ver o lado bom de quem NÃO MERECE VOCÊ… #Shorts
+     242,000  posição  16 (0 = mais recente)  5eZEzktye_I  O esgoto que as pessoas consomem… #Shorts
+     194,000  posição  12 (0 = mais recente)  2MGVlsCNJU0  Isso é inaceitável... #Shorts
+     157,000  posição  46 (0 = mais recente)  j6AxzzuCisc  Pare de se importar com isso... #Shorts
+
+## PsicologiadosAnimes: 57 Shorts lidos | mediana 23,000 | mediana dos 20 mais recentes 20,500
+      92,000  posição  35 (0 = mais recente)  t3qbYhXZKDE  JOHAN, o maior psicopata dos Animes? #anime #monsteranime #johanliebertedit #johanliebert
+      91,000  posição  17 (0 = mais recente)  KAGinud_eEU  O PREÇO DO AUTOCONTROLE EMOCIONAL #askeladd #vinlandsaga #thorfinn
+      89,000  posição  12 (0 = mais recente)  6cjXqOXhVM0  Por Que Pessoas Inteligentes Gostam de Ficar Sozinhas? #anime #deathnote #lightyagami
+      82,000  posição  24 (0 = mais recente)  M3NSMh96qVE  POR QUE JINSHI E MAOMAO NÃO DÃO CERTO? #anime #maomao #manga #diariosdeumaapotecaria
+      64,000  posição  46 (0 = mais recente)  HAqos3fmfiA  A MOTIVAÇÃO EXTREMA de LELOUCH
+      58,000  posição  41 (0 = mais recente)  yIy2LRU3gR4  AOMINE e a importância do ESTRESSE
+      57,000  posição  30 (0 = mais recente)  OlUu3xSdnig  Os 5 mais timidos personagens de anime! #animes #animesbrasil #psicologiadosanimes #naruto
+      55,000  posição  29 (0 = mais recente)  EYDi261svhU  A OBSESSÃO DE OIKAWA #anime #psicología #haikyuu
+
+## MinutosdeSanidade: 19 Shorts lidos | mediana 2,000 | mediana dos 20 mais recentes 2,000
+      27,000  posição  18 (0 = mais recente)  WNFJujmmG9w  Filmes que mostram o "COMPLEXO DE ÉDIPO"  para assistir agora | PSICOLOGIA e CINEMA #shorts
+       5,800  posição  14 (0 = mais recente)  32Y7WTyAUkc  Uma reflexão sobre o primeiro episódio da quarta temporada de Succession (HBO) #shorts
+       3,900  posição  17 (0 = mais recente)  dQl_tbXzTgU  Filmes natalinos e psicológicos para assistir nos streamings | CINEMA e PSICOLOGIA #dicasdefilmes
+       2,800  posição   4 (0 = mais recente)  5jrQA7Opuhk  Psicólogo Explica: O Luto que o Tempo Não Cura
+       2,600  posição   0 (0 = mais recente)  LflJ51Rn2rc  Psicólogo Explica: O Perigo de Reprimir seu "Lado Selvagem"
+       2,400  posição   5 (0 = mais recente)  TP3l0Dbv4Pg  Psicólogo Explica: Esse é o SEGREDO ROMANO para viver de verdade
+       2,300  posição   2 (0 = mais recente)  5U1jLb-6CII  Psicólogo Explica: Por que sua Zona de Conforto é uma Prisão
+       2,200  posição   8 (0 = mais recente)  XQBRmAYhjBQ  Psicólogo Explica: O Segredo Estoico para a Paz Interior
+
+## ludoviajante: 2 Shorts lidos | mediana 70,000 | mediana dos 20 mais recentes 70,000
+      77,000  posição   0 (0 = mais recente)  r-_r-FTObh8  O PIOR conselho para "pessoas tristes"
+      63,000  posição   1 (0 = mais recente)  ECjjaFV30NQ  Quando o CJ encara o vazio existencial 🌀 #shorts #filosofia #gta #ludoviajante
+
+## infernodedante: 1 Shorts lidos | mediana 12,000 | mediana dos 20 mais recentes 12,000
+      12,000  posição   0 (0 = mais recente)  dEx28gpWBQs  O MELHOR STAND DE JOJO?! #jojobizzare #steelballrun #pocoloco

@@ -1,0 +1,29 @@
+# assunto: mundo
+# tese: a unidade do Brasil foi acidente político; outra decisão em Amsterdã em 1644 teria criado dois países
+# mensagem: para o brasileiro que aprendeu o mito escolar; pede que escolha em qual mundo nasceria e comente
+00:00	APLICA	0		o que todo brasileiro aprendeu na escola sobre os holandeses
+00:10	PROMESSA	0		mostrar quão perto o Brasil esteve de não ser um país
+00:20	CASO	1		Nordeste do açúcar holandês e a Recife de Nassau
+01:32	APLICA	1		a versão escolar dos Guararapes que você conhece
+01:51	OPINIAO	1		a realidade foi mais frágil que o mito
+01:56	CASO	1		o Conselho dos 19 corta gastos e demite Nassau
+02:58	PERGUNTA	1		e se Amsterdã tivesse decidido diferente?
+03:11	PONTE	1		voltar exatamente a 1644
+03:21	CASO	2		a corveta chega, Estados Gerais assumem, Nassau fica
+04:26	CASO	2		dívidas renegociadas e colonos leais à república
+05:04	CASO	2		revolta não pega, Guararapes holandês, tratado de Haia
+06:16	PONTE	2		a partir daí, dois caminhos opostos
+06:33	CASO	3		Nova Holanda: Mauritsstad, finanças sefarditas e canais
+07:47	CASO	3		língua mista, imprensa e universidade
+08:50	PERGUNTA	4		e a outra metade do Brasil?
+08:54	CASO	4		Brasil lusitano do ouro e fronteira armada no São Francisco
+09:58	CASO	4		século XIX: império escravocrata ao sul, república ao norte
+10:43	APLICA	5		imagine você desembarcando hoje em Mauritsstad
+11:15	CONCEITO	5		Nova Holanda potência verde; Brasil do sul do tamanho da Argentina
+11:55	OPINIAO	6		não seria conto de fadas: tráfico e escravidão holandesa
+13:04	CONCEITO	7		a unidade brasileira foi construção acidental
+13:30	FECHO-VOLTA	7		sem aquela demissão, seríamos dois povos separados
+13:58	PERGUNTA	7		em qual dos dois mundos você preferiria nascer?
+14:13	CHAMADA	7		deixe a opinião nos comentários
+14:15	GANCHO-PLANTA	7	g1	próximo vídeo: a biblioteca que não queimou
+14:28	FIM	7		

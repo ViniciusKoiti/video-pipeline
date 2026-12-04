@@ -1,0 +1,661 @@
+Busca pública do YouTube, lida com Playwright em 2026-11-27 (ver LEIA.md).
+Duas páginas por consulta, na ordem de relevância do YouTube; filtro: mes = enviados neste mês,
+ano = neste ano. Por consulta: resumo e os 12 mais vistos (views | idade | duração | canal | id | título).
+
+# a01 | "como era ser na idade média" | filtro=mes | resultados=40 | longos=37 | mediana=206 | até 1 mil: 26 | 1 a 10 mil: 4 | 10 a 100 mil: 4 | 100 mil ou mais: 3
+   734.283 |    há 4 sem. |    68:53 | Ampulheta                  | qH45eSbWHaA | RESUMO DA IDADE MÉDIA
+   313.399 |    há 3 sem. |    34:19 | Avesso                     | suV2TVrBOCg | Como Era Realmente a Vida Dentro de um Castelo Medieval no Inverno Anos 1200
+   142.080 |    há 3 sem. |    13:16 | Coelho negro               | S121FNc9CY0 | Idade Média: O Paraíso para Psicopatas
+    65.374 |    há 2 sem. |    78:37 | ElHistorian                | 52TY3RdXIaM | IDADE MÉDIA: 1000 ANOS EM 78 MINUTOS
+    21.863 |    há 4 dias |   119:04 | Durma Com História Chata   | epc3bUWBeaE | Comer na IDADE MÉDIA Você Sobreviveria a Uma Semana?
+    13.885 |    há 2 sem. |    64:48 | Durma Com História Chata   | XdFc24sSpRE | Como Era a VIDA de um CAVALEIRO na IDADE MÉDIA? ⚔️
+    10.235 |    há 7 dias |    95:53 | Durma em Contos            | R6pA1uOc7_Y | Como Era o Mundo na Idade Média? A História Completa em 1 Hora
+     7.352 |    há 4 sem. |    27:15 | Histórias da Antiguidade   | bH_tCmyl8gU | Como Era a Noite na Idade Média? A Escuridão Escondia uma Realidade Assustadora
+     5.615 |    há 2 dias |    88:28 | Leitor do Sono             | 5Ll_2NH67lY | Caia no sono ouvindo como era a vida na Idade Media!
+     2.773 |    há 2 sem. |     9:47 | Medievalismo               | 8iGWXAPDEfw | Por Que Dormir na Idade Média Era Muito Mais Estranho do Que Parece
+     2.471 |    há 2 sem. |    40:55 | Durma no Passado           | FjJbsKt_ZxU | COMO ERA SER RICO na IDADE MÉDIA (Luxo Existia, Mas Não Como Você Imagina)
+       867 |    há 9 dias |    78:10 | Contos Medievais           | sXnUzSV9ddg | Como Era a Vida Difícil de uma Freira na Idade Média | História Pra Dormir
+
+# a02 | "como era a vida na idade média" | filtro=mes | resultados=40 | longos=36 | mediana=101 | até 1 mil: 30 | 1 a 10 mil: 3 | 10 a 100 mil: 1 | 100 mil ou mais: 2
+   734.283 |    há 4 sem. |    68:53 | Ampulheta                  | qH45eSbWHaA | RESUMO DA IDADE MÉDIA
+   313.399 |    há 3 sem. |    34:19 | Avesso                     | suV2TVrBOCg | Como Era Realmente a Vida Dentro de um Castelo Medieval no Inverno Anos 1200
+    10.235 |    há 7 dias |    95:53 | Durma em Contos            | R6pA1uOc7_Y | Como Era o Mundo na Idade Média? A História Completa em 1 Hora
+     7.352 |    há 4 sem. |    27:15 | Histórias da Antiguidade   | bH_tCmyl8gU | Como Era a Noite na Idade Média? A Escuridão Escondia uma Realidade Assustadora
+     5.615 |    há 2 dias |    88:28 | Leitor do Sono             | 5Ll_2NH67lY | Caia no sono ouvindo como era a vida na Idade Media!
+     2.471 |    há 2 sem. |    40:55 | Durma no Passado           | FjJbsKt_ZxU | COMO ERA SER RICO na IDADE MÉDIA (Luxo Existia, Mas Não Como Você Imagina)
+       867 |    há 9 dias |    78:10 | Contos Medievais           | sXnUzSV9ddg | Como Era a Vida Difícil de uma Freira na Idade Média | História Pra Dormir
+       541 |    há 3 dias |    55:09 | Durma no Passado           | PwpaE4JRKso | Como Era REALMENTE Ser REI na Idade Média (Ouro, Poder e Nenhuma Noite em Paz)
+       247 |    há 3 sem. |    12:44 | fatos simples              | qiIclKynGPc | Como REALMENTE Era Viver na Idade Média?
+       206 |    há 5 dias |    30:45 | Mundo narrado              | o-GA54MHNnc | Você Sobreviveria à Idade Média? Como Era a Vida de Verdade
+       204 |    há 8 dias |    82:33 | Contos Medievais           | BbQXJmL2HF8 | Como Era a Guerra de Verdade na Idade Média (Não Era Como nos Filmes) | História Pra Dormir
+       199 |    há 2 sem. |    31:35 | E Se Foi?                  | TUswvfgHrSA | Como Era Viver na Idade Média?
+
+# a03 | "como era viver" | filtro=mes | resultados=40 | longos=39 | mediana=23.851 | até 1 mil: 13 | 1 a 10 mil: 0 | 10 a 100 mil: 20 | 100 mil ou mais: 6
+   731.281 |    há 2 sem. |    32:48 | Sabiduría 2                | fj8KFrUbgPc | Assim era a vida em Cafarnaum nos tempos de Jesus
+   313.399 |    há 3 sem. |    34:19 | Avesso                     | suV2TVrBOCg | Como Era Realmente a Vida Dentro de um Castelo Medieval no Inverno Anos 1200
+   301.879 |    há 3 sem. |    40:48 | Canal History Brasil       | F-ecHHQBUKU | Como Era a Vida Antes dos Eletrodomésticos? | As Máquinas Que Mudaram O Mundo | Episódio Completo
+   285.160 |   há 13 dias |    33:35 | FEITO GEO                  | 1yn9V1YEGE0 | União Soviética | Como Era a Vida no País Que Sumiu do Mapa | 4K
+   210.839 |    há 3 sem. |    27:42 | Memória Desbloqueada       | PG8UfYxTqf8 | Como Era a Vida no Brasil nos Anos 60? Nostalgia de Um Tempo Que Não Volta Mais
+   174.945 |   há 13 dias |    28:39 | Memória Desbloqueada       | I9-7Y_AZ44E | Como Era a Vida no Brasil em 1971? Quando Tudo Ainda Era em Preto e Branco
+    96.041 |   há 11 dias |    26:41 | Terravista                 | -4twJjqv1jM | Assim Era Viver na VILA NOVA CACHOEIRINHA em 1950 — CHÁCARAS e a Vida no LARGO DO JAPONÊS
+    89.137 |    há 4 sem. |    11:52 | Brasil de Antigamente      | xcp-wO7ZL2A | [1977] Como ERA VIVER no Brasil dos ANOS 70? Uma viagem nostálgica ao PASSADO!
+    59.330 |    há 2 sem. |    26:03 | Brasil Esquecido           | jjwZKJ_-fRs | Assim Era Viver em VENDA NOVA em 1950 — ROÇAS, COMÉRCIO e Estradas de TERRA na Antiga BH
+    57.740 |   há 11 dias |    23:32 | Brasil Esquecido           | rlE-3jPm5x0 | Assim Era Viver no BARREIRO nos Anos 50 — Da Vida Rural à Chegada da MANNESMANN
+    42.464 |    há 2 sem. |    26:41 | Paraná no Tempo            | W68uu8s2BYk | Assim Era Viver em FRANCISCO BELTRÃO nos Anos 50 — SERRARIAS e a Antiga VILA MARRECAS
+    35.979 |    há 4 sem. |     9:18 | Histórias Atemporais       | LRz8hfvLnlQ | Como Era Viver no Brasil Durante a Ditadura Militar?
+
+# a04 | "como era ser" | filtro=mes | resultados=40 | longos=36 | mediana=523 | até 1 mil: 22 | 1 a 10 mil: 4 | 10 a 100 mil: 5 | 100 mil ou mais: 5
+ 1.861.327 |    há 8 dias |    26:00 | Leozinn 077                | EkwNwTOIKFk | ERA PRA SER UM DIA DE PARKOUR *Quebrei o pé?
+   198.106 |     há 1 dia |    18:53 | Jessica Sousa              | pATJbdu1By4 | ERA PARA SER SÓ UM JOGO DA DISCÓRDIA Com a nova turma da escola (Jéssica Sousa)
+   184.717 |    há 2 sem. |    20:20 | Coisas que o Tempo Guardou | 6dgr0QK-VVM | COMO ERA SER CRIANÇA NOS ANOS 80 E 90? 🇧🇷 | Uma viagem no tempo
+   128.857 |    há 2 sem. |    17:19 | Godelino                   | gBHPvH1KCfM | Por que era HORRÍVEL ser CONCUBINA na China (e morrer com o imperador)
+   124.971 |    há 3 dias |     6:02 | Novelas Curtas             | RGrfn1iWQKs | Ele fingiu ser estagiário e foi humilhado... mas era o DONO!
+    36.577 |    há 2 sem. |    18:43 | Godelino                   | 9RJLfR180hE | Por que era HORRÍVEL ser uma esposa ALUGADA (na China antiga)
+    31.872 |    há 2 sem. |   120:26 | Portal Reação              | z1QN8BJUJSM | COMO ERA SER AMIGO DE CHICO XAVIER? (RELATOS DE AMIGOS)
+    17.766 |    há 2 sem. |    25:20 | Reta Historica             | bSDdy6q4KfA | Como Era Ser Piloto de F1 em Cada Época
+    17.668 |    há 2 sem. |    19:02 | Memórias de Outrora        | 44RwqG83Obc | Como Era Ser Caminhoneiro nos Anos 80? Uma Vida Que Mudou Completamente!
+    16.607 |    há 2 sem. |    20:44 | Histórias Que o Brasil Esq | OBA-woK6BEY | Como Era Ser Caminhoneiro no Brasil dos Anos 60: Estradas de Terra e Viagens Longas
+     5.870 |    há 9 dias |    23:12 | Memórias de Outrora        | ZC_ZoZHyx-A | Como Era Ser Motorista de Carreta nos Anos 80? Os Desafios Que Poucos Conheciam!
+     3.642 |   há 13 dias |    15:34 | Kinti                      | KL5v78JCBvE | Como era ser um COLORADO DA BOLÍVIA na Guerra do Pacífico
+
+# a05 | "como era a vida" | filtro=mes | resultados=40 | longos=40 | mediana=17.668 | até 1 mil: 11 | 1 a 10 mil: 5 | 10 a 100 mil: 13 | 100 mil ou mais: 11
+   892.968 |    há 3 sem. |    37:15 | Ampulheta                  | lGbl3BFD17k | QUEM FOI HITLER: a história completa
+   734.283 |    há 4 sem. |    68:53 | Ampulheta                  | qH45eSbWHaA | RESUMO DA IDADE MÉDIA
+   731.281 |    há 2 sem. |    32:48 | Sabiduría 2                | fj8KFrUbgPc | Assim era a vida em Cafarnaum nos tempos de Jesus
+   386.921 |    há 2 sem. |    34:09 | Sabiduría 2                | 0wZgchqZOz4 | Assim era a vida em Éfeso nos tempos do apóstolo Paulo
+   313.399 |    há 3 sem. |    34:19 | Avesso                     | suV2TVrBOCg | Como Era Realmente a Vida Dentro de um Castelo Medieval no Inverno Anos 1200
+   301.879 |    há 3 sem. |    40:48 | Canal History Brasil       | F-ecHHQBUKU | Como Era a Vida Antes dos Eletrodomésticos? | As Máquinas Que Mudaram O Mundo | Episódio Completo
+   285.160 |   há 13 dias |    33:35 | FEITO GEO                  | 1yn9V1YEGE0 | União Soviética | Como Era a Vida no País Que Sumiu do Mapa | 4K
+   210.839 |    há 3 sem. |    27:42 | Memória Desbloqueada       | PG8UfYxTqf8 | Como Era a Vida no Brasil nos Anos 60? Nostalgia de Um Tempo Que Não Volta Mais
+   178.215 |   há 10 dias |    34:12 | Sabiduría 2                | 571bKTgZkOo | Assim era a vida na Galileia nos tempos de Jesus
+   174.945 |   há 13 dias |    28:39 | Memória Desbloqueada       | I9-7Y_AZ44E | Como Era a Vida no Brasil em 1971? Quando Tudo Ainda Era em Preto e Branco
+   139.526 | Transmitido há 3 dias |    78:34 | Rodrigo Silva Arqueologia  | E1XE1lGJGhQ | COMO ERA O MUNDO ANTES DO DILÚVIO BÍBLICO com Rodrigo Silva
+    56.252 |    há 4 dias |    17:38 | Reconstrução do Passado    | 7zvl9qBXaaM | Assim Era a Vida Dentro de um Cortiço no Rio de Janeiro em 1890
+
+# a06 | "como era ser" | filtro=ano | resultados=40 | longos=28 | mediana=17.766 | até 1 mil: 4 | 1 a 10 mil: 5 | 10 a 100 mil: 9 | 100 mil ou mais: 10
+ 2.765.863 |   há 3 meses |     8:27 | Tiny Eraser Studio         | fWIZ9JAGeiw | O Melhor de Borracha e Amigos
+ 1.861.327 |    há 8 dias |    26:00 | Leozinn 077                | EkwNwTOIKFk | ERA PRA SER UM DIA DE PARKOUR *Quebrei o pé?
+ 1.686.653 |   há 2 meses |    21:20 | Play Guima                 | o5epX8--nlQ | ESSE JOGO DO ROBLOX ERA PRA SER DE GAROTAS MAS... ELE ESCONDE SEGREDOS SOMBRIOS.
+ 1.026.934 |  há 10 meses |    16:30 | Te lo Pinto                | OAFhakLDOLA | Como Foi Ser Negro em Cada Época
+ 1.022.387 |   há 6 meses |    19:38 | Te lo Pinto                | 9cQFxB7Yp5c | Sua Vida em Cada Nível de um Clã Viking
+   892.917 |   há 8 meses |    20:00 | Rafa & Luiz                | Y4M82Kvq90o | ERA SÓ PRA SER UM DIA NA PRAIA MAS ….NOS ARREPENDEMOS MUITO
+   438.695 |     há 1 mês |     8:37 | 4k Cortes [OFICIAL]        | i3zz6QoT-wI | 🟢 SILVIA ABRAVANEL CONTA COMO ERA SER FILHA ADOTIVA E A RELAÇÃO COM AS IRMÃS!
+   282.295 |   há 9 meses |     8:17 | Mouphi                     | sfhpVOpfN-A | COMO era ser A FEIA da ESCOLA
+   184.717 |    há 2 sem. |    20:20 | Coisas que o Tempo Guardou | 6dgr0QK-VVM | COMO ERA SER CRIANÇA NOS ANOS 80 E 90? 🇧🇷 | Uma viagem no tempo
+   103.150 |   há 2 meses |    12:12 | Te lo Cuento | Roma        | TxjfA5qBzx4 | Como era ser rico na Roma Antiga?
+    36.577 |    há 2 sem. |    18:43 | Godelino                   | 9RJLfR180hE | Por que era HORRÍVEL ser uma esposa ALUGADA (na China antiga)
+    31.872 |    há 2 sem. |   120:26 | Portal Reação              | z1QN8BJUJSM | COMO ERA SER AMIGO DE CHICO XAVIER? (RELATOS DE AMIGOS)
+
+# a07 | "como era a vida" | filtro=ano | resultados=40 | longos=40 | mediana=137.223 | até 1 mil: 1 | 1 a 10 mil: 1 | 10 a 100 mil: 15 | 100 mil ou mais: 23
+ 2.292.752 |  há 11 meses |    24:50 | Histórias Épicas da Bíblia | P3dqkHxJ2go | Assim era a Vida no Mundo ANTES DO DILÚVIO há 5.000 Anos | (DOCUMENTÁRIO)
+   800.704 |   há 7 meses |    23:29 | Reconstrução Histórica     | 2dqGsuQrxeM | Como Era a Vida em um Castelo Medieval no Ano de 1200 — Antes da Guerra Chegar aos Portões
+   795.559 |   há 2 meses |    18:46 | Memória Desbloqueada       | GYIbrSwlDT8 | 1999: Como Era a Vida no Brasil Antes dos Anos 2000? | Nostalgia dos Anos 90
+   542.806 |   há 5 meses |    21:33 | Memória do Brasil          | i9cgGDmxXTo | Como Era a Vida no Brasil em 1989? O Último Ano dos Anos 80
+   504.716 |   há 6 meses |    22:09 | Reconstrução Histórica     | V6Fa5Vr4VGs | Assim Era a Vida Dentro de uma Fazenda no Brasil Colonial em 1800 (Luxo, Poeira e Trabalho Forçado)
+   444.136 |   há 3 meses |    13:40 | Memória Desbloqueada       | gH3UJCw33HE | Brasil em 1994: Como Era a Vida? Nostalgia dos Anos 90 Que Marcou Uma Geração
+   386.921 |    há 2 sem. |    34:09 | Sabiduría 2                | 0wZgchqZOz4 | Assim era a vida em Éfeso nos tempos do apóstolo Paulo
+   369.296 |   há 6 meses |    26:41 | Reconstrução Histórica     | 47vEa_vsE4Y | Assim Era a Vida Dentro de uma Casa no Brasil Colonial em 1700 (Calor, Escravidão e Sobrevivência)
+   313.399 |    há 3 sem. |    34:19 | Avesso                     | suV2TVrBOCg | Como Era Realmente a Vida Dentro de um Castelo Medieval no Inverno Anos 1200
+   301.879 |    há 3 sem. |    40:48 | Canal History Brasil       | F-ecHHQBUKU | Como Era a Vida Antes dos Eletrodomésticos? | As Máquinas Que Mudaram O Mundo | Episódio Completo
+   285.160 |   há 13 dias |    33:35 | FEITO GEO                  | 1yn9V1YEGE0 | União Soviética | Como Era a Vida no País Que Sumiu do Mapa | 4K
+   224.964 |   há 8 meses |    22:30 | Nostalgia BRASIL           | HkmfrYoPEbI | Como era Viver no Brasil há 100 Anos em 1926 (Reconstrução com IA)
+
+# a08 | "um dia na vida idade média" | filtro=ano | resultados=40 | longos=40 | mediana=45.938 | até 1 mil: 12 | 1 a 10 mil: 1 | 10 a 100 mil: 13 | 100 mil ou mais: 14
+   800.704 |   há 7 meses |    23:29 | Reconstrução Histórica     | 2dqGsuQrxeM | Como Era a Vida em um Castelo Medieval no Ano de 1200 — Antes da Guerra Chegar aos Portões
+   734.283 |    há 4 sem. |    68:53 | Ampulheta                  | qH45eSbWHaA | RESUMO DA IDADE MÉDIA
+   554.464 |   há 5 meses |    26:09 | Reconstrução Histórica     | qQCi9Gmk0tg | Assim Era Sobreviver a Uma Noite numa Taverna Medieval | Por Que Você Imploraria por Comida Moderna
+   417.357 |   há 5 meses |   103:21 | Modern History TV          | X-HMp4QnAVs | Coisas que você NÃO SABIA sobre a VIDA MEDIEVAL
+   332.907 |   há 9 meses |    39:30 | Durma no Passado           | pu4VOIeP6ys | COMO era SOBREVIVER ao INVERNO na IDADE MÉDIA (FRIO e MUITA DIFICULDADE) | Durma no Passado
+   313.399 |    há 3 sem. |    34:19 | Avesso                     | suV2TVrBOCg | Como Era Realmente a Vida Dentro de um Castelo Medieval no Inverno Anos 1200
+   279.658 |   há 7 meses |    23:05 | Reconstrução do Passado    | 6iuAD-b0jjQ | Assim era a Vida Dentro de um Castelo Medieval no ano de 1200 d.c | Reconstrução com IA
+   209.058 |   há 8 meses |    28:00 | Crônicas de Ferro          | Lw7izeRQBsI | Por que você não sobreviveria à higiene da Idade Média em 1348?
+   195.860 |   há 7 meses |    14:17 | Mistérios Medievais        | iKzegZ4NFt0 | 1315: Sem Água Potável, Sem Geladeira – Comer na Idade Média
+   190.619 |   há 9 meses |    17:45 | Reconstrução Histórica     | JIXJ5GbZ6rs | Por Que As Choças Dos Camponeses Medievais Não Congelavam — Nem Durante A Pequena Idade Do Gelo
+   165.844 |   há 8 meses |    20:39 | Reconstrução Histórica     | qHg7fm_MGnQ | Vida na Inglaterra no Século XIII: Sem Quartos, Sem Privacidade, Famílias Dormiam em Um Único Cômodo
+   133.979 |  há 11 meses |   156:56 | Descanse com Histórias     | 0jY_MDBqGNc | Durma Com História | Como sobreviviam às noites geladas nos invernos da Inglaterra medieval?
+
+# a09 | "como era ter 20 anos" | filtro=ano | resultados=40 | longos=39 | mediana=178.062 | até 1 mil: 5 | 1 a 10 mil: 5 | 10 a 100 mil: 7 | 100 mil ou mais: 22
+ 5.071.976 |   há 2 meses |     5:35 | RECORD CABO VERDE          | PSClQGbyBRc | Caminhoneiro de 20 anos chama atenção nas estradas de SC pela aparência infantil
+ 3.407.691 |   há 6 meses |    39:27 | Padre Paulo Ricardo        | L24F2HZ4OyY | O que o Padre Paulo Ricardo aprendeu nestes 20 anos
+ 2.851.392 |   há 2 meses |     5:35 | Domingo Espetacular        | MIKv05bvIL8 | Caminhoneiro de 20 anos chama atenção nas estradas de SC pela aparência infantil
+ 1.303.775 |   há 8 meses |    32:26 | Zé Cantor                  | lgfGqDOijVA | Zé Cantor e Solteirões 20 anos - Zé Cantor e João bandeira - Especial João bandeira
+   828.235 |   há 5 meses |    14:41 | Criando Raízes | Histórias | Tc4_K2Hd8iQ | 20 anos depois, Idiocracia se tornou REALIDADE
+   730.186 |   há 7 meses |    11:39 | bárbara                    | YsRACED1kLs | eu tenho 37 anos, se vc está nos seus 20 assista isso.
+   491.176 |   há 3 meses |   102:43 | Baú Cinéfilo e Mega Cinefi | YHwpIDgbDgc | 🎬 VINGANÇA E SANGUE: O HOMEM QUE FOI PRESO POR 20 ANOS SEM EXPLICAÇÃO
+   402.444 |   há 7 meses |    13:03 | Leandro Sapucahy           | szlmRDZ-_aA | LEANDRO SAPUCAHY - Olha/Cama e Mesa/Mulheres/Mais Feliz | Leandro Sapucahy 20 Anos (Ao Vivo)
+   367.092 |     há 1 mês |    96:03 | CineRAPIER                 | z8gNdL956eI | Ele ficou preso por 20 anos... e saiu para se vingar | Filme de ação em português
+   364.597 |   há 4 meses |    14:46 | Aroldo Uchôa               | mZ8cmbCCuzw | O que eu faria se tivesse 20 anos de idade
+   348.799 |   há 10 dias |    10:26 | Revelando Além Dos Fatos   | uVxAJoAENOI | Ele Disse Que Era Piloto em Marte… 20 Anos Depois, Olha Onde Ele Está?
+   347.567 |    há 6 dias |   101:57 | Jaci Dourada Drama         | TeS8iVh470A | CEO não ria há 20 anos, mas gargalha ao ver a estagiária dormindo em sua mesa! Todos se chocam!
+
+# a10 | "como era ser jovem" | filtro=ano | resultados=40 | longos=30 | mediana=83.907 | até 1 mil: 12 | 1 a 10 mil: 3 | 10 a 100 mil: 1 | 100 mil ou mais: 14
+ 7.566.244 |   há 8 meses |     6:52 | Get Records e mais 2       | FmehA7Motn8 | Era Eu | Melk Villar (Clipe Oficial)
+ 4.177.122 |     há 1 mês |    23:52 | Breno Perrucho - Jovens de | j_jRpvDfIUU | Entenda em 23 minutos o que Lula REALMENTE FEZ nos últimos 4 anos
+ 2.163.535 |    há 2 dias |     8:17 | TNT Sports Brasil          | hVQ0y2-BtI4 | BELLINGHAM MARCA PINTURA, VINI TIRA ZIKA E MBAPPÉ CRAVA DOIS NA CHAMPIONS | REAL MADRID 5X1 PSV
+ 1.834.756 |   há 10 dias |    10:41 | Notícias RedeTV            | vGl5fQNUfhE | Mãe pede socorro à polícia e equipe resgata jovem do ‘tribunal do crime’
+ 1.285.951 |    há 5 dias |    11:24 | Mundo Torajo Jovem         | Rv3GvUGspeg | Zulmi reagindo a música "Como da Primeira Vez" 💙💛
+   896.455 |    há 5 dias |     7:15 | ge tv                      | i9m0Ix-iqE4 | PALMEIRAS 1 X 1 FLAMENGO | MELHORES MOMENTOS | 36ª RODADA | BRASILEIRÃO 2026 | ge tv
+   888.698 |  há 11 meses |     5:28 | Rosa De Saron              | qi8D6lz10Qk | Rosa de Saron - Bartim(eu) (Clipe Oficial) - Bartimeu
+   654.630 |    há 7 dias |    23:17 | Jovem Pan Esportes         | IvVxAJr7TqY | "FIQUEM ATENTOS! ISSO PODE DECIDIR O REBAIXAMENTO porque..." GRENAL no Z4 e LUTA INSANA GERAM DEBATE
+   490.135 |    há 5 dias |    15:44 | Jovem Pan Esportes         | _oGJmmWSP1I | "ISSO FOI GENIAL! O FLAMENGO LEVOU UMA TAÇA pra ERGUER na CASA DO PALMEIRAS!" | MENGÃO DECACAMPEÃO
+   431.029 |   há 3 meses |     5:28 | Domingo Espetacular        | S8FHRcwViC4 | Arara corrige jovem ao ser chamada de papagaio durante passeio de bicicleta em São Paulo
+   348.573 |    há 2 sem. |     5:07 | UOL                        | 3gSn0ZGG7Sg | Cristiano Beraldo: Comentarista político é demitido da Jovem Pan após ser alvo de operação do MPRJ
+   161.878 |    há 5 dias |    17:20 | Cidade Alerta              | LP3VCuZGbmg | Família busca jovem que desapareceu quando ia para estágio na Grande São Paulo
+
+# a11 | "como era a vida nos anos 90" | filtro=ano | resultados=40 | longos=36 | mediana=178.420 | até 1 mil: 6 | 1 a 10 mil: 4 | 10 a 100 mil: 5 | 100 mil ou mais: 21
+ 1.607.637 |   há 4 meses |    12:51 | Canal 90                   | x03XDx2JEDs | Coisas Comuns dos Anos 80 e 90 que Hoje são CRIME! #4
+ 1.592.427 |   há 9 meses |    21:16 | Raridades                  | Y8Gc7R7SVmw | AS MELHORES RECORDAÇÕES DOS ANOS 60, 70, 80 E 90...NOSTALGIA...BONS TEMPOS!
+ 1.007.484 |     há 1 mês |    26:31 | Memória Desbloqueada       | fpBXVH13P6k | Como Era a Vida no Brasil em 1975? Uma Viagem Nostálgica aos Anos 70
+   830.450 |   há 8 meses |    50:04 | Canal 90                   | f8DZNi5Qc8E | MAMONAS ASSASSINAS - O Impossível Não Existe | Doc 90
+   795.559 |   há 2 meses |    18:46 | Memória Desbloqueada       | GYIbrSwlDT8 | 1999: Como Era a Vida no Brasil Antes dos Anos 2000? | Nostalgia dos Anos 90
+   703.640 |   há 3 meses |    26:52 | Las Retro Aventuras        | 8pcYvYtqgAs | A VIDA há 30 ANOS: Como foi 1996
+   542.806 |   há 5 meses |    21:33 | Memória do Brasil          | i9cgGDmxXTo | Como Era a Vida no Brasil em 1989? O Último Ano dos Anos 80
+   526.205 |     há 1 mês |    32:53 | Memória Desbloqueada       | ZmuBcmKtH38 | 1991: Como Era a Vida no Brasil no Começo de uma Nova Década?
+   444.136 |   há 3 meses |    13:40 | Memória Desbloqueada       | gH3UJCw33HE | Brasil em 1994: Como Era a Vida? Nostalgia dos Anos 90 Que Marcou Uma Geração
+   292.256 |   há 6 meses |    42:50 | Nerd Show                  | KNbFLHCrYKs | A Farsa dos Anos 90: O motivo bizarro por trás dos índios na TV
+   268.550 |   há 5 meses |    21:15 | Memória do Brasil          | hn0QTkFoyXk | 1991: Você Se Lembra Como Era Viver Nesse Ano?
+   242.669 |   há 5 meses |    21:40 | História Clássica          | u0s6ikKHIYM | Você Não Vai Acreditar Como Era o Brasil em 1990
+
+# a12 | "como era ser adulto antigamente" | filtro=ano | resultados=40 | longos=34 | mediana=1.576.784 | até 1 mil: 1 | 1 a 10 mil: 0 | 10 a 100 mil: 2 | 100 mil ou mais: 31
+12.452.329 |   há 6 meses |    28:19 | Neymar Jr                  | ysc4jfioLyY | Vou mostrar pra vocês onde eu cresci
+11.059.196 |   há 8 meses |    25:30 | Emilly Vick                | FcESeTctxXk | SOBREVIVEMOS NO CARRO ANTIGO POR 24 HORAS *Quem venceu ?
+ 9.096.449 |  há 11 meses |    19:46 | Giuliana Mafra             | ziQKgpjn22A | quase MORRI DE VERGONHA com o meu PRIMEIRO VÍDEO
+ 8.233.479 |   há 5 meses |    95:36 | Bluey Português Brasil - C | IAEGMAr-eao | Era a década de 80, cara! 💙 O conto de fadas do papai | Bluey Português Brasil Canal Oficial
+ 7.761.362 |   há 4 meses |    23:42 | Emilly Vick                | p5_lEZXMSww | RECRIAMOS NOSSAS MEMÓRIAS DE INFÂNCIA *Nos emocionamos ...
+ 5.629.888 |  há 11 meses |    34:30 | Banheiristas               | NGV8t1YSFno | JOGADORES ANTIGOS x JOGADORES NOVOS do BFC VERSUS 😱
+ 4.867.419 |   há 7 meses |    76:43 | Contos de Outros Tempos    | v1tUfKNFjh8 | "Se o Senhor me Deixar Ficar, Eu Posso Fazer a Janta" Disse a Jovem Sem Lar Para o Fazendeiro Viúvo
+ 3.681.487 |   há 8 meses |    11:21 | Giuliana Mafra             | HSkoBls1u5E | as PIORES FOTOS da minha ADOLESCÊNCIA
+ 2.387.312 |   há 7 meses |    14:47 | Giuliana Mafra             | XGoX4jM-eEo | MEU PRIMEIRO VÍDEO SECRETO
+ 2.319.786 |   há 9 meses |    16:25 | NostalCurioso              | 1EzUe7oOSLo | CARROSSEL Veja Como Estão Todos os Personagens em 2026 + Idades Reveladas
+ 2.284.996 |   há 4 meses |     8:25 | Giuliana Mafra             | 0NnVa5MNhgM | coisas que TODO MUNDO fazia quando ERA CRIANÇA
+ 2.278.931 |   há 6 meses |    95:40 | Afonso Padilha             | Fje4f5wYtlw | AFONSO PADILHA - A MELHOR MÃE DO MUNDO - SHOW COMPLETO
+
+# a13 | "você sobreviveria" | filtro=mes | resultados=40 | longos=38 | mediana=3.531 | até 1 mil: 17 | 1 a 10 mil: 3 | 10 a 100 mil: 11 | 100 mil ou mais: 7
+ 1.962.624 |    há 3 sem. |    33:13 | Só Sobrou Você e Último So | 1XfrNXeR2kQ | Apocalipse Zumbi na Escola: Temporada 01 Completa | Trancado na Escola
+   570.571 |    há 3 sem. |    21:20 | Era Pra Ser Normal         | lunfVRWi2N8 | Você Sobreviveu 7 Dias Sem Luz, Sem Internet e Sem Sinal
+   550.094 |    há 2 sem. |    12:16 | Ancestralis                | 9cOalWUjH-U | Quanto Tempo Você Sobreviveria em Cada Oceano Pré-Histórico?
+   416.538 |    há 2 sem. |   140:52 | De Sola e Operação Barbaru | 6coHgZ1MSZc | POR QUANTO TEMPO VOCÊ SOBREVIVERIA SENDO... | DE SOLA A DEZ ft. @opbarbarussa
+   206.569 |    há 3 sem. |    21:07 | Mas porque?                | me89mEhakZ0 | Porque você TRANQULAMENTE sobreviveria a um apocalipse ZOMBIE
+   152.329 |   há 11 dias |    63:06 | Rotina do Trezoitão        | lpxbpQ8i6wo | Você sobreviveria a um apagão? Trezoitão analisa os cenários
+   143.430 |   há 11 dias |    13:49 | Veredito Mortal            | uqu2TK6JUm8 | Suas chances de sobreviver a cada versão do IT A Coisa
+    91.677 |    há 3 sem. |    20:09 | Lumi                       | fPxZlmh3PoI | POR QUE VOCÊ NÃO SOBREVIVERIA 24 HORAS EM "EU SOU A LENDA"
+    35.659 |    há 3 sem. |    15:34 | Fundo do Tempo             | hZ1t2G_Qups | Quanto Tempo Você Sobreviveria na Amazônia Pré-Histórica?
+    33.603 |    há 9 dias |    19:38 | Mr.Wilton Lives            | h-xP2ndcBOQ | QUANTO TEMPO VOCÊ SOBREVIVERIA NOS OCEANOS PRÉ-HISTÓRICOS? - Wilton Reage
+    31.285 |    há 3 dias |    10:15 | Ancestralis                | 5oCWJPMvx18 | Você Sobreviveria no Pior Lugar da Era dos Dinossauros?
+    23.265 |   há 11 dias |    15:12 | Você Decide                | olU9ibdZwno | Você Sobreviveria 7 Dias Sem Luz, Sem Internet e Sem Sinal?
+
+# a14 | "e se você nascesse" | filtro=mes | resultados=40 | longos=38 | mediana=4.409 | até 1 mil: 18 | 1 a 10 mil: 7 | 10 a 100 mil: 6 | 100 mil ou mais: 7
+ 5.079.416 |    há 9 dias |    13:18 | Born in Lore               | pVUgJt1sDmI | E se você nascesse como Ghost? | Call of Duty
+ 1.298.452 |   há 13 dias |    12:06 | E Se Você…                 | kmxHjjhye0g | E se você fosse IMORTAL desde a PRÉ-HISTÓRIA?
+   748.616 |    há 2 sem. |    13:59 | Imagina Só                 | ytSjyQin8iY | E se você nascesse em 1340 com TODAS as memórias de 2026?
+   435.700 |    há 3 sem. |    19:50 | Talvez Se?                 | 6zEI37Mjqi0 | E se você fosse IMORTAL desde o início da humanidade?
+   356.573 |    há 2 sem. |     8:41 | E Se Fosse Você? e mais 2  | INqSZPa2PEI | E Se Você ACORDASSE no Brasil de 1500?
+   228.944 |    há 3 dias |    10:20 | Mundo Curioso S2           | G2oC0HD7V5Y | E Se Você Nascesse FARM﻿ANDO AURA INFINITA?
+   104.276 |    há 7 dias |    13:05 | Você ao Extremo            | bK_qStafm-M | E SE Você Tivesse QI INFINITO na ESCOLA?
+    89.282 |    há 5 dias |    17:14 | Imagina Só                 | CCU6twmecZk | E se você NASCESSE na pré-história com TODAS as memórias de 2026?
+    57.379 |    há 9 dias |     9:29 | Você Nasceu                | _fCAyrFqsDE | E se você nascesse como Super Bear Adventure ?
+    43.844 |    há 8 dias |    14:38 | Você ao Extremo            | 95IghXT3Who | E SE Você Nascesse com QI INFINITO na IDADE MÉDIA?
+    21.925 |   há 13 dias |    11:53 | Você Nasceu                | _BaW0FUEEg0 | E se você nascesse como SONIC ?
+    17.574 |    há 2 sem. |    11:50 | Você Nasceu                | ET6gwsmDqPk | E se Você nascesse como Super Mario Bros ?
+
+# a15 | "como era a vida em roma antiga" | filtro=ano | resultados=40 | longos=37 | mediana=16.768 | até 1 mil: 13 | 1 a 10 mil: 3 | 10 a 100 mil: 13 | 100 mil ou mais: 8
+   824.454 |   há 4 meses |    61:44 | Um Documentário            | qTCVkTmvW7s | ROMA ANTIGA - O Maior império da antiguidade! | Documentário Completo
+   672.573 |   há 9 meses |    28:05 | Tinocando TV               | nOCIGkJlGII | NERO: o IMPERADOR mais LOUCO de ROMA
+   465.897 |  há 11 meses |    28:48 | Histórias Épicas da Bíblia | n5o-7hpaE7s | Como os Cristãos SOBREVIVERAM 300 ANOS à Perseguição de Roma  | Documentário
+   380.316 |   há 2 meses |    41:51 | Estrictamente              | 5xQuSiRYu1k | O que as pessoas realmente faziam na Roma Antiga durante o dia todo?
+   217.645 |   há 8 meses |    27:35 | História em Reconstrução   | 9jcXoS1Q9bA | A Vida Cotidiana na Roma Antiga em 117 d.C.: Como REALMENTE Era
+   206.888 |    há 4 sem. |    16:43 | Te lo Cuento | Roma        | rTjG7qo3Idw | Como era a vida das pessoas negras na Roma Antiga?
+   143.494 |   há 9 meses |    22:48 | Relíquias Perdidas 937     | 3aobtdflRVM | Roma Antiga (100 d.C.): Como 1 Milhão de Pessoas Viviam Sem Energia Elétrica
+   101.337 |   há 8 meses |    18:40 | História em Reconstrução   | 0rkXfSinIys | Um dia na vida de um soldado romano na Roma Antiga em 117 d.C - Como REALMENTE Era
+    75.472 |     há 1 mês |    16:06 | Histórias Romanas          | gIc3ToPopjc | COMO ERA A VIDA DOS NEGROS NA ROMA ANTIGA?
+    72.297 |   há 9 meses |    23:37 | Fóssil Medieval            | uowz_jv53pE | Como Eram as Casas na Roma Antiga, há 2.000 Anos — Documentário Histórico
+    63.803 |   há 7 meses |    32:50 | Chão de Império            | 6U85eFJ7gns | Como Era a Vida na Roma Antiga | Ano 180 d.C. | O Império dos Gladiadores | Com IA
+    60.340 |   há 3 meses |     8:22 | Toda Matéria               | Of2hobRWWV4 | ROMA ANTIGA: Resumo COMPLETO (Monarquia, República e Império) | Toda Matéria
+
+# a16 | "como era a vida no brasil colonial" | filtro=ano | resultados=40 | longos=39 | mediana=19.694 | até 1 mil: 7 | 1 a 10 mil: 10 | 10 a 100 mil: 12 | 100 mil ou mais: 10
+   504.716 |   há 6 meses |    22:09 | Reconstrução Histórica     | V6Fa5Vr4VGs | Assim Era a Vida Dentro de uma Fazenda no Brasil Colonial em 1800 (Luxo, Poeira e Trabalho Forçado)
+   369.296 |   há 6 meses |    26:41 | Reconstrução Histórica     | 47vEa_vsE4Y | Assim Era a Vida Dentro de uma Casa no Brasil Colonial em 1700 (Calor, Escravidão e Sobrevivência)
+   301.015 |   há 2 meses |    29:13 | Reconstrução Histórica     | VHpFPEcwyp0 | Como Funcionava REALMENTE a Escravidão no Brasil Colonial
+   290.031 |   há 5 meses |    32:19 | Nostalgia BRASIL           | NjUJe3KLoJo | Como Foi a Chegada da Corte ao Brasil há 200 Anos (Reconstrução com IA)
+   230.190 |   há 7 meses |    22:15 | Nostalgia BRASIL           | H0MgALLKbug | Como era viver no Brasil há 200 anos em 1826 (Reconstrução com IA)
+   224.964 |   há 8 meses |    22:30 | Nostalgia BRASIL           | HkmfrYoPEbI | Como era Viver no Brasil há 100 Anos em 1926 (Reconstrução com IA)
+   208.251 |   há 7 meses |   129:41 | Durma em Contos            | hv0LDL17_cA | Como Era a Vida no Brasil nos Anos 1800 (De Verdade)
+   124.263 |   há 6 meses |    33:41 | Nostalgia BRASIL           | mhpsQkowTik | Como era viver no Brasil em 1808 | A vida dentro do palácio da família real (Reconstrução com IA)
+   112.472 |   há 2 meses |    26:41 | Reconstrução Histórica     | upWvHxvBSVA | O que os Escravos Comiam Enquanto Trabalhavam nos Engenhos do Brasil Colonial
+   103.337 |   há 6 meses |    18:17 | Reconstrução Histórica     | ABFnyMnIN6w | Assim Era a Vida Dentro de uma Senzala no Brasil Colonial em 1760 (Dor, Fome e Castigos)
+    95.395 |   há 5 meses |    18:09 | Reconstrução do Passado    | aTKSH1ofhsE | Assim Era a Vida em um Engenho de Açúcar no Brasil Colonial, 1650 | Luxo, Poeira e Trabalho Forçado
+    90.606 |   há 5 meses |    17:36 | Reconstrução Histórica     | -YSq7vaxVdM | O Que os Brasileiros Realmente Comiam no Brasil Colonial (1740)
+
+# b01 | "não tenho vontade de nada" | filtro=mes | resultados=40 | longos=26 | mediana=1.499 | até 1 mil: 13 | 1 a 10 mil: 2 | 10 a 100 mil: 5 | 100 mil ou mais: 6
+ 2.595.048 |    há 3 sem. |     5:33 | 7 Minutoz                  | yd9oaRFJcMA | 7 Minutoz - CIRCO DOS HORRORES 3 | Coringa, Batman Que Ri, Buggy, Caim, Circus Baby e Art The Clown
+   582.722 |    há 3 sem. |     8:49 | LIDERANÇA FUNK             | XWFCax243ss | CAFETINAGEM COMPLETA - MC's IG, GP, Meno K, Ryan SP, Aaron, Negão Original, Vulgo FK, Brenninho VJ
+   512.551 |    há 8 dias |    25:29 | Monge Orion                | x4nmahHHX44 | Se um GATO Aparecer na Sua CASA, Preste ATENÇÃO — Existe um SIGNIFICADO ESPIRITUAL... | Monge Orion
+   167.594 |    há 2 sem. |    32:23 | Despertar Pleno            | dUsfSvm1MB8 | Carl Jung: Como Recuperar a Alegria de Viver Quando Tudo Perde o Sentido
+   131.762 |   há 10 dias |    11:54 | Dr. Renato Silva           | ZAtTiOs2ZuU | Por Que Você PERDEU O INTERESSE nas Coisas do Nada | O Que Acontece no Cérebro
+   101.147 |    há 2 sem. |    19:14 | A Odisseia Interior        | CReIjvh_cXc | Você Já Tem o Suficiente, Mas Sua Mente Não Aceita Isso | Epicuro
+    93.044 |    há 4 sem. |     8:59 | Escola das Virtudes        | S1MQrDeKKQY | Por que você não tem vontade de nada? | A preguiça
+    92.538 |    há 3 sem. |    19:19 | Leni de Aragão             | dQQZfoCIEIs | porque você quer fazer tudo e não faz nada (e como mudar)
+    61.436 |    há 4 dias |    35:02 | Escola da Filosofia        | DBtQbp7Knls | 5 ATITUDES PARA SE TORNAR TÃO FORTE QUE NINGUÉM OUSARÁ TE DESRESPEITAR | ESTOICISMO
+    54.328 | Transmitido há 21 h |   110:54 | Beth Russo                 | CYM2Y2rHofc | Os RICOS já entenderam isso! Chega de pobreza.
+    26.294 |   há 10 dias |    78:47 | Estoico por Dentro         | kqS011bhFT4 | DOMINE SUA MENTE: RESPONDA, NÃO REAJA | ESTOICISMO
+     3.570 |    há 3 sem. |     8:23 | Escola das Virtudes        | ZaulRs6C0nc | Por que você não termina nada? | A inconstância
+
+# b02 | "me sinto perdido na vida" | filtro=mes | resultados=40 | longos=24 | mediana=128 | até 1 mil: 16 | 1 a 10 mil: 4 | 10 a 100 mil: 3 | 100 mil ou mais: 1
+   178.337 |    há 4 sem. |    25:24 | LETICIA DIRKS              | WUoGNiiLYwg | não culpe a disciplina quando o problema é falta de IDENTIDADE
+    54.328 | Transmitido há 21 h |   110:54 | Beth Russo                 | CYM2Y2rHofc | Os RICOS já entenderam isso! Chega de pobreza.
+    32.615 |    há 2 sem. |    28:37 | Mente Em Trechos I Saúde M | dvRZtBGpLLI | POR QUE VOCÊ SE SENTE TÃO PERDIDO? O VERDADEIRO MOTIVO I Andréa Vermont e Ana Beatriz Barbosa Silva
+    20.060 |    há 8 dias |    22:50 | LETICIA DIRKS              | un9coZUGjqY | o que fazer quando me sinto perdida
+     9.419 |    há 2 sem. |    10:31 | Satanagem                  | vW77t5EpjAs | na BUSCA PELA PAZ me sinto cada vez MAIS PERDIDO
+     7.443 |    há 4 sem. |    23:17 | TruthTiger                 | 7PCd3jYUHgA | Eu me sinto tão perdido na vida
+     4.171 |    há 3 sem. |    27:45 | Gabriel Garcia             | 4KTSKf2yezA | Me sinto completamente perdido (e tudo bem) | VLOG rotina
+     2.980 |       há 8 h |   144:59 | Luzverde-short             | 2UIT175oB4k | Traído e desempregado,ganha um sistema!Seus pães cozidos a $88 são zombados,mas ricos fazem fila!
+       324 |      há 17 h |    98:41 | Cinema Focus               | Z_pnnnlDjHI | Nunca é Tarde para Recomeçar | Abigail Mason | Filme Completo | Cinema Focus
+       233 |    há 4 sem. |    10:31 | Conversa com Sêneca        | 3rfvr1hOEEk | Como recomeçar a vida quando tudo parece ter dado errado: Estoicismo
+       134 |    há 2 sem. |    10:43 | Oração em Acordes          | rA0Lcw4iYTQ | Se Você Se Sente Perdido na Vida, Ouça Isso Antes de Desistir | Seu Antônio
+       128 |    há 3 sem. |     9:58 | Norte Próprio              | 9lq22C56B7k | Tenho 30 Anos e Me Sinto um Fracassado… Mas Ainda Dá Tempo?
+
+# b03 | "nossa geração" | filtro=mes | resultados=40 | longos=28 | mediana=875 | até 1 mil: 15 | 1 a 10 mil: 6 | 10 a 100 mil: 6 | 100 mil ou mais: 1
+   260.179 |    há 3 sem. |    20:47 | Bona                       | NyVopRNUXzc | O Novo Símbolo Da Geração Z
+    84.660 |      há 20 h |    31:04 | Bruno Perini - Você MAIS R | iMDcyIHrpF8 | A BOLHA DA I.A. ESTOUROU? (o que está acontecendo?)
+    17.774 |     há 1 dia |    37:58 | Gweek                      | XjrHCx8BCS8 | ANA tenta ADIVINHAR a 2ª GERAÇÃO de POKÉMON! Parte 5
+    17.547 |    há 2 sem. |    43:08 | JesusCopy                  | SIe6ChExmmA | A crise de IDENTIDADE da nossa GERAÇÃO (Conferência JesusCopy 2026) - Igor Miguel
+    13.704 |   há 11 dias |    19:25 | Futeboteco                 | o3LYnSc0Yc0 | A NOSSA GERAÇÃO VAI VER O FIM DO CAPITALISMO? GUILHERME CORTEZ RESPONDE
+    12.974 |   há 10 dias |     7:14 | Neto Lins  e Sete          | SuSoljqdKrw | A Benção - Neto Lins
+    10.756 |    há 5 dias |    20:49 | Rafael Enoque              | 9IZg9I2mmE0 | O Livro de Enoque contém uma Carta escrita para a Última Geração — Isso é o que está escrito
+     9.705 |    há 3 dias |    17:44 | Clube dos Clássicos        | myCm9iDKmy0 | Anjos da Noite (2003): 15 FATOS ESTRANHOS  que você NÃO sabia
+     3.616 |    há 3 sem. |     9:28 | Gustavo Andrigo            | eVn4n4ORwFU | Começou o Maior Boom Econômico da Nossa Geração
+     2.701 |       há 2 h |    62:28 | Arthur Petry News          | __7OVLpMS5k | GTA 6 É BOM DEMAIS
+     2.420 |   há 10 dias |     5:22 | Raphael Costa              | YqtK3e4YRAw | A mentira sobre o sucesso que a nossa geração comprou!
+     2.361 |      há 22 h |    15:50 | Cortes do Inteligência [OF | I5aHprcHVUM | POR QUE a nossa GERAÇÃO tem PAVOR do SOFRIMENTO? - ARIEL LAZARI E PADRE PATRICK
+
+# b04 | "crise dos 25 anos" | filtro=ano | resultados=40 | longos=39 | mediana=185 | até 1 mil: 24 | 1 a 10 mil: 3 | 10 a 100 mil: 6 | 100 mil ou mais: 6
+   260.398 |  há 11 meses |    21:29 | CORTES do CASTRINHO        | tngVYc2u9s0 | por que os 25 a 30 anos são os PIORES ANOS de UM HOMEM | CORTES do CASTRINHO
+   217.879 |   há 6 meses |     9:51 | SouCadarSouCaveira. e MENT | w0E_NjFuXjg | Se eu tivesse 18 a 25 anos, faria isso
+   206.504 |   há 8 meses |    10:19 | Caio                       | pA8LjeWRc94 | 25 Anos, 0 Amigos, 0 Dinheiro, 0 Conquistas
+   182.023 |   há 7 meses |    48:21 | obra aberta podcast        | 9on6uQ_mTYI | a crise dos 20
+   174.754 |     há 1 dia |    25:00 | cortes do mano             | 1r2_uYI-gZE | A BOLHA DE TI ESTOUROU: reagindo à Lu do RH
+   126.871 |   há 5 meses |    40:25 | CORTES do CASTRINHO        | No7AbFWmITE | reagindo a 25 ANOS, 0 AMIGOS, 0 DINHEIRO e 0 CONQUISTAS | CORTES do CASTRINHO
+    73.834 |   há 6 meses |    15:28 | capitutss                  | BP5nzrERe6w | guia de sobrevivência não oficial dos 20 e poucos anos
+    58.976 |   há 8 meses |    22:55 | Gêmeos Investem Podcast    | 20zn0Ao4yso | TER MENOS DE 25 ANOS GANHANDO 5 MIL POR MÊS É FORA DA REALIDADE?!
+    41.683 |   há 7 meses |    18:11 | Raiam Santos McArn         | BSe9UoZEZyU | ESTUDANTE DEPOIS DOS 25 = BURRO
+    31.728 |  há 11 meses |    34:19 | Alexandra Gurgel           | iobcMIUSTjA | A CRISE DOS 40 ANOS ACABOU COMIGO
+    28.809 |     há 1 mês |     5:28 | A Versão Verdadeira        | XZvmtNqY8q8 | Fizeram faculdade e caíram na pior crise do Brasil. Os millennials
+    25.846 |   há 6 meses |    18:29 | Vivi Ribeiro               | M-ZdElNpb0U | A CRISE DOS 20 ANOS
+
+# b05 | "me sinto vazio" | filtro=mes | resultados=40 | longos=26 | mediana=183 | até 1 mil: 20 | 1 a 10 mil: 2 | 10 a 100 mil: 3 | 100 mil ou mais: 1
+   757.540 |    há 3 sem. |    94:00 | Como Você Fez Isso?        | _FpwOK_wLTo | COMO VENCER NO LONGO PRAZO? (A MENTALIDADE DE UM CAVEIRA DO BOPE) | Cadar 09
+    32.615 |    há 2 sem. |    28:37 | Mente Em Trechos I Saúde M | dvRZtBGpLLI | POR QUE VOCÊ SE SENTE TÃO PERDIDO? O VERDADEIRO MOTIVO I Andréa Vermont e Ana Beatriz Barbosa Silva
+    17.903 |    há 4 dias |    18:49 | Segunda Navegação          | TPi_VZGbDaE | Tolstói Explica Por Que Pessoas Lúcidas Perdem o Encanto Pela Vida:
+    17.611 |    há 2 sem. |     6:31 | Rodrigo Zin                | u99hXnJRBaY | 09 Rodrigo Zin - Curitiba Blues (Part. Wes Ventura & Bface)
+     3.325 |    há 3 sem. |    41:58 | ZenVoice                   | STogiI8RTuE | Por que você se sente vazio mesmo quando a vida está indo bem
+     1.936 |    há 9 dias |    10:53 | Mario Koziner              | T2HbHWafRZ4 | A arte de se colocar no vazio | Mario Koziner
+       666 |     há 1 dia |    38:43 | René Monterrey             | nMrh7S5h5fs | POR QUE ME SINTO VAZIO? -  A ação dos Planetas Transpessoais
+       460 |    há 3 sem. |    16:15 | Niilismo Lúcido            | qdD_4LU4prQ | Por que nada do que você conquista preenche o vazio — Schopenhauer
+       346 |    há 4 sem. |    16:28 | O Avesso da Alma           | 4Nq2WJp1kX8 | Por Que Você Tem Tudo e Continua Vazio | Tolstói
+       263 |    há 8 dias |    12:49 | Filosófica Mente           | owN5MuPxT8A | Por Que Você Se Sente Vazio Mesmo Tendo Tudo? Schopenhauer Explica
+       261 |   há 11 dias |     6:58 | Fernanda Hernandes         | wUnFPzVqoDM | 5 SEGREDOS PARA VENCER O VAZIO E ENCONTRAR FORÇAS | FERNANDA HERNANDES
+       197 | Transmitido há 8 dias |    80:26 | Terapia na Maturidade - Lu | LWwYLKUwhaQ | Vazio na maturidade: quando a vida se ajeita e algo por dentro pede mudança
+
+# b06 | "estou atrasado na vida" | filtro=ano | resultados=40 | longos=34 | mediana=131 | até 1 mil: 22 | 1 a 10 mil: 4 | 10 a 100 mil: 6 | 100 mil ou mais: 2
+   249.315 |   há 6 meses |    29:42 | Deive Leonardo             | RGMGhDMZkzA | Você não está atrasado | Mentoria de vida | Deive Leonardo
+   169.201 |   há 3 meses |    15:11 | Nathan M.B.C               | CrswlFIQ9CA | 5 sinais que você está ATRASADO NA VIDA
+    70.022 |    há 3 sem. |    27:12 | Motivadores do Impacto e m | othD44FnVe0 | VOCE SE SENTE ATRASADO NA VIDA? | ANDREA VERMONT & LAURA SOARES
+    54.283 |   há 3 meses |    16:09 | Camila Zen                 | X1oEhJtk8P4 | Você Não Está Atrasada na Vida | Está Vivendo Rápido Demais ✨
+    41.750 |   há 8 meses |    18:29 | A Odisseia Interior        | T8FM3Rx_lbA | A Grande Mentira Sobre “Estar Atrasado” na Vida.
+    24.105 |  há 10 meses |    21:18 | A Psique                   | y5ydjL4-KtE | Só Você define se está ATRASADO na Vida ( Pare de Se Comparar)
+    18.883 |   há 2 meses |    12:58 | Fred Elboni                | 1iphfF1OD28 | Descubra se você está atrasado na vida.
+    17.643 |   há 4 meses |    18:54 | Alex Carozza - Filosofia R | BB0wzz2XH30 | Por que você se sente atrasado? (Uma lição de Sêneca)
+     7.991 |  há 11 meses |    21:01 | Vitor Romão                | oFRYDTZm5vk | você se sente atrasado na vida?
+     4.229 |   há 7 meses |     8:34 | PodPeople - Ana Beatriz Ba | d6MwOpffCSU | Você Sente Que Está Atrasado na Vida? Veja isso | ANA BEATRIZ
+     1.741 |   há 5 meses |    37:07 | EXCLUIDOS PODCAST e Gabrie | CkCCSyW1-Tk | Estou atrasado na vida? 😳 As crises da idade | EPISÓDIO 12
+     1.059 |   há 9 meses |    22:53 | Arthur Barrella            | mAQqYaaP4xc | POV: Você Tem 25 Anos e Sente Que Tá Atrasado na Vida
+
+# b07 | "não tenho amigos" | filtro=ano | resultados=40 | longos=35 | mediana=54.945 | até 1 mil: 9 | 1 a 10 mil: 5 | 10 a 100 mil: 8 | 100 mil ou mais: 13
+ 3.175.791 |    há 7 dias |     7:53 | Kyrie                      | lDv5y2teFgg | Ogro não, ciclope! 
+   651.481 |   há 4 meses |     9:59 | tess lavanda               | rAXER-fiV2M | eu não tenho amigos
+   620.172 |   há 4 meses |    20:28 | ESPELHO DA MENTE           | MmMH0QIEyvA | Por que não ter amigos é o estágio final do tipo de personalidade mais raro — Carl Jung
+   377.700 |  há 10 meses |    36:06 | Conexão Espiritua e CrimeV | Oc_z1rd7xp8 | Se Você Tem Poucos Amigos, Isso Diz Algo Profundo Sobre Sua Alma | Chico Xavier
+   371.934 |  há 11 meses |    40:03 | Emocional Sem Barreiras    | xthYnI0eoF4 | A Psicologia da Mulher que Prefere Poucas Amizades (Carl Jung)
+   314.153 |   há 9 meses |    36:24 | Hilda Flávia Fernandes     | zZw-K-Tmxxo | EU NÃO TENHO AMIGOS... Vou te explicar por quê.
+   296.353 |     há 1 mês |    32:17 | Hilda Flávia Fernandes     | Tgdnp4cSTSA | A energia oculta de quem não tem amigos 
+   269.647 |   há 3 meses |    21:14 | Hilda Flávia Fernandes     | N6M__sXW6v8 | O poder secreto de quem não tem amigos
+   269.299 |   há 3 meses |    12:23 | Ernesto Reis               | tYa4AdcXhzQ | A Psicologia das Pessoas Que Têm Poucos Amigos
+   181.027 |   há 5 meses |    14:28 | bárbara                    | KHY5dtSpbIQ | a verdade sobre pessoas que não tem amigos.
+   170.642 |   há 3 meses |    13:33 | Filosofia Infinita         | blhPy9hQS_o | Eu não tenho um melhor amigo
+   146.062 |    há 4 sem. |    18:23 | Psicologia Descomplicada   | _N6xFp436aM | Por Que Você Não Precisa Realmente de Amigos
+
+# b08 | "vida adulta" | filtro=mes | resultados=39 | longos=35 | mediana=102 | até 1 mil: 26 | 1 a 10 mil: 2 | 10 a 100 mil: 7 | 100 mil ou mais: 0
+    92.744 |    há 3 sem. |    14:44 | CORTES do CASTRINHO        | XGwRq5FYENk | TRABALHO, ROTINA E O VAZIO DA VIDA ADULTA | CORTES do CASTRINHO
+    61.996 |    há 2 sem. |    20:51 | Pinho                      | T41zhxM4y8s | Os eventos canônicos da vida adulta
+    56.216 |     há 1 mês |    70:39 | O Ecoar de uma voz e Jesus | OT5ruUxFdOM | Por que é tão difícil fazer amigas na vida adulta? | PodEcoar #8
+    41.840 |    há 8 dias |     9:47 | Clara                      | OyFeKrZxby8 | como uma mulher adulta deveria organizar sua rotina I 2027
+    29.766 |    há 4 dias |    30:28 | O Manual da Mulher adulta  | thqcwiKtxUg | Verdades cruéis que Toda Mulher Adulta deveria ouvir 
+    24.360 |    há 8 dias |    10:42 | Brunabiaaraujo             | tyMtYA1klx0 | A Realidade da Vida Adulta: Minha Folga Virou Mais Um Dia de Trabalho 
+    21.848 |    há 2 sem. |    52:42 | Las Voces Tenían Razón!    | QhdDXvvgzUE | as amizades na vida adulta
+     2.406 | Transmitido há 1 dia |   172:19 | Rhema Neurosaúde           | _577PrrP_lg | Uma Vida Inteira Sem Saber: o TDAH no Adulto
+     1.104 |       há 3 h |    23:01 | becabrait                  | ZpjO3psAAm4 | Daily Vlog 2: Problemas da vida adulta, pombos e terapia KKKK
+       574 |     há 1 dia |    64:41 | Podcast Conexão - By Cinth | LDOvum_WdSg | A CRISE DOS 40, O TDAH NA VIDA ADULTA E A VIRADA APÓS O DIVÓRCIO | Samara Checon
+       417 | Transmitido há 2 dias |    85:52 | Academia do TDAH           | _GwnW8Jgx9s | Falando sobre TDAH na Vida Adulta - Live Semanal (25/11/26)
+       297 |    há 4 sem. |    10:26 | Arthur Pavani              | HKGevJfDoy8 | Os excessos da vida adulta refletem a falta na infância
+
+# c01 | "como era ser jovem nos anos 80" | filtro=ano | resultados=40 | longos=32 | mediana=187.812 | até 1 mil: 2 | 1 a 10 mil: 2 | 10 a 100 mil: 7 | 100 mil ou mais: 21
+ 2.027.489 |   há 2 meses |    27:22 | CANAL 80+ e Renda Sobre Co | WBwRrmJeQVc | AS MELHORES MÚSICAS DOS ANOS 80 | Uma Viagem no Tempo Para Relembrar os Grandes Clássicos
+ 1.607.684 |   há 4 meses |    12:51 | Canal 90                   | x03XDx2JEDs | Coisas Comuns dos Anos 80 e 90 que Hoje são CRIME! #4
+ 1.273.718 |   há 2 meses |    15:34 | Era Esquecida do Brasil    | 540WYF6EKJE | Como Era Viver no Brasil Durante a Ditadura Militar (1964–1985) Rotina, Repressão e Segredos
+   947.420 |   há 4 meses |     9:45 | Melodias do passado        | de0858yxzPE | 10 CANTORES DOS ANOS 80 QUE JÁ FALECERAM — E VOCÊ NÃO SABIA!
+   935.216 |   há 4 meses |    33:34 | QM Quem                    | 6vMavJizeu4 | 25 GALÃS DA GLOBO DOS ANOS 70 E 80 QUE NINGUÉM RECONHECE HOJE
+   795.568 |   há 2 meses |    18:46 | Memória Desbloqueada       | GYIbrSwlDT8 | 1999: Como Era a Vida no Brasil Antes dos Anos 2000? | Nostalgia dos Anos 90
+   709.130 |   há 2 meses |    24:54 | Nostalgia Raiz             | e9gt6B06Gjk | 22 Coisas dos ANOS 80 que Hoje Ninguém Acreditaria que Eram Normais!
+   542.806 |   há 5 meses |    21:33 | Memória do Brasil          | i9cgGDmxXTo | Como Era a Vida no Brasil em 1989? O Último Ano dos Anos 80
+   519.787 |   há 6 meses |    34:26 | QM Quem                    | tgCcY7zpT1s | 25 MUSAS DA GLOBO DOS ANOS 80 E 90 QUE NINGUÉM RECONHECE HOJE
+   414.782 |   há 4 meses |    18:58 | Crimes que Marcaram        | Put0ymzABGg | O CASO MAIS PERTURBADOR DOS ANOS 80 SOLUCIONADO EM 2026
+   389.523 |   há 8 meses |    16:16 | Memória do Brasil          | pgCySlBYKLM | Como Era Viver no Brasil em 1980? Salário, Preços, TV, Carros e Muito Mais
+   361.507 |   há 2 meses |     8:23 | TopUp                      | iaGD1GfYVoQ | A Era de Ouro: As 78 Atrizes Filipinas Mais Bonitas da Década de 1980
+
+# c02 | "como era ter 25 anos" | filtro=ano | resultados=40 | longos=22 | mediana=149.870 | até 1 mil: 3 | 1 a 10 mil: 5 | 10 a 100 mil: 3 | 100 mil ou mais: 11
+ 1.451.279 |   há 7 meses |    10:06 | Túnel Do Tempo TV          | ZH8XqbyHvKw | O Clone 25 Anos Depois No Túnel Do Tempo
+   734.942 |     há 1 dia |    26:27 | Contos da Vovó             | i1XGmq4PzY8 | O Dono Do Resort Se Disfarçou De Hóspede Pobre… E Viu O Que O Gerente Fazia Com Os Humildes
+   572.941 |     há 1 mês |    92:25 | Raí Saia Rodada            | TgC4GhM-pNg | SAIA RODADA 25 ANOS (Parte 1) - Rai Saia Rodada
+   414.980 |  há 11 meses |    22:51 | Cortes do ET e 1155 do ET  | Ya5LabphzNk | EXPLORANDO UM PC DE 25 ANOS ATRÁS COM WINDOWS 98! (Dá pra usar em 2026?)
+   363.331 |   há 3 meses |     5:01 | Musile Records e Rachel No | XXUjCowUhgU | Rachel Novaes – Ele Vem Pra Te Salvar | 25 Anos (Ao Vivo)
+   262.649 |   há 2 meses |    10:33 | Musile Records e Rachel No | hUlfHRQr4GM | Rachel Novaes e Fhop Music – Tudo Novo / Maranata | 25 Anos (Ao Vivo)
+   260.398 |  há 11 meses |    21:29 | CORTES do CASTRINHO        | tngVYc2u9s0 | por que os 25 a 30 anos são os PIORES ANOS de UM HOMEM | CORTES do CASTRINHO
+   209.013 |   há 6 meses |    98:44 | PortFilmes                 | ckVZTOM7h50 | Ele sobreviveu 25 anos isolado! | Filme de suspense | Filmes completos dublados
+   206.513 |   há 8 meses |    10:19 | Caio                       | pA8LjeWRc94 | 25 Anos, 0 Amigos, 0 Dinheiro, 0 Conquistas
+   194.172 |   há 2 meses |    33:10 | Elton Davel e Dicas Nova Y | 8D4AzZWnl8g | 11 de Setembro: 25 Anos Depois, a Ferida Continua Aberta
+   149.870 |   há 9 meses |    25:18 | Sociedade do Samba e TNT P | 4DfKXMsAijs | Sociedade do Samba 25 Anos Parte 1 (Completo)
+    70.941 |   há 2 meses |    89:59 | Amor de Bilionário         | JT1GGDcll6c | Virgem Aos 25 Anos Cai Nas Mãos Do Milionário Mais Poderoso Do País… E Sua Vida Muda Para Sempre
+
+# c03 | "seus pais na sua idade" | filtro=ano | resultados=40 | longos=20 | mediana=260.275 | até 1 mil: 1 | 1 a 10 mil: 2 | 10 a 100 mil: 4 | 100 mil ou mais: 13
+76.860.310 |   há 5 meses |     7:40 | Oldilla e MC Negão Origina | _qo2W3BcsiA | CUIDA DO PET - MCs Negão Original, Aaron Modesto, Willian, Iguinho CT, Du'l (Oldilla, Alladin)
+ 5.836.750 |   há 2 meses |     7:18 | Mc Iguinho Ct e Dj Aladin  | RybsazDc0NY | GRWM - Mc Iguinho Ct, MC Willian, MC LUUKY, MC GP, DU´L (DJ Aladin GDB) [Videoclipe Oficial]
+ 3.116.472 |     há 1 mês |   258:57 | Débora Aladim              | -8gzAYNfeXM | TODA A HISTÓRIA DO MUNDO PARA O ENEM (Débora Aladim)
+ 2.473.047 |   há 8 meses |   132:09 | Joel Jota e Andréa Vermont | CpthJwmTFxg | Como a SAÚDE MENTAL Sustenta o SUCESSO da Família (DRA. ANDRÉA VERMONT) | JOTA JOTA PODCAST #268
+ 1.123.566 |    há 2 sem. |    50:50 | Folha de S.Paulo           | RjE5H05O9KA | Flávio Bolsonaro concede entrevista exclusiva à Folha e admite não ter prova de fraude nas eleições
+   699.636 |   há 3 meses |     6:05 | Gabriel o Pensador         | 7jiPCFy-C3c | Gabriel O Pensador, Mano Brown - Pátria Que Me Pariu / Capítulo 4, Versículo 3 - Acústico 33 Anos
+   630.285 |   há 4 meses |    35:25 | Investidor Sardinha l Raul | 1s52GX25UKw | Você tem dinheiro suficiente para a sua idade?
+   448.272 |     há 1 mês |    75:23 | Como Você Fez Isso?        | U_KDK-CHFio | COMO NÃO DEIXAR A ELEIÇÃO DEFINIR O SEU FUTURO? | Flávio Augusto
+   391.854 |    há 5 dias |     5:15 | Dj Danny Albuquerque       | DZFwKj9mCd4 | Dance Se Souber atualizadas 2026 {tiktok}🎶💜
+   260.275 |   há 3 meses |    85:06 | Débora Aladim              | hApq0SEfJOE | IMPERIALISMO: A AULA MAIS COMPLETA DE TODOS OS TEMPOS (Débora Aladim)
+   209.282 |    há 7 dias |    88:45 | Romance Channel Brasil     | TeT4-4Hydxg | Mulher Ideal | Uma Vida Perfeita Escondia uma Família Desfeita 💔 Filmes Completos Dublados
+   203.462 |   há 5 meses |    25:10 | Universo Narrado           | PUUXsYTYBvM | Conselhos que eu daria para um jovem de 17 anos
+
+# c04 | "nossa geração não consegue comprar casa" | filtro=ano | resultados=40 | longos=34 | mediana=128.802 | até 1 mil: 11 | 1 a 10 mil: 3 | 10 a 100 mil: 3 | 100 mil ou mais: 17
+ 6.925.871 |   há 4 meses |     7:10 | MC IG 🔺                    | FjNtULOyItM | Contagem Regressiva 2 - Mc Ig, Mc Ryan SP, Mc J Vila, Mc Meno K, Mc Lele JP, Menó Prodígio (Dj TC)
+ 6.659.402 |   há 4 meses |    92:02 | LUCAS TYLTY e mais 2       | HNg_PygSX9Y | Ronaldo, Romário, Baggio e mais: títulos, dramas e histórias nunca contadas | FUTEBOL LEGENDS TALKS
+ 6.230.592 |  há 10 meses |     6:17 | Ministério Gerados pela Im | YquwfjrI-FE | Odres Novos // Luau da Imaculada II
+ 3.882.961 |   há 9 meses |     6:22 | Todah Music                | K8UyvH4RQ_E | Thiago Brito | Minha Geração [Clipe Oficial]
+ 1.336.239 |   há 5 meses |    41:54 | O Primo Rico               | B0IRXCb6NTM | A GERAÇÃO QUE NÃO VAI TER CARRO, CASA E NÃO VAI SE APOSENTAR
+ 1.181.505 |   há 3 meses |     6:36 | Todah Music e Kailane Frau | -szYm5aismQ | Kailane Frauches | Geração dos Inconformados [Clipe Oficial]
+ 1.106.212 |   há 8 meses |     6:10 | Todah Lyrics               | QY736zcDh7U | Thiago Brito | Minha Geração [Video Letra]
+ 1.084.541 |   há 4 meses |    20:28 | Canal Top10                | vPwfjl3EXbA | Por Que a Vida Adulta Ficou Inacessível Para a Geração Z?
+   483.680 |   há 7 meses |    27:55 | Gêmeos Investem            | u2SEKlrC8TM | POR QUE ESSA GERAÇÃO NÃO CONSEGUE TER NADA!
+   290.136 |   há 3 meses |    10:48 | Isa Vasconcellos           | mBFnvZKt_gg | A nossa geração precisa de mais habilidades.
+   249.317 |     há 1 mês |     8:09 | Ministério Gerados pela Im | gmmN9lIrpqg | Um Grito feat. Padre Renné Vianna // Casa de Oração - O Profeta e o Levita
+   223.465 |   há 2 meses |    17:21 | Davi Moura                 | p2NdnxV9g0U | O MAIOR LUXO da nossa geração é a PAZ: Pilates, Café, Mercado, Lida
+
+# c05 | "morar com os pais aos 30" | filtro=ano | resultados=40 | longos=38 | mediana=40.532 | até 1 mil: 8 | 1 a 10 mil: 6 | 10 a 100 mil: 10 | 100 mil ou mais: 14
+17.969.935 |   há 2 meses |    59:47 | Drew Binsky                | V0ZRVUdIf7s | Esta Cidade Americana Fica A 36 Milhas Da Rússia
+ 2.239.308 |  há 11 meses |    23:12 | DW Brasil                  | 051avQ_X_7g | Sofrendo no país mais feliz do mundo
+ 1.742.100 |     há 1 mês |    21:28 | Cristiano e Rejanny | Vida | 1dJ9JXdA46Y | 6 MESES DEPOIS: VALEU A PENA MUDAR PRO PARAGUAI?
+ 1.127.900 |   há 6 meses |    15:24 | Barney San                 | K7e2M2sjUL0 | Como Eu Juntei Dinheiro pra ir Embora do Brasil
+   664.795 |     há 1 mês |    65:04 | AchismosTV e PLB Importado | NuI9Plz7s6I | COMO É MORAR NO ÁRTICO? | #3CONTINENTES #143
+   569.665 |    há 4 sem. |    23:51 | Atila Iamarino             | B6ULA4eUS9M | Porque estamos pior que nossos pais
+   542.412 |   há 4 meses |    24:54 | Via Infinda                | r3vMICB_ZlI | Espanha x Portugal - Qual Melhor País para Brasileiro Morar
+   529.704 |   há 7 meses |    10:10 | Curingola                  | qBj6KU_bey0 | Morar SOZINHO com 17 anos, Não é como você pensa...
+   390.947 |   há 3 meses |    31:39 | Investidor Sardinha l Raul | L6cP9Y6aUE4 | ANTES DE SAIR DO BRASIL, ASSISTA A ESTE VÍDEO
+   264.821 |  há 11 meses |    11:43 | Danizin                    | i4oXjf5VC8c | O mínimo para morar sozinho (até você consegue)
+   199.833 |  há 11 meses |     9:22 | Lau Pontelli               | 6kCyHrnQ8YA | SAIR DO BRASIL em 2026: 4 Países com Vistos Fáceis
+   197.581 |   há 6 meses |     9:22 | Breno Nogueira             | j9V5VQs1K-w | quanto dinheiro tem que juntar pra sair da casa dos pais? (para os jovens)
+
+# c06 | "tenho 30 anos e não tenho nada" | filtro=ano | resultados=40 | longos=30 | mediana=93.572 | até 1 mil: 3 | 1 a 10 mil: 5 | 10 a 100 mil: 8 | 100 mil ou mais: 14
+ 5.574.839 |   há 7 meses |    38:08 | Felipe Rodrigues           | u-k_nXimd2E | Felipe Rodrigues - O Maior Amor | DVD Completo (Ao Vivo)
+ 4.812.009 |   há 7 meses |     7:05 | BRASAS Music e mais 5      | 2c8sTx8oC4I | TUDO É PERDA / EU SÓ QUERO TUA PRESENÇA - FELIPE RODRIGUES | CAROL BRAGA | BRASAS (Ao Vivo)
+ 2.825.383 |  há 11 meses |    61:01 | Canção & Louvor e Todah Mu | OdoElxsHDzU | Canção & Louvor | DVD 30 anos [Completo]
+ 2.320.801 |  há 10 meses |     5:57 | Daniel & Samuel            | rNqFWdd2J14 | Daniel & Samuel - MARCAS DE BATALHAS (DVD 30 Anos | LEGADO)
+ 2.178.497 |  há 11 meses |   109:49 | Daniel & Samuel            | zTgXvwcpnUU | Daniel & Samuel - 30 Anos | LEGADO (DVD Completo)
+ 1.689.745 |   há 8 meses |   178:30 | MK MUSIC e EyshilaOficial  | hAgQ9eZRxz0 | Eyshila - DVD 30 anos (Ao Vivo) (MK Music)
+ 1.465.134 |  há 10 meses |     5:14 | Daniel & Samuel            | 0R9rn8QC7sU | Daniel & Samuel - VIÚVA SEM NADA (DVD 30 Anos | LEGADO)
+ 1.426.785 |   há 9 meses |     6:30 | MK MUSIC e mais 2          | BVYGZ6V6sxU | Eyshila e Midian Lima - Posso Clamar + Não Pare (Ao Vivo) (Clipe Oficial MK Music)
+   791.227 |  há 10 meses |     6:09 | Daniel & Samuel            | GnYvvMVZFgE | Daniel & Samuel - VOCÊ É ESPECIAL (DVD 30 Anos | LEGADO)
+   577.674 |  há 11 meses |     5:13 | MK MUSIC e EyshilaOficial  | FPmUUpRUyrk | Eyshila e Liz Lanne - Deus No Controle + Milagre (Ao Vivo) (Clipe Oficial MK Music)
+   410.320 |   há 4 meses |    11:09 | Eslen Delanogare           | r_zImvSQhy4 | Se você tem 30 anos, assista a isto...
+   262.649 |   há 2 meses |    10:33 | Musile Records e Rachel No | hUlfHRQr4GM | Rachel Novaes e Fhop Music – Tudo Novo / Maranata | 25 Anos (Ao Vivo)
+
+# c07 | "tenho 25 anos e não tenho nada" | filtro=ano | resultados=40 | longos=24 | mediana=173.978 | até 1 mil: 7 | 1 a 10 mil: 2 | 10 a 100 mil: 2 | 100 mil ou mais: 13
+52.392.458 |   há 8 meses |     6:37 | Todah Music e Valesca Mays | xkQCzSNRGCs | Valesca Mayssa | Não Me Deixe Esquecer [Clipe Oficial]
+ 5.574.839 |   há 7 meses |    38:08 | Felipe Rodrigues           | u-k_nXimd2E | Felipe Rodrigues - O Maior Amor | DVD Completo (Ao Vivo)
+ 4.812.009 |   há 7 meses |     7:05 | BRASAS Music e mais 5      | 2c8sTx8oC4I | TUDO É PERDA / EU SÓ QUERO TUA PRESENÇA - FELIPE RODRIGUES | CAROL BRAGA | BRASAS (Ao Vivo)
+ 2.611.852 |   há 9 meses |    52:41 | Joao Curry                 | hWwLUEZbH94 | Passei 24 Hrs Com um Bilionário Para Entender a Riqueza - Iman Gadzhi
+   630.285 |   há 4 meses |    35:25 | Investidor Sardinha l Raul | 1s52GX25UKw | Você tem dinheiro suficiente para a sua idade?
+   363.331 |   há 3 meses |     5:01 | Musile Records e Rachel No | XXUjCowUhgU | Rachel Novaes – Ele Vem Pra Te Salvar | 25 Anos (Ao Vivo)
+   331.359 |   há 3 meses |     5:57 | Musile Records e Rachel No | FXq8_yP_mtY | Rachel Novaes – Confiar / Tu és Fiel, Senhor | 25 Anos (Ao Vivo)
+   262.649 |   há 2 meses |    10:33 | Musile Records e Rachel No | hUlfHRQr4GM | Rachel Novaes e Fhop Music – Tudo Novo / Maranata | 25 Anos (Ao Vivo)
+   260.398 |  há 11 meses |    21:29 | CORTES do CASTRINHO        | tngVYc2u9s0 | por que os 25 a 30 anos são os PIORES ANOS de UM HOMEM | CORTES do CASTRINHO
+   217.879 |   há 6 meses |     9:51 | SouCadarSouCaveira. e MENT | w0E_NjFuXjg | Se eu tivesse 18 a 25 anos, faria isso
+   206.513 |   há 8 meses |    10:19 | Caio                       | pA8LjeWRc94 | 25 Anos, 0 Amigos, 0 Dinheiro, 0 Conquistas
+   173.978 |     há 1 mês |     5:25 | O Legado                   | QVTLocA6M3U | Rodriguinho, Gaab, Mr. Dan - Nem Ai/ Não Tem Hora/ Dividido [Legado - Só Agradecer]
+
+# c08 | "como era a vida antes do celular" | filtro=ano | resultados=40 | longos=25 | mediana=237 | até 1 mil: 18 | 1 a 10 mil: 3 | 10 a 100 mil: 2 | 100 mil ou mais: 2
+   615.851 |     há 1 mês |    18:21 | Dyllan Johnny              | WXKQSe5OV9U | Era realmente o maldito celular | Parei de existir e comecei a viver (fora das telas)
+   194.872 |    há 2 dias |    13:14 | Shenz Technology           | LZXc9TR2K-U | A Huawei ABANDONOU o Android e CHOCOU o Google e a Apple com seu Novo Sistema
+    89.378 |    há 5 dias |    17:14 | Imagina Só                 | CCU6twmecZk | E se você NASCESSE na pré-história com TODAS as memórias de 2026?
+    11.254 |   há 2 meses |    22:43 | Raridades                  | ikAY2uFOT94 | PARECE QUE FOI ONTEM, A VIDA ANTES DO CELULAR! NOSTALGIA, RECORDAÇÕES DE OUTRA ÉPOCA!
+     8.843 |   há 7 meses |     8:21 | PodPeople - Ana Beatriz Ba | TDFMvtks2rk | Celular, Dopamina e Filhos: Como Educar na Era Digital? | ANA BEATRIZ
+     4.269 |   há 2 meses |    11:48 | Canal Do Lauro             | 1EBQmbI7vHA | Antes dos Smartphones o mundo era melhor (o celular estragou tudo)
+     2.694 |  há 10 meses |    20:14 | LEMBRANÇAS PASSADAS        | wv0SnLhzUSU | Antes do Celular: Como Era Crescer nos Anos 70, 80 e 90
+       526 |    há 3 sem. |    24:12 | Calendário Antigo          | ySf_g3NZCw4 | 2003: Como Era a Vida no Brasil Quando o Celular Só Servia para Ligar? | Nostalgia dos Anos 2000
+       505 |   há 4 meses |    17:28 | Fazer Conexões             | JQCFXkJuu4M | Por Que a Vida Era Melhor Antes do Celular? (O Real Motivo do Seu Cansaço)
+       401 |     há 1 mês |    11:08 | Vinisuki                   | _3cNiB-vELk | Quando Ter um Celular Era um Luxo 📱 | Nostalgia dos Anos 2000
+       318 |    há 2 sem. |    15:58 | O Tempo de Antes           | oorFKO_kikc | 1991: Como era um dia de escola no Brasil antes do celular
+       279 |    há 2 sem. |    17:14 | Bola de Meia               | h8V2dlye7Dk | 1984: ¿Como Era a Vida no Brasil Antes do Celular?
+
+# c09 | "como era dormir na idade média" | filtro=ano | resultados=40 | longos=40 | mediana=36.374 | até 1 mil: 4 | 1 a 10 mil: 6 | 10 a 100 mil: 24 | 100 mil ou mais: 6
+   332.907 |   há 9 meses |    39:30 | Durma no Passado           | pu4VOIeP6ys | COMO era SOBREVIVER ao INVERNO na IDADE MÉDIA (FRIO e MUITA DIFICULDADE) | Durma no Passado
+   238.384 |   há 8 meses |   168:34 | Durma em Contos            | nVzqd6SlKf8 | 50 Coisas Normais em 1800 que Hoje Parecem Absurdas
+   203.784 |   há 3 meses |    19:29 | Noites do Passado          | 7WWvUCuzlXU | DORMIR na Idade Média Podia te MATAR? | Noites do Passado
+   133.979 |  há 11 meses |   156:56 | Descanse com Histórias     | 0jY_MDBqGNc | Durma Com História | Como sobreviviam às noites geladas nos invernos da Inglaterra medieval?
+   130.489 |   há 2 meses |   160:02 | Durma em Contos            | 2wm0UR0G91U | O Mistério das Noites Medievais: Como Era Sobreviver ao Breu Total na Idade Média
+   105.978 |   há 9 meses |    43:22 | ESCURIDÃO MEDIEVAL         | dd-ra43KkCw | COMO A GENTE DORMIA NA IDADE MÉDIA A -50°C GRAUS SEM MORRER DE FRIO
+    99.780 |   há 5 meses |   121:33 | Durma em Contos            | 8Af2mGrfFiw | Como Era a Noite em uma Comunidade Medieval (De Verdade)
+    96.339 |  há 11 meses |   187:36 | Histórias Chatas Para Dorm | ggagibWlwtY | Costumes Medievais Malucos Explicados (Faz Muito Sentido) 🧠
+    89.672 |     há 1 mês |    27:39 | Noites do Passado          | b_wUWeilK3s | Por que DORMIR no INVERNO era tão DIFÍCIL na Idade Média? | Noites do Passado
+    86.112 |  há 11 meses |   177:03 | Descanse com Histórias     | R0OQ-Rz2IdU | Durma Com História | Como os mercadores medievais dormiam nas estradas durante os invernos rigorosos
+    82.337 |   há 9 meses |    29:38 | Diários Medievais          | Jf8ql2-6-9A | O motivo surpreendente pelo qual os medievais dormiam em dois turnos
+    77.317 |  há 11 meses |   215:37 | O Paleontólogo Sonolento   | JiiU9yhJG7s | Como os Soldados Medievais Sobreviviam às Noites Mais Frias nos Castelos | Documentário Para Dormir
+
+# c10 | "como era casar na idade média" | filtro=ano | resultados=40 | longos=37 | mediana=1.016 | até 1 mil: 18 | 1 a 10 mil: 9 | 10 a 100 mil: 6 | 100 mil ou mais: 4
+   710.402 |  há 11 meses |   139:47 | Passeio Pelos Filmes       | U3kLyMU85Hw | O filme baseado em uma história real! | Drama, fantasia | Filmes completos dublados
+   536.813 |   há 2 meses |     6:48 | Canal Ana Hickmann e Canal | xXguRFiMB2w | CHEGOU O DIA DO NOSSO CASAMENTO! | Ana Hickmann e Edu Guedes
+   222.702 |     há 1 mês |    31:50 | Elite Mundial              | c4ASo-NEpdQ | Quem é Miranda, A Mulher Que Esperou 20 Anos Para Se Casar Com Julio Iglesias?
+   170.230 |  há 10 meses |    20:47 | Vestígios da Bíblia        | jxSZP935XJY | Como Eram os Casamentos no Tempo de Jesus Há 2.000 Anos - Documentário Bíblico
+    88.422 |   há 9 meses |   150:01 | Relatos para Dormir        | xWwVw5TRv34 | Así era el matrimonio en la Edad Media | Historia para Dormir
+    62.088 |   há 2 meses |    20:46 | Before 2000s               | reRx0XpcqJg | Como era realmente casar na Idade Média (1415)
+    36.374 |     há 1 mês |   108:46 | Durma Com História Chata   | cOJcQKQZU5E | Como Era Cuidar da SAÚDE na IDADE MÉDIA
+    33.631 |   há 3 meses |    81:54 | Durma Com História Chata   | JyAQhEfAtg8 | O Destino das "SOLTEIRONAS" na Inglaterra Vitoriana
+    30.704 |   há 2 meses |   118:37 | Durma Com História Chata   | 8BuyzgR1cfE | Como Era CASAR na Idade Média (Spoiler: Romance Era o Menor dos Problemas)
+    18.354 |    há 2 dias |    24:47 | Santuário dos Mártires     | SHHL4InNAzI | 25 de Novembro - Santa Catarina de Alexandria: Joana d’Arc Contava Que Ouvia a Voz Dela
+     5.597 |   há 8 meses |    15:24 | Histórias Medievais        | 0OtV2LsGwfA | Veja como ficam 16 gerações de casamentos entre parentes na Idade Média...
+     3.875 |   há 2 meses |    10:18 | Before 2000s               | FTJojwtEI9U | Depois do Casamento — A Brutal Realidade da Vida de uma Mulher Medieval (1405)
+
+# c11 | "como era ser adolescente na idade média" | filtro=ano | resultados=40 | longos=35 | mediana=35.604 | até 1 mil: 6 | 1 a 10 mil: 8 | 10 a 100 mil: 6 | 100 mil ou mais: 15
+ 3.681.544 |   há 8 meses |    11:21 | Giuliana Mafra             | HSkoBls1u5E | as PIORES FOTOS da minha ADOLESCÊNCIA
+ 3.047.709 |    há 3 sem. |    84:37 | Canal Foco                 | Gxxh7GUnmfM | 1 GAMER VS 30 MÃES | Ft. PAULINHO O LOKO
+ 2.431.298 |   há 8 meses |    30:49 | Ismael                     | YLa0bImbNJM | Chá revelação de ADOLESCENTE
+ 2.254.883 |   há 5 meses |    35:42 | Aqueles Caras              | eUQmTd5We7c | QUEM FOI PAI JOVEM?
+ 1.015.012 |   há 3 meses |    22:47 | Tinocando TV               | ygz-z8KytkY | a HISTÓRIA de BALDUÍNO IV, o REI LEPROSO
+   558.858 |   há 5 meses |    28:25 | Tinocando TV               | gUkanoGPO0s | JOANA D'ARC, a HISTÓRIA COMPLETA
+   352.003 |   há 5 meses |    60:23 | Débora Aladim              | 9weu53jUEPw | EGITO ANTIGO: AULA COMPLETA COM CURIOSIDADES! (Débora Aladim)
+   343.811 |   há 9 meses |   102:43 | CinemaPlanetário           | VI45OOOpXec | Um filme sobre amizade, família e amor | Um adolescente com toda a vida pela frente!
+   306.681 |   há 7 meses |    10:29 | Garota Radiante            | URLq33cpD1I | 10 dicas ESSENCIAIS que toda PRÉ- ADOLESCENTE precisa saber ✨( não pule isso ) 
+   274.296 |   há 3 meses |    89:42 | CineMax Português          | XfDe8tR-xQ8 | ⚔️ Um Adolescente Viajou no Tempo... e Virou a ÚNICA ESPERANÇA de um Reino! | Filme de Família
+   271.718 |   há 3 meses |   125:36 | CineLaranja                | kNxPB2cc1WU | ⚡ Um adolescente do futuro ficou preso na Idade Média sem chance de voltar | FILME DE AVENTURA
+   252.228 |   há 2 meses |    89:42 | CinemaPlanetário           | J3G3-SSo3pk | 😨 A mágica viagem ao Reino de Camelot: espadas, princesas e muita confusão | FILME COMPLETO gratis
+
+# c12 | "como era ser mulher na idade média" | filtro=ano | resultados=40 | longos=39 | mediana=1.500 | até 1 mil: 18 | 1 a 10 mil: 10 | 10 a 100 mil: 3 | 100 mil ou mais: 8
+   869.118 |   há 5 meses |    20:51 | Mack e mais 2              | NcITexwM0Fg | Como as mulheres da antiguidade lidavam com a menstruação?
+   778.022 |   há 6 meses |    26:53 | A Modista do Desterro      | rsFR1PX9UZA | AS PESSOAS FEDIAM ANTIGAMENTE? | A verdade que ninguém vai te contar
+   734.506 |    há 4 sem. |    68:53 | Ampulheta                  | qH45eSbWHaA | RESUMO DA IDADE MÉDIA
+   437.095 |   há 8 meses |    23:05 | Reconstrução Histórica     | y9HduOtAzz4 | Como Era Viver em uma Casa Vitoriana na Inglaterra (1880)
+   287.951 |   há 4 meses |    36:46 | Tinocando TV               | WPV4lEaMMjg | um TOUR pelas MARAVILHAS do RENASCIMENTO
+   271.692 |    há 7 dias |    23:30 | Minuto Em Foco             | 3c3Q5pK0k3Q | Os Solteiros Que os EUA Escondem. Como Vivem?
+   208.251 |   há 7 meses |   129:41 | Durma em Contos            | hv0LDL17_cA | Como Era a Vida no Brasil nos Anos 1800 (De Verdade)
+   101.291 |  há 10 meses |    15:45 | Registro Medieval          | UX9UcehgumM | A VERDADE PERTURBADORA: Por Que Ser Rainha Na Idade Media Era Um PESADELO
+    27.010 |     há 1 dia |    21:39 | A Modista do Desterro      | UA6lwtls0_o | A ORIGEM POLÊMICA DO SALTO ALTO | Do cavalo à passarela 👠
+    18.354 |    há 2 dias |    24:47 | Santuário dos Mártires     | SHHL4InNAzI | 25 de Novembro - Santa Catarina de Alexandria: Joana d’Arc Contava Que Ouvia a Voz Dela
+    15.512 |   há 6 meses |    19:53 | Reconstrução Histórica     | 8QkbWsHPKec | Como Era a Vida de uma Rainha na França no ano de 1500 — Luxo e Pressão
+     9.023 |   há 7 meses |    36:46 | Walter Reconstructs Histor | pUPwZMooGcQ | Como era realmente a vida de uma menina na Idade Média — A verdade brutal
+
+# c13 | "como era ser pobre na idade média" | filtro=ano | resultados=40 | longos=39 | mediana=27.244 | até 1 mil: 16 | 1 a 10 mil: 1 | 10 a 100 mil: 12 | 100 mil ou mais: 10
+ 2.656.856 |   há 7 meses |    31:33 | Neagle                     | eZ3b2reJji0 | Como é a Cidade Mais Pobre dos EUA
+ 1.562.334 |  há 11 meses |    13:56 | Ricardo Molina USA         | 9sGrsdyOiYI | COMO VIVE O POBRE NOS EUA?
+ 1.100.729 |   há 7 meses |    29:03 | Breno Perrucho - Jovens de | ohaOfNQUD_0 | Quanto você precisa para não ser pobre em NENHUM lugar do mundo?
+   915.642 |  há 10 meses |    16:57 | Primo Pobre                | -GjWiAvKbaw | COMO SAIR DA POBREZA em UM ANO
+   734.506 |    há 4 sem. |    68:53 | Ampulheta                  | qH45eSbWHaA | RESUMO DA IDADE MÉDIA
+   558.698 |   há 9 meses |    26:34 | Primo Pobre                | 2WJXm9VSgII | 12 LIÇÕES RÁPIDAS pra SAIR DA POBREZA
+   190.619 |   há 9 meses |    17:45 | Reconstrução Histórica     | JIXJ5GbZ6rs | Por Que As Choças Dos Camponeses Medievais Não Congelavam — Nem Durante A Pequena Idade Do Gelo
+   186.361 |   há 7 meses |    18:56 | Jessica Sousa              | KxQw5vjNPoA | RICO VS POBRE NA PAPELARIA (Jéssica Sousa)
+   165.844 |   há 8 meses |    20:39 | Reconstrução Histórica     | qHg7fm_MGnQ | Vida na Inglaterra no Século XIII: Sem Quartos, Sem Privacidade, Famílias Dormiam em Um Único Cômodo
+   127.172 |   há 5 meses |   143:26 | Minissérie do Deus Dragão  | 3HbEsN_mxnA | Ele acorda na era da fome,ativa sistema de sobrevivência e sustenta 5 filhas deslumbrantes!
+    99.780 |   há 5 meses |   121:33 | Durma em Contos            | 8Af2mGrfFiw | Como Era a Noite em uma Comunidade Medieval (De Verdade)
+    96.339 |  há 11 meses |   187:36 | Histórias Chatas Para Dorm | ggagibWlwtY | Costumes Medievais Malucos Explicados (Faz Muito Sentido) 🧠
+
+# c14 | "e se você acordasse" | filtro=mes | resultados=39 | longos=36 | mediana=2.930 | até 1 mil: 15 | 1 a 10 mil: 6 | 10 a 100 mil: 9 | 100 mil ou mais: 6
+ 1.840.414 |    há 2 sem. |    16:31 | Cardio DF — Cardiologia e  | r2MQc5zgpgQ | Os Primeiros 30 Minutos Depois de Acordar Decidem Se Você QUEIMA ou ACUMULA Gordura na BARRIGA!
+   748.893 |    há 2 sem. |    13:59 | Imagina Só                 | ytSjyQin8iY | E se você nascesse em 1340 com TODAS as memórias de 2026?
+   702.028 |    há 2 sem. |     5:39 | Mundo Curioso S2           | ehT7bq_S7qQ | E Se Você Fosse o Único Homem Numa ilha de 100 Espartanas
+   356.917 |    há 2 sem. |     8:41 | E Se Fosse Você? e mais 2  | INqSZPa2PEI | E Se Você ACORDASSE no Brasil de 1500?
+   264.612 |    há 6 dias |    14:35 | E Se?                      | JP5OLOBmd0k | E se você acordasse todo dia com um poder DIFERENTE?
+   182.157 |     há 1 mês |     6:04 | ComoAconteceu?             | Tc1whDl856A | E se você acordasse no jardim de infância com todas as memórias?
+    96.087 |    há 6 dias |    17:36 | O Mundo e Tudo ao Redor e  | UDZEJ1QSu3U | E Se Você Acordasse no Ano 1.000.002.026?
+    93.385 |    há 5 dias |    27:03 | Você & Seu Crush           | kKUhVCh7MH8 | E Se Você Acordasse 10.000 Anos Atrás com Seu Crush?
+    83.117 |    há 6 dias |    14:31 | Você ao Extremo            | -TcttACOZhE | E SE Você Tivesse QI INFINITO como o PIOR JOGADOR do BRASILEIRÃO?
+    74.346 |    há 3 dias |     9:37 | Supondo                    | Sr0eyzur-Rc | E se você acordasse 20.000 ANOS no FUTURO?
+    32.503 |    há 2 sem. |    17:11 | Realidade em Pane          | sLLMvMeEj90 | E Se Você Acordasse na Época da Peste Negra?
+    20.506 |   há 10 dias |    15:26 | Imagina Só                 | n_6Hf2vwJZU | E se você VOLTASSE pra 1939 com TODAS as memórias?
+
+# c15 | "por que não tenho amigos" | filtro=ano | resultados=40 | longos=34 | mediana=365 | até 1 mil: 19 | 1 a 10 mil: 6 | 10 a 100 mil: 4 | 100 mil ou mais: 5
+   620.178 |   há 4 meses |    20:28 | ESPELHO DA MENTE           | MmMH0QIEyvA | Por que não ter amigos é o estágio final do tipo de personalidade mais raro — Carl Jung
+   314.153 |   há 9 meses |    36:24 | Hilda Flávia Fernandes     | zZw-K-Tmxxo | EU NÃO TENHO AMIGOS... Vou te explicar por quê.
+   269.647 |   há 3 meses |    21:14 | Hilda Flávia Fernandes     | N6M__sXW6v8 | O poder secreto de quem não tem amigos
+   181.027 |   há 5 meses |    14:28 | bárbara                    | KHY5dtSpbIQ | a verdade sobre pessoas que não tem amigos.
+   170.644 |   há 3 meses |    13:33 | Filosofia Infinita         | blhPy9hQS_o | Eu não tenho um melhor amigo
+    58.953 |   há 2 meses |    35:07 | By Valéria Santana         | Sauvs6mrucI | POR QUE eu não tenho mais AMIZADES? Tenho 35 ANOS e NÃO Tenho Amigas… Vou te explicar porquê.
+    54.945 |   há 6 meses |    49:36 | Daniela Felisberto         | EB5Lrr8U3X0 | Não tenho amigas pra sair... Um PAPO sobre AMIZADE...︱por Daniela Felisberto
+    46.053 |  há 11 meses |    30:26 | Lucilene Silva             | Lnppo7__d-8 | PORQUE eu ESCOLHI viver isolada: sem AMIGAS e sem redes sociais!
+    41.733 |   há 8 meses |    15:14 | Thiago Hora                | ltNErxuc0gk | POR QUE EU NÃO TENHO MAIS AMIZADES? E POR QUE VOCÊ TAMBÉM NÃO DEVERIA TER...
+     8.005 |   há 2 meses |     9:23 | Barsotti Vive              | 8QxvX64dt8A | EU NÃO TENHO AMIGOS
+     7.969 |      há 19 h |    16:59 | Brunabiaaraujo             | 4CtvYLt3hak | Por que Eu NÃO TENHO AMIGOS e Sou Feliz Assim
+     7.388 |     há 1 mês |    29:47 |  Gata Trans Todo Dia       | oIJC3V_ITFU | 💔 POR QUE EU NÃO TENHO AMIGOS? 😔 Minha realidade e o desabafo que eu precisava fazer!
+
+# c16 | "geração z não quer trabalhar" | filtro=mes | resultados=40 | longos=39 | mediana=380 | até 1 mil: 21 | 1 a 10 mil: 4 | 10 a 100 mil: 8 | 100 mil ou mais: 6
+ 1.209.175 |    há 2 sem. |     9:55 | UOL Prime  e UOL           | uDr194H72l8 | Por que os jovens chineses estão desistindo de trabalhar? O fenômeno "tang ping"
+   277.388 |    há 9 dias |    17:58 | Nerds de Negócios          | pP2aLQZCKW4 | POR QUE A GERAÇÃO Z NÃO QUER TRABALHAR?
+   267.633 |   há 10 dias |    13:29 | Maurício Meirelles         | U8LNxPSv3XQ | A GERAÇÃO Z SOBREVIVERIA AOS ANOS 2.000?
+   154.524 |   há 11 dias |    16:43 | Samuel Baum                | bJcGhfIbXaU | Por que a GERAÇÃO Z não gosta de BALADAS?
+   119.569 |   há 10 dias |    20:03 | Gêmeos Investem Podcast    | oiT-P14Qf1g | GERAÇÃO Z NÃO GUARDA NENHUM DINHEIRO…
+   103.847 |    há 2 sem. |    12:46 | Edson Castro [Oficial]     | j08TVgssFCk | A GERAÇÃO Z NÃO SABE GUARDAR DINHEIRO?
+    97.287 |    há 6 dias |     8:12 | Arquivos do Peter          | y-vtdC-vV4w | GERAÇÃO Z inventa "FÉRIAS SILENCIOSAS" algo que NENHUMA GERAÇÃO anterior PENSOU (contém IRONIA)
+    64.053 |   há 10 dias |    38:12 | Bruno Baroni               | tCXxhaof0Bw | A GERAÇÃO Z NÃO QUER TRABALHAR OU ENTENDEU TUDO? - Bruno Baroni
+    57.374 |    há 2 sem. |    25:34 | Belén Lión                 | vNqTN_qlGPE | Por que a GERAÇÃO Z não quer mais TRABALHAR?
+    43.870 |    há 3 dias |    21:12 | exame                      | hRQHLSyIrz4 | Para geração Z, sair de casa nunca custou tão caro | Logo na minha vez
+    43.257 |    há 5 dias |    12:04 | Arquivos do Peter          | 4DgIgihMGWE | FACULDADE VS. TRABALHO MANUAL: POR QUE A GERAÇÃO Z ESTÁ MUDANDO DE LADO
+    40.919 |    há 3 sem. |     9:24 | Joel Paviotti              | Fb_S67sYlFk | PQ A GERAÇÃO Z C4GA PRO MERCADO DE TRABALHO?
+
+# c17 | "trabalho rotina vazio vida adulta" | filtro=ano | resultados=40 | longos=35 | mediana=325 | até 1 mil: 21 | 1 a 10 mil: 2 | 10 a 100 mil: 5 | 100 mil ou mais: 7
+ 7.926.154 |   há 2 meses |     7:17 | Lipinho                    | X1e8yRJIGOo | Veterano 2 - Lipinho, Surfista, Ryuchi, RZ, Vinicin, Caio Luccas e Chefin (Prod Ian Durso e Mvzza)
+   730.600 |   há 6 meses |    21:52 | Dyllan Johnny              | WSoo94KPYzM | quando você abraça a incerteza, a vida se torna mais fácil
+   562.267 |  há 10 meses |    10:23 | Manual da Mulher Moderna e | q9xJQ7hQEP8 | Em 21 dias o seu Cérebro MUDA Hábitos, Vence VÍCIOS e muda de vida | Dra. Andréa Vermont
+   552.238 |  há 11 meses |    11:36 | PodPeople - Ana Beatriz Ba | KysSYbKvO5w | 72 Horas Sem Celular: O Que Isso Faz Com Seu Cérebro? - Podpeople Inverso com Dra. Ana Beatriz
+   469.346 |  há 11 meses |    20:51 | Manual da Mulher Moderna   | 9EVF00bL5dw | A Fase Mais Importante da Formação Emocional dos Filhos | Andrea Vermont
+   458.356 |   há 9 meses |    62:19 | PodPeople - Ana Beatriz Ba | QxIs9AUxSyY | Traumas Infantis e o Impacto na Vida Adulta - PODPEOPLE INVERSO COM DRA. ANA BEATRIZ | Ep. 028
+   170.551 |  há 10 meses |    17:43 | Nós da Questão             | N3dY_yFfwu0 | A VIDA NÃO TEM SENTIDO: E ISSO PODE TE SALVAR! | Marcos Lacerda, psicólogo
+    92.753 |    há 3 sem. |    14:44 | CORTES do CASTRINHO        | XGwRq5FYENk | TRABALHO, ROTINA E O VAZIO DA VIDA ADULTA | CORTES do CASTRINHO
+    46.053 |  há 11 meses |    30:26 | Lucilene Silva             | Lnppo7__d-8 | PORQUE eu ESCOLHI viver isolada: sem AMIGAS e sem redes sociais!
+    26.805 |  há 11 meses |    20:44 | Dr. Bruno Salles, PhD | Ps | ivGN0YHb4RA | Por que um ÚNICO compromisso TRAVA seu DIA inteiro com TDAH | A Neurociência da Paralisia de Espera
+    18.198 |     há 1 mês |    12:24 | PodPeople - Ana Beatriz Ba | azuYm6UI87s | Depressão e traumas familiares: por que sinto um VAZIO? - PodPeople Inverso com Dra. Ana Beatriz
+    12.696 |     há 1 mês |     8:07 | PodPeople - Ana Beatriz Ba | MlWUQXbPVPs | Medo de ser JULGADO: por que você analisa tudo o que fala? - PodPeople Inverso com Dra. Ana Beatriz
+
+# d01 | "como era ser criança nos anos 2000" | filtro=ano | resultados=40 | longos=30 | mediana=347 | até 1 mil: 20 | 1 a 10 mil: 0 | 10 a 100 mil: 7 | 100 mil ou mais: 3
+ 1.542.880 |   há 9 meses |    11:19 | Xinglau                    | A30RDC16UdY | LIGA MISTÉRIO VOLTOU PARA 2016 *nostálgico
+   289.252 |   há 9 meses |    33:52 | Bruno Rataque              | hFrXpnmwRHc | A INFÂNCIA DOS ANOS 2000 REALMENTE FOI DIFERENTE
+   178.420 |   há 7 meses |    21:53 | Samuel Baum                | s4r7pr2cA_o | Por Que a Vida Parecia Melhor Antigamente?
+    84.325 |   há 2 meses |    10:39 | Nostalgia anos 90          | UrhpIsse7B4 | Por que DOMINGO À NOITE nos anos 2000 parecia MAIS TRISTE quando éramos crianças?
+    79.469 |   há 7 meses |    26:23 | Bento Ribeiro | Chapado Cr | RY8h8YnPxsw | O PIOR FILME DE TERROR dos anos 2000...
+    41.867 |   há 5 meses |    17:24 | Louie Ponto                | cmwCy8nHvBw | eu vivi como nos anos 2000 por uma semana | louie ponto
+    29.416 |   há 7 meses |     8:18 | Antes e Agora              | SRByLY3DT7I | OBJETOS DA INFÂNCIA ANOS 80 90 QUE TODA CRIANÇA BRASILEIRA TEVE
+    22.762 |   há 5 meses |    12:12 | VORTEX                     | L3m75TOIvT4 | A INFÂNCIA DOS ANOS 2000
+    22.504 |     há 1 dia |    14:18 | Leo Hwan                   | m9i5R2n2Oks | Eu Espero Estar Errado
+    15.030 |   há 2 meses |   157:48 | Renato e Tati – Músicas da | zH6DUQgWzDU | ✨ VOCÊ LEMBRA? A ERA DE OURO DA INFÂNCIA | XUXA, ANGÉLICA, ELIANA, MARA & PAQUITAS | QUASE 2 HORAS
+       892 |  há 10 meses |    16:20 | memorias de ontem          | 6wo-ALswibs | Como era Viver  Há 20 ANOS ATRÁS - Ano de 2006 (Você Vai Chorar de Nostalgia)
+       888 |     há 1 mês |    11:05 | Icaru                      | HkezlQu1EkY | Como Foi Crescer nos Anos 2000?
+
+# d02 | "como era ser adolescente nos anos 2000" | filtro=ano | resultados=40 | longos=35 | mediana=14.547 | até 1 mil: 12 | 1 a 10 mil: 4 | 10 a 100 mil: 12 | 100 mil ou mais: 7
+ 1.061.479 |   há 7 meses |    27:06 | Las Retro Aventuras        | L5BrE9AcGzE | 20 COSAS que HACÍAMOS en LOS 2000
+   828.787 |   há 7 meses |    14:57 | isoca                      | oQpsjF_9rlg | os adolescentes estão todos iguais!!!
+   638.325 |   há 7 meses |    79:26 | Diva Depressão             | xn9LDmfXBko | O ANTES E DEPOIS DAS ESTRELAS TEEN DOS ANOS 2000 | Diva Depressão
+   289.252 |   há 9 meses |    33:52 | Bruno Rataque              | hFrXpnmwRHc | A INFÂNCIA DOS ANOS 2000 REALMENTE FOI DIFERENTE
+   145.767 |   há 5 meses |     8:23 | K.J MIDIAS                 | p_FGCQnbYgM | A Estética Laranja dos Anos 2000
+   104.181 |   há 2 meses |    10:43 | cellinke                   | 1RztNi6F1m4 | SER ADOLESCENTE ENTRE 2016-2019 ERA TIPO:
+   100.412 |  há 10 meses |     9:41 | My 90s Things              | iSO_Q8EIlsI | Growing Up As A Teenager In The 1990s & 2000s - what was it REALLY like?
+    92.633 |   há 3 meses |    44:59 | Szandra Mayer              | jqx3abW2Ooc | pov: você é uma adolescente nos anos 2000 dançando sozinha no quarto à 1h da manhã (playlist girl...
+    92.591 |    há 3 sem. |     7:05 | It's Open with Ilana Glaze | OQ8lwCZVGXQ | AOC e Ilana Glazer falam sobre terem sido sexualizadas como adolescentes millennials no início do...
+    88.444 |     há 1 mês |    19:57 | Ana Chiyo                  | 9g9_Ds2zO7k | ENCONTREI UMA REVISTA DE 1999 (TodaTeen) e ERA BIZARRA!
+    70.388 |  há 10 meses |     5:20 | poutypwincess              | rxHPVREOX3s | A vida como um filme de adolescência dos anos 2000 ෆ˚₊♡
+    69.874 |   há 8 meses |    16:01 | cellinke                   | h-nRX38tu-8 | OS "ANOS 2000" ESTÁ MANIPULANDO UMA GERAÇÃO INTEIRA
+
+# d03 | "nostalgia anos 2000 brasil" | filtro=ano | resultados=40 | longos=37 | mediana=145.767 | até 1 mil: 8 | 1 a 10 mil: 2 | 10 a 100 mil: 6 | 100 mil ou mais: 21
+ 2.196.607 |   há 6 meses |    33:41 | DKS DJ                     | pmP_-brYE5g | Set Funk Antigo 2000 a 2019 - Nostalgia Atualizada @ DKS DJ
+ 1.630.414 |  há 11 meses |    83:45 | Roseate Summer             | dxozkx_mibg | 2000s ultimate nostalgia vibes mix ~throwback playlist
+ 1.323.818 |  há 11 meses |    46:32 | DJ MorpheuZ                | tZF8YhtbFX0 | DANCE ANOS 2000 - Versões Remix 2026🎧 DJ MorpheuZ (Alice DJ ,Lasgo, Gigi D'Agostino, DJ Ross, Erika)
+ 1.323.108 |   há 9 meses |   101:10 | DJMarquinhos Espinosa      | _bQcapuqJbg | Dance 2000 com DJ Marquinhos Espinosa em Dourados-MS
+   835.256 |   há 3 meses |   173:45 | Dubdogz                    | KzhahF5ODgI | Dubdogz Nostalgia @ Club 415 (Nova Lima/MG)
+   795.576 |   há 2 meses |    18:46 | Memória Desbloqueada       | GYIbrSwlDT8 | 1999: Como Era a Vida no Brasil Antes dos Anos 2000? | Nostalgia dos Anos 90
+   707.426 |   há 5 meses |    11:07 | Brubs                      | LqXzOWJfzuA | Anos 2000
+   615.915 |   há 5 meses |   147:10 | Today Crew                 | BcWjHJFbf3w | DUBDOGZ | SET COMPLETO 4K - NOSTALGIA | VARANDA ESTAIADA - SP
+   412.410 |   há 2 meses |    66:41 | DJ Nyno Ricco              | yRNKa--nRn0 | Nostalgia Mix 2000s - Clássicos que marcaram as pistas e festas dos anos 2000!
+   334.405 |   há 5 meses |    65:27 | Cleber Marques             | zOWwTyHVY6o | Ano 2000: Essa playlist vai despertar suas melhores memórias
+   323.352 |   há 7 meses |     9:47 | Dois Zeros                 | 03JS4Ylhcts | O Que Houve com as Luzes Laranjas?
+   317.094 |   há 4 meses |    38:46 | Nada de Interessante e mai | IGCCddmj7RM | COISAS DOS ANOS 2000!
+
+# Canais que mais aparecem nas buscas (longos; consultas distintas | vídeos | maior view | canal | id)
+ 13 |  18 |    238.384 | Durma em Contos                | UCzBXdStHI248HcyCJWNtq0g
+  8 |   3 |    892.968 | Ampulheta                      | UCuxZX3lVzWZPOAbLi5N8ufQ
+  8 |  31 |    800.704 | Reconstrução Histórica         | UCUVUfcIsKhA5DwE1DWFop-Q
+  7 |   3 |    332.907 | Durma no Passado               | UClaS3ZlziA22_bwGiMHrBxA
+  7 |   9 |     65.314 | Durma Com História Chata       | UCEt5mb0Ko93HPbHmMlVKlkw
+  6 |   9 |  1.007.484 | Memória Desbloqueada           | UC5YQ52VqREna8ivc8acsKeQ
+  6 |   1 |    313.399 | Avesso                         | UC2Ed8YFfFjJ8O693J4kfBZw
+  6 |   4 |    260.398 | CORTES do CASTRINHO            | UCl4CMVPc-t1124lntAV760g
+  5 |   7 |    290.031 | Nostalgia BRASIL               | UC3Szqg0W42OFNn-rQQ-KdEw
+  5 |   3 |    184.717 | Coisas que o Tempo Guardou     | UCQC75nldC0TD_yttsCiNikw
+  5 |   4 |     31.208 | Histórias Que o Brasil Esquece | UCitpGGZXbA1sdt4TK7Pnfbw
+  5 |   2 |         63 | Cena e Conceito                | UClKrjY4dCi1AWSuiWKZuGHg
+  4 |   2 |  1.084.541 | Canal Top10                    | UC9A70zHWT__VE5oWmTg2-xA
+  4 |   6 |    552.238 | PodPeople - Ana Beatriz Barbos | UC5VvsTwsyKWMZSQtt1MPCEw
+  4 |   6 |    542.806 | Memória do Brasil              | UC7-UbWbTBHSnUmC2F2srsvg
+  4 |   5 |    279.658 | Reconstrução do Passado        | UC5cq5FjWHoS3MEtfFM3zu7A
+  4 |   2 |    178.420 | Samuel Baum                    | UC2IfVRihAWEHuZS56unh3uw
+  4 |   4 |    133.979 | Descanse com Histórias         | UC8_c-sySScKuzYnWjboRa_A
+  3 |   3 |  4.177.122 | Breno Perrucho - Jovens de Neg | UC6pkw1C4ha1cmU9aDJ8OxUw
+  3 |   5 |  1.592.427 | Raridades                      | UCoQcQvIMyvm9SJ5I1vQkg_Q
+  3 |   6 |  1.273.718 | Era Esquecida do Brasil        | UCIOawG5h_mpoOGYf8q3HnUg
+  3 |   4 |  1.015.012 | Tinocando TV                   | UCS4cwdpm92dw1w9TERgdQJg
+  3 |   3 |    748.893 | Imagina Só                     | UCHXFqJ7MiB6gRQUU0p-JpRQ
+  3 |   4 |    731.281 | Sabiduría 2                    | UC0_IZXGSaQ4KJ3U-Caq7uKA
+  3 |   2 |    730.186 | bárbara                        | UCY6T4VpZzxVcbZmkGija12A
+  3 |   2 |    630.285 | Investidor Sardinha l Raul Sen | UCM3vJxmuJJkk1r0yzFI9eZg
+  3 |   2 |    612.183 | pura nostalgia                 | UCPTsZJuapIfjurVbLpzWRbQ
+  3 |   3 |    363.331 | Musile Records e Rachel Novaes | UCkskLrHR3ga1AG_QS-trE6w
+  3 |   1 |    301.879 | Canal History Brasil           | UCRP5p2RfxJgnKyWgve5pJ-Q
+  3 |   1 |    289.252 | Bruno Rataque                  | UCB3FIQL0yCHHdAW8m3d9GHg
+  3 |   1 |    285.160 | FEITO GEO                      | UCbHdwwNaU_zoNIg1iEprwNw
+  3 |   1 |    206.513 | Caio                           | UCaiFVwpcwaMlB5BhhqIRAug
+  3 |   4 |    101.291 | Registro Medieval              | UC0wCw0i_lxnFVtJPd9l6rhw
+  3 |   3 |     82.337 | Diários Medievais              | UCga1-bc3Pec_WPHT0BVbMwg
+  3 |   3 |     75.978 | Historias para relaxar e dormi | UCU03MMP1a7ZQtrZA6vm_Ufg
+  3 |   1 |     54.758 | Beth Russo                     | UCGD8e6k1AykUzFVyWvGywZw
+  3 |   1 |     46.053 | Lucilene Silva                 | UCoFR5nwzzGiRtisPlVL8TxQ
+  3 |   2 |     41.733 | Thiago Hora                    | UC57Dwaf4Y5maHFoA-GmLLng
+  3 |   2 |     24.360 | Brunabiaaraujo                 | UCg_Fv0qncD9nVfZ_2S09aKw
+  3 |   8 |     17.668 | Memórias de Outrora            | UCuFwzvqzLdyfcEsKR8k8FLw
