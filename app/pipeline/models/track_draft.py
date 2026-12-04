@@ -15,3 +15,4 @@ class TrackDraft:
     attribution: str = ""  # o texto do botão Copy, para faixa CC
     bpm: int | None = None
     loops: bool = False
+    folder: str | None = None  # pasta em data/music/ (gênero ou clima); None, a raiz

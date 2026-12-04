@@ -146,3 +146,15 @@ def test_music_keeps_the_sung_voice_and_the_loop_flags_in_the_catalog(
     capsys.readouterr()
     assert run(root, "music", "listar") == 0
     assert "ytal-cantada: 61 s, intensidade 3, alegre, voz cantada, loop" in capsys.readouterr().out
+
+
+def test_music_puts_the_track_in_the_folder_of_the_first_mood_unless_told_otherwise(root: Path) -> None:
+    for name in ("Um.mp3", "Dois.mp3"):
+        (root / name).write_bytes(name.encode())
+    base = ["music", "adicionar", "--voz-cantada", "nao"]
+    assert run(root, *base, str(root / "Um.mp3"), "--titulo", "Um", "--clima", "Lo-fi, calmo") == 0
+    dois = [str(root / "Dois.mp3"), "--titulo", "Dois", "--clima", "calmo", "--pasta", ""]
+    assert run(root, *base, *dois) == 0
+    assert (root / "music" / "lo-fi" / "ytal-um.mp3").is_file()
+    assert (root / "music" / "lo-fi" / "ytal-um.json").is_file()
+    assert (root / "music" / "ytal-dois.mp3").is_file()  # pasta vazia: a raiz

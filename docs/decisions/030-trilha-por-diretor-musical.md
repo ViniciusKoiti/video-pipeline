@@ -114,3 +114,26 @@ geração (etapa 4) continua fora.
 - `montar_episodio.py`: resolve a trilha e mede o volume depois do render;
 - agente `diretor-musical` com a skill `trilha`;
 - testes em `tests/test_music.py`, incluindo uma mistura real com ffmpeg.
+
+## Emenda de 2026-11-22: pastas por gênero ou clima
+
+A pedido do dono, as faixas de `data/music/` ficam em pastas por gênero ou pelo primeiro clima (`lofi/`,
+`hiphop/`, `calmo/`, `dramatico/`…), cada uma com o ativo `<id>.json` ao lado do áudio. O `file` do
+`catalog.json` passa a ser o caminho relativo a `data/music/` (`lofi/ytal-never-play.mp3`); faixa sem pasta
+continua valendo na raiz. `vp music adicionar --pasta <nome>` escolhe a pasta (padrão: o primeiro clima;
+`--pasta ""` é a raiz), e caminho absoluto ou com `..` é recusado (`app/pipeline/sound/music_paths.py`).
+`vp music usar` copia sempre para a raiz de `assets/` do episódio, então nada muda no episódio, no gate 3
+nem no render. Os arquivos baixados originais ficam em `data/music/originais/`.
+
+## Emenda de 2026-11-23: cauda da tela final
+
+A pedido do dono, o `music.json` ganha `end_tail_ms` (0 a 20 000, padrão 0): os milissegundos só de trilha depois
+da última fala, para os elementos da tela final do YouTube (5 a 20 s) aparecerem sem cortar a voz nem acabar em
+silêncio. O `resolve_music` estende por esse tempo o fundo que chega ao fim da última cena, com o fade no fim novo e
+o `loop` recalculado (`app/pipeline/sound/music_tail.py`); sem fundo que chegue ao fim, é erro, no `resolve_music` e
+no `vp check`. O `episode.json` não muda: a cauda entra nas entradas de `music`, que já podiam ir além da voz.
+
+Por enquanto a cauda vale na montagem pelo kit (os episódios em pixel art, cujo último lote ganha os mesmos segundos
+na tela final e cuja emenda completa a voz com silêncio). O `vp render` (motores ffmpeg e Remotion) ainda corta o
+vídeo no fim da voz, e a conferência do render segue exigindo duração igual à da voz; o `vp check` avisa isso quando
+o campo vem preenchido. Estender a imagem nesses motores é uma decisão à parte.

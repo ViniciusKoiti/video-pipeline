@@ -1,7 +1,8 @@
 """O catálogo de música de fundo e a entrada de uma faixa no episódio (RF5, ADR 030, ADR 047).
 
-**Adicionar** (`add_track`): a faixa baixada da YouTube Audio Library vai para `data/music/` com o ativo
-`<id>.json` (licença, `sha256`, `usage_notes`) e uma linha no `catalog.json`. Nunca substitui uma faixa do
+**Adicionar** (`add_track`): a faixa baixada da YouTube Audio Library vai para `data/music/<pasta>/` (ou para
+a raiz, sem pasta; `music_paths`) com o ativo `<id>.json` (licença, `sha256`, `usage_notes`) e uma linha no
+`catalog.json`. Nunca substitui uma faixa do
 catálogo (id repetido é erro); licença fora da lista e faixa CC sem atribuição são recusadas antes de
 copiar. Mídia, ativo e `catalog.json` são gravados nessa ordem, cada um inteiro, e a faixa só existe no
 catálogo depois do último: a sobra de uma tentativa que parou antes é sobrescrita na seguinte.
@@ -33,6 +34,7 @@ from app.pipeline.models.track_install_action import TrackInstallAction
 from app.pipeline.ports import ImmutableManifest, ManifestStore, WriteGuard
 from app.pipeline.schemas import Asset, MusicCatalog, MusicTrack, Provider, Status
 from app.pipeline.sound.music import MusicCatalogError, load_music_catalog
+from app.pipeline.sound.music_paths import asset_path, episode_media_name, folder_name, media_path
 
 
 def slug(text: str) -> str:
@@ -67,15 +69,17 @@ def add_track(
     catalog = load_music_catalog(music_dir.parent) or MusicCatalog()
     if asset_id in catalog.by_id():
         raise MusicCatalogError(f"{asset_id} já está no catálogo; o código não substitui faixa")
-    target = music_dir / f"{asset_id}{source.suffix.lower()}"
-    for orphan in music_dir.glob(f"{asset_id}.*"):  # sobra de uma tentativa que não chegou ao catálogo
+    folder = folder_name(draft.folder)
+    target = music_dir / folder / f"{asset_id}{source.suffix.lower()}"
+    for orphan in target.parent.glob(f"{asset_id}.*"):  # sobra de uma tentativa que não chegou ao catálogo
         orphan.unlink()
     raw = source.read_bytes()
     write_atomic(target, raw)
     lufs = probe.lufs(target)
-    track = _track(draft, asset_id, target.name, probe.duration_ms(target), probe.intensity(lufs))
+    file = f"{folder}/{target.name}" if folder else target.name
+    track = _track(draft, asset_id, file, probe.duration_ms(target), probe.intensity(lufs))
     write_atomic(
-        music_dir / f"{asset_id}.json",
+        target.parent / f"{asset_id}.json",
         _asset(draft, asset_id, raw, now).model_dump_json(indent=2).encode() + b"\n",
     )
     updated = MusicCatalog(tracks=[*catalog.tracks, track])
@@ -140,7 +144,7 @@ def install_track(
     asset, media = _catalog_asset(music_dir, track)
     if not store.path(episode_id, "").is_dir():  # o lock criaria a pasta de um episódio que não existe
         raise MusicCatalogError(f"episódio {episode_id} não existe")
-    name, media_name = f"assets/{asset_id}.json", f"assets/{track.file}"
+    name, media_name = f"assets/{asset_id}.json", episode_media_name(track)
     with store.lock(episode_id):
         target = store.path(episode_id, media_name)
         if not store.exists(episode_id, name):
@@ -167,11 +171,11 @@ def install_track(
 
 def _catalog_asset(music_dir: Path, track: MusicTrack) -> tuple[Asset, Path]:
     """O ativo e o arquivo da faixa no catálogo, conferidos entre si."""
-    json_path, media = music_dir / f"{track.asset_id}.json", music_dir / track.file
+    json_path, media = asset_path(music_dir, track), media_path(music_dir, track)
     for path in (json_path, media):
         if not path.is_file():
             raise MusicCatalogError(
-                f"{track.asset_id}: falta {path.name} em data/{SchemasConstants.MUSIC_DIR}/"
+                f"{track.asset_id}: falta {path.relative_to(music_dir)} em data/{SchemasConstants.MUSIC_DIR}/"
             )
     try:
         asset = Asset.model_validate_json(json_path.read_text(encoding="utf-8"))
