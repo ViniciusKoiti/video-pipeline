@@ -1,0 +1,62 @@
+{
+  "situacao": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-cache-java/gerar.py)",
+    "sha256": "89a5f8ca1f2f959c194bc24cf39c3ba98026db7d75e5aecbcddc3ded058d7113",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "acerto": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-cache-java/gerar.py)",
+    "sha256": "d21bf0ed1d191995c9bbd846783395fae2fa8b1c6b3d79e1a01fd01687a8bf89",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "expira": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-cache-java/gerar.py)",
+    "sha256": "3321e865bbdcec584167d30723c8ae69b8fe50434302e3f5b4a2bd65ee998b2e",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "unica": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-cache-java/gerar.py)",
+    "sha256": "bf1ce17c63ef103ea083386891b59fff27af21d974832fdd190077e0c370c652",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "decisao": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-cache-java/gerar.py)",
+    "sha256": "f8f91aabbea5d2916b8c2a50e6c290e10ca46d8de3bc0e015e425ca5d4b9aba9",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "situacao.en": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-cache-java/gerar.py)",
+    "sha256": "8e6847a4c62632069d494cf15660d0ecab81ea026cbac537526076897b21a6cf",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "acerto.en": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-cache-java/gerar.py)",
+    "sha256": "65dc8be00dd0f3048cac54af06f3f143f4fd2d72f45ef8c06faff787c9935ad2",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "expira.en": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-cache-java/gerar.py)",
+    "sha256": "398aa860767814b3172affa03bd0b1464aa253fbc9f285e00f2cebf47b43b02e",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "unica.en": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-cache-java/gerar.py)",
+    "sha256": "930554ece00463b722208b112c884d0952298f638d112d2a328a5a54e4699b40",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "decisao.en": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-cache-java/gerar.py)",
+    "sha256": "5291e9b815b928e71c29f78279a9b6c6276871b79f79f08054ba1aa766797202",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  }
+}

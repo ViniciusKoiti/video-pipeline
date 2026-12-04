@@ -1,0 +1,77 @@
+{
+  "version": 2,
+  "locale": "pt-BR",
+  "format": "vertical",
+  "fps": 30,
+  "style": "editorial",
+  "safeArea": "shorts",
+  "cover": true,
+  "footer": "17/11/2026 · Java 25 · em memória · 20 mil chaves · 15 rodadas",
+  "assets": {
+    "situacao": {
+      "kind": "lottie",
+      "path": "lottie/situacao.json"
+    },
+    "balde": {
+      "kind": "lottie",
+      "path": "lottie/balde.json"
+    },
+    "pilha": {
+      "kind": "lottie",
+      "path": "lottie/pilha.json"
+    },
+    "medido": {
+      "kind": "lottie",
+      "path": "lottie/medido.json"
+    },
+    "decisao": {
+      "kind": "lottie",
+      "path": "lottie/decisao.json"
+    }
+  },
+  "scenes": [
+    {
+      "id": "situacao",
+      "type": "animation",
+      "durationSec": 9.1,
+      "assetId": "situacao",
+      "colors": "original"
+    },
+    {
+      "id": "balde",
+      "type": "animation",
+      "durationSec": 5.5,
+      "assetId": "balde",
+      "colors": "original"
+    },
+    {
+      "id": "pilha",
+      "type": "animation",
+      "durationSec": 7.0,
+      "assetId": "pilha",
+      "colors": "original"
+    },
+    {
+      "id": "medido",
+      "type": "animation",
+      "durationSec": 8.6,
+      "assetId": "medido",
+      "colors": "original"
+    },
+    {
+      "id": "decisao",
+      "type": "animation",
+      "durationSec": 9.2,
+      "assetId": "decisao",
+      "colors": "original"
+    },
+    {
+      "id": "fecho",
+      "type": "end_card",
+      "durationSec": 4.4,
+      "variant": "follow",
+      "text": "Como é o seu hashCode?",
+      "sub": "Comenta como você escreve"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "language": "en",
+  "lines": [
+    {"scene": "situacao", "text": "1000 people opened the same product page just as its cache expired and the database got 1000 queries at once.", "delivery": "hook"},
+    {"scene": "acerto", "text": "While the cache is valid, the page comes from memory and the database gets no queries at all.", "delivery": "neutral"},
+    {"scene": "expira", "text": "At expiry, all 1000 requests miss together and each one reloads the page, so the slowest wait 987 milliseconds.", "delivery": "neutral"},
+    {"scene": "unica", "text": "If only the first one reloads and the others wait, the database gets 1 query and the slowest wait 59 milliseconds.", "delivery": "neutral"},
+    {"scene": "decisao", "text": "So the decision is who reloads at expiry, everyone or just one while the others wait, and that wait is the price of sparing the database.", "delivery": "neutral"},
+    {"scene": "fecho", "text": "How does your cache handle expiry when a lot of people ask for the same page?", "delivery": "invite"}
+  ]
+}

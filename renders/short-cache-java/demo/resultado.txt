@@ -1,0 +1,82 @@
+# 2026-11-18T06:02:10-03:00 | openjdk version "25.0.5.0.3" 2026-10-24 | AMD Ryzen 7 5700U with Radeon Graphics | 12 processadores visiveis | 1000 requisicoes simultaneas da mesma pagina em virtual threads | banco simulado: 50 conexoes (Semaphore) e 50 ms por consulta (Thread.sleep), sem rede nem banco real | validade do cache 300 ms nos modos de expiracao (60 s em com-cache) | sonda abaixo de 0.12 s antes de cada rodada, pausa de 10 s | 15 rodadas
+rodada=1 cpu_probe=0.116 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=517.5 p99_ms=978.0 maximo_ms=979.3 total_ms=1039.4
+rodada=1 cpu_probe=0.116 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.1 total_ms=43.6
+rodada=1 cpu_probe=0.116 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=513.7 p99_ms=981.0 maximo_ms=981.1 total_ms=1029.5
+rodada=1 cpu_probe=0.116 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=23.6 p99_ms=57.2 maximo_ms=59.4 total_ms=61.0
+rodada=2 cpu_probe=0.075 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=524.8 p99_ms=997.8 maximo_ms=997.9 total_ms=1031.2
+rodada=2 cpu_probe=0.075 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.3 total_ms=40.3
+rodada=2 cpu_probe=0.075 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=514.8 p99_ms=976.3 maximo_ms=976.6 total_ms=1037.4
+rodada=2 cpu_probe=0.075 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=41.7 p99_ms=59.1 maximo_ms=60.7 total_ms=64.5
+rodada=3 cpu_probe=0.082 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=520.2 p99_ms=989.4 maximo_ms=989.6 total_ms=1032.0
+rodada=3 cpu_probe=0.082 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.3 total_ms=52.6
+rodada=3 cpu_probe=0.082 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=523.3 p99_ms=991.9 maximo_ms=992.0 total_ms=1028.1
+rodada=3 cpu_probe=0.082 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=18.5 p99_ms=54.6 maximo_ms=58.4 total_ms=74.7
+rodada=4 cpu_probe=0.099 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=510.4 p99_ms=969.6 maximo_ms=969.8 total_ms=1037.6
+rodada=4 cpu_probe=0.099 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.1 total_ms=52.7
+rodada=4 cpu_probe=0.099 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=518.7 p99_ms=987.0 maximo_ms=987.1 total_ms=1039.3
+rodada=4 cpu_probe=0.099 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=42.6 p99_ms=58.5 maximo_ms=61.0 total_ms=62.8
+rodada=5 cpu_probe=0.101 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=508.3 p99_ms=967.4 maximo_ms=967.5 total_ms=1048.0
+rodada=5 cpu_probe=0.101 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.1 total_ms=41.3
+rodada=5 cpu_probe=0.101 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=516.0 p99_ms=985.8 maximo_ms=985.9 total_ms=1027.8
+rodada=5 cpu_probe=0.101 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=30.7 p99_ms=58.7 maximo_ms=61.4 total_ms=62.6
+rodada=6 cpu_probe=0.080 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=518.9 p99_ms=987.7 maximo_ms=988.0 total_ms=1031.6
+rodada=6 cpu_probe=0.080 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.1 total_ms=52.9
+rodada=6 cpu_probe=0.080 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=516.9 p99_ms=987.5 maximo_ms=987.7 total_ms=1029.5
+rodada=6 cpu_probe=0.080 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=38.1 p99_ms=57.6 maximo_ms=59.0 total_ms=61.9
+rodada=7 cpu_probe=0.077 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=520.4 p99_ms=989.8 maximo_ms=990.0 total_ms=1031.2
+rodada=7 cpu_probe=0.077 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.2 total_ms=83.6
+rodada=7 cpu_probe=0.077 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=523.3 p99_ms=988.5 maximo_ms=989.6 total_ms=1034.6
+rodada=7 cpu_probe=0.077 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=19.1 p99_ms=56.2 maximo_ms=58.2 total_ms=73.8
+rodada=8 cpu_probe=0.081 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=507.6 p99_ms=966.7 maximo_ms=966.8 total_ms=1037.4
+rodada=8 cpu_probe=0.081 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.1 total_ms=46.9
+rodada=8 cpu_probe=0.081 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=513.9 p99_ms=975.1 maximo_ms=975.5 total_ms=1032.1
+rodada=8 cpu_probe=0.081 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=38.1 p99_ms=57.9 maximo_ms=58.6 total_ms=62.8
+rodada=9 cpu_probe=0.079 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=525.5 p99_ms=999.0 maximo_ms=999.1 total_ms=1026.8
+rodada=9 cpu_probe=0.079 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.1 maximo_ms=0.4 total_ms=102.4
+rodada=9 cpu_probe=0.079 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=516.8 p99_ms=985.0 maximo_ms=985.1 total_ms=1033.3
+rodada=9 cpu_probe=0.079 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=38.0 p99_ms=58.7 maximo_ms=60.3 total_ms=62.8
+rodada=10 cpu_probe=0.082 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=508.7 p99_ms=968.4 maximo_ms=970.0 total_ms=1036.2
+rodada=10 cpu_probe=0.082 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.2 total_ms=44.8
+rodada=10 cpu_probe=0.082 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=521.8 p99_ms=990.7 maximo_ms=990.8 total_ms=1029.7
+rodada=10 cpu_probe=0.082 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=26.0 p99_ms=56.9 maximo_ms=58.8 total_ms=62.3
+rodada=11 cpu_probe=0.099 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=518.6 p99_ms=986.7 maximo_ms=987.1 total_ms=1034.2
+rodada=11 cpu_probe=0.099 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.3 total_ms=47.9
+rodada=11 cpu_probe=0.099 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=515.2 p99_ms=986.8 maximo_ms=987.2 total_ms=1029.3
+rodada=11 cpu_probe=0.099 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=36.6 p99_ms=59.7 maximo_ms=60.7 total_ms=65.4
+rodada=12 cpu_probe=0.088 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=526.6 p99_ms=996.4 maximo_ms=996.4 total_ms=1029.9
+rodada=12 cpu_probe=0.088 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.1 total_ms=38.0
+rodada=12 cpu_probe=0.088 modo=expira-sem-protecao requisicoes=1000 consultas_banco=959 mediana_ms=483.5 p99_ms=922.4 maximo_ms=971.2 total_ms=1040.3
+rodada=12 cpu_probe=0.088 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=32.8 p99_ms=59.4 maximo_ms=60.8 total_ms=62.1
+rodada=13 cpu_probe=0.096 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=517.5 p99_ms=985.3 maximo_ms=985.4 total_ms=1030.0
+rodada=13 cpu_probe=0.096 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.2 total_ms=40.3
+rodada=13 cpu_probe=0.096 modo=expira-sem-protecao requisicoes=1000 consultas_banco=573 mediana_ms=95.6 p99_ms=566.2 maximo_ms=566.5 total_ms=630.2
+rodada=13 cpu_probe=0.096 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=32.4 p99_ms=58.8 maximo_ms=60.5 total_ms=63.1
+rodada=14 cpu_probe=0.080 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=525.7 p99_ms=997.8 maximo_ms=997.9 total_ms=1033.5
+rodada=14 cpu_probe=0.080 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=1.5 total_ms=49.1
+rodada=14 cpu_probe=0.080 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=517.5 p99_ms=988.1 maximo_ms=990.3 total_ms=1027.9
+rodada=14 cpu_probe=0.080 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=38.4 p99_ms=58.3 maximo_ms=59.7 total_ms=62.4
+rodada=15 cpu_probe=0.097 modo=sem-cache requisicoes=1000 consultas_banco=1000 mediana_ms=525.2 p99_ms=993.5 maximo_ms=993.6 total_ms=1035.2
+rodada=15 cpu_probe=0.097 modo=com-cache requisicoes=1000 consultas_banco=0 mediana_ms=0.0 p99_ms=0.0 maximo_ms=0.0 total_ms=31.9
+rodada=15 cpu_probe=0.097 modo=expira-sem-protecao requisicoes=1000 consultas_banco=1000 mediana_ms=517.8 p99_ms=989.0 maximo_ms=992.4 total_ms=1032.6
+rodada=15 cpu_probe=0.097 modo=expira-com-protecao requisicoes=1000 consultas_banco=1 mediana_ms=36.8 p99_ms=59.7 maximo_ms=61.7 total_ms=68.1
+## cpu_probe ao fim: 0.116
+## resumo sem-cache consultas_banco mediana=1000 minimo=1000 maximo=1000
+## resumo sem-cache mediana_ms mediana=518.9 minimo=507.6 maximo=526.6
+## resumo sem-cache p99_ms mediana=987.7 minimo=966.7 maximo=999.0
+## resumo sem-cache maximo_ms mediana=988.0 minimo=966.8 maximo=999.1
+## resumo sem-cache total_ms mediana=1033.5 minimo=1026.8 maximo=1048.0
+## resumo com-cache consultas_banco mediana=0 minimo=0 maximo=0
+## resumo com-cache mediana_ms mediana=0.0 minimo=0.0 maximo=0.0
+## resumo com-cache p99_ms mediana=0.0 minimo=0.0 maximo=0.1
+## resumo com-cache maximo_ms mediana=0.2 minimo=0.0 maximo=1.5
+## resumo com-cache total_ms mediana=46.9 minimo=31.9 maximo=102.4
+## resumo expira-sem-protecao consultas_banco mediana=1000 minimo=573 maximo=1000
+## resumo expira-sem-protecao mediana_ms mediana=516.8 minimo=95.6 maximo=523.3
+## resumo expira-sem-protecao p99_ms mediana=986.8 minimo=566.2 maximo=991.9
+## resumo expira-sem-protecao maximo_ms mediana=987.1 minimo=566.5 maximo=992.4
+## resumo expira-sem-protecao total_ms mediana=1029.7 minimo=630.2 maximo=1040.3
+## resumo expira-com-protecao consultas_banco mediana=1 minimo=1 maximo=1
+## resumo expira-com-protecao mediana_ms mediana=36.6 minimo=18.5 maximo=42.6
+## resumo expira-com-protecao p99_ms mediana=58.5 minimo=54.6 maximo=59.7
+## resumo expira-com-protecao maximo_ms mediana=60.3 minimo=58.2 maximo=61.7
+## resumo expira-com-protecao total_ms mediana=62.8 minimo=61.0 maximo=74.7

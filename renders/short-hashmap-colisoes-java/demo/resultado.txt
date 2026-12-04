@@ -1,0 +1,89 @@
+# 2026-11-17T06:01:23-03:00 | openjdk version "25.0.5.0.3" 2026-10-24 | AMD Ryzen 7 5700U with Radeon Graphics | 12 processadores visiveis | 20000 chaves ChaveSessao(usuario, dispositivo), mesmas 20000 buscas em ordem embaralhada (semente 42) com instancias novas das chaves | aquecimento de 200 ciclos com 2000 chaves antes de medir | tempo so em memoria (sem rede, sem banco) | sonda abaixo de 0.12 s antes de cada rodada, pausa de 10 s | 15 rodadas
+rodada=1 cpu_probe=0.043 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.52 ms_busca=5.24 ns_por_busca=261.9
+rodada=1 cpu_probe=0.043 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=18.19 ms_busca=39.56 ns_por_busca=1977.8
+rodada=1 cpu_probe=0.043 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1683.44 ms_busca=1998.35 ns_por_busca=99917.7
+rodada=1 cpu_probe=0.043 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=6.12 ms_busca=10.38 ns_por_busca=519.2
+rodada=2 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.46 ms_busca=8.59 ns_por_busca=429.6
+rodada=2 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=15.63 ms_busca=24.99 ns_por_busca=1249.6
+rodada=2 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1646.48 ms_busca=1861.82 ns_por_busca=93091.2
+rodada=2 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=15.61 ms_busca=15.50 ns_por_busca=774.9
+rodada=3 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.28 ms_busca=5.10 ns_por_busca=254.9
+rodada=3 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=15.07 ms_busca=26.41 ns_por_busca=1320.3
+rodada=3 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1636.07 ms_busca=1889.01 ns_por_busca=94450.7
+rodada=3 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=5.88 ms_busca=12.28 ns_por_busca=613.9
+rodada=4 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.53 ms_busca=4.76 ns_por_busca=238.1
+rodada=4 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=14.26 ms_busca=21.73 ns_por_busca=1086.3
+rodada=4 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1663.05 ms_busca=1883.01 ns_por_busca=94150.3
+rodada=4 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=5.55 ms_busca=9.73 ns_por_busca=486.3
+rodada=5 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.54 ms_busca=5.42 ns_por_busca=270.9
+rodada=5 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=16.71 ms_busca=25.04 ns_por_busca=1252.0
+rodada=5 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1654.96 ms_busca=1813.04 ns_por_busca=90651.8
+rodada=5 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=6.46 ms_busca=12.55 ns_por_busca=627.5
+rodada=6 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.63 ms_busca=4.81 ns_por_busca=240.4
+rodada=6 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=16.07 ms_busca=20.83 ns_por_busca=1041.3
+rodada=6 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1699.19 ms_busca=1799.88 ns_por_busca=89994.0
+rodada=6 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=6.08 ms_busca=11.45 ns_por_busca=572.4
+rodada=7 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.67 ms_busca=5.37 ns_por_busca=268.7
+rodada=7 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=13.83 ms_busca=19.23 ns_por_busca=961.6
+rodada=7 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1856.88 ms_busca=1912.02 ns_por_busca=95601.0
+rodada=7 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=5.93 ms_busca=13.16 ns_por_busca=657.8
+rodada=8 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.84 ms_busca=5.75 ns_por_busca=287.3
+rodada=8 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=14.59 ms_busca=22.14 ns_por_busca=1106.9
+rodada=8 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1726.88 ms_busca=2048.64 ns_por_busca=102432.1
+rodada=8 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=6.62 ms_busca=13.48 ns_por_busca=674.1
+rodada=9 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=3.41 ms_busca=9.81 ns_por_busca=490.6
+rodada=9 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=15.73 ms_busca=26.25 ns_por_busca=1312.5
+rodada=9 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1701.72 ms_busca=1908.62 ns_por_busca=95430.9
+rodada=9 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=5.91 ms_busca=11.92 ns_por_busca=596.1
+rodada=10 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.43 ms_busca=5.49 ns_por_busca=274.4
+rodada=10 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=15.03 ms_busca=21.24 ns_por_busca=1061.9
+rodada=10 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1790.44 ms_busca=2323.63 ns_por_busca=116181.3
+rodada=10 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=6.46 ms_busca=10.01 ns_por_busca=500.5
+rodada=11 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.73 ms_busca=6.18 ns_por_busca=309.1
+rodada=11 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=16.22 ms_busca=23.53 ns_por_busca=1176.5
+rodada=11 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1676.49 ms_busca=1864.48 ns_por_busca=93224.0
+rodada=11 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=5.56 ms_busca=9.56 ns_por_busca=477.9
+rodada=12 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.55 ms_busca=8.83 ns_por_busca=441.4
+rodada=12 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=17.64 ms_busca=24.02 ns_por_busca=1201.2
+rodada=12 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1896.38 ms_busca=2002.39 ns_por_busca=100119.5
+rodada=12 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=5.85 ms_busca=12.86 ns_por_busca=643.0
+rodada=13 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.71 ms_busca=5.76 ns_por_busca=288.2
+rodada=13 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=17.13 ms_busca=27.70 ns_por_busca=1385.1
+rodada=13 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1745.01 ms_busca=2077.81 ns_por_busca=103890.7
+rodada=13 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=6.30 ms_busca=12.04 ns_por_busca=601.8
+rodada=14 cpu_probe=0.044 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.68 ms_busca=5.75 ns_por_busca=287.7
+rodada=14 cpu_probe=0.044 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=15.45 ms_busca=27.12 ns_por_busca=1356.0
+rodada=14 cpu_probe=0.044 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1743.91 ms_busca=1874.68 ns_por_busca=93733.9
+rodada=14 cpu_probe=0.044 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=5.52 ms_busca=9.79 ns_por_busca=489.7
+rodada=15 cpu_probe=0.049 modo=bom chaves=20000 hashes_distintos=20000 maior_grupo=1 equals_por_busca=1.00 ms_insercao=2.57 ms_busca=5.90 ns_por_busca=294.9
+rodada=15 cpu_probe=0.049 modo=fraco chaves=20000 hashes_distintos=100 maior_grupo=200 equals_por_busca=101.50 ms_insercao=17.02 ms_busca=22.40 ns_por_busca=1120.1
+rodada=15 cpu_probe=0.049 modo=constante chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=10001.50 ms_insercao=1770.15 ms_busca=1954.00 ns_por_busca=97700.0
+rodada=15 cpu_probe=0.049 modo=constante-comparable chaves=20000 hashes_distintos=1 maior_grupo=20000 equals_por_busca=14.88 ms_insercao=5.74 ms_busca=11.59 ns_por_busca=579.3
+## cpu_probe ao fim: 0.048
+## resumo bom hashes_distintos mediana=20000 minimo=20000 maximo=20000
+## resumo bom maior_grupo mediana=1 minimo=1 maximo=1
+## resumo bom equals_por_busca mediana=1.00 minimo=1.00 maximo=1.00
+## resumo bom ms_insercao mediana=2.57 minimo=2.28 maximo=3.41
+## resumo bom ms_busca mediana=5.75 minimo=4.76 maximo=9.81
+## resumo bom ns_por_busca mediana=287.3 minimo=238.1 maximo=490.6
+## resumo fraco hashes_distintos mediana=100 minimo=100 maximo=100
+## resumo fraco maior_grupo mediana=200 minimo=200 maximo=200
+## resumo fraco equals_por_busca mediana=101.50 minimo=101.50 maximo=101.50
+## resumo fraco ms_insercao mediana=15.73 minimo=13.83 maximo=18.19
+## resumo fraco ms_busca mediana=24.02 minimo=19.23 maximo=39.56
+## resumo fraco ns_por_busca mediana=1201.2 minimo=961.6 maximo=1977.8
+## resumo constante hashes_distintos mediana=1 minimo=1 maximo=1
+## resumo constante maior_grupo mediana=20000 minimo=20000 maximo=20000
+## resumo constante equals_por_busca mediana=10001.50 minimo=10001.50 maximo=10001.50
+## resumo constante ms_insercao mediana=1701.72 minimo=1636.07 maximo=1896.38
+## resumo constante ms_busca mediana=1908.62 minimo=1799.88 maximo=2323.63
+## resumo constante ns_por_busca mediana=95430.9 minimo=89994.0 maximo=116181.3
+## resumo constante-comparable hashes_distintos mediana=1 minimo=1 maximo=1
+## resumo constante-comparable maior_grupo mediana=20000 minimo=20000 maximo=20000
+## resumo constante-comparable equals_por_busca mediana=14.88 minimo=14.88 maximo=14.88
+## resumo constante-comparable ms_insercao mediana=5.93 minimo=5.52 maximo=15.61
+## resumo constante-comparable ms_busca mediana=11.92 minimo=9.56 maximo=15.50
+## resumo constante-comparable ns_por_busca mediana=596.1 minimo=477.9 maximo=774.9
+## razao ns por busca fraco/bom (medianas) = 4.2
+## razao ns por busca constante/bom (medianas) = 332.2
+## razao ns por busca constante-comparable/bom (medianas) = 2.1

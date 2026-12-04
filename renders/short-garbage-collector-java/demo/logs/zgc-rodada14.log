@@ -1,0 +1,153 @@
+[2.082s] Using The Z Garbage Collector
+[3.104s] GC(0) Major Collection (Warmup)
+[3.104s] GC(0) Y: Young Generation
+[3.105s] GC(0) Y: Pause Mark Start (Major) 0.018ms
+[3.122s] GC(0) Y: Concurrent Mark 16.949ms
+[3.122s] GC(0) Y: Pause Mark End 0.023ms
+[3.122s] GC(0) Y: Concurrent Mark Free 0.015ms
+[3.122s] GC(0) Y: Concurrent Reset Relocation Set 0.001ms
+[3.124s] GC(0) Y: Concurrent Select Relocation Set 1.215ms
+[3.124s] GC(0) Y: Pause Relocate Start 0.026ms
+[3.128s] GC(0) Y: Concurrent Relocate 3.786ms
+[3.128s] GC(0) Y: Young Generation 218M(11%)->230M(11%) 0.023s
+[3.128s] GC(0) O: Old Generation
+[3.129s] GC(0) O: Concurrent Mark 1.395ms
+[3.130s] GC(0) O: Pause Mark End 0.025ms
+[3.130s] GC(0) O: Concurrent Mark Free 0.001ms
+[3.134s] GC(0) O: Concurrent Process Non-Strong 3.998ms
+[3.134s] GC(0) O: Concurrent Reset Relocation Set 0.001ms
+[3.134s] GC(0) O: Concurrent Select Relocation Set 0.540ms
+[3.136s] GC(0) O: Concurrent Remap Roots 1.437ms
+[3.136s] GC(0) O: Pause Relocate Start 0.017ms
+[3.137s] GC(0) O: Concurrent Relocate 0.220ms
+[3.137s] GC(0) O: Old Generation 230M(11%)->248M(12%) 0.009s
+[3.137s] GC(0) Major Collection (Warmup) 218M(11%)->248M(12%) 0.032s
+[3.439s] GC(1) Major Collection (Warmup)
+[3.439s] GC(1) Y: Young Generation
+[3.439s] GC(1) Y: Pause Mark Start (Major) 0.026ms
+[3.462s] GC(1) Y: Concurrent Mark 22.468ms
+[3.462s] GC(1) Y: Pause Mark End 0.022ms
+[3.462s] GC(1) Y: Concurrent Mark Free 0.013ms
+[3.462s] GC(1) Y: Concurrent Reset Relocation Set 0.003ms
+[3.463s] GC(1) Y: Concurrent Select Relocation Set 0.584ms
+[3.463s] GC(1) Y: Pause Relocate Start 0.024ms
+[3.464s] GC(1) Y: Concurrent Relocate 0.858ms
+[3.464s] GC(1) Y: Young Generation 412M(20%)->366M(18%) 0.025s
+[3.464s] GC(1) O: Old Generation
+[3.466s] GC(1) O: Concurrent Mark 1.092ms
+[3.466s] GC(1) O: Pause Mark End 0.028ms
+[3.466s] GC(1) O: Concurrent Mark Free 0.002ms
+[3.470s] GC(1) O: Concurrent Process Non-Strong 4.106ms
+[3.470s] GC(1) O: Concurrent Reset Relocation Set 0.001ms
+[3.470s] GC(1) O: Concurrent Select Relocation Set 0.369ms
+[3.472s] GC(1) O: Concurrent Remap Roots 1.025ms
+[3.472s] GC(1) O: Pause Relocate Start 0.019ms
+[3.472s] GC(1) O: Concurrent Relocate 0.273ms
+[3.472s] GC(1) O: Old Generation 366M(18%)->368M(18%) 0.008s
+[3.472s] GC(1) Major Collection (Warmup) 412M(20%)->368M(18%) 0.033s
+[4.068s] GC(2) Major Collection (Warmup)
+[4.068s] GC(2) Y: Young Generation
+[4.068s] GC(2) Y: Pause Mark Start (Major) 0.029ms
+[4.188s] GC(2) Y: Concurrent Mark 120.020ms
+[4.189s] GC(2) Y: Pause Mark End 0.021ms
+[4.189s] GC(2) Y: Concurrent Mark Free 0.006ms
+[4.189s] GC(2) Y: Concurrent Reset Relocation Set 0.003ms
+[4.201s] GC(2) Y: Concurrent Select Relocation Set 12.227ms
+[4.201s] GC(2) Y: Pause Relocate Start 0.022ms
+[4.214s] GC(2) Y: Concurrent Relocate 12.535ms
+[4.214s] GC(2) Y: Young Generation 616M(30%)->418M(20%) 0.146s
+[4.214s] GC(2) O: Old Generation
+[4.215s] GC(2) O: Concurrent Mark 1.224ms
+[4.215s] GC(2) O: Pause Mark End 0.022ms
+[4.216s] GC(2) O: Concurrent Mark Free 0.001ms
+[4.220s] GC(2) O: Concurrent Process Non-Strong 4.253ms
+[4.220s] GC(2) O: Concurrent Reset Relocation Set 0.001ms
+[4.220s] GC(2) O: Concurrent Select Relocation Set 0.248ms
+[4.222s] GC(2) O: Concurrent Remap Roots 1.865ms
+[4.222s] GC(2) O: Pause Relocate Start 0.022ms
+[4.223s] GC(2) O: Concurrent Relocate 0.312ms
+[4.223s] GC(2) O: Old Generation 418M(20%)->420M(21%) 0.009s
+[4.223s] GC(2) Major Collection (Warmup) 616M(30%)->420M(21%) 0.155s
+[6.839s] GC(3) Minor Collection (Allocation Rate)
+[6.839s] GC(3) y: Young Generation
+[6.839s] GC(3) y: Pause Mark Start 0.035ms
+[6.878s] GC(3) y: Concurrent Mark 38.613ms
+[6.878s] GC(3) y: Pause Mark End 0.018ms
+[6.879s] GC(3) y: Concurrent Mark Free 0.005ms
+[6.879s] GC(3) y: Concurrent Reset Relocation Set 0.096ms
+[6.880s] GC(3) y: Concurrent Select Relocation Set 1.052ms
+[6.880s] GC(3) y: Pause Relocate Start 0.015ms
+[6.891s] GC(3) y: Concurrent Relocate 11.486ms
+[6.891s] GC(3) y: Young Generation 1494M(73%)->416M(20%) 0.052s
+[6.891s] GC(3) Minor Collection (Allocation Rate) 1494M(73%)->416M(20%) 0.053s
+[9.263s] GC(4) Major Collection (Allocation Rate)
+[9.263s] GC(4) Y: Young Generation
+[9.263s] GC(4) Y: Pause Mark Start (Major) 0.024ms
+[9.298s] GC(4) Y: Concurrent Mark 34.811ms
+[9.299s] GC(4) Y: Pause Mark End 0.028ms
+[9.299s] GC(4) Y: Concurrent Mark Free 0.007ms
+[9.299s] GC(4) Y: Concurrent Reset Relocation Set 0.040ms
+[9.300s] GC(4) Y: Concurrent Select Relocation Set 0.945ms
+[9.300s] GC(4) Y: Pause Relocate Start 0.016ms
+[9.311s] GC(4) Y: Concurrent Relocate 11.220ms
+[9.311s] GC(4) Y: Young Generation 1392M(68%)->430M(21%) 0.048s
+[9.311s] GC(4) O: Old Generation
+[9.365s] GC(4) O: Concurrent Mark 53.548ms
+[9.365s] GC(4) O: Pause Mark End 0.025ms
+[9.365s] GC(4) O: Concurrent Mark Free 0.004ms
+[9.370s] GC(4) O: Concurrent Process Non-Strong 4.376ms
+[9.370s] GC(4) O: Concurrent Reset Relocation Set 0.002ms
+[9.370s] GC(4) O: Concurrent Select Relocation Set 0.506ms
+[9.373s] GC(4) O: Concurrent Remap Roots 2.922ms
+[9.374s] GC(4) O: Pause Relocate Start 0.021ms
+[9.384s] GC(4) O: Concurrent Relocate 9.729ms
+[9.384s] GC(4) O: Old Generation 430M(21%)->456M(22%) 0.072s
+[9.384s] GC(4) Major Collection (Allocation Rate) 1392M(68%)->456M(22%) 0.121s
+[12.323s] GC(5) Minor Collection (Allocation Rate)
+[12.323s] GC(5) y: Young Generation
+[12.323s] GC(5) y: Pause Mark Start 0.015ms
+[12.364s] GC(5) y: Concurrent Mark 40.006ms
+[12.364s] GC(5) y: Pause Mark End 0.021ms
+[12.364s] GC(5) y: Concurrent Mark Free 0.004ms
+[12.364s] GC(5) y: Concurrent Reset Relocation Set 0.021ms
+[12.365s] GC(5) y: Concurrent Select Relocation Set 0.730ms
+[12.365s] GC(5) y: Pause Relocate Start 0.013ms
+[12.381s] GC(5) y: Concurrent Relocate 15.856ms
+[12.381s] GC(5) y: Young Generation 1660M(81%)->458M(22%) 0.057s
+[12.381s] GC(5) Minor Collection (Allocation Rate) 1660M(81%)->458M(22%) 0.058s
+[15.641s] GC(6) Minor Collection (Allocation Rate)
+[15.641s] GC(6) y: Young Generation
+[15.641s] GC(6) y: Pause Mark Start 0.026ms
+[15.708s] GC(6) y: Concurrent Mark 66.661ms
+[15.708s] GC(6) y: Pause Mark End 0.024ms
+[15.708s] GC(6) y: Concurrent Mark Free 0.004ms
+[15.709s] GC(6) y: Concurrent Reset Relocation Set 0.064ms
+[15.710s] GC(6) y: Concurrent Select Relocation Set 0.999ms
+[15.710s] GC(6) y: Pause Relocate Start 0.017ms
+[15.727s] GC(6) y: Concurrent Relocate 17.364ms
+[15.727s] GC(6) y: Young Generation 1798M(88%)->496M(24%) 0.086s
+[15.727s] GC(6) Minor Collection (Allocation Rate) 1798M(88%)->496M(24%) 0.086s
+[19.038s] GC(7) Minor Collection (Allocation Rate)
+[19.038s] GC(7) y: Young Generation
+[19.038s] GC(7) y: Pause Mark Start 0.026ms
+[19.103s] GC(7) y: Concurrent Mark 64.770ms
+[19.103s] GC(7) y: Pause Mark End 0.024ms
+[19.103s] GC(7) y: Concurrent Mark Free 0.006ms
+[19.103s] GC(7) y: Concurrent Reset Relocation Set 0.038ms
+[19.104s] GC(7) y: Concurrent Select Relocation Set 0.558ms
+[19.104s] GC(7) y: Pause Relocate Start 0.008ms
+[19.122s] GC(7) y: Concurrent Relocate 18.066ms
+[19.122s] GC(7) y: Young Generation 1856M(91%)->522M(25%) 0.084s
+[19.122s] GC(7) Minor Collection (Allocation Rate) 1856M(91%)->522M(25%) 0.084s
+[22.454s] GC(8) Minor Collection (Allocation Rate)
+[22.454s] GC(8) y: Young Generation
+[22.454s] GC(8) y: Pause Mark Start 0.013ms
+[22.539s] GC(8) y: Concurrent Mark 84.769ms
+[22.539s] GC(8) y: Pause Mark End 0.020ms
+[22.539s] GC(8) y: Concurrent Mark Free 0.005ms
+[22.539s] GC(8) y: Concurrent Reset Relocation Set 0.033ms
+[22.541s] GC(8) y: Concurrent Select Relocation Set 1.807ms
+[22.541s] GC(8) y: Pause Relocate Start 0.016ms
+[22.560s] GC(8) y: Concurrent Relocate 18.427ms
+[22.560s] GC(8) y: Young Generation 1890M(92%)->556M(27%) 0.106s
+[22.560s] GC(8) Minor Collection (Allocation Rate) 1890M(92%)->556M(27%) 0.106s

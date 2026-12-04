@@ -1,0 +1,62 @@
+{
+  "situacao": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-hashmap-colisoes-java/gerar.py)",
+    "sha256": "0efa9f604ab97cad9ba939d1ba948243debc59cd648395ece953652b5b995667",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "balde": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-hashmap-colisoes-java/gerar.py)",
+    "sha256": "2463e832972d4f09d00616b2387d2442b41b8285dddd9b98e80f7126068d801d",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "pilha": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-hashmap-colisoes-java/gerar.py)",
+    "sha256": "a08a8163c4a99fd0716d8d6edfb04ba79b38bd9b8bcb66c3d1137a77513b5091",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "medido": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-hashmap-colisoes-java/gerar.py)",
+    "sha256": "8e2a6068e6e7ff8f86142ea3835f82947a7d1d5ccf30cd97bda17fadb8b86767",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "decisao": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-hashmap-colisoes-java/gerar.py)",
+    "sha256": "7e85473e61162c45c59351c5b0fedcc70a1296cabe20674912987eb18f6126bd",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "situacao.en": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-hashmap-colisoes-java/gerar.py)",
+    "sha256": "e6ec66cb3e13f0469ad9e6fd17b6bd18ef77ecae40eca136d42dbf05921a5d87",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "balde.en": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-hashmap-colisoes-java/gerar.py)",
+    "sha256": "62722a4bbf341e21504430ef71713a703b325f6851f2785a634b8d980fb82ce4",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "pilha.en": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-hashmap-colisoes-java/gerar.py)",
+    "sha256": "8c389d6d72f84e44c549fbadb0de1181c108f3fd1da6257eafa405c514953345",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "medido.en": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-hashmap-colisoes-java/gerar.py)",
+    "sha256": "cea15c57a592f6d19f7c5329fa27052483248118fe0f2fac82cab36194ec4a0f",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  },
+  "decisao.en": {
+    "license": "Original",
+    "author": "projeto (gerado por renders/short-hashmap-colisoes-java/gerar.py)",
+    "sha256": "631cba31b8d6bec44afb2dbda62a5c9f728247cd576d8c7fe502bd08243b6667",
+    "usage_notes": "Formas geométricas e texto; sem pessoas, marcas ou imagem externa."
+  }
+}

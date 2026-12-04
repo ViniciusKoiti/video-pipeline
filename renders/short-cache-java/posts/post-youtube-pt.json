@@ -1,0 +1,48 @@
+{
+  "type": "schedule",
+  "date": "2026-11-25T14:30:00-03:00",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": {
+        "id": "cmvx0omyy0005l26yggavdqpu"
+      },
+      "value": [
+        {
+          "content": "O cache de uma página expirou com 1000 pessoas pedindo a mesma página, e o banco recebeu 1000 consultas de uma vez.\n\nNeste exemplo, uma página de produto tem um cache em memória (ConcurrentHashMap) na frente de um banco simulado com 50 conexões e 50 ms por consulta. 1000 requisições da mesma página chegam juntas.\n\nMedição local: OpenJDK 25.0.5, Ryzen 7 5700U no WSL2, 15 rodadas por modo, cada uma num processo novo. Só memória, banco simulado: sem rede, banco real, Redis nem Caffeine. Não é benchmark de produção, e o tempo absoluto depende da máquina.\n\nMedianas das 15 rodadas: com o cache válido, 0 consultas ao banco e p99 de 0 ms. Na expiração, se todas recarregam, 1000 consultas e p99 de 987 ms. Se só a primeira recarrega e as outras esperam a mesma recarga (compute atômico do ConcurrentHashMap e join do CompletableFuture), 1 consulta e p99 de 59 ms. A espera de 59 ms, contra os 0 ms do acerto, é o preço de poupar o banco.\n\nFontes do mecanismo:\nhttps://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/ConcurrentHashMap.html\nhttps://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/CompletableFuture.html\n\nVoz do autor clonada com IA. Animações criadas para este vídeo; sem apresentador em imagem.\n\n#Shorts #Java #Cache #SystemDesign",
+          "image": [
+            {
+              "id": "81e516ec-764e-43ec-ad8d-48bfcbe4b548",
+              "path": "https://postizis.duckdns.org/uploads/2026/11/25/fd5d210549a859aecc3e10d74858651521.mp4"
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "CACHE EXPIROU: 1000 CONSULTAS NO BANCO DE UMA VEZ",
+        "type": "private",
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "value": "java",
+            "label": "java"
+          },
+          {
+            "value": "cache",
+            "label": "cache"
+          },
+          {
+            "value": "system design",
+            "label": "system design"
+          },
+          {
+            "value": "backend",
+            "label": "backend"
+          }
+        ]
+      }
+    }
+  ]
+}

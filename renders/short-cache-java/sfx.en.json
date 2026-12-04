@@ -1,0 +1,9 @@
+{
+  "cues": [
+    {"sound": "pop-medium-in", "scene": "situacao", "offset_s": 0.05, "note": "Capa montada no primeiro quadro: requisições, cache e banco."},
+    {"sound": "pop-medium-in", "scene": "acerto", "offset_s": 0.1, "note": "Cache válido: as requisições voltam da memória."},
+    {"sound": "pop-medium-in", "scene": "expira", "offset_s": 0.1, "note": "Virada: a expiração sem proteção."},
+    {"sound": "pop-medium-in", "scene": "unica", "offset_s": 0.1, "note": "Uma recarga só, as outras esperam."},
+    {"sound": "pop-medium-in", "scene": "decisao", "offset_s": 0.1, "note": "Decisão: as duas colunas lado a lado."}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "language": "en",
+  "lines": [
+    {"scene": "situacao", "text": "Requests are coming into a Java service, and the whole program can stop for 24 milliseconds to clean up memory.", "delivery": "hook"},
+    {"scene": "alcance", "text": "The collector starts from what the threads can still reach, and whatever nothing reaches is garbage.", "delivery": "neutral"},
+    {"scene": "copia", "text": "With G1, the default, the app stays paused while the live objects are copied, and the old space is freed.", "delivery": "neutral"},
+    {"scene": "medido", "text": "The typical request took 0.2 milliseconds, but 1 in every 1000 took 17 milliseconds or more.", "delivery": "neutral"},
+    {"scene": "zgc", "text": "ZGC works while the app keeps running and brought those 17 down to half a millisecond, trading some throughput.", "delivery": "neutral"},
+    {"scene": "decisao", "text": "So the collector is chosen by the time your API promises on its slowest responses.", "delivery": "neutral"},
+    {"scene": "fecho", "text": "Which collector does your API run in production today?", "delivery": "invite"}
+  ]
+}

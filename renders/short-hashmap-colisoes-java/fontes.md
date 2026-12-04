@@ -22,21 +22,28 @@ do markdown foi removida). Nada aqui vem de memória.
    - Atenção na fala: o texto diz "may improve", não "improves". Um `hashCode` constante **cumpre o contrato** e
      ainda assim derruba o desempenho: é o ponto do Short.
 
-## Fonte não lida
+## Fonte lida em 2026-11-17
 
-- **JEP 180, "Handle Frequent HashMap Collisions with Balanced Trees"** (https://openjdk.org/jeps/180): a leitura
-  falhou por permissão do `WebFetch` e **não foi citada**. Sem ela, o roteiro não afirma limite de entradas por
-  balde nem quando o balde vira árvore. O Javadoc acima já sustenta "chave `Comparable` pode desempatar".
+3. **JEP 180, "Handle Frequent HashMap Collisions with Balanced Trees"** (JDK 8; status Closed / Delivered)
+   https://openjdk.org/jeps/180 (HTTP 200, lida em 2026-11-17; cópia em `fontes/jep180.txt`; domínio liberado em
+   `settings.local.json` em 2026-11-16)
+   - "The principal idea is that once the number of items in a hash bucket grows beyond a certain threshold, that bucket will switch from using a linked list of entries to a balanced tree."
+   - "In the case of high hash collisions, this will improve worst-case performance from O(n) to O(log n)."
+   - "The changes proposed here will improve collision performance for any key type that implements Comparable."
+   - Uso no Short: balde cheio vira árvore e a melhora vale para chave `Comparable`. O JEP **não diz** o limite de
+     entradas por balde ("a certain threshold"): o roteiro não cita número. O JEP descreve o plano do JDK 8; o
+     comportamento no JDK 25 é o que a medição própria mostra (14,88 `equals` por busca com chave `Comparable`).
 
 ## Medição própria (não é fonte externa)
 
-- `renders/short-hashmap-colisoes-java/demo/Demo.java` (JDK 25.0.4.1). Resultado oficial **ainda não existe**: a
-  rodada de 15 execuções não pôde ser iniciada em 2026-11-09 (ver `data/rotina/2026-11-09.md`).
-- Rodada de teste de calibração (um processo por modo, sem sonda por rodada, **não é resultado**, não usar como
-  número de tela): bom 259 ns por busca; fraco 1.046 ns; constante 89.923 ns; constante-comparable 557 ns;
-  `equals` por busca 1,00 / 101,5 / 10.001,5 / 14,9 (20 mil chaves).
+- `demo/Demo.java` e `demo/resultado.txt` (2026-11-17, OpenJDK 25.0.5, Ryzen 7 5700U, WSL2; 20 mil chaves
+  `ChaveSessao(usuario, dispositivo)`; 15 rodadas por modo, cada uma num processo novo com aquecimento de 200
+  ciclos; sonda de CPU abaixo de 0,12 s antes de cada rodada, 0,043 a 0,048 na prática). Medianas: bom 287,3 ns por
+  busca; fraco 1201,2 ns (4,2×); constante 95430,9 ns (332,2×); constante-comparable 596,1 ns (2,1×); `equals` por
+  busca 1,00 / 101,50 / 10001,50 / 14,88. A calibração de 09/11 **não vale como número**.
+- Desvio da pauta: 20 mil chaves, não 100 mil (com chave constante não `Comparable` a busca é linear; 100 mil
+  levaria ~1 min por modo e rodada). O N vai ao rodapé e ao `medicao.json`.
 
 ## Lacunas
 
-- JEP 180 não lido (acima).
-- Medição oficial (15 rodadas, `medicao.json`) pendente.
+- Nenhuma de fonte. A fala não diz o limite de entradas por balde nem a estrutura interna do JDK.

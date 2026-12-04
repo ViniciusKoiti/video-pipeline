@@ -1,0 +1,76 @@
+{
+  "version": 2,
+  "format": "vertical",
+  "fps": 30,
+  "style": "editorial",
+  "safeArea": "shorts",
+  "cover": true,
+  "footer": "11/18/2026 · Java 25 · in memory · simulated database · 15 runs",
+  "assets": {
+    "situacao": {
+      "kind": "lottie",
+      "path": "lottie/situacao.json"
+    },
+    "acerto": {
+      "kind": "lottie",
+      "path": "lottie/acerto.json"
+    },
+    "expira": {
+      "kind": "lottie",
+      "path": "lottie/expira.json"
+    },
+    "unica": {
+      "kind": "lottie",
+      "path": "lottie/unica.json"
+    },
+    "decisao": {
+      "kind": "lottie",
+      "path": "lottie/decisao.json"
+    }
+  },
+  "scenes": [
+    {
+      "id": "situacao",
+      "type": "animation",
+      "durationSec": 8.1,
+      "assetId": "situacao",
+      "colors": "original"
+    },
+    {
+      "id": "acerto",
+      "type": "animation",
+      "durationSec": 5.4,
+      "assetId": "acerto",
+      "colors": "original"
+    },
+    {
+      "id": "expira",
+      "type": "animation",
+      "durationSec": 8.9,
+      "assetId": "expira",
+      "colors": "original"
+    },
+    {
+      "id": "unica",
+      "type": "animation",
+      "durationSec": 8.2,
+      "assetId": "unica",
+      "colors": "original"
+    },
+    {
+      "id": "decisao",
+      "type": "animation",
+      "durationSec": 8.2,
+      "assetId": "decisao",
+      "colors": "original"
+    },
+    {
+      "id": "fecho",
+      "type": "end_card",
+      "durationSec": 5.5,
+      "variant": "follow",
+      "text": "What about your cache?",
+      "sub": "Tell me how you do it"
+    }
+  ]
+}

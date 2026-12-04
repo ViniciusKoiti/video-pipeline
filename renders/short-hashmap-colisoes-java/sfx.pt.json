@@ -1,0 +1,9 @@
+{
+  "cues": [
+    {"sound": "pop-medium-in", "scene": "situacao", "offset_s": 0.05, "note": "Capa montada no primeiro quadro: os baldes com as chaves."},
+    {"sound": "pop-medium-in", "scene": "balde", "offset_s": 0.1, "note": "Entrada do mecanismo: a caixa do hashCode e os baldes."},
+    {"sound": "pop-medium-in", "scene": "pilha", "offset_s": 0.1, "note": "Virada: o hashCode constante."},
+    {"sound": "pop-medium-in", "scene": "medido", "offset_s": 0.1, "note": "Entrada dos tempos medidos (quadradinhos de 287 ns)."},
+    {"sound": "pop-medium-in", "scene": "decisao", "offset_s": 0.1, "note": "Decisão: Comparable, contrato e o estado todo da chave."}
+  ]
+}

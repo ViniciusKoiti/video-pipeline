@@ -1,0 +1,15 @@
+Java Platform, Standard Edition HotSpot Virtual Machine Garbage Collection Tuning Guide, Release 25
+Previous
+Next
+JavaScript must be enabled to correctly display this content
+Java Platform, Standard Edition
+HotSpot Virtual Machine Garbage Collection Tuning Guide
+Release 25
+G33936-03
+July 2026
+This guide describes the garbage collection methods included in the Java HotSpot Virtual Machine (Java HotSpot VM) and helps you determine which one is the best for your needs.
+Title and Copyright Information
+Java Platform, Standard Edition HotSpot Virtual Machine Garbage Collection Tuning Guide, Release 25
+G33936-03
+Copyright ©2015,2026,
+Oracle and/or its affiliates.

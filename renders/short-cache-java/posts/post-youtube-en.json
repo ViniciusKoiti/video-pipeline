@@ -1,0 +1,48 @@
+{
+  "type": "schedule",
+  "date": "2026-11-25T14:35:00-03:00",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": {
+        "id": "cmvx0nn9g0003l26yf4npmb66"
+      },
+      "value": [
+        {
+          "content": "A page's cache expired with 1000 people asking for the same page, and the database got 1000 queries at once.\n\nIn this example, a product page has an in-memory cache (ConcurrentHashMap) in front of a simulated database with 50 connections and 50 ms per query. 1000 requests for the same page arrive together.\n\nLocal measurement: OpenJDK 25.0.5, Ryzen 7 5700U on WSL2, 15 runs per mode, each in a fresh process. Memory only, simulated database: no network, real database, Redis or Caffeine. Not a production benchmark, and absolute times depend on the machine.\n\nMedians over the 15 runs: with a valid cache, 0 database queries and a p99 of 0 ms. At expiry, if everyone reloads, 1000 queries and a p99 of 987 ms. If only the first one reloads and the others wait for that same reload (ConcurrentHashMap's atomic compute and CompletableFuture's join), 1 query and a p99 of 59 ms. The 59 ms wait, against 0 ms on a hit, is the price of sparing the database.\n\nMechanism sources:\nhttps://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/ConcurrentHashMap.html\nhttps://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/CompletableFuture.html\n\nThe voice is mine, cloned with AI. The animations were made for this video; no on-screen presenter.\n\n#Shorts #Java #Cache #SystemDesign",
+          "image": [
+            {
+              "id": "e4fc5bef-72be-4165-817e-c533f4671a10",
+              "path": "https://postizis.duckdns.org/uploads/2026/11/25/1822d026cd41c36bac4b4bbe44e4667f.mp4"
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "CACHE EXPIRED: 1000 DATABASE QUERIES AT ONCE",
+        "type": "private",
+        "selfDeclaredMadeForKids": "no",
+        "tags": [
+          {
+            "value": "java",
+            "label": "java"
+          },
+          {
+            "value": "cache",
+            "label": "cache"
+          },
+          {
+            "value": "system design",
+            "label": "system design"
+          },
+          {
+            "value": "backend",
+            "label": "backend"
+          }
+        ]
+      }
+    }
+  ]
+}

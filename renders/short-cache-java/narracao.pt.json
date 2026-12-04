@@ -1,0 +1,11 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "situacao", "text": "1000 pessoas abriram a mesma página de produto quando o cache dela expirou e o banco recebeu 1000 consultas de uma vez.", "delivery": "hook"},
+    {"scene": "acerto", "text": "Com o cache valendo, a página sai da memória e o banco não recebe consulta nenhuma.", "delivery": "neutral"},
+    {"scene": "expira", "text": "Na expiração, as 1000 erram juntas e cada uma recarrega a página, então as mais lentas esperam 987 milissegundos.", "delivery": "neutral"},
+    {"scene": "unica", "text": "Se só a primeira recarrega e as outras esperam, o banco recebe 1 consulta e as mais lentas esperam 59 milissegundos.", "delivery": "neutral"},
+    {"scene": "decisao", "text": "Então a decisão é quem recarrega na expiração, todas ou só uma enquanto as outras esperam, e essa espera é o preço de poupar o banco.", "delivery": "neutral"},
+    {"scene": "fecho", "text": "Como o seu cache lida com a expiração quando muita gente pede a mesma página?", "delivery": "invite"}
+  ]
+}

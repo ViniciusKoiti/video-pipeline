@@ -14,7 +14,7 @@ Ler `direcao-editorial.md` ao preparar cada pauta.
 | **Aprovado** (dono, 2026-11-03), depois do rate limiter | Consistent hashing em Java | Pauta aprovada em `data/episodes/short-consistent-hashing-java-pt/pauta.md` (Lottie original permitido para o anel; data de publicação a decidir): módulo × anel ao passar de 4 para 5 servidores, nós virtuais. vidIQ: overall 63, ~27 mil buscas/mês |
 | Agendado dom 08/11 17h (YT pt e en, com música; Postiz 07/11); gate 4 aprovado em 07/11 | Idempotência em Java (`renders/short-idempotencia-java/`) | Pauta em `data/episodes/short-idempotencia-java-pt/pauta.md` (aprovada em 2026-11-03). Produzido e agendado em 07/11, antes da data prevista no plano (qua 18/11); a mistura da música foi feita fora do `vp short juntar` |
 | **Aprovado** (dono, 2026-11-03) | HashMap e colisões em Java | Pauta em `data/episodes/short-hashmap-colisoes-java-pt/pauta.md` (aprovada em 2026-11-03); publicação prevista sáb 21/11, produção 09/11 |
-| **Aprovado** (dono, 2026-11-03) | Cache e cache stampede em Java | Pauta em `data/episodes/short-cache-java-pt/pauta.md` (aprovada em 2026-11-03); publicação prevista seg 23/11, produção 10/11 |
+| **Aprovado** (dono, 2026-11-03) | Cache e cache stampede em Java | Pauta em `data/episodes/short-cache-java-pt/pauta.md` (aprovada em 2026-11-03); publicação prevista seg 23/11, produção 10/11; **montado em 25/11** na sessão: pt (44,3 s) e en (50,7 s) em `renders/short-cache-java/final.*.mp4`, pastas de gate prontas; falta a escuta, os gates e o agendamento (`renders/short-cache-java/posts/README.md`) |
 | Publicado 01/11 (YT pt, en) | Concorrência em C, com fluxo animado | Não converter para Java nem refazer as medições |
 | Backlog do lote anterior | Árvores | Pauta histórica aprovada, adiada na ordem pela prioridade Java |
 | Agendado 04/11 12h (pt, en, Instagram) | Índices com SQLite | Escolhido pelo dono em 2026-11-03; produzido pt+en (`renders/short-indices-sqlite/`, registro em `data/rotina/2026-11-03.md`) |
@@ -34,3 +34,17 @@ não uma alteração de agendamentos já existentes. Não há agendamento novo p
 
 Validação dos temas no vidIQ: `docs/pesquisa/temas-serie-conceitos-vidiq-2026-11-03.md`.
 Plano do mês (cadência e datas de publicação): `plano-novembro-2026.md`, aprovado em 2026-11-03.
+
+## Série "lousa" (proposta de 2026-11-24, aguarda o dono)
+
+Formato tirado da análise dos Shorts do KodeKloud: falha medida na abertura, visual de lousa escura, um cenário
+só, 60–90 s. Plano, temas e calendário em `serie-lousa.md`. Nada aprovado nem agendado.
+
+| Ordem sugerida | Recorte | Situação |
+| --- | --- | --- |
+| Qua 02/12 (piloto) | Bloom filter em Java | Pauta proposta em `data/episodes/short-bloom-filter-java-pt/pauta.md` |
+| Sáb 05/12 | Como guardar senhas (SHA-256 × bcrypt) | Só na lista; pauta a escrever depois do piloto aprovado |
+| Seg 07/12 | Compressão (`java.util.zip`) | Só na lista |
+| Qua 09/12 | Pool de conexões esgotado | Só na lista; entra depois da leitura do piloto aos 7 dias |
+| Sáb 12/12 | Shard quente (o problema da celebridade) | Só na lista |
+| Seg 14/12 | Garbage collector (pauta aprovada) | Só a abertura e o visual mudam para a série |
