@@ -7,7 +7,8 @@
   em 00:00:31", "a virada prática só começa em 00:04:18" e "antecipar uma prévia da virada ou um micro-gancho forte
   logo após o bloco do CVV".
 - **Relaciona-se com:** ADR 019 (objetivo e promessa), ADR 022 (entrega por cena), ADR 031 (molde e partitura),
-  ADR 052 (estado da voz por cena); `docs/pesquisa/retencao-idade-media-2026-11-14.md`.
+  ADR 052 (estado da voz por cena); `docs/pesquisa/retencao-idade-media-2026-11-14.md`,
+  `docs/pesquisa/retencao-vidiq-2026-12-02.md` (emenda de 2026-12-02).
 
 ## Contexto
 
@@ -47,3 +48,26 @@ um aviso; o relógio do `vp check` só estimava a duração total, e errava: 7,2
   `app/pipeline/objective_check.py`), pelo gate de tamanho; o `check_episode` recebe `measure`.
 - Roteiros antigos continuam válidos; os longos sem `beat` passam a ter um ponto de atenção.
 - Limites em `RetentionClockConstants`: mudar a janela é mudar a constante e esta ADR.
+
+## Emenda de 2026-12-02: roteiro do vídeo e imagem nos primeiros 75 s
+
+- **Pedido do dono:** ler os longos com o vidIQ e levar para todos os roteiros o que for barato e sem risco. A
+  evidência está em `docs/pesquisa/retencao-vidiq-2026-12-02.md`: de 48% a 80% da perda (mediana ~63%) cai nos
+  primeiros 10% do vídeo, e a promessa até 0:30 já saía a tempo em 7 de 11 episódios sem separar bom de ruim.
+- **Regras novas, só em ensaio longo** (ficção histórica, ADR 055, e Shorts ficam de fora: não há dado deles):
+  1. **Roteiro do vídeo em uma frase.** Até ~1:45 não se enumeram as partes ("vou passar por três partes") nem se
+     dá spoiler em bloco. A promessa de recompensa, em uma frase, fica. A pausa de aviso obrigatória (CVV, saúde)
+     fica e não conta como roteiro.
+  2. **Imagem que ilustra a fala nos primeiros 75 s.** Cada plano mostra o que a frase diz naquele momento; B-roll
+     genérico que não ilustra a frase é trocado por imagem do que ela fala, dentro do teto de 12 imagens geradas
+     por episódio (CLAUDE.md §6).
+  3. A promessa até 0:30 segue como está.
+- **Força da regra:** teste, como o relógio. Nas duas novas a evidência é fraca (bloco de roteiro × perda entre 30 e
+  75 s em 8 vídeos; stock genérico × perda, rho +0,64 com n=7), então saem como ponto de `atenção` para o gate 2 e
+  nunca como erro. Reavaliar com as leituras de 4 a 5 vídeos feitos com as regras.
+- **Fora das regras:** abrir com cena concreta, cortar recap e contexto, evitar definição abstrata antes de 2:00 e
+  atalho no comentário fixado são sugestão do `edicao-de-roteiro` por episódio. Ritmo de corte não tem apoio nos
+  dados e não é recomendação.
+- **Skills:** `roteiro-explicativo` e `edicao-de-roteiro` (regra 1), `plano-de-imagens` e `critica-episodio`
+  (regra 2). O `vp check` ainda não confere nenhuma das duas; conferir o bloco de roteiro pelo texto é trabalho
+  futuro e, se vier, entra como `atenção` em `retention_clock`.
