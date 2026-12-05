@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Retomada de 2026-11-15 17:27 (WSL reiniciado às 16:18): cenas 39-45, as 2 refeitas e as 3 reservas.
+echo "início $(date +%H:%M:%S)"
+bash /home/viniciusk/projetos/auto-play/data/episodes/idade-media-ter-20-anos/imagens-ia/geracao/rodada.sh /home/viniciusk/projetos/auto-play/data/episodes/idade-media-ter-20-anos/imagens-ia/geracao/pedidos-4-cenas.json /home/viniciusk/projetos/auto-play/data/episodes/idade-media-ter-20-anos/imagens-ia 7 /home/viniciusk/projetos/auto-play/data/episodes/idade-media-ter-20-anos/imagens-ia/geracao/pedidos-6-refazer.json /home/viniciusk/projetos/auto-play/data/episodes/idade-media-ter-20-anos/imagens-ia 2 /home/viniciusk/projetos/auto-play/data/episodes/idade-media-ter-20-anos/imagens-ia/geracao/pedidos-5-reservas.json /home/viniciusk/projetos/auto-play/data/episodes/idade-media-ter-20-anos/imagens-ia 3
