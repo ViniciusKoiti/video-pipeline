@@ -27,8 +27,9 @@ O primeiro caso é o teaser do motion-kit
 - Para a série de conceitos, ler `renders/serie-conceitos/direcao-editorial.md` e `fila.md`:
   prioridade Java, explicação do mecanismo e plano de animação antes de gerar voz/render.
   Esses critérios da série não mudam a duração de um teaser de ferramenta pedido pelo dono.
-- A pasta do short (o "projeto" do `motion-video`) em `data/episodes/<id>/`, fora do Git: JSON, narração,
-  voz, a pele do dono e os renders. O que se publica vai para `renders/<id>/`, versionável.
+- A pasta do short (o "projeto" do `motion-video`) em `data/episodes/motion/<id>/`, criada antes do primeiro
+  `vp` (ADR 068): o JSON, a narração e os textos entram no Git; voz, a pele do dono e os renders ficam fora.
+  Os shorts anteriores continuam em `data/episodes/<id>/`. O que se publica vai para `renders/<id>/`, versionável.
 - O que o dono decidiu: o canal e o perfil, os idiomas, se ele aparece na janela e a duração da pauta.
 - Teasers usam os 15 a 20 segundos combinados; conceitos seguem a duração da pauta, com tempo para explicar
   o mecanismo e seu impacto. A presença do dono na janela é opcional segundo o formato aprovado.

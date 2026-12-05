@@ -95,7 +95,8 @@ e Segunda Guerra (saturados).
 motores (`ffmpeg`, `remotion`) · `app/media/` áudio, legenda, pronúncia e apresentador · `app/commands/` subcomandos
 `vp` · `app/storage/` persistência JSON · `video/` template Remotion (`motion-kit`) · `.claude/agents/` e
 `.claude/skills/` etapas criativas · `config/` (`canal.toml`, `providers.toml`) · `data/episodes/<id>/` artefatos do
-episódio · `data/benchmarks/` medições e termos · `tests/fakes/` fakes das portas · `scripts/provisorio/` ferramentas
+episódio (Shorts 3D, de motion e do Flow em `data/episodes/{3d,motion,flow}/<id>/`, com o texto no Git, ADR 068) ·
+`data/benchmarks/` medições e termos · `tests/fakes/` fakes das portas · `scripts/provisorio/` ferramentas
 ainda sem comando.
 
 ## 4. Fluxo de trabalho, estados e retenção

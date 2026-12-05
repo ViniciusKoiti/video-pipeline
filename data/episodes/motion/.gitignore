@@ -1,0 +1,21 @@
+# ADR 068: aqui entra no Git só o texto de que o vídeo é feito. Mídia, voz, tempos, aprovações, registros de
+# publicação e cópias de bibliotecas ficam fora. O repositório é público.
+*
+!*/
+!.gitignore
+!*.md
+!*.py
+!*.js
+!*.html
+!SHA256SUMS
+!narracao*.json
+!content*.json
+!pausas.json
+!corte.json
+!audio.json
+!sfx.json
+*.voz.json
+vendor/
+out/
+node_modules/
+.venv/

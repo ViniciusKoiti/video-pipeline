@@ -11,6 +11,7 @@ from typing import TypeVar
 
 from pydantic import BaseModel, ValidationError
 
+from app.pipeline.episode_folders import episode_folder
 from app.pipeline.ports import (
     EpisodeLocked,
     ImmutableManifest,
@@ -37,7 +38,7 @@ class JsonFileStore:
         self._root = root
 
     def path(self, episode_id: str, name: str) -> Path:
-        return self._root / episode_id / name
+        return episode_folder(self._root, episode_id) / name
 
     def exists(self, episode_id: str, name: str) -> bool:
         return self.path(episode_id, name).is_file()
