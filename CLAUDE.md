@@ -200,6 +200,8 @@ Os detalhes de campos vivem em `app/pipeline/schemas.py`. Regras que o schema so
   (`music.json`, ADR 030), salvo decisão contrária no `outline.md`; ela entra com ducking perto de −14 LUFS, saída
   em estéreo. Nada cobra a trilha: conferir `music` no `episode.json` antes do gate 4. `vp audio` valida loudness e
   ataque (40 ms) via `earshot` quando solicitado.
+- **Teto de pico por vídeo (ADR 067):** `audio.json` na pasta do vídeo (`{"ceiling_db": -1.5}`, de −6 a −1) vale
+  no `vp render` (com ou sem trilha) e no `vp short juntar`. Sem o arquivo, nada muda.
 - **Busca visual em cascata:** (1) acervo interno → (2) Commons / LoC / Flickr Commons (busca à mão; adapters ainda
   não implementados) → (3) Pexels / Pixabay / Unsplash por API (`vp assets search`), Coverr à mão → (4) imagem gerada
   só para lacuna, no máximo 2 opções por cena e 12 por episódio (teto editorial; hoje pelos scripts
