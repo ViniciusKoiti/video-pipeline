@@ -8,7 +8,7 @@ Método tirado de `renders/banco-vila-paes/short-v1/` (43,5 s) e `renders/pagar-
 
 ## Regras
 - Nunca `vp approve`, agendar ou publicar. Entregue o caminho do MP4 e o texto do post no terminal.
-- Nada em `data/episodes/` sem pedido. O Short mora em `renders/<nome>/` com `storyboard.md` e `short-v1/`.
+- O Short novo mora em `data/episodes/3d/<id>/` com `storyboard.md` e `short-v1/` (ADR 068): o texto entra no Git; voz, mídia e render ficam fora. Os anteriores seguem em `renders/<nome>/`. Script que ache a raiz por `parents[n]` precisa de um nível a mais.
 - Voz sintética: avisar na descrição e no Studio. Ativos 3D só com licença registrada (ADR 007): Kenney é CC0, com `FONTES.md` e `SHA256SUMS`.
 - Conteúdo de dinheiro é exemplo com hipótese declarada no rodapé, nunca recomendação de produto.
 

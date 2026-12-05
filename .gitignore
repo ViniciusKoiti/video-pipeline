@@ -14,6 +14,10 @@ __pycache__/
 # Dados gerados (fixtures aprovadas vão em tests/fixtures/)
 data/episodes/*
 !data/episodes/.gitkeep
+# Vídeos por tipo (ADR 068): o .gitignore de cada pasta libera só os arquivos de texto de que o vídeo é feito
+!data/episodes/3d/
+!data/episodes/motion/
+!data/episodes/flow/
 data/cache/*
 !data/cache/.gitkeep
 # Faixas de música, ativos e catálogo do dono (ADR 030): baixados à mão, fora do Git

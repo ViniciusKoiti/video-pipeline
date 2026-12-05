@@ -7,6 +7,7 @@ description: Short vertical (9:16) contado em clipes de 10 s do Google Flow (Omn
 Método tirado de `renders/teste-elenco-flow/` (clipe 1) e `renders/teste-elenco-flow/historia-v1/` (clipes 2 a 4, `montar.py`) e do piloto `data/episodes/flow-piloto-colheita/`. Termos e direitos: `data/benchmarks/termos-google-flow.md`.
 
 ## Regras
+- O Short novo mora em `data/episodes/flow/<id>/` (ADR 068): roteiro, `geracao.txt` e scripts entram no Git; clipes, voz e render ficam fora.
 - **Crédito é gasto.** Peça autorização antes de gerar e diga o custo. Nunca comprar crédito nem mudar de plano (`CLAUDE.md` §2.1). Máximo 2 tentativas por clipe sem nova autorização. Registre cada geração em `geracao.txt` (data, modelo, resolução, tentativa, créditos mostrados no "Aprovar").
 - Nada publicado sem o dono. Ativo `Generated`, `provider: original`, `media: clip` (emenda de 2026-11-26 da ADR 007). Uso comercial sem liberação escrita é decisão de risco do dono. Descrição e Studio com rótulo de conteúdo sintético.
 - Custos observados: 360p = 10 créditos por clipe de 10 s; 720p = 30. O saldo do Flow em 01/12 era 970 e a cota real por ciclo é desconhecida (ver "Saldo").

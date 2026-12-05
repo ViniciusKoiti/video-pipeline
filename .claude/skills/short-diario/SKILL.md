@@ -10,7 +10,7 @@ O pedido em pé do dono está na ADR 036: tudo abaixo roda sem perguntar; nada f
 - Referência visual atual: `data/episodes/short-concorrencia-fluxo-pt/` e `renders/short-concorrencia/fluxo/`. Os exemplos em C orientam a forma, não os fatos nem os números de Java.
 - Abrir `renders/short-concorrencia/final.pt.fluxo.mp4` ou seus quadros como referência de blocos conectados e consultar `fluxo/plano-animacao.md` e `fluxo/gerar_animacoes.py` nessa pasta. Adaptar os estados à aplicação do tema, incluindo sua decisão de System Design.
 ## Método (pare no primeiro passo que falhar; registre tudo)
-1. Pastas: `renders/short-<conceito>/demo/`, `data/episodes/short-<conceito>-pt`, `-en` (com `traducao.json`) e `-ig`.
+1. Pastas: `renders/short-<conceito>/demo/`, `data/episodes/motion/short-<conceito>-pt`, `-en` (com `traducao.json`) e `-ig`, criadas antes do primeiro `vp` (ADR 068).
 2. Medição: o programa da pauta em `demo/`, `medir.sh` gravando `demo/resultado.txt` com ambiente, versão, data, 15 rodadas, mediana e extremos.
 3. `roteiro.md` com a origem de cada número e fontes primárias registradas para explicar o mecanismo. Em todo vídeo técnico, ligar o conceito a uma decisão de System Design de uma aplicação concreta, com benefícios e limites. Responder a pergunta central no próprio vídeo; o fecho pode pedir outra linguagem ou continuação.
    **A lição em uma frase:** o `roteiro.md` declara, antes da narração, a regra que o espectador leva
