@@ -1,10 +1,11 @@
 from __future__ import annotations
 
-from typing import Literal, Self
+from typing import Any, Literal, Self
 
-from pydantic import Field, model_validator
+from pydantic import Field, SerializerFunctionWrapHandler, model_serializer, model_validator
 
 from app.pipeline.models._schemas_types import (
+    AudioCeiling,
     EpisodeId,
     Language,
     NonEmpty,
@@ -38,6 +39,14 @@ class EpisodeManifest(Model):
     host: HostSpec | None = None  # apresentador em janela flutuante (ADR 013); só `explainer`
     series: Series | None = None  # selo do cartão final (ADR 028, emenda à ADR 026); só `explainer`
     music: list[EpisodeMusic] = []  # trilha sonora (ADR 030); só `explainer`; vazio = sem trilha
+    audio_ceiling_db: AudioCeiling | None = None  # teto de pico pedido pelo `audio.json` (ADR 067)
+
+    @model_serializer(mode="wrap")
+    def _omit_unset_ceiling(self, handler: SerializerFunctionWrapHandler) -> dict[str, Any]:
+        data: dict[str, Any] = handler(self)
+        if data.get("audio_ceiling_db") is None:  # o `episode.json` de antes (e seu carimbo) não muda
+            data.pop("audio_ceiling_db", None)
+        return data
 
     @property
     def duration_ms(self) -> int:

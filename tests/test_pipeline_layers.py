@@ -37,7 +37,11 @@ BASE_PACKAGES = frozenset({"models", "constants"})
 # Etapa de cada módulo ainda solto em app/pipeline/ (distribuição decidida com o dono em 2026-11-19).
 ROOT_MODULES: Mapping[str, str] = {
     **dict.fromkeys(
-        ("schemas", "ports", "atomic_files", "file_hash", "shots", "attribution", "motion_inputs"), "base"
+        (
+            "schemas", "ports", "atomic_files", "file_hash", "shots", "attribution", "motion_inputs",
+            "episode_folders",
+        ),
+        "base",
     ),
 }
 

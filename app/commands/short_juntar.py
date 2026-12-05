@@ -5,6 +5,7 @@ volume no alvo do projeto (−14 LUFS, medido como o YouTube mede). Um render co
 na montagem) entra na mistura. Com `--sfx`, mistura também os efeitos do plano (ADR 035,
 `app/pipeline/sound/sfx.py`): cada um no momento da cena menos o `sync.at` do kit, abaixado onde cai sobre
 a fala.
+Com `audio.json` na pasta (ADR 067), o pico mirado é o `ceiling_db` dele, no lugar de −1,5.
 A saída é um arquivo novo; o MP4 de entrada não muda.
 """
 
@@ -19,6 +20,7 @@ from app.pipeline.motion_inputs import load_content
 from app.pipeline.ports import Context
 from app.pipeline.short.join import join_command, ordered_speech
 from app.pipeline.short.timing import resolve_effects, voiced
+from app.pipeline.sound.audio_plan import audio_ceiling
 
 
 def run(args: argparse.Namespace, context: Context) -> int:
@@ -30,8 +32,12 @@ def run(args: argparse.Namespace, context: Context) -> int:
         data_dir = context.settings.data_dir
         effects = resolve_effects(data_dir, content, args.narration, args.sfx, wavs, print)[0]
     video_audio = has_audio(args.video)  # sem áudio no render, só as falas
+    ceiling = audio_ceiling(args.folder)
+    if ceiling is not None:
+        print(f"pico: teto de {ceiling:g} dB (audio.json)")
     command = join_command(
-        args.video, args.saida, content, wavs, ordered, effects, duration_ms(args.video) / 1000, video_audio
+        args.video, args.saida, content, wavs, ordered, effects, duration_ms(args.video) / 1000, video_audio,
+        ceiling,
     )
     args.saida.parent.mkdir(parents=True, exist_ok=True)
     mix_audio(command)

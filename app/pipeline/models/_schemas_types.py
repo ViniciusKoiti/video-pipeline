@@ -5,6 +5,7 @@ from typing import TYPE_CHECKING, Annotated, Literal
 
 from pydantic import AfterValidator, Field
 
+from app.pipeline.constants.audio_plan_constants import AudioPlanConstants
 from app.pipeline.constants.schemas_constants import SchemasConstants
 
 if TYPE_CHECKING:
@@ -26,6 +27,11 @@ SceneId = Annotated[str, Field(pattern=r"^S\d{2,}$")]
 
 
 AssetId = Annotated[str, Field(pattern=r"^[a-z0-9][a-z0-9_.-]*$")]
+
+
+AudioCeiling = Annotated[
+    float, Field(ge=AudioPlanConstants.MIN_CEILING_DB, le=AudioPlanConstants.MAX_CEILING_DB)
+]
 
 
 Sha256 = Annotated[str, Field(pattern=r"^[0-9a-f]{64}$")]

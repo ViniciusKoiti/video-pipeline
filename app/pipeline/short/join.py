@@ -41,6 +41,7 @@ def join_command(
     effects: list[PlacedSfx],
     video_sec: float,
     video_audio: bool,
+    ceiling_db: float | None = None,
 ) -> list[str]:
     """O ffmpeg: o vídeo copiado, as falas (começo da cena) e os efeitos mixados num AAC estéreo."""
     starts = content.starts()
@@ -56,6 +57,7 @@ def join_command(
         trims=[(wavs[s].begin, wavs[s].end) for s in ordered],
         video_audio=video_audio,
         effects=[(round(e.start_s * 1000), e.trim_s, e.gain_db) for e in effects],
+        ceiling_db=ceiling_db,
     )
     return [
         *command,

@@ -15,6 +15,7 @@ from pydantic import ValidationError
 from app.errors import PipelineError
 from app.pipeline.constants.metrics_constants import MetricsConstants
 from app.pipeline.constants.schemas_constants import SchemasConstants
+from app.pipeline.episode_folders import episode_folder, episode_roots
 from app.pipeline.models.scheduled_post import ScheduledPost as ScheduledPost
 from app.pipeline.schemas import MetricsReading, PublicationMetrics
 
@@ -64,7 +65,7 @@ def scheduled_posts(registry: Path) -> list[ScheduledPost]:
 
 def metrics_path(data_dir: Path, publication_id: str) -> Path:
     """Na pasta do episódio quando ela existe; senão em `data/publicacoes/metricas/<id>.json`."""
-    episode_dir = data_dir / MetricsConstants.EPISODES_DIR / publication_id
+    episode_dir = episode_folder(data_dir / MetricsConstants.EPISODES_DIR, publication_id)
     if episode_dir.is_dir():
         return episode_dir / SchemasConstants.METRICS_FILE
     return (
@@ -85,7 +86,11 @@ def save_metrics(path: Path, metrics: PublicationMetrics) -> None:
 
 def metrics_files(data_dir: Path) -> list[Path]:
     """Todos os arquivos de métricas: dos episódios e das publicações sem episódio."""
-    paths = list((data_dir / MetricsConstants.EPISODES_DIR).glob(f"*/{SchemasConstants.METRICS_FILE}"))
+    paths = [
+        path
+        for root in episode_roots(data_dir / MetricsConstants.EPISODES_DIR)
+        for path in root.glob(f"*/{SchemasConstants.METRICS_FILE}")
+    ]
     paths += list(
         (data_dir / MetricsConstants.PUBLICATIONS_DIR / MetricsConstants.METRICS_DIR).glob("*.json")
     )

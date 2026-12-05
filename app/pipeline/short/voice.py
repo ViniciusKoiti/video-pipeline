@@ -46,7 +46,7 @@ def production_id(store: ManifestStore, folder: Path) -> str:
     if where.resolve() != folder.resolve():
         raise ShortFolderError(
             f"{folder}: a pasta de produção do Short fica na pasta de episódios ({where.parent}), "
-            "como data/episodes/<id>"
+            "como data/episodes/<id> ou data/episodes/3d/<id> (ADR 068)"
         )
     return episode_id
 
