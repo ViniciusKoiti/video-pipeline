@@ -6,6 +6,8 @@ narração, o JSON do kit e o que cada verbo escreve. Um verbo por etapa, cada u
 - `vp short checar <pasta> <narracao.json>`: a porta do texto antes da primeira voz (ADR 062, emenda).
 - `vp short voz <pasta> <narracao.json> [--voz NOME] [--refazer FALA ...]`: uma fala por linha da narração.
 - `vp short conferir <pasta> <narracao.json>`: o reconhecedor local ouve a fala pronta (ADR 062, emenda).
+- `vp short palavras <pasta> <narracao.json>`: falas niveladas, sem pontas, com o tempo de cada palavra.
+- `vp short ritmo <pasta> <narracao.json>`: pausas e velocidade pelo `pausas.json` (ADR 069).
 - `vp short tempos <pasta> <content.json> <narracao.json>`: o tempo de cada cena pela fala dela.
 - `vp short sfx <pasta> <content.voz.json> <narracao.json> <sfx.json>`: confere o plano de efeitos.
 - `vp short juntar <pasta> <video.mp4> <content.voz.json> <narracao.json> --saida MP4 [--sfx sfx.json]`:
@@ -32,6 +34,8 @@ from app.commands import (
     short_conferir,
     short_gate,
     short_juntar,
+    short_palavras,
+    short_ritmo,
     short_sfx,
     short_tempos,
     short_voz,
@@ -51,11 +55,24 @@ def add_arguments(parser: argparse.ArgumentParser) -> None:
         checks = verbs.add_parser(verb, help=text)
         checks.add_argument("folder", type=Path, metavar="pasta", help="pasta de produção do Short")
         checks.add_argument("narration", type=Path, metavar="narracao.json")
+    _pace_arguments(verbs)
     _montage_arguments(verbs)
     gate = verbs.add_parser("gate", help="o pacote do gate 4: vídeo e texto do post na pasta do episódio")
     gate.add_argument("video", type=Path, metavar="video.mp4")
     gate.add_argument("post", type=Path, metavar="post.json")
     gate.add_argument("--episodio", required=True, metavar="ID", help="um id por idioma (-pt, -en)")
+
+
+def _pace_arguments(verbs: Any) -> None:
+    """Os verbos do acabamento da voz (ADR 069)."""
+    for verb, text in (("palavras", "nivela e apara cada fala e acha o tempo de cada palavra"),
+                       ("ritmo", "monta a narração com as pausas e a velocidade do pausas.json")):
+        parser = verbs.add_parser(verb, help=text)
+        parser.add_argument("folder", type=Path, metavar="pasta", help="pasta de produção do Short")
+        parser.add_argument("narration", type=Path, metavar="narracao.json")
+        if verb == "ritmo":
+            parser.add_argument("--pausas", type=Path, metavar="JSON", help="padrão: pausas.json da pasta")
+            parser.add_argument("--saida", type=Path, metavar="DIR", help="padrão: a própria pasta")
 
 
 def _montage_arguments(verbs: Any) -> None:
@@ -93,6 +110,10 @@ def run(args: argparse.Namespace, context: Context) -> int:
             return short_checar.run(args, context)
         case "conferir":
             return short_conferir.run(args, context)
+        case "palavras":
+            return short_palavras.run(args, context)
+        case "ritmo":
+            return short_ritmo.run(args, context)
         case "tempos":
             return short_tempos.run(args, context)
         case "sfx":
