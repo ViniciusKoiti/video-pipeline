@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T17:20:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "Caem mais cem conchas na ilha e todo mundo se sente rico. Só que o pescador continua pescando os mesmos dez peixes por dia.\n\nCapítulo 2 da série da ilha. História de ficção, em animação 3D; na vida real é mais bagunçado. Narração e vozes sintéticas (IA).\n\nModelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#economia #dinheiro #animacao",
+     "image": [
+      {
+       "id": "86d77995-6ec6-4848-8e9a-47b1b51a4df9",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/04/d433d2296de23e672aa23a0f58eeadcc.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "TODO MUNDO RICO: E SE AS CONCHAS DA ILHA DOBRAREM?",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "preços",
+      "label": "preços"
+     },
+     {
+      "value": "inflação",
+      "label": "inflação"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T17:35:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "O guardião da ilha sobe os juros, ninguém mais quer se endividar pela pedra, e a dívida na caderneta continua inteira.\n\nCapítulo 5 da série da ilha. História de ficção, em animação 3D; na vida real é mais bagunçado. Narração e vozes sintéticas (IA).\n\nModelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#economia #dinheiro #animacao",
+     "image": [
+      {
+       "id": "5ec59492-3aa3-4235-b548-6a698298937d",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/04/19b4ddf37ddc2a1bef734f90825109afb.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "JUROS SUBIRAM: A BOLHA DA ILHA AGUENTA?",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "juros",
+      "label": "juros"
+     },
+     {
+      "value": "bolha",
+      "label": "bolha"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

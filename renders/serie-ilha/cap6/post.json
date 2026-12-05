@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T17:40:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "O construtor não consegue pagar, a notícia corre a praia e cada um vai atrás da própria concha. A caderneta prometia trezentas e sessenta; no cofre havia duzentas.\n\nCapítulo 6 da série da ilha. História de ficção, em animação 3D; na vida real é mais bagunçado. Narração e vozes sintéticas (IA).\n\nModelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#economia #dinheiro #animacao",
+     "image": [
+      {
+       "id": "215c8580-fa63-4b07-b560-776e7d4afe2b",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/04/ab6bc6b25986bd9c34019a8ad1a55c7f.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "CORRIDA AO COFRE: E SE TODOS BUSCAREM NO MESMO DIA?",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "corrida bancária",
+      "label": "corrida bancária"
+     },
+     {
+      "value": "dívida",
+      "label": "dívida"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

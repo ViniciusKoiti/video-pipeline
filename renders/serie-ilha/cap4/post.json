@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T17:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "Uma pedra brilhante que não mata fome nem constrói casa passa de mão em mão, cada vez mais cara, até cento e sessenta conchas.\n\nCapítulo 4 da série da ilha. História de ficção, em animação 3D; na vida real é mais bagunçado. Narração e vozes sintéticas (IA).\n\nModelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#economia #dinheiro #animacao",
+     "image": [
+      {
+       "id": "f073d7cc-4d0f-4aeb-9886-bf04343e45c9",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/04/21006f5fa1015f1a8dd1fe25e3271d79b6.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "PEDRA INÚTIL: POR QUE ELA CHEGOU A 160 CONCHAS?",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "bolha",
+      "label": "bolha"
+     },
+     {
+      "value": "crédito",
+      "label": "crédito"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

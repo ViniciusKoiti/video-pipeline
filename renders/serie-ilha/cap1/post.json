@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T00:20:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "Um pescador quer um sapato, mas o sapateiro não quer peixe. Numa ilha imaginária, a saída foi combinar uma ficha de troca: cem conchas.\n\nCapítulo 1 da série da ilha. História de ficção, em animação 3D. Narração e vozes sintéticas (IA).\n\nModelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#economia #dinheiro #animacao",
+     "image": [
+      {
+       "id": "07abfcdb-205b-4f37-bf96-21cd67b6db4a",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/04/b37e38101c5317b86e81066b5ea309fd69.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "TUDO TRAVA: COMO COMPRAR UM SAPATO SE NINGUÉM QUER SEU PEIXE?",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "troca direta",
+      "label": "troca direta"
+     },
+     {
+      "value": "escambo",
+      "label": "escambo"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

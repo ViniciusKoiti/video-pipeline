@@ -1,0 +1,10 @@
+{
+  "source": "/home/viniciusk/projetos/auto-play/renders/serie-ilha/fecho/voz/a.wav",
+  "source_sha256": "ae2a8f8fa3f9ee75374b062e7182a5d6f145c1595447c0229e8179690519a7b1",
+  "wav_sha256": "5b934f4e926fa18ed885dfe446b64d8a53cb149b202362d6b5066f628ec6fc77",
+  "policy": "loudnorm-v1:-16.0:-1.5:11:48000",
+  "target_lufs": -16.0,
+  "input_lufs": -17.84,
+  "output_lufs": -16.31,
+  "true_peak_dbtp": -1.49
+}

@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T22:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "Dê uma olhada na história completa entrando no canal.\n\nO construtor não consegue pagar, a notícia corre a praia e cada um vai atrás da própria concha. A caderneta prometia trezentas e sessenta; no cofre havia duzentas.\n\nParte 6 de 6 da série da ilha. História de ficção, em animação 3D; na vida real é mais bagunçado. Narração e vozes sintéticas (IA).\n\nMúsica: Happy Tails, Blue Deer Studio (Biblioteca de Áudio do YouTube). Modelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#shorts #economia #dinheiro",
+     "image": [
+      {
+       "id": "ba92e7eb-2248-4d02-aabb-e9095c10a9c1",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/05/e8e7bdbaf743ee6148101018cac7cb911e.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "TODOS CORRERAM: A SUA CONCHA AINDA ESTARIA LÁ?",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "corrida bancária",
+      "label": "corrida bancária"
+     },
+     {
+      "value": "dívida",
+      "label": "dívida"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

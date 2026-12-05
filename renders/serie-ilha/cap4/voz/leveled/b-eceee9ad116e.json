@@ -1,0 +1,10 @@
+{
+  "source": "/home/viniciusk/projetos/auto-play/renders/serie-ilha/cap4/voz/b.wav",
+  "source_sha256": "3fd788b338f93c1ec91d6b67f3af5c2942b4e95bae9e07360fb2c7c86557ba86",
+  "wav_sha256": "d16b81fc09eb407e82c617aefb042a0f77b2b279e340ae74818fb55d18ff60de",
+  "policy": "loudnorm-v1:-16.0:-1.5:11:48000",
+  "target_lufs": -16.0,
+  "input_lufs": -18.37,
+  "output_lufs": -16.43,
+  "true_peak_dbtp": -1.5
+}

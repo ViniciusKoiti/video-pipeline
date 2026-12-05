@@ -1,0 +1,10 @@
+{
+  "source": "/home/viniciusk/projetos/auto-play/renders/serie-ilha/abertura/voz/b.wav",
+  "source_sha256": "482cd5355c890cf3f81124d246a5f467d10e58eb3db166d6d4bf4f9444644fd1",
+  "wav_sha256": "3df229b7128bf0f48aaf54438f004361178a10db4267d78c5e17481509060c4d",
+  "policy": "loudnorm-v1:-16.0:-1.5:11:48000",
+  "target_lufs": -16.0,
+  "input_lufs": -17.97,
+  "output_lufs": -16.18,
+  "true_peak_dbtp": -1.5
+}

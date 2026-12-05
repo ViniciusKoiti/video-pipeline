@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T22:15:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "Dê uma olhada na história completa entrando no canal.\n\nAs conchas ficam trancadas no cofre, e mesmo assim sai um empréstimo. Na caderneta aparecem trezentas e sessenta; no cofre continuam duzentas.\n\nParte 3 de 6 da série da ilha. História de ficção, em animação 3D; na vida real é mais bagunçado. Narração e vozes sintéticas (IA).\n\nMúsica: Happy Tails, Blue Deer Studio (Biblioteca de Áudio do YouTube). Modelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#shorts #economia #dinheiro",
+     "image": [
+      {
+       "id": "c1f75ade-49b5-4735-a890-d137c5964744",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/05/be381150ff79146108b39eab836bd6226.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "COFRE TRANCADO: COMO SAIU UM EMPRÉSTIMO?",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "banco",
+      "label": "banco"
+     },
+     {
+      "value": "empréstimo",
+      "label": "empréstimo"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

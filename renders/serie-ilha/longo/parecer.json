@@ -1,0 +1,23 @@
+{
+  "veredito": "segue",
+  "riscos": [
+    "Horário: o date do post.json (2026-12-04T16:45:00-03:00) é sexta-feira 04/12/2026, 16h45 de Brasília (19h45 UTC), e bate com o o_que.data da última linha 'pacote' de /home/viniciusk/projetos/auto-play/data/publicacoes/registro.jsonl (linha 608). Não há agenda*.md em /home/viniciusk/projetos/auto-play/renders/serie-ilha/longo para confirmar o horário pretendido.",
+    "Tempo para desfazer: o pacote foi gravado às 16h01 de Brasília (19h01 UTC), cerca de 44 minutos antes do horário. Sobra menos de uma hora para apagar o post no Postiz, e esta revisão não tem acesso ao relógio, então confira se 16h45 ainda está no futuro.",
+    "Canal e legenda: settings.__type é youtube, o id cmw8qk1ti0010n16tajrnny0l aparece no pacote como Cena e Economia, e o texto do pacote corresponde ao content do post.json.",
+    "Mídia: a mídia 947514f8 tem o mesmo id e caminho no post.json, no upload.json e na linha 'upload' (607), que aponta renders/serie-ilha/longo/saida/ilha-longo-v3.mp4 com sha256 f4087f2b..., igual ao do pacote. O comum/LEIA.md indica o v3 como o válido. O hash do arquivo em disco não foi recalculado e não achei relatório de conferência do render.",
+    "Versão anterior: o ilha-longo-v2 teve envio, pacote para 15h55 e dúvida (linhas 604 a 606), sem linha 'agendado' no registro. Vale consultar a fila do Postiz (vp postiz posts) para confirmar que o v2 não foi agendado por fora, o que daria dois longos iguais no canal.",
+    "Mesmo canal no mesmo dia: a linha 603 mostra o capítulo 1 (cap1-completo.mp4) agendado no mesmo canal para 04/12 às 00h20 de Brasília (postId cmx8dyb1h004fn16tysypju4u). O longo repete esse capítulo, menos o fecho do Short, entre 0:27 e 1:13. Arquivo e legenda são outros, e não há outra linha 'agendado' desse canal para 04/12.",
+    "Correção do v3 conferida só em parte: cap6/saida/q4/folha.jpg mostra os saques de 60, 60 e 80 e o Pescador com 'nada', o que fecha as 200 conchas. Não achei folha de quadros do ilha-longo-v3 nem do fecho-v2, e segundo o LEIA.md o trecho 6.3 foi emendado. Antes de tornar público, assistir de 4:30 ao fim e conferir as emendas.",
+    "Fecho: as folhas longo/saida/folha-longo.jpg e fecho/saida/q2/folha.jpg são da primeira versão e mostram a caderneta com 360. O comum/fecho.js atual traz 160 'sem conchas' e o comum/fila.py monta o v3 com o fecho-v2.mp4, mas isso não foi visto em imagem.",
+    "Continuidade: a abertura mostra a caderneta com 360 e o cofre vazio (como pede o storyboard-v2.md), e a cena 6.5 volta ao mesmo quadro com 160. Em comum/pecas.js (filaDaAbertura), o Sapateiro, o Lenhador e a Cozinheira seguem na fila, embora em 6.3 já tenham sacado.",
+    "Texto sem confirmação registrada: o comum/LEIA.md diz que o capítulo 6 e o fecho do longo são rascunho do Claude e que o dono ainda não os confirmou, e os dois estão no vídeo. O mesmo arquivo diz que só as vozes Caio e Antonio foram escolhidas pelo dono.",
+    "Voz: o comum/LEIA.md diz que ninguém ouviu as vozes nem os efeitos. Os voz/falas.json dos capítulos e do fecho têm palavras com 'ok': false, entre elas os números do capítulo 6 ('cento e sessenta', 'trezentas e sessenta', 'duzentas'). Pode ser só o reconhecimento do Whisper, mas falta escuta registrada.",
+    "Gate 4: 'sem episódio', então o código não conferiu nada e só o dono pode ter visto o vídeo. Esta revisão leu arquivos e quadros parados, sem assistir nem ouvir o MP4.",
+    "Imagem: no pagamento do sapato (trecho do capítulo 1), o balão '10 CONCHAS' cobre o contador 'CONCHAS 100' no alto da tela (cap1/saida/folha-final.jpg).",
+    "Capítulos da legenda: 0:00, 0:27, 1:13, 1:55, 3:00, 3:43, 4:30 e 5:10 batem com a soma dos durLongo nos tempo.json (total de cerca de 323 s, com o último capítulo acima de 10 s).",
+    "Texto da legenda: lida inteira, sem erro de digitação, link, @menção, texto de outro corte ou afirmação sobre pessoa ou empresa real. Declara ficção e 'Narração e vozes sintéticas (IA)', e o crédito Kenney (CC0) confere com arte-3d/FONTES.md. O SFX Kit (CC0) está declarado no comum/LEIA.md.",
+    "Studio: a API não marca conteúdo sintético, então a marcação é manual. selfDeclaredMadeForKids está 'no' num desenho 3D com bonecos de aparência infantil, e vale o dono confirmar essa classificação.",
+    "Embalagem não conferida contra publicacao.md (não há episódio). settings.type é 'private', o que não publica na hora e permite conferir no Studio, e há 3 hashtags e 7 tags. A legenda não traz link de vídeo ou playlist do canal, não há plano de teste A/B, o post.json não leva miniatura e não achei arquivo de miniatura na pasta longo."
+  ],
+  "revisor": "duvida-cega"
+}

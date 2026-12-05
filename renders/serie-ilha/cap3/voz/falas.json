@@ -1,0 +1,839 @@
+{
+ "a": {
+  "quem": "LENHADOR",
+  "voz": "pt-BR-HumbertoNeural",
+  "texto": "Se o dono do cofre não mexeu nas minhas conchas, como ele emprestou dinheiro?",
+  "dur_ms": 4049,
+  "arquivo": "voz/a-aparada.wav",
+  "palavras": [
+   {
+    "p": "Se",
+    "ini": 0,
+    "fim": 180,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 180,
+    "fim": 260,
+    "ok": true
+   },
+   {
+    "p": "dono",
+    "ini": 260,
+    "fim": 520,
+    "ok": true
+   },
+   {
+    "p": "do",
+    "ini": 520,
+    "fim": 600,
+    "ok": true
+   },
+   {
+    "p": "cofre",
+    "ini": 600,
+    "fim": 980,
+    "ok": true
+   },
+   {
+    "p": "não",
+    "ini": 980,
+    "fim": 1120,
+    "ok": true
+   },
+   {
+    "p": "mexeu",
+    "ini": 1120,
+    "fim": 1440,
+    "ok": true
+   },
+   {
+    "p": "nas",
+    "ini": 1440,
+    "fim": 1620,
+    "ok": true
+   },
+   {
+    "p": "minhas",
+    "ini": 1620,
+    "fim": 1880,
+    "ok": true
+   },
+   {
+    "p": "conchas,",
+    "ini": 1880,
+    "fim": 2660,
+    "ok": true
+   },
+   {
+    "p": "como",
+    "ini": 2660,
+    "fim": 2880,
+    "ok": true
+   },
+   {
+    "p": "ele",
+    "ini": 2880,
+    "fim": 3020,
+    "ok": true
+   },
+   {
+    "p": "emprestou",
+    "ini": 3020,
+    "fim": 3420,
+    "ok": true
+   },
+   {
+    "p": "dinheiro?",
+    "ini": 3420,
+    "fim": 4020,
+    "ok": true
+   }
+  ]
+ },
+ "b": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Com duzentas conchas circulando, os moradores decidem guardar tudo num cofre seguro. O dono do cofre tranca as conchas lá dentro e anota numa caderneta quanto pertence a cada um.",
+  "dur_ms": 18289,
+  "arquivo": "voz/b-aparada.wav",
+  "palavras": [
+   {
+    "p": "Com",
+    "ini": 0,
+    "fim": 180,
+    "ok": true
+   },
+   {
+    "p": "duzentas",
+    "ini": 180,
+    "fim": 1040,
+    "ok": true
+   },
+   {
+    "p": "conchas",
+    "ini": 1040,
+    "fim": 1560,
+    "ok": true
+   },
+   {
+    "p": "circulando,",
+    "ini": 1560,
+    "fim": 3100,
+    "ok": true
+   },
+   {
+    "p": "os",
+    "ini": 3100,
+    "fim": 3760,
+    "ok": true
+   },
+   {
+    "p": "moradores",
+    "ini": 3760,
+    "fim": 4240,
+    "ok": true
+   },
+   {
+    "p": "decidem",
+    "ini": 4240,
+    "fim": 5040,
+    "ok": true
+   },
+   {
+    "p": "guardar",
+    "ini": 5040,
+    "fim": 5580,
+    "ok": true
+   },
+   {
+    "p": "tudo",
+    "ini": 5580,
+    "fim": 6060,
+    "ok": true
+   },
+   {
+    "p": "num",
+    "ini": 6060,
+    "fim": 6540,
+    "ok": false
+   },
+   {
+    "p": "cofre",
+    "ini": 6540,
+    "fim": 7040,
+    "ok": true
+   },
+   {
+    "p": "seguro.",
+    "ini": 7040,
+    "fim": 9140,
+    "ok": true
+   },
+   {
+    "p": "O",
+    "ini": 9220,
+    "fim": 9400,
+    "ok": true
+   },
+   {
+    "p": "dono",
+    "ini": 9400,
+    "fim": 9780,
+    "ok": true
+   },
+   {
+    "p": "do",
+    "ini": 9780,
+    "fim": 9900,
+    "ok": true
+   },
+   {
+    "p": "cofre",
+    "ini": 9900,
+    "fim": 10380,
+    "ok": true
+   },
+   {
+    "p": "tranca",
+    "ini": 10380,
+    "fim": 11480,
+    "ok": true
+   },
+   {
+    "p": "as",
+    "ini": 11480,
+    "fim": 11700,
+    "ok": true
+   },
+   {
+    "p": "conchas",
+    "ini": 11700,
+    "fim": 12100,
+    "ok": true
+   },
+   {
+    "p": "lá",
+    "ini": 12100,
+    "fim": 12400,
+    "ok": true
+   },
+   {
+    "p": "dentro",
+    "ini": 12400,
+    "fim": 12820,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 12820,
+    "fim": 13820,
+    "ok": true
+   },
+   {
+    "p": "anota",
+    "ini": 13820,
+    "fim": 14300,
+    "ok": true
+   },
+   {
+    "p": "numa",
+    "ini": 14300,
+    "fim": 14800,
+    "ok": true
+   },
+   {
+    "p": "caderneta",
+    "ini": 14800,
+    "fim": 15660,
+    "ok": true
+   },
+   {
+    "p": "quanto",
+    "ini": 15660,
+    "fim": 16580,
+    "ok": true
+   },
+   {
+    "p": "pertence",
+    "ini": 16580,
+    "fim": 17300,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 17300,
+    "fim": 17620,
+    "ok": true
+   },
+   {
+    "p": "cada",
+    "ini": 17620,
+    "fim": 17840,
+    "ok": true
+   },
+   {
+    "p": "um.",
+    "ini": 17840,
+    "fim": 18260,
+    "ok": true
+   }
+  ]
+ },
+ "c": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Quando o construtor pede cento e sessenta conchas emprestadas, o dono do cofre não entrega as conchas dos vizinhos. Ele simplesmente anota o empréstimo na caderneta. E, como a ilha confia naquele papel, o construtor pode pagar só transferindo anotações.",
+  "dur_ms": 21295,
+  "arquivo": "voz/c-aparada.wav",
+  "palavras": [
+   {
+    "p": "Quando",
+    "ini": 0,
+    "fim": 200,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 200,
+    "fim": 320,
+    "ok": true
+   },
+   {
+    "p": "construtor",
+    "ini": 320,
+    "fim": 640,
+    "ok": true
+   },
+   {
+    "p": "pede",
+    "ini": 640,
+    "fim": 1120,
+    "ok": true
+   },
+   {
+    "p": "cento",
+    "ini": 1120,
+    "fim": 1367,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 1367,
+    "fim": 1449,
+    "ok": false
+   },
+   {
+    "p": "sessenta",
+    "ini": 1449,
+    "fim": 1820,
+    "ok": false
+   },
+   {
+    "p": "conchas",
+    "ini": 1820,
+    "fim": 2440,
+    "ok": true
+   },
+   {
+    "p": "emprestadas,",
+    "ini": 2440,
+    "fim": 3900,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 3900,
+    "fim": 4320,
+    "ok": true
+   },
+   {
+    "p": "dono",
+    "ini": 4320,
+    "fim": 4560,
+    "ok": true
+   },
+   {
+    "p": "do",
+    "ini": 4560,
+    "fim": 4640,
+    "ok": true
+   },
+   {
+    "p": "cofre",
+    "ini": 4640,
+    "fim": 5060,
+    "ok": true
+   },
+   {
+    "p": "não",
+    "ini": 5060,
+    "fim": 5320,
+    "ok": true
+   },
+   {
+    "p": "entrega",
+    "ini": 5320,
+    "fim": 5840,
+    "ok": true
+   },
+   {
+    "p": "as",
+    "ini": 5840,
+    "fim": 5980,
+    "ok": true
+   },
+   {
+    "p": "conchas",
+    "ini": 5980,
+    "fim": 6320,
+    "ok": true
+   },
+   {
+    "p": "dos",
+    "ini": 6320,
+    "fim": 6840,
+    "ok": true
+   },
+   {
+    "p": "vizinhos.",
+    "ini": 7000,
+    "fim": 8100,
+    "ok": true
+   },
+   {
+    "p": "Ele",
+    "ini": 8100,
+    "fim": 8320,
+    "ok": true
+   },
+   {
+    "p": "simplesmente",
+    "ini": 8320,
+    "fim": 8740,
+    "ok": true
+   },
+   {
+    "p": "anota",
+    "ini": 8740,
+    "fim": 9640,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 9640,
+    "fim": 10100,
+    "ok": true
+   },
+   {
+    "p": "empréstimo",
+    "ini": 10100,
+    "fim": 10720,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 10720,
+    "fim": 10900,
+    "ok": true
+   },
+   {
+    "p": "caderneta.",
+    "ini": 10900,
+    "fim": 11520,
+    "ok": true
+   },
+   {
+    "p": "E,",
+    "ini": 11520,
+    "fim": 13560,
+    "ok": true
+   },
+   {
+    "p": "como",
+    "ini": 13560,
+    "fim": 13840,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 13840,
+    "fim": 14000,
+    "ok": true
+   },
+   {
+    "p": "ilha",
+    "ini": 14000,
+    "fim": 14160,
+    "ok": true
+   },
+   {
+    "p": "confia",
+    "ini": 14160,
+    "fim": 14640,
+    "ok": true
+   },
+   {
+    "p": "naquele",
+    "ini": 14640,
+    "fim": 14980,
+    "ok": true
+   },
+   {
+    "p": "papel,",
+    "ini": 15080,
+    "fim": 16180,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 16180,
+    "fim": 16760,
+    "ok": true
+   },
+   {
+    "p": "construtor",
+    "ini": 16760,
+    "fim": 17240,
+    "ok": true
+   },
+   {
+    "p": "pode",
+    "ini": 17240,
+    "fim": 17900,
+    "ok": true
+   },
+   {
+    "p": "pagar",
+    "ini": 17900,
+    "fim": 18360,
+    "ok": true
+   },
+   {
+    "p": "só",
+    "ini": 18360,
+    "fim": 19380,
+    "ok": true
+   },
+   {
+    "p": "transferindo",
+    "ini": 19380,
+    "fim": 20140,
+    "ok": true
+   },
+   {
+    "p": "anotações.",
+    "ini": 20140,
+    "fim": 21280,
+    "ok": true
+   }
+  ]
+ },
+ "d": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "No cofre continuam duzentas conchas de verdade. Na caderneta, agora existem trezentas e sessenta. Enquanto ninguém sacar tudo junto, a ilha funciona como se esse dinheiro extra existisse.",
+  "dur_ms": 17202,
+  "arquivo": "voz/d-aparada.wav",
+  "palavras": [
+   {
+    "p": "No",
+    "ini": 0,
+    "fim": 140,
+    "ok": true
+   },
+   {
+    "p": "cofre",
+    "ini": 140,
+    "fim": 520,
+    "ok": true
+   },
+   {
+    "p": "continuam",
+    "ini": 520,
+    "fim": 1120,
+    "ok": true
+   },
+   {
+    "p": "duzentas",
+    "ini": 1120,
+    "fim": 1800,
+    "ok": true
+   },
+   {
+    "p": "conchas",
+    "ini": 1800,
+    "fim": 2200,
+    "ok": true
+   },
+   {
+    "p": "de",
+    "ini": 2200,
+    "fim": 2400,
+    "ok": true
+   },
+   {
+    "p": "verdade.",
+    "ini": 2400,
+    "fim": 3880,
+    "ok": true
+   },
+   {
+    "p": "Na",
+    "ini": 3880,
+    "fim": 4860,
+    "ok": true
+   },
+   {
+    "p": "caderneta,",
+    "ini": 4860,
+    "fim": 5500,
+    "ok": true
+   },
+   {
+    "p": "agora",
+    "ini": 5500,
+    "fim": 6520,
+    "ok": true
+   },
+   {
+    "p": "existem",
+    "ini": 6520,
+    "fim": 7080,
+    "ok": true
+   },
+   {
+    "p": "trezentas",
+    "ini": 7080,
+    "fim": 7960,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 7960,
+    "fim": 8140,
+    "ok": true
+   },
+   {
+    "p": "sessenta.",
+    "ini": 8140,
+    "fim": 10400,
+    "ok": true
+   },
+   {
+    "p": "Enquanto",
+    "ini": 10540,
+    "fim": 10860,
+    "ok": true
+   },
+   {
+    "p": "ninguém",
+    "ini": 10860,
+    "fim": 11140,
+    "ok": true
+   },
+   {
+    "p": "sacar",
+    "ini": 11140,
+    "fim": 11500,
+    "ok": true
+   },
+   {
+    "p": "tudo",
+    "ini": 11500,
+    "fim": 11900,
+    "ok": true
+   },
+   {
+    "p": "junto,",
+    "ini": 11900,
+    "fim": 13100,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 13100,
+    "fim": 13800,
+    "ok": true
+   },
+   {
+    "p": "ilha",
+    "ini": 13800,
+    "fim": 13940,
+    "ok": true
+   },
+   {
+    "p": "funciona",
+    "ini": 13940,
+    "fim": 14380,
+    "ok": true
+   },
+   {
+    "p": "como",
+    "ini": 14380,
+    "fim": 14800,
+    "ok": true
+   },
+   {
+    "p": "se",
+    "ini": 14800,
+    "fim": 15020,
+    "ok": true
+   },
+   {
+    "p": "esse",
+    "ini": 15020,
+    "fim": 15200,
+    "ok": true
+   },
+   {
+    "p": "dinheiro",
+    "ini": 15200,
+    "fim": 15560,
+    "ok": true
+   },
+   {
+    "p": "extra",
+    "ini": 15560,
+    "fim": 16040,
+    "ok": true
+   },
+   {
+    "p": "existisse.",
+    "ini": 16040,
+    "fim": 17180,
+    "ok": true
+   }
+  ]
+ },
+ "f": {
+  "quem": "LENHADOR",
+  "voz": "pt-BR-HumbertoNeural",
+  "texto": "Duzentas no cofre, trezentas e sessenta no papel. E adivinha onde esse crédito foi parar? Segue o Cena e Economia.",
+  "dur_ms": 8283,
+  "arquivo": "voz/f-aparada.wav",
+  "palavras": [
+   {
+    "p": "Duzentas",
+    "ini": 0,
+    "fim": 540,
+    "ok": true
+   },
+   {
+    "p": "no",
+    "ini": 540,
+    "fim": 680,
+    "ok": true
+   },
+   {
+    "p": "cofre,",
+    "ini": 680,
+    "fim": 1380,
+    "ok": true
+   },
+   {
+    "p": "trezentas",
+    "ini": 1380,
+    "fim": 1900,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 1900,
+    "fim": 2000,
+    "ok": true
+   },
+   {
+    "p": "sessenta",
+    "ini": 2000,
+    "fim": 2360,
+    "ok": true
+   },
+   {
+    "p": "no",
+    "ini": 2360,
+    "fim": 2520,
+    "ok": true
+   },
+   {
+    "p": "papel.",
+    "ini": 2520,
+    "fim": 3560,
+    "ok": true
+   },
+   {
+    "p": "E",
+    "ini": 3820,
+    "fim": 3980,
+    "ok": true
+   },
+   {
+    "p": "adivinha",
+    "ini": 3980,
+    "fim": 4340,
+    "ok": true
+   },
+   {
+    "p": "onde",
+    "ini": 4340,
+    "fim": 4600,
+    "ok": true
+   },
+   {
+    "p": "esse",
+    "ini": 4600,
+    "fim": 4800,
+    "ok": true
+   },
+   {
+    "p": "crédito",
+    "ini": 4800,
+    "fim": 5260,
+    "ok": true
+   },
+   {
+    "p": "foi",
+    "ini": 5260,
+    "fim": 5440,
+    "ok": true
+   },
+   {
+    "p": "parar?",
+    "ini": 5440,
+    "fim": 6660,
+    "ok": true
+   },
+   {
+    "p": "Segue",
+    "ini": 6660,
+    "fim": 7040,
+    "ok": false
+   },
+   {
+    "p": "o",
+    "ini": 7040,
+    "fim": 7200,
+    "ok": true
+   },
+   {
+    "p": "Cena",
+    "ini": 7200,
+    "fim": 7500,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 7500,
+    "fim": 7560,
+    "ok": true
+   },
+   {
+    "p": "Economia.",
+    "ini": 7560,
+    "fim": 8260,
+    "ok": true
+   }
+  ]
+ }
+}

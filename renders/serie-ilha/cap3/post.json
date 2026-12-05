@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T17:25:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "As conchas ficam trancadas no cofre, e mesmo assim sai um empréstimo. Na caderneta da ilha aparecem trezentas e sessenta; no cofre continuam duzentas.\n\nCapítulo 3 da série da ilha. História de ficção, em animação 3D; na vida real é mais bagunçado. Narração e vozes sintéticas (IA).\n\nModelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#economia #dinheiro #animacao",
+     "image": [
+      {
+       "id": "54d05f47-e74b-4b90-ac6f-9578f16b4411",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/04/6344f7585300dac107ce2c7aae3e95ca7.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "DINHEIRO EXTRA: COMO SAIU UM EMPRÉSTIMO SEM MEXER NAS CONCHAS?",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "banco",
+      "label": "banco"
+     },
+     {
+      "value": "empréstimo",
+      "label": "empréstimo"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

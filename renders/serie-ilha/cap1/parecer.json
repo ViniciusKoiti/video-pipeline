@@ -1,0 +1,18 @@
+{
+  "veredito": "segue",
+  "riscos": [
+    "Horário: sexta 04/12/2026, 00h20 de Brasília (03h20 UTC), ou seja, pouco depois da meia-noite de quinta; post.json e a linha 'pacote' do registro.jsonl batem, mas não há agenda*.md para confirmar que a madrugada foi intencional.",
+    "Tempo para desfazer: o pacote foi gravado às 23h14 de Brasília de 03/12, 66 minutos antes do horário, e esta revisão foi retomada depois de uma interrupção sem acesso ao relógio; é provável que reste menos de uma hora para apagar o post no Postiz, ou que o horário já tenha passado, então confira a hora antes de autorizar.",
+    "Canal: id cmw8qk1ti0010n16tajrnny0l, 'Cena e Economia' no pacote, com settings.__type youtube; o registro.jsonl não mostra outro 'agendado' desse canal para 03/12 ou 04/12, e a mídia 07abfcdb só aparece no upload e no pacote atuais.",
+    "Mídia: renders/serie-ilha/cap1/saida/cap1-completo.mp4 tem sha256 c721e279... igual no upload e no pacote, e o id e o caminho batem com post.json; o hash do arquivo em disco não foi recalculado e não há relatório de conferência do render na pasta.",
+    "Corte: cap1-completo.mp4 é 16:9 de 54 s e inclui, de 46,2 a 54 s, o fecho 1.F, que o storyboard-v2.md marca como 'só no Short' (e diz que os fechos ficam fora do longo); sairia como vídeo horizontal comum, não como Short, e o cap1-longo.mp4 (45,9 s, sem o fecho) está na mesma pasta. Confirme que o arquivo com o fecho é o desejado, porque trocar o vídeo depois exige apagar e reenviar.",
+    "Gate 4: 'sem episódio', o código não conferiu nada e só o dono pode ter visto o vídeo; esta revisão leu quadros parados (saida/folha-final.jpg e saida/q4/folha.jpg), não assistiu nem ouviu o MP4.",
+    "Voz: o cap1/LEIA.md diz que ninguém ouviu as vozes e que a pronúncia de 'Segue' e 'Cena e Economia' precisa de escuta antes de publicar (o Whisper reconheceu 'Sede' e 'Sena'); voz/falas.json também marca 'ok': false em 'quer' (três vezes na fala b), 'cem', 'vinte' e 'pra'.",
+    "Imagem: durante o pagamento ('Agora o pescador paga dez conchas pelo sapato'), o balão '10 CONCHAS' cobre o contador 'CONCHAS 100' no alto da tela, visível em saida/folha-final.jpg e saida/q4/folha.jpg.",
+    "Título: 'SE NINGUÉM QUER SEU PEIXE' generaliza o que a fala e a legenda dizem (quem não quer o peixe é o sapateiro); o título em caixa alta segue a convenção de Short num vídeo 16:9.",
+    "Legenda: lida inteira, sem erro de digitação, link, @menção, texto de outro corte ou afirmação sobre pessoa ou empresa real; está declarada como ficção, informa 'Narração e vozes sintéticas (IA)' e credita Kenney (CC0, confere com arte-3d/FONTES.md) e SFX Kit (CC0, conforme o LEIA.md).",
+    "Divulgação no Studio: a API não marca conteúdo sintético, então a marcação é manual; selfDeclaredMadeForKids está 'no' num desenho 3D com bonecos de aparência infantil, vale o dono confirmar essa classificação.",
+    "Embalagem não conferida contra publicacao.md (não existe, sem episódio): settings.type é 'private' (não sai público na hora e permite conferir no Studio), há 3 hashtags e 5 tags, mas a legenda não traz link de vídeo ou playlist do canal e não há plano de teste A/B de miniatura."
+  ],
+  "revisor": "duvida-cega"
+}
