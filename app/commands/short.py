@@ -12,6 +12,7 @@ narração, o JSON do kit e o que cada verbo escreve. Um verbo por etapa, cada u
   a voz e os efeitos sobre o MP4 silencioso do kit.
 - `vp short boca <pasta> <content.voz.json> <narracao.json> --saida JSON [--manifesto] [--texto]`: os dados
   de uma montagem em TSX.
+- `vp short cortar <pasta>`: o Short cortado de um longo, pelo `corte.json` da pasta (ADR 066).
 - `vp short gate <mp4> <post.json> --episodio ID`: o pacote do gate 4 do Short.
 
 `narracao.json`: `{"language": "pt-BR", "lines": [{"scene": "gancho", "text": "...", "delivery": "hook"},
@@ -30,6 +31,7 @@ from app.commands import (
     short_boca,
     short_checar,
     short_conferir,
+    short_cortar,
     short_gate,
     short_juntar,
     short_sfx,
@@ -52,6 +54,8 @@ def add_arguments(parser: argparse.ArgumentParser) -> None:
         checks.add_argument("folder", type=Path, metavar="pasta", help="pasta de produção do Short")
         checks.add_argument("narration", type=Path, metavar="narracao.json")
     _montage_arguments(verbs)
+    cortar = verbs.add_parser("cortar", help="o Short cortado de um longo, pelo corte.json da pasta")
+    cortar.add_argument("folder", type=Path, metavar="pasta", help="pasta do Short em data/episodes/")
     gate = verbs.add_parser("gate", help="o pacote do gate 4: vídeo e texto do post na pasta do episódio")
     gate.add_argument("video", type=Path, metavar="video.mp4")
     gate.add_argument("post", type=Path, metavar="post.json")
@@ -99,6 +103,8 @@ def run(args: argparse.Namespace, context: Context) -> int:
             return short_sfx.run(args, context)
         case "juntar":
             return short_juntar.run(args, context)
+        case "cortar":
+            return short_cortar.run(args, context)
         case "boca":
             return short_boca.run(args, context)
     return short_gate.run(args, context)
