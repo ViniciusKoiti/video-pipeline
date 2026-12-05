@@ -24,6 +24,7 @@ def mix_filter(
     trims: list[tuple[float, float]] | None = None,
     video_audio: bool = False,
     effects: list[tuple[int, float, float]] | None = None,
+    ceiling_db: float | None = None,
 ) -> str:
     """O filtro do ffmpeg: cada fala (entradas 1..N) cortada no trecho falado, reamostrada, atrasada até o
     começo da cena dela, somadas sem normalizar (com o áudio que o render já traz, se `video_audio`, e com os
@@ -45,6 +46,7 @@ def mix_filter(
             f"[{len(starts_ms) + 1 + j}:a]{trim}aformat=sample_rates=48000:channel_layouts=mono,"
             f"volume={gain_db:.1f}dB,adelay={ms}|{ms}[e{j}]"
         )
+    peak = LoudnessConstants.SHORT_TRUE_PEAK_DB if ceiling_db is None else ceiling_db
     inputs = (
         ("[v0a]" if video_audio else "")
         + "".join(f"[v{i}]" for i in range(len(starts_ms)))
@@ -53,7 +55,7 @@ def mix_filter(
     count = len(starts_ms) + (1 if video_audio else 0) + len(effects or [])
     parts.append(
         f"{inputs}amix=inputs={count}:normalize=0:dropout_transition=0,apad=whole_dur={video_sec:.3f},"
-        f"aformat=channel_layouts=stereo,loudnorm=I={target_lufs:.0f}:TP=-1.5:LRA=11,aresample=48000[voz]"
+        f"aformat=channel_layouts=stereo,loudnorm=I={target_lufs:.0f}:TP={peak}:LRA=11,aresample=48000[voz]"
     )
     return ";".join(parts)
 

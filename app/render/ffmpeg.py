@@ -22,8 +22,10 @@ from app.errors import PipelineError
 from app.media.constants.loudness_constants import LoudnessConstants
 from app.media.loudness import integrated_lufs
 from app.media.probe import dimensions, duration_ms, probe_streams
-from app.pipeline.schemas import EpisodeManifest, EpisodeMusic, EpisodeScene, VideoSpec
+from app.pipeline.schemas import EpisodeManifest, EpisodeScene, VideoSpec
 from app.providers.base import ProviderInfo
+from app.render.audio_graph import limiter
+from app.render.audio_graph import music_mix as music_mix
 from app.render.base import RenderResult, target_spec
 from app.render.constants.ffmpeg_constants import FfmpegConstants as Constants
 from app.render.models.cue import Cue as Cue
@@ -304,7 +306,7 @@ def audio_key(episode: EpisodeManifest, episode_dir: Path, spec: VideoSpec, audi
     faixas, a taxa e o bitrate, e as constantes da mistura (alvo de loudness, ducking, limiter)."""
     header = (
         f"{Constants.AUDIO_VERSION}|{spec.audio_sample_rate}|{audio_bitrate}|"
-        f"{LoudnessConstants.TARGET_LUFS}|{Constants.DUCKING}|{Constants.LIMITER}"
+        f"{LoudnessConstants.TARGET_LUFS}|{Constants.DUCKING}|{limiter(episode.audio_ceiling_db)}"
     )
     digest = hashlib.sha256(header.encode())
     for scene in episode.scenes:
@@ -333,9 +335,12 @@ def _encoded_audio(
         voice_lufs = integrated_lufs(audio_list, input_args=Constants.CONCAT)
         gain = LoudnessConstants.TARGET_LUFS - voice_lufs
         music_inputs, graph = music_mix(
-            episode.music, episode_dir, spec.audio_sample_rate, gain, voice_input=0
+            episode.music, episode_dir, spec.audio_sample_rate, gain, voice_input=0,
+            ceiling_db=episode.audio_ceiling_db,
         )
         audio = ["-filter_complex", graph, "-map", "[a]"]
+    elif episode.audio_ceiling_db is not None:  # sem trilha, o limitador só entra quando o vídeo pede
+        audio = ["-map", "0:a", "-af", limiter(episode.audio_ceiling_db)]
     tmp = cached.with_suffix(".tmp.m4a")
     _run(
         [
@@ -358,43 +363,6 @@ def _encoded_audio(
     tmp.replace(cached)
     audio_list.unlink()
     return cached
-
-
-def music_mix(
-    music: list[EpisodeMusic], episode_dir: Path, sample_rate: int, voice_gain_db: float, voice_input: int = 1
-) -> tuple[list[str], str]:
-    """Entradas do ffmpeg (a partir da `voice_input + 1`: a voz vem antes) e o grafo que põe cada trecho da
-    trilha no lugar, com fade e ganho, e mistura com a voz levada ao alvo de loudness.
-    Saída no rótulo `[a]`."""
-    fmt = f"aformat=sample_rates={sample_rate}:channel_layouts=stereo"
-    inputs: list[str] = []
-    chains = []
-    for i, cue in enumerate(music):
-        inputs += [*(["-stream_loop", "-1"] if cue.loop else []), "-i", str(episode_dir / cue.media)]
-        length = (cue.end_ms - cue.start_ms) / 1000
-        steps = [
-            f"atrim=start={cue.track_offset_ms / 1000:.3f}:duration={length:.3f}",
-            "asetpts=PTS-STARTPTS",
-            fmt,
-            f"volume={cue.gain_db:.1f}dB",
-        ]
-        if cue.fade_in_ms:
-            steps.append(f"afade=t=in:st=0:d={cue.fade_in_ms / 1000:.3f}")
-        if cue.fade_out_ms:
-            fade = cue.fade_out_ms / 1000
-            steps.append(f"afade=t=out:st={length - fade:.3f}:d={fade:.3f}")
-        steps.append(f"adelay={cue.start_ms}:all=1")
-        chains.append(f"[{voice_input + 1 + i}:a]{','.join(steps)}[m{i}]")
-    labels = "".join(f"[m{i}]" for i in range(len(music)))
-    bus = f"{labels}amix=inputs={len(music)}:normalize=0[bus]" if len(music) > 1 else f"{labels}anull[bus]"
-    graph = [
-        *chains,
-        bus,
-        f"[{voice_input}:a]{fmt},volume={voice_gain_db:.2f}dB,asplit=2[voice][key]",
-        f"[bus][key]{Constants.DUCKING}[ducked]",
-        f"[voice][ducked]amix=inputs=2:normalize=0:duration=first,{Constants.LIMITER}[a]",
-    ]
-    return inputs, ";".join(graph)
 
 
 def _audio_parts(episode: EpisodeManifest, episode_dir: Path, work: Path) -> list[Path]:

@@ -1,10 +1,10 @@
 """`vp render`: voz, tempo dos planos, legendas, `episode.json` e render de um episódio explicativo.
 
-O que faz, na ordem: a narração por cena (`vp voice`; só gera o que falta); a duração real de cada WAV vira
-o tempo dos planos (`app/pipeline/production/episode_build.py`); `captions.srt` por frase, editável e
+O que faz, na ordem: a narração por cena (`vp voice`; só gera o que falta); a duração real de cada WAV
+vira o tempo dos planos (`app/pipeline/production/episode_build.py`); `captions.srt` por frase, editável e
 refeito só quando a fala muda (`app/pipeline/production/captions.py`); a legenda palavra a palavra, se
-pedida; a trilha de `music.json`, se houver; o `episode.json`; e o render pelo motor do formato (Remotion),
-com cache por cena.
+pedida; a trilha de `music.json`, se houver; o teto de pico de `audio.json`, se houver; o `episode.json`;
+e o render pelo motor do formato (Remotion), com cache por cena.
 
 - `--preview`: prévia em 720p (`renders/preview.mp4`); sem ela, o final (`renders/final.mp4`), que pede
   todos os ativos aprovados no gate 3. O gate 4 aprovado recusa render por cima do MP4, do `episode.json` e
@@ -36,11 +36,18 @@ from app.pipeline.governance.protection import ReviewWriteGuard
 from app.pipeline.ports import Context
 from app.pipeline.production.assembly import EpisodeRenderer
 from app.pipeline.production.captions import write_captions, write_word_captions
-from app.pipeline.production.episode_build import build_episode, build_scenes, music_segments, with_music
+from app.pipeline.production.episode_build import (
+    build_episode,
+    build_scenes,
+    music_segments,
+    with_audio_ceiling,
+    with_music,
+)
 from app.pipeline.production.voice import produce_voice
 from app.pipeline.publishing.render_checks import inspect_render, summary_lines, write_render_checks
 from app.pipeline.schemas import EpisodeManifest, EpisodeScene, ScenesManifest, SourcesManifest
 from app.pipeline.shots import pacing_warnings
+from app.pipeline.sound.audio_plan import audio_ceiling
 from app.providers.alignment.base import TimedWord
 
 
@@ -78,6 +85,9 @@ def run(args: argparse.Namespace, context: Context) -> int:
     episode = with_music(episode, music_segments(context.settings.data_dir, episode_dir, episode))
     if episode.music:
         print(f"trilha: {len(episode.music)} trecho(s), {len({m.asset_id for m in episode.music})} faixa(s)")
+    episode = with_audio_ceiling(episode, audio_ceiling(episode_dir))
+    if episode.audio_ceiling_db is not None:
+        print(f"pico: teto de {episode.audio_ceiling_db:g} dB (audio.json)")
     print("ritmo:", pacing_warnings(episode) or "ok")
     return _render(args, context, EpisodeRenderer(store, guard, context.renderer), scenes, episode)
 

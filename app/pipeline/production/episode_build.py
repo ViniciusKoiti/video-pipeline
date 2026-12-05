@@ -6,6 +6,7 @@
   `sources.json`, cada plano com claims ganha a fonte do rodapé (ADR 011).
 - **Trilha (ADR 030):** com `music.json` na pasta, cada entrada vira um trecho de `music` no `episode.json`,
   com o tempo tirado dos WAVs; a faixa é `assets/<asset_id>.<ext>`, copiada do catálogo por `vp music usar`.
+- **Teto de pico (ADR 067):** o `audio.json` da pasta, quando existe, vira `audio_ceiling_db`.
 - Nada aqui grava arquivo: quem monta o episódio é o `EpisodeRenderer` (ADR 051). Falta de mídia ou de
   catálogo é `EpisodeBuildError` com a mensagem do que falta.
 """
@@ -139,3 +140,10 @@ def with_music(episode: EpisodeManifest, tracks: list[EpisodeMusic]) -> EpisodeM
     if not tracks:
         return episode
     return EpisodeManifest.model_validate({**episode.model_dump(), "music": tracks})
+
+
+def with_audio_ceiling(episode: EpisodeManifest, ceiling_db: float | None) -> EpisodeManifest:
+    """O mesmo episódio com o teto de pico do `audio.json`; sem teto, devolve o próprio."""
+    if ceiling_db is None:
+        return episode
+    return EpisodeManifest.model_validate({**episode.model_dump(), "audio_ceiling_db": ceiling_db})
