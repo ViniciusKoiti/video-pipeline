@@ -1,0 +1,14 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "Imagina que você abriu um rodízio e só serve carne cara. Não sobra nada.", "delivery": "hook"},
+    {"scene": "f2", "text": "O cliente paga um preço fixo, e come o quanto aguenta.", "delivery": "neutral"},
+    {"scene": "f3", "text": "Então você começa pelos cortes mais baratos. Quando a nobre chega, ele já está cheio.", "delivery": "neutral"},
+    {"scene": "f4", "text": "Isso se chama engenharia de cardápio: decidir o que passa pela mesa, e em que ordem.", "delivery": "neutral"},
+    {"scene": "f5", "text": "O barato enche. A carne nobre vem aos poucos.", "delivery": "neutral"},
+    {"scene": "f6", "text": "E o que ele paga à parte entra como venda adicional: a bebida, a sobremesa, a bebida de luxo.", "delivery": "neutral"},
+    {"scene": "f7", "text": "Passo a passo, a conta tende a fechar.", "delivery": "neutral"},
+    {"scene": "f8", "text": "O preço é fixo. O apetite, não. Quem fecha a conta é quem planeja o que chega à mesa.", "delivery": "neutral"},
+    {"scene": "f9", "text": "Você enche o prato logo no começo ou guarda espaço pra picanha? Comenta aí.", "delivery": "invite"}
+  ]
+}
