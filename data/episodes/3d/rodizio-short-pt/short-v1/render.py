@@ -31,6 +31,7 @@ SAIDA = AQUI / "saida"
 KIT = AQUI.parents[4] / "data" / "sfx" / "kit" / "sounds"
 FPS = 30
 TEMPOS = os.environ.get("TEMPOS", "tempos-final.json")
+TP = os.environ.get("TP", "-1.5")  # pico alvo; o AAC acrescenta ~0,2 dB, então -2.0 fecha perto de -1,5
 SHELL = sorted(
     Path.home().glob(
         ".cache/ms-playwright/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell"
@@ -107,13 +108,13 @@ def mixar(mudo: Path, final: Path) -> None:
     soma = f"{''.join(nomes)}amix=inputs={len(nomes)}:normalize=0:duration=first"
     base = ["ffmpeg", "-hide_banner", "-i", str(mudo), *entradas, "-filter_complex"]
     medida = subprocess.run(
-        [*base, ";".join([*filtros, soma + ",loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json[a]"]),
+        [*base, ";".join([*filtros, soma + f",loudnorm=I=-14:TP={TP}:LRA=11:print_format=json[a]"]),
          "-map", "[a]", "-f", "null", "-"],
         capture_output=True, text=True, check=True,
     ).stderr
     m = json.loads(re.findall(r"\{[^{}]*\}", medida)[-1])
     segunda = (
-        f",loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
+        f",loudnorm=I=-14:TP={TP}:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
         f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,"
         "aresample=48000[a]"
     )
