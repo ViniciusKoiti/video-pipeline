@@ -1,0 +1,536 @@
+{
+ "f0": {
+  "ouvido": "Deitou e o corpo continua ligado, faz isso comigo.",
+  "palavras": [
+   {
+    "text": "Deitou,",
+    "start_ms": 0,
+    "end_ms": 500,
+    "casou": true
+   },
+   {
+    "text": "e",
+    "start_ms": 500,
+    "end_ms": 1020,
+    "casou": true
+   },
+   {
+    "text": "o",
+    "start_ms": 1020,
+    "end_ms": 1100,
+    "casou": true
+   },
+   {
+    "text": "corpo",
+    "start_ms": 1100,
+    "end_ms": 1420,
+    "casou": true
+   },
+   {
+    "text": "continua",
+    "start_ms": 1420,
+    "end_ms": 2260,
+    "casou": true
+   },
+   {
+    "text": "ligado?",
+    "start_ms": 2260,
+    "end_ms": 2960,
+    "casou": true
+   },
+   {
+    "text": "Faz",
+    "start_ms": 2960,
+    "end_ms": 3240,
+    "casou": true
+   },
+   {
+    "text": "isso",
+    "start_ms": 3240,
+    "end_ms": 3400,
+    "casou": true
+   },
+   {
+    "text": "comigo.",
+    "start_ms": 3400,
+    "end_ms": 4040,
+    "casou": true
+   }
+  ]
+ },
+ "f1": {
+  "ouvido": "Começa pela testa, está franzida? Deixe -me soltar. As bocheteas, a língua e a mandíbula. Deixe -me amolecer.",
+  "palavras": [
+   {
+    "text": "Começa",
+    "start_ms": 0,
+    "end_ms": 480,
+    "casou": true
+   },
+   {
+    "text": "pela",
+    "start_ms": 480,
+    "end_ms": 880,
+    "casou": true
+   },
+   {
+    "text": "testa.",
+    "start_ms": 880,
+    "end_ms": 1640,
+    "casou": true
+   },
+   {
+    "text": "Está",
+    "start_ms": 1640,
+    "end_ms": 1960,
+    "casou": true
+   },
+   {
+    "text": "franzida?",
+    "start_ms": 1960,
+    "end_ms": 2960,
+    "casou": true
+   },
+   {
+    "text": "Deixa",
+    "start_ms": 2960,
+    "end_ms": 3220,
+    "casou": false
+   },
+   {
+    "text": "soltar.",
+    "start_ms": 3220,
+    "end_ms": 3940,
+    "casou": true
+   },
+   {
+    "text": "As",
+    "start_ms": 3980,
+    "end_ms": 4160,
+    "casou": true
+   },
+   {
+    "text": "bochechas,",
+    "start_ms": 4160,
+    "end_ms": 5220,
+    "casou": false
+   },
+   {
+    "text": "a",
+    "start_ms": 5220,
+    "end_ms": 5380,
+    "casou": true
+   },
+   {
+    "text": "língua,",
+    "start_ms": 5380,
+    "end_ms": 5760,
+    "casou": true
+   },
+   {
+    "text": "e",
+    "start_ms": 5760,
+    "end_ms": 6280,
+    "casou": true
+   },
+   {
+    "text": "a",
+    "start_ms": 6280,
+    "end_ms": 6360,
+    "casou": true
+   },
+   {
+    "text": "mandíbula:",
+    "start_ms": 6360,
+    "end_ms": 7020,
+    "casou": true
+   },
+   {
+    "text": "deixa",
+    "start_ms": 7020,
+    "end_ms": 7464,
+    "casou": false
+   },
+   {
+    "text": "ela",
+    "start_ms": 7464,
+    "end_ms": 7760,
+    "casou": false
+   },
+   {
+    "text": "amolecer.",
+    "start_ms": 7760,
+    "end_ms": 9040,
+    "casou": true
+   }
+  ]
+ },
+ "f2": {
+  "ouvido": "Agora os ombros estão encolhidos, solta, depois os braços e as mãos.",
+  "palavras": [
+   {
+    "text": "Agora",
+    "start_ms": 0,
+    "end_ms": 240,
+    "casou": true
+   },
+   {
+    "text": "os",
+    "start_ms": 240,
+    "end_ms": 460,
+    "casou": true
+   },
+   {
+    "text": "ombros.",
+    "start_ms": 460,
+    "end_ms": 780,
+    "casou": true
+   },
+   {
+    "text": "Estão",
+    "start_ms": 780,
+    "end_ms": 1440,
+    "casou": true
+   },
+   {
+    "text": "encolhidos?",
+    "start_ms": 1440,
+    "end_ms": 2280,
+    "casou": true
+   },
+   {
+    "text": "Solta.",
+    "start_ms": 2280,
+    "end_ms": 3060,
+    "casou": true
+   },
+   {
+    "text": "Depois",
+    "start_ms": 3060,
+    "end_ms": 3260,
+    "casou": true
+   },
+   {
+    "text": "os",
+    "start_ms": 3260,
+    "end_ms": 3480,
+    "casou": true
+   },
+   {
+    "text": "braços,",
+    "start_ms": 3480,
+    "end_ms": 3880,
+    "casou": true
+   },
+   {
+    "text": "e",
+    "start_ms": 3880,
+    "end_ms": 4560,
+    "casou": true
+   },
+   {
+    "text": "as",
+    "start_ms": 4560,
+    "end_ms": 4680,
+    "casou": true
+   },
+   {
+    "text": "mãos.",
+    "start_ms": 4680,
+    "end_ms": 5340,
+    "casou": true
+   }
+  ]
+ },
+ "f3": {
+  "ouvido": "O peito, a barriga sobe e desce com o ar, inspira longo e solta mais longo ainda.",
+  "palavras": [
+   {
+    "text": "O",
+    "start_ms": 0,
+    "end_ms": 100,
+    "casou": true
+   },
+   {
+    "text": "peito.",
+    "start_ms": 100,
+    "end_ms": 940,
+    "casou": true
+   },
+   {
+    "text": "A",
+    "start_ms": 940,
+    "end_ms": 1080,
+    "casou": true
+   },
+   {
+    "text": "barriga",
+    "start_ms": 1080,
+    "end_ms": 1320,
+    "casou": true
+   },
+   {
+    "text": "sobe",
+    "start_ms": 1320,
+    "end_ms": 1620,
+    "casou": true
+   },
+   {
+    "text": "e",
+    "start_ms": 1620,
+    "end_ms": 1740,
+    "casou": true
+   },
+   {
+    "text": "desce",
+    "start_ms": 1740,
+    "end_ms": 1920,
+    "casou": true
+   },
+   {
+    "text": "com",
+    "start_ms": 1920,
+    "end_ms": 2060,
+    "casou": true
+   },
+   {
+    "text": "o",
+    "start_ms": 2060,
+    "end_ms": 2140,
+    "casou": true
+   },
+   {
+    "text": "ar:",
+    "start_ms": 2140,
+    "end_ms": 2740,
+    "casou": true
+   },
+   {
+    "text": "inspira",
+    "start_ms": 2740,
+    "end_ms": 3140,
+    "casou": true
+   },
+   {
+    "text": "longo,",
+    "start_ms": 3140,
+    "end_ms": 3460,
+    "casou": true
+   },
+   {
+    "text": "e",
+    "start_ms": 3460,
+    "end_ms": 4020,
+    "casou": true
+   },
+   {
+    "text": "solta",
+    "start_ms": 4020,
+    "end_ms": 4300,
+    "casou": true
+   },
+   {
+    "text": "mais",
+    "start_ms": 4300,
+    "end_ms": 4520,
+    "casou": true
+   },
+   {
+    "text": "longo",
+    "start_ms": 4520,
+    "end_ms": 4780,
+    "casou": true
+   },
+   {
+    "text": "ainda.",
+    "start_ms": 4780,
+    "end_ms": 5460,
+    "casou": true
+   }
+  ]
+ },
+ "f4": {
+  "ouvido": "Agora a perna direita e a esquerda, e deixa os pés caírem para os lados.",
+  "palavras": [
+   {
+    "text": "Agora",
+    "start_ms": 0,
+    "end_ms": 240,
+    "casou": true
+   },
+   {
+    "text": "a",
+    "start_ms": 240,
+    "end_ms": 400,
+    "casou": true
+   },
+   {
+    "text": "perna",
+    "start_ms": 400,
+    "end_ms": 600,
+    "casou": true
+   },
+   {
+    "text": "direita,",
+    "start_ms": 600,
+    "end_ms": 1160,
+    "casou": true
+   },
+   {
+    "text": "e",
+    "start_ms": 1160,
+    "end_ms": 1700,
+    "casou": true
+   },
+   {
+    "text": "a",
+    "start_ms": 1700,
+    "end_ms": 1760,
+    "casou": true
+   },
+   {
+    "text": "esquerda.",
+    "start_ms": 1760,
+    "end_ms": 2560,
+    "casou": true
+   },
+   {
+    "text": "E",
+    "start_ms": 2560,
+    "end_ms": 2760,
+    "casou": true
+   },
+   {
+    "text": "deixa",
+    "start_ms": 2760,
+    "end_ms": 3180,
+    "casou": true
+   },
+   {
+    "text": "os",
+    "start_ms": 3180,
+    "end_ms": 3400,
+    "casou": true
+   },
+   {
+    "text": "pés",
+    "start_ms": 3400,
+    "end_ms": 3880,
+    "casou": true
+   },
+   {
+    "text": "caírem",
+    "start_ms": 3880,
+    "end_ms": 4520,
+    "casou": true
+   },
+   {
+    "text": "pros",
+    "start_ms": 4520,
+    "end_ms": 4820,
+    "casou": false
+   },
+   {
+    "text": "lados.",
+    "start_ms": 4820,
+    "end_ms": 5560,
+    "casou": true
+   }
+  ]
+ },
+ "f5": {
+  "ouvido": "No canal tem o método inteiro e o que a pesquisa diz dele. Vem ver.",
+  "palavras": [
+   {
+    "text": "No",
+    "start_ms": 0,
+    "end_ms": 100,
+    "casou": true
+   },
+   {
+    "text": "canal",
+    "start_ms": 100,
+    "end_ms": 360,
+    "casou": true
+   },
+   {
+    "text": "tem",
+    "start_ms": 360,
+    "end_ms": 620,
+    "casou": true
+   },
+   {
+    "text": "o",
+    "start_ms": 620,
+    "end_ms": 720,
+    "casou": true
+   },
+   {
+    "text": "método",
+    "start_ms": 720,
+    "end_ms": 1040,
+    "casou": true
+   },
+   {
+    "text": "inteiro,",
+    "start_ms": 1040,
+    "end_ms": 1400,
+    "casou": true
+   },
+   {
+    "text": "e",
+    "start_ms": 1400,
+    "end_ms": 2020,
+    "casou": true
+   },
+   {
+    "text": "o",
+    "start_ms": 2020,
+    "end_ms": 2160,
+    "casou": true
+   },
+   {
+    "text": "que",
+    "start_ms": 2160,
+    "end_ms": 2340,
+    "casou": true
+   },
+   {
+    "text": "a",
+    "start_ms": 2340,
+    "end_ms": 2840,
+    "casou": true
+   },
+   {
+    "text": "pesquisa",
+    "start_ms": 2840,
+    "end_ms": 3300,
+    "casou": true
+   },
+   {
+    "text": "diz",
+    "start_ms": 3300,
+    "end_ms": 3580,
+    "casou": true
+   },
+   {
+    "text": "dele.",
+    "start_ms": 3580,
+    "end_ms": 4220,
+    "casou": true
+   },
+   {
+    "text": "Vem",
+    "start_ms": 4260,
+    "end_ms": 4460,
+    "casou": true
+   },
+   {
+    "text": "ver.",
+    "start_ms": 4460,
+    "end_ms": 4940,
+    "casou": true
+   }
+  ]
+ }
+}

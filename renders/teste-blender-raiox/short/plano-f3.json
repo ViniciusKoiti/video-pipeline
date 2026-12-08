@@ -1,0 +1,112 @@
+{
+ "nota": "Fala 3: peito e barriga, com a barriga subindo e descendo na fala (ficha F09). A câmera recua no fim para o plano das pernas.",
+ "quadros": 131,
+ "fps": 24,
+ "camera": {
+  "chaves": [
+   {
+    "quadro": 1,
+    "pos": [
+     0.1,
+     0.46,
+     2.05
+    ],
+    "alvo": [
+     0,
+     0.52,
+     0.1
+    ]
+   },
+   {
+    "quadro": 85,
+    "pos": [
+     0.1,
+     0.46,
+     2.05
+    ],
+    "alvo": [
+     0,
+     0.52,
+     0.1
+    ]
+   },
+   {
+    "quadro": 131,
+    "pos": [
+     0.12,
+     0.17,
+     3.55
+    ],
+    "alvo": [
+     0,
+     0.22,
+     0.1
+    ]
+   }
+  ]
+ },
+ "frente": [
+  [
+   1,
+   5.0
+  ],
+  [
+   6,
+   5.3
+  ],
+  [
+   13,
+   5.75
+  ],
+  [
+   23,
+   6.25
+  ],
+  [
+   61,
+   6.9
+  ],
+  [
+   131,
+   7.2
+  ]
+ ],
+ "rotulos": [
+  {
+   "texto": "PEITO",
+   "entra": 2,
+   "sai": 23
+  },
+  {
+   "texto": "BARRIGA",
+   "entra": 24,
+   "sai": 143
+  }
+ ],
+ "respiracao_chaves": [
+  [
+   32,
+   0
+  ],
+  [
+   40,
+   0.6
+  ],
+  [
+   48,
+   0
+  ],
+  [
+   66,
+   0
+  ],
+  [
+   83,
+   1
+  ],
+  [
+   128,
+   0
+  ]
+ ]
+}
