@@ -1,0 +1,669 @@
+{
+ "cenas": [
+  {
+   "n": 1,
+   "dur_ms": 4912,
+   "ouvido": "Eu juro uma onça comer o minha janta e ainda saiu com o meu chapéu.",
+   "palavras": [
+    {
+     "text": "Eu",
+     "start_ms": 0,
+     "end_ms": 200,
+     "matched": true
+    },
+    {
+     "text": "juro:",
+     "start_ms": 200,
+     "end_ms": 620,
+     "matched": true
+    },
+    {
+     "text": "uma",
+     "start_ms": 620,
+     "end_ms": 1400,
+     "matched": true
+    },
+    {
+     "text": "onça",
+     "start_ms": 1400,
+     "end_ms": 1760,
+     "matched": true
+    },
+    {
+     "text": "comeu",
+     "start_ms": 1760,
+     "end_ms": 2140,
+     "matched": false
+    },
+    {
+     "text": "minha",
+     "start_ms": 2140,
+     "end_ms": 2280,
+     "matched": true
+    },
+    {
+     "text": "janta",
+     "start_ms": 2280,
+     "end_ms": 2680,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 2680,
+     "end_ms": 3120,
+     "matched": true
+    },
+    {
+     "text": "ainda",
+     "start_ms": 3120,
+     "end_ms": 3440,
+     "matched": true
+    },
+    {
+     "text": "saiu",
+     "start_ms": 3440,
+     "end_ms": 4040,
+     "matched": true
+    },
+    {
+     "text": "com",
+     "start_ms": 4040,
+     "end_ms": 4200,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 4200,
+     "end_ms": 4340,
+     "matched": true
+    },
+    {
+     "text": "meu",
+     "start_ms": 4340,
+     "end_ms": 4340,
+     "matched": true
+    },
+    {
+     "text": "chapéu.",
+     "start_ms": 4340,
+     "end_ms": 4900,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "dur_ms": 21934,
+   "ouvido": "Eu vinha da roça, boquinha da noite, com um embornal cheio de linguiça. Aí, no meio da trilha, ela, uma onça pintada, cheirando o ar. Ela cheirou a linguiça. Eu cheirei o perigo.",
+   "palavras": [
+    {
+     "text": "Eu",
+     "start_ms": 0,
+     "end_ms": 220,
+     "matched": true
+    },
+    {
+     "text": "vinha",
+     "start_ms": 220,
+     "end_ms": 460,
+     "matched": true
+    },
+    {
+     "text": "da",
+     "start_ms": 460,
+     "end_ms": 680,
+     "matched": true
+    },
+    {
+     "text": "roça,",
+     "start_ms": 680,
+     "end_ms": 1720,
+     "matched": true
+    },
+    {
+     "text": "boquinha",
+     "start_ms": 1720,
+     "end_ms": 2180,
+     "matched": true
+    },
+    {
+     "text": "da",
+     "start_ms": 2180,
+     "end_ms": 2380,
+     "matched": true
+    },
+    {
+     "text": "noite,",
+     "start_ms": 2380,
+     "end_ms": 3500,
+     "matched": true
+    },
+    {
+     "text": "com",
+     "start_ms": 3500,
+     "end_ms": 4160,
+     "matched": true
+    },
+    {
+     "text": "um",
+     "start_ms": 4160,
+     "end_ms": 4840,
+     "matched": true
+    },
+    {
+     "text": "embornal",
+     "start_ms": 4840,
+     "end_ms": 5380,
+     "matched": true
+    },
+    {
+     "text": "cheio",
+     "start_ms": 5380,
+     "end_ms": 5880,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 5880,
+     "end_ms": 6040,
+     "matched": true
+    },
+    {
+     "text": "linguiça.",
+     "start_ms": 6040,
+     "end_ms": 7620,
+     "matched": true
+    },
+    {
+     "text": "Aí,",
+     "start_ms": 8040,
+     "end_ms": 8460,
+     "matched": true
+    },
+    {
+     "text": "no",
+     "start_ms": 8460,
+     "end_ms": 8680,
+     "matched": true
+    },
+    {
+     "text": "meio",
+     "start_ms": 8680,
+     "end_ms": 8900,
+     "matched": true
+    },
+    {
+     "text": "da",
+     "start_ms": 8900,
+     "end_ms": 9100,
+     "matched": true
+    },
+    {
+     "text": "trilha,",
+     "start_ms": 9100,
+     "end_ms": 10180,
+     "matched": true
+    },
+    {
+     "text": "ela:",
+     "start_ms": 10180,
+     "end_ms": 11400,
+     "matched": true
+    },
+    {
+     "text": "uma",
+     "start_ms": 11400,
+     "end_ms": 12180,
+     "matched": true
+    },
+    {
+     "text": "onça",
+     "start_ms": 12180,
+     "end_ms": 12640,
+     "matched": true
+    },
+    {
+     "text": "pintada,",
+     "start_ms": 12640,
+     "end_ms": 14220,
+     "matched": true
+    },
+    {
+     "text": "cheirando",
+     "start_ms": 14220,
+     "end_ms": 14920,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 14920,
+     "end_ms": 15140,
+     "matched": true
+    },
+    {
+     "text": "ar.",
+     "start_ms": 15140,
+     "end_ms": 16920,
+     "matched": true
+    },
+    {
+     "text": "Ela",
+     "start_ms": 17440,
+     "end_ms": 17620,
+     "matched": true
+    },
+    {
+     "text": "cheirou",
+     "start_ms": 17620,
+     "end_ms": 18140,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 18140,
+     "end_ms": 18300,
+     "matched": true
+    },
+    {
+     "text": "linguiça.",
+     "start_ms": 18300,
+     "end_ms": 19960,
+     "matched": true
+    },
+    {
+     "text": "Eu",
+     "start_ms": 20580,
+     "end_ms": 20680,
+     "matched": true
+    },
+    {
+     "text": "cheirei",
+     "start_ms": 20680,
+     "end_ms": 21140,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 21140,
+     "end_ms": 21240,
+     "matched": true
+    },
+    {
+     "text": "perigo.",
+     "start_ms": 21240,
+     "end_ms": 21920,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "dur_ms": 12428,
+   "ouvido": "Larguei o embornau e subi num pé de jabuticaba. A onça comeu a linguiça toda, deitou embaixo da árvore e dormiu, roncando.",
+   "palavras": [
+    {
+     "text": "Larguei",
+     "start_ms": 0,
+     "end_ms": 520,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 520,
+     "end_ms": 600,
+     "matched": true
+    },
+    {
+     "text": "embornal",
+     "start_ms": 600,
+     "end_ms": 1320,
+     "matched": false
+    },
+    {
+     "text": "e",
+     "start_ms": 1320,
+     "end_ms": 1920,
+     "matched": true
+    },
+    {
+     "text": "subi",
+     "start_ms": 1920,
+     "end_ms": 2240,
+     "matched": true
+    },
+    {
+     "text": "num",
+     "start_ms": 2240,
+     "end_ms": 2340,
+     "matched": true
+    },
+    {
+     "text": "pé",
+     "start_ms": 2340,
+     "end_ms": 2600,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 2600,
+     "end_ms": 2720,
+     "matched": true
+    },
+    {
+     "text": "jabuticaba.",
+     "start_ms": 2720,
+     "end_ms": 4440,
+     "matched": true
+    },
+    {
+     "text": "A",
+     "start_ms": 4800,
+     "end_ms": 4860,
+     "matched": true
+    },
+    {
+     "text": "onça",
+     "start_ms": 4860,
+     "end_ms": 5180,
+     "matched": true
+    },
+    {
+     "text": "comeu",
+     "start_ms": 5180,
+     "end_ms": 5640,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 5640,
+     "end_ms": 5720,
+     "matched": true
+    },
+    {
+     "text": "linguiça",
+     "start_ms": 5720,
+     "end_ms": 6200,
+     "matched": true
+    },
+    {
+     "text": "toda,",
+     "start_ms": 6200,
+     "end_ms": 7360,
+     "matched": true
+    },
+    {
+     "text": "deitou",
+     "start_ms": 7360,
+     "end_ms": 7700,
+     "matched": true
+    },
+    {
+     "text": "embaixo",
+     "start_ms": 7700,
+     "end_ms": 8060,
+     "matched": true
+    },
+    {
+     "text": "da",
+     "start_ms": 8060,
+     "end_ms": 8300,
+     "matched": true
+    },
+    {
+     "text": "árvore",
+     "start_ms": 8300,
+     "end_ms": 8700,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 8700,
+     "end_ms": 9260,
+     "matched": true
+    },
+    {
+     "text": "dormiu,",
+     "start_ms": 9260,
+     "end_ms": 10560,
+     "matched": true
+    },
+    {
+     "text": "roncando.",
+     "start_ms": 10560,
+     "end_ms": 12380,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "dur_ms": 16466,
+   "ouvido": "Eu passei a noite lá em cima, quando o sol nasceu, ela acordou, me olhou, bocejou e foi embora com o meu chapéu na cabeça.",
+   "palavras": [
+    {
+     "text": "Passei",
+     "start_ms": 1340,
+     "end_ms": 1560,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 1560,
+     "end_ms": 1660,
+     "matched": true
+    },
+    {
+     "text": "noite",
+     "start_ms": 1660,
+     "end_ms": 1880,
+     "matched": true
+    },
+    {
+     "text": "lá",
+     "start_ms": 1880,
+     "end_ms": 2120,
+     "matched": true
+    },
+    {
+     "text": "em",
+     "start_ms": 2120,
+     "end_ms": 2280,
+     "matched": true
+    },
+    {
+     "text": "cima.",
+     "start_ms": 2280,
+     "end_ms": 3360,
+     "matched": true
+    },
+    {
+     "text": "Quando",
+     "start_ms": 3360,
+     "end_ms": 4000,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 4000,
+     "end_ms": 4240,
+     "matched": true
+    },
+    {
+     "text": "sol",
+     "start_ms": 4240,
+     "end_ms": 4360,
+     "matched": true
+    },
+    {
+     "text": "nasceu,",
+     "start_ms": 4360,
+     "end_ms": 6000,
+     "matched": true
+    },
+    {
+     "text": "ela",
+     "start_ms": 6000,
+     "end_ms": 6580,
+     "matched": true
+    },
+    {
+     "text": "acordou,",
+     "start_ms": 6580,
+     "end_ms": 8000,
+     "matched": true
+    },
+    {
+     "text": "me",
+     "start_ms": 8000,
+     "end_ms": 8320,
+     "matched": true
+    },
+    {
+     "text": "olhou,",
+     "start_ms": 8320,
+     "end_ms": 10440,
+     "matched": true
+    },
+    {
+     "text": "bocejou…",
+     "start_ms": 10440,
+     "end_ms": 11300,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 11300,
+     "end_ms": 12940,
+     "matched": true
+    },
+    {
+     "text": "foi",
+     "start_ms": 12940,
+     "end_ms": 13120,
+     "matched": true
+    },
+    {
+     "text": "embora,",
+     "start_ms": 13120,
+     "end_ms": 13540,
+     "matched": true
+    },
+    {
+     "text": "com",
+     "start_ms": 13540,
+     "end_ms": 14340,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 14340,
+     "end_ms": 14460,
+     "matched": true
+    },
+    {
+     "text": "meu",
+     "start_ms": 14460,
+     "end_ms": 14580,
+     "matched": true
+    },
+    {
+     "text": "chapéu",
+     "start_ms": 14580,
+     "end_ms": 15280,
+     "matched": true
+    },
+    {
+     "text": "na",
+     "start_ms": 15280,
+     "end_ms": 15720,
+     "matched": true
+    },
+    {
+     "text": "cabeça.",
+     "start_ms": 15720,
+     "end_ms": 16440,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "dur_ms": 6215,
+   "ouvido": "Onça boa é onça de barriga cheia e linguiça só no bolso.",
+   "palavras": [
+    {
+     "text": "Onça",
+     "start_ms": 0,
+     "end_ms": 300,
+     "matched": true
+    },
+    {
+     "text": "boa",
+     "start_ms": 300,
+     "end_ms": 640,
+     "matched": true
+    },
+    {
+     "text": "é",
+     "start_ms": 640,
+     "end_ms": 980,
+     "matched": true
+    },
+    {
+     "text": "onça",
+     "start_ms": 980,
+     "end_ms": 1360,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 1360,
+     "end_ms": 1520,
+     "matched": true
+    },
+    {
+     "text": "barriga",
+     "start_ms": 1520,
+     "end_ms": 1940,
+     "matched": true
+    },
+    {
+     "text": "cheia.",
+     "start_ms": 1940,
+     "end_ms": 2400,
+     "matched": true
+    },
+    {
+     "text": "E",
+     "start_ms": 2400,
+     "end_ms": 3780,
+     "matched": true
+    },
+    {
+     "text": "linguiça,",
+     "start_ms": 3780,
+     "end_ms": 4400,
+     "matched": true
+    },
+    {
+     "text": "só",
+     "start_ms": 4400,
+     "end_ms": 5480,
+     "matched": true
+    },
+    {
+     "text": "no",
+     "start_ms": 5480,
+     "end_ms": 5600,
+     "matched": true
+    },
+    {
+     "text": "bolso.",
+     "start_ms": 5600,
+     "end_ms": 6200,
+     "matched": true
+    }
+   ]
+  }
+ ]
+}

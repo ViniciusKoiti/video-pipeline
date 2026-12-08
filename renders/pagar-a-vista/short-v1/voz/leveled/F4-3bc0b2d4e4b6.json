@@ -1,0 +1,10 @@
+{
+  "source": "/home/viniciusk/projetos/auto-play/renders/pagar-a-vista/short-v1/voz/F4.wav",
+  "source_sha256": "0483b8b8d7587edfc4908a74d4756ac17da5b57899404f63d71dd42a1b2378f2",
+  "wav_sha256": "f7beaa133862ddc029e8f55a9078090e426ed93ddbee5ee71035b0a41c05fcdc",
+  "policy": "loudnorm-v1:-16.0:-1.5:11:48000",
+  "target_lufs": -16.0,
+  "input_lufs": -17.59,
+  "output_lufs": -16.37,
+  "true_peak_dbtp": -1.5
+}

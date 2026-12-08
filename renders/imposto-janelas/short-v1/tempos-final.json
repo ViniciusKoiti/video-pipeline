@@ -1,0 +1,374 @@
+{
+ "total_ms": 26947,
+ "cenas": [
+  {
+   "n": 1,
+   "inicio": 0,
+   "fim": 4271,
+   "palavras": [
+    {
+     "text": "Sua",
+     "start_ms": 0,
+     "end_ms": 145
+    },
+    {
+     "text": "casa",
+     "start_ms": 145,
+     "end_ms": 345
+    },
+    {
+     "text": "tem",
+     "start_ms": 345,
+     "end_ms": 581
+    },
+    {
+     "text": "sete",
+     "start_ms": 581,
+     "end_ms": 927
+    },
+    {
+     "text": "janelas.",
+     "start_ms": 927,
+     "end_ms": 1363
+    },
+    {
+     "text": "E",
+     "start_ms": 1762,
+     "end_ms": 2460
+    },
+    {
+     "text": "uma",
+     "start_ms": 2460,
+     "end_ms": 2623
+    },
+    {
+     "text": "delas",
+     "start_ms": 2623,
+     "end_ms": 3132
+    },
+    {
+     "text": "precisa",
+     "start_ms": 3451,
+     "end_ms": 3651
+    },
+    {
+     "text": "sumir.",
+     "start_ms": 3860,
+     "end_ms": 4270
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "inicio": 4391,
+   "fim": 9665,
+   "palavras": [
+    {
+     "text": "Inglaterra,",
+     "start_ms": 4391,
+     "end_ms": 5281
+    },
+    {
+     "text": "1766.",
+     "start_ms": 5281,
+     "end_ms": 6979
+    },
+    {
+     "text": "Imposto",
+     "start_ms": 6979,
+     "end_ms": 7379
+    },
+    {
+     "text": "por",
+     "start_ms": 7379,
+     "end_ms": 7579
+    },
+    {
+     "text": "janela,",
+     "start_ms": 7579,
+     "end_ms": 7960
+    },
+    {
+     "text": "e",
+     "start_ms": 7960,
+     "end_ms": 8088
+    },
+    {
+     "text": "sete",
+     "start_ms": 8088,
+     "end_ms": 8415
+    },
+    {
+     "text": "já",
+     "start_ms": 8415,
+     "end_ms": 8833
+    },
+    {
+     "text": "entram",
+     "start_ms": 8833,
+     "end_ms": 9070
+    },
+    {
+     "text": "na",
+     "start_ms": 9070,
+     "end_ms": 9161
+    },
+    {
+     "text": "conta.",
+     "start_ms": 9161,
+     "end_ms": 9651
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "inicio": 9785,
+   "fim": 11735,
+   "palavras": [
+    {
+     "text": "Pagar?",
+     "start_ms": 9785,
+     "end_ms": 10348
+    },
+    {
+     "text": "Que",
+     "start_ms": 10348,
+     "end_ms": 10457
+    },
+    {
+     "text": "nada.",
+     "start_ms": 10457,
+     "end_ms": 10889
+    },
+    {
+     "text": "Tijolo",
+     "start_ms": 10889,
+     "end_ms": 11234
+    },
+    {
+     "text": "nela.",
+     "start_ms": 11234,
+     "end_ms": 11707
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "inicio": 11855,
+   "fim": 15053,
+   "palavras": [
+    {
+     "text": "Pronto.",
+     "start_ms": 11855,
+     "end_ms": 12370
+    },
+    {
+     "text": "Com",
+     "start_ms": 12370,
+     "end_ms": 12515
+    },
+    {
+     "text": "seis",
+     "start_ms": 12515,
+     "end_ms": 12752
+    },
+    {
+     "text": "janelas,",
+     "start_ms": 12752,
+     "end_ms": 13152
+    },
+    {
+     "text": "você",
+     "start_ms": 13152,
+     "end_ms": 13534
+    },
+    {
+     "text": "escapa",
+     "start_ms": 13534,
+     "end_ms": 14134
+    },
+    {
+     "text": "dessa",
+     "start_ms": 14134,
+     "end_ms": 14334
+    },
+    {
+     "text": "cobrança.",
+     "start_ms": 14334,
+     "end_ms": 15024
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "inicio": 15173,
+   "fim": 20429,
+   "palavras": [
+    {
+     "text": "E",
+     "start_ms": 15173,
+     "end_ms": 15282
+    },
+    {
+     "text": "não",
+     "start_ms": 15282,
+     "end_ms": 15372
+    },
+    {
+     "text": "foi",
+     "start_ms": 15372,
+     "end_ms": 15518
+    },
+    {
+     "text": "só",
+     "start_ms": 15518,
+     "end_ms": 15682
+    },
+    {
+     "text": "você:",
+     "start_ms": 15682,
+     "end_ms": 16227
+    },
+    {
+     "text": "o",
+     "start_ms": 16227,
+     "end_ms": 16354
+    },
+    {
+     "text": "número",
+     "start_ms": 16354,
+     "end_ms": 16591
+    },
+    {
+     "text": "de",
+     "start_ms": 16591,
+     "end_ms": 16809
+    },
+    {
+     "text": "casas",
+     "start_ms": 16809,
+     "end_ms": 17263
+    },
+    {
+     "text": "com",
+     "start_ms": 17263,
+     "end_ms": 17427
+    },
+    {
+     "text": "sete",
+     "start_ms": 17427,
+     "end_ms": 17736
+    },
+    {
+     "text": "janelas",
+     "start_ms": 17736,
+     "end_ms": 18045
+    },
+    {
+     "text": "caiu",
+     "start_ms": 18045,
+     "end_ms": 18989
+    },
+    {
+     "text": "quase",
+     "start_ms": 18989,
+     "end_ms": 19353
+    },
+    {
+     "text": "dois",
+     "start_ms": 19353,
+     "end_ms": 19698
+    },
+    {
+     "text": "terços.",
+     "start_ms": 19698,
+     "end_ms": 20407
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "inicio": 20549,
+   "fim": 23779,
+   "palavras": [
+    {
+     "text": "O",
+     "start_ms": 20549,
+     "end_ms": 20639
+    },
+    {
+     "text": "imposto",
+     "start_ms": 20639,
+     "end_ms": 20894
+    },
+    {
+     "text": "acabou.",
+     "start_ms": 20894,
+     "end_ms": 21533
+    },
+    {
+     "text": "Alguns",
+     "start_ms": 21533,
+     "end_ms": 21933
+    },
+    {
+     "text": "tijolos",
+     "start_ms": 21933,
+     "end_ms": 22424
+    },
+    {
+     "text": "continuam",
+     "start_ms": 22424,
+     "end_ms": 22951
+    },
+    {
+     "text": "lá.",
+     "start_ms": 23238,
+     "end_ms": 23738
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "inicio": 23899,
+   "fim": 26147,
+   "palavras": [
+    {
+     "text": "Você",
+     "start_ms": 23899,
+     "end_ms": 24062
+    },
+    {
+     "text": "taparia",
+     "start_ms": 24062,
+     "end_ms": 24389
+    },
+    {
+     "text": "a",
+     "start_ms": 24389,
+     "end_ms": 24571
+    },
+    {
+     "text": "sua?",
+     "start_ms": 24571,
+     "end_ms": 24984
+    },
+    {
+     "text": "Tijolo",
+     "start_ms": 24984,
+     "end_ms": 25378
+    },
+    {
+     "text": "ou",
+     "start_ms": 25378,
+     "end_ms": 25548
+    },
+    {
+     "text": "janela?",
+     "start_ms": 25548,
+     "end_ms": 26129
+    }
+   ]
+  }
+ ]
+}

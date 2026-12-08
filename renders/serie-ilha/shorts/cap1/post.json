@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T22:05:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "Dê uma olhada na história completa entrando no canal.\n\nUm pescador quer um sapato, mas o sapateiro não quer peixe. Na ilha imaginária, a saída foi combinar uma ficha de troca: cem conchas.\n\nParte 1 de 6 da série da ilha. História de ficção, em animação 3D; na vida real é mais bagunçado. Narração e vozes sintéticas (IA).\n\nMúsica: Happy Tails, Blue Deer Studio (Biblioteca de Áudio do YouTube). Modelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#shorts #economia #dinheiro",
+     "image": [
+      {
+       "id": "7ad7cb07-df15-4b0e-9ac3-a343a58eeb63",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/05/d38f100342e6a708da62d5104377468310e.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "TUDO TRAVA: ELE TEM PEIXE, MAS QUER UM SAPATO",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "troca direta",
+      "label": "troca direta"
+     },
+     {
+      "value": "escambo",
+      "label": "escambo"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

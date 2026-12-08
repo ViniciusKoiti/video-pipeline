@@ -1,0 +1,701 @@
+{
+ "cenas": [
+  {
+   "n": 1,
+   "dur_ms": 4922,
+   "ouvido": "Em Roma, por volta do ano 100, até um homem rico esperava numa fila.",
+   "palavras": [
+    {
+     "text": "Em",
+     "start_ms": 0,
+     "end_ms": 200,
+     "matched": true
+    },
+    {
+     "text": "Roma,",
+     "start_ms": 200,
+     "end_ms": 640,
+     "matched": true
+    },
+    {
+     "text": "por",
+     "start_ms": 640,
+     "end_ms": 800,
+     "matched": true
+    },
+    {
+     "text": "volta",
+     "start_ms": 800,
+     "end_ms": 1020,
+     "matched": true
+    },
+    {
+     "text": "do",
+     "start_ms": 1020,
+     "end_ms": 1260,
+     "matched": true
+    },
+    {
+     "text": "ano",
+     "start_ms": 1260,
+     "end_ms": 1360,
+     "matched": true
+    },
+    {
+     "text": "cem,",
+     "start_ms": 1360,
+     "end_ms": 2320,
+     "matched": false
+    },
+    {
+     "text": "até",
+     "start_ms": 2320,
+     "end_ms": 2580,
+     "matched": true
+    },
+    {
+     "text": "um",
+     "start_ms": 2580,
+     "end_ms": 2720,
+     "matched": true
+    },
+    {
+     "text": "homem",
+     "start_ms": 2720,
+     "end_ms": 2900,
+     "matched": true
+    },
+    {
+     "text": "rico",
+     "start_ms": 2900,
+     "end_ms": 3360,
+     "matched": true
+    },
+    {
+     "text": "esperava",
+     "start_ms": 3360,
+     "end_ms": 4040,
+     "matched": true
+    },
+    {
+     "text": "numa",
+     "start_ms": 4040,
+     "end_ms": 4260,
+     "matched": true
+    },
+    {
+     "text": "fila.",
+     "start_ms": 4260,
+     "end_ms": 4900,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "dur_ms": 9901,
+   "ouvido": "Antes do sol, uma fila de homens de toga espera na porta da casa dele. Cada um pede um favor e volta amanhã.",
+   "palavras": [
+    {
+     "text": "Antes",
+     "start_ms": 0,
+     "end_ms": 320,
+     "matched": true
+    },
+    {
+     "text": "do",
+     "start_ms": 320,
+     "end_ms": 540,
+     "matched": true
+    },
+    {
+     "text": "sol,",
+     "start_ms": 540,
+     "end_ms": 1300,
+     "matched": true
+    },
+    {
+     "text": "uma",
+     "start_ms": 1300,
+     "end_ms": 1620,
+     "matched": true
+    },
+    {
+     "text": "fila",
+     "start_ms": 1620,
+     "end_ms": 2020,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 2020,
+     "end_ms": 2160,
+     "matched": true
+    },
+    {
+     "text": "homens",
+     "start_ms": 2160,
+     "end_ms": 2480,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 2480,
+     "end_ms": 2620,
+     "matched": true
+    },
+    {
+     "text": "toga",
+     "start_ms": 2620,
+     "end_ms": 3040,
+     "matched": true
+    },
+    {
+     "text": "espera",
+     "start_ms": 3040,
+     "end_ms": 3480,
+     "matched": true
+    },
+    {
+     "text": "na",
+     "start_ms": 3480,
+     "end_ms": 3720,
+     "matched": true
+    },
+    {
+     "text": "porta",
+     "start_ms": 3720,
+     "end_ms": 4060,
+     "matched": true
+    },
+    {
+     "text": "da",
+     "start_ms": 4060,
+     "end_ms": 4300,
+     "matched": true
+    },
+    {
+     "text": "casa",
+     "start_ms": 4300,
+     "end_ms": 4600,
+     "matched": true
+    },
+    {
+     "text": "dele.",
+     "start_ms": 4600,
+     "end_ms": 5780,
+     "matched": true
+    },
+    {
+     "text": "Cada",
+     "start_ms": 6020,
+     "end_ms": 6120,
+     "matched": true
+    },
+    {
+     "text": "um",
+     "start_ms": 6120,
+     "end_ms": 6300,
+     "matched": true
+    },
+    {
+     "text": "pede",
+     "start_ms": 6300,
+     "end_ms": 6680,
+     "matched": true
+    },
+    {
+     "text": "um",
+     "start_ms": 6680,
+     "end_ms": 6840,
+     "matched": true
+    },
+    {
+     "text": "favor,",
+     "start_ms": 6840,
+     "end_ms": 7180,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 7180,
+     "end_ms": 8140,
+     "matched": true
+    },
+    {
+     "text": "volta",
+     "start_ms": 8140,
+     "end_ms": 8540,
+     "matched": true
+    },
+    {
+     "text": "amanhã.",
+     "start_ms": 8540,
+     "end_ms": 9880,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "dur_ms": 5447,
+   "ouvido": "Mas esse mesmo homem de toga espera na porta de alguém mais poderoso.",
+   "palavras": [
+    {
+     "text": "Mas",
+     "start_ms": 0,
+     "end_ms": 220,
+     "matched": true
+    },
+    {
+     "text": "esse",
+     "start_ms": 220,
+     "end_ms": 460,
+     "matched": true
+    },
+    {
+     "text": "mesmo",
+     "start_ms": 460,
+     "end_ms": 800,
+     "matched": true
+    },
+    {
+     "text": "homem,",
+     "start_ms": 800,
+     "end_ms": 1240,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 1240,
+     "end_ms": 2100,
+     "matched": true
+    },
+    {
+     "text": "toga,",
+     "start_ms": 2100,
+     "end_ms": 2580,
+     "matched": true
+    },
+    {
+     "text": "espera",
+     "start_ms": 2580,
+     "end_ms": 3440,
+     "matched": true
+    },
+    {
+     "text": "na",
+     "start_ms": 3440,
+     "end_ms": 3640,
+     "matched": true
+    },
+    {
+     "text": "porta",
+     "start_ms": 3640,
+     "end_ms": 3900,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 3900,
+     "end_ms": 4120,
+     "matched": true
+    },
+    {
+     "text": "alguém",
+     "start_ms": 4120,
+     "end_ms": 4300,
+     "matched": true
+    },
+    {
+     "text": "mais",
+     "start_ms": 4300,
+     "end_ms": 4560,
+     "matched": true
+    },
+    {
+     "text": "poderoso.",
+     "start_ms": 4560,
+     "end_ms": 5420,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "dur_ms": 6280,
+   "ouvido": "O dinheiro dele não segura o fogo da casa vizinha, nem o tibre quando sobe, nem a febre.",
+   "palavras": [
+    {
+     "text": "O",
+     "start_ms": 0,
+     "end_ms": 100,
+     "matched": true
+    },
+    {
+     "text": "dinheiro",
+     "start_ms": 100,
+     "end_ms": 340,
+     "matched": true
+    },
+    {
+     "text": "dele",
+     "start_ms": 340,
+     "end_ms": 820,
+     "matched": true
+    },
+    {
+     "text": "não",
+     "start_ms": 820,
+     "end_ms": 1100,
+     "matched": true
+    },
+    {
+     "text": "segura",
+     "start_ms": 1100,
+     "end_ms": 1540,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 1540,
+     "end_ms": 1620,
+     "matched": true
+    },
+    {
+     "text": "fogo",
+     "start_ms": 1620,
+     "end_ms": 1980,
+     "matched": true
+    },
+    {
+     "text": "da",
+     "start_ms": 1980,
+     "end_ms": 2100,
+     "matched": true
+    },
+    {
+     "text": "casa",
+     "start_ms": 2100,
+     "end_ms": 2340,
+     "matched": true
+    },
+    {
+     "text": "vizinha,",
+     "start_ms": 2340,
+     "end_ms": 3280,
+     "matched": true
+    },
+    {
+     "text": "nem",
+     "start_ms": 3280,
+     "end_ms": 3600,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 3600,
+     "end_ms": 3740,
+     "matched": true
+    },
+    {
+     "text": "Tibre",
+     "start_ms": 3740,
+     "end_ms": 4100,
+     "matched": true
+    },
+    {
+     "text": "quando",
+     "start_ms": 4100,
+     "end_ms": 4300,
+     "matched": true
+    },
+    {
+     "text": "sobe,",
+     "start_ms": 4300,
+     "end_ms": 5320,
+     "matched": true
+    },
+    {
+     "text": "nem",
+     "start_ms": 5320,
+     "end_ms": 5600,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 5600,
+     "end_ms": 5720,
+     "matched": true
+    },
+    {
+     "text": "febre.",
+     "start_ms": 5720,
+     "end_ms": 6260,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "dur_ms": 5228,
+   "ouvido": "E também não segura um poderoso que, um dia, deixa de gostar dele.",
+   "palavras": [
+    {
+     "text": "E",
+     "start_ms": 0,
+     "end_ms": 120,
+     "matched": true
+    },
+    {
+     "text": "também",
+     "start_ms": 120,
+     "end_ms": 320,
+     "matched": true
+    },
+    {
+     "text": "não",
+     "start_ms": 320,
+     "end_ms": 480,
+     "matched": true
+    },
+    {
+     "text": "segura",
+     "start_ms": 480,
+     "end_ms": 1020,
+     "matched": true
+    },
+    {
+     "text": "um",
+     "start_ms": 1020,
+     "end_ms": 1540,
+     "matched": true
+    },
+    {
+     "text": "poderoso",
+     "start_ms": 1540,
+     "end_ms": 2060,
+     "matched": true
+    },
+    {
+     "text": "que,",
+     "start_ms": 2060,
+     "end_ms": 2800,
+     "matched": true
+    },
+    {
+     "text": "um",
+     "start_ms": 2800,
+     "end_ms": 2880,
+     "matched": true
+    },
+    {
+     "text": "dia,",
+     "start_ms": 2880,
+     "end_ms": 3820,
+     "matched": true
+    },
+    {
+     "text": "deixa",
+     "start_ms": 3820,
+     "end_ms": 4140,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 4140,
+     "end_ms": 4320,
+     "matched": true
+    },
+    {
+     "text": "gostar",
+     "start_ms": 4320,
+     "end_ms": 4760,
+     "matched": true
+    },
+    {
+     "text": "dele.",
+     "start_ms": 4760,
+     "end_ms": 5200,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "dur_ms": 8259,
+   "ouvido": "Quando a casa forçua, serão duas filas a que espera na sua porta e a porta onde você vai esperar.",
+   "palavras": [
+    {
+     "text": "Quando",
+     "start_ms": 0,
+     "end_ms": 180,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 180,
+     "end_ms": 320,
+     "matched": true
+    },
+    {
+     "text": "casa",
+     "start_ms": 320,
+     "end_ms": 520,
+     "matched": true
+    },
+    {
+     "text": "for",
+     "start_ms": 520,
+     "end_ms": 946,
+     "matched": false
+    },
+    {
+     "text": "sua,",
+     "start_ms": 946,
+     "end_ms": 1480,
+     "matched": false
+    },
+    {
+     "text": "serão",
+     "start_ms": 1480,
+     "end_ms": 1840,
+     "matched": true
+    },
+    {
+     "text": "duas",
+     "start_ms": 1840,
+     "end_ms": 2060,
+     "matched": true
+    },
+    {
+     "text": "filas:",
+     "start_ms": 2060,
+     "end_ms": 2620,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 2620,
+     "end_ms": 3540,
+     "matched": true
+    },
+    {
+     "text": "que",
+     "start_ms": 3540,
+     "end_ms": 3700,
+     "matched": true
+    },
+    {
+     "text": "espera",
+     "start_ms": 3700,
+     "end_ms": 4120,
+     "matched": true
+    },
+    {
+     "text": "na",
+     "start_ms": 4120,
+     "end_ms": 4340,
+     "matched": true
+    },
+    {
+     "text": "sua",
+     "start_ms": 4340,
+     "end_ms": 4540,
+     "matched": true
+    },
+    {
+     "text": "porta",
+     "start_ms": 4540,
+     "end_ms": 4960,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 4960,
+     "end_ms": 5820,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 5820,
+     "end_ms": 5920,
+     "matched": true
+    },
+    {
+     "text": "porta",
+     "start_ms": 5920,
+     "end_ms": 6260,
+     "matched": true
+    },
+    {
+     "text": "onde",
+     "start_ms": 6260,
+     "end_ms": 6720,
+     "matched": true
+    },
+    {
+     "text": "você",
+     "start_ms": 6720,
+     "end_ms": 7140,
+     "matched": true
+    },
+    {
+     "text": "vai",
+     "start_ms": 7140,
+     "end_ms": 7380,
+     "matched": true
+    },
+    {
+     "text": "esperar.",
+     "start_ms": 7380,
+     "end_ms": 8240,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "dur_ms": 1782,
+   "ouvido": "A casa inteira está no canal.",
+   "palavras": [
+    {
+     "text": "A",
+     "start_ms": 0,
+     "end_ms": 120,
+     "matched": true
+    },
+    {
+     "text": "casa",
+     "start_ms": 120,
+     "end_ms": 320,
+     "matched": true
+    },
+    {
+     "text": "inteira",
+     "start_ms": 320,
+     "end_ms": 780,
+     "matched": true
+    },
+    {
+     "text": "está",
+     "start_ms": 780,
+     "end_ms": 1040,
+     "matched": true
+    },
+    {
+     "text": "no",
+     "start_ms": 1040,
+     "end_ms": 1200,
+     "matched": true
+    },
+    {
+     "text": "canal.",
+     "start_ms": 1200,
+     "end_ms": 1760,
+     "matched": true
+    }
+   ]
+  }
+ ]
+}

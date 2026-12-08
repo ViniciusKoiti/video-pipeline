@@ -58,6 +58,10 @@ explicit = true
 [tool.ruff]
 line-length = 110
 target-version = "py311"
+# scripts/arquivo: cópia datada dos scripts de episódio, guardada como estava; force-exclude vale também
+# para os caminhos que o pré-commit passa um a um
+extend-exclude = ["scripts/arquivo"]
+force-exclude = true
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]

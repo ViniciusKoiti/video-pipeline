@@ -17,6 +17,7 @@ assiste um motivo para chegar à próxima, e cada minuto entrega conteúdo de ve
   `excerpt_ids` das fichas; claim sem suporte não passa no `vp check` (ADR 008). O que a ficha não diz, você não
   escreve: vira lacuna no `outline.md`. Roteiro ou transcrição de outro vídeo não é fonte nem texto-base.
 - Formato "sua vida em cada nível", com ficção declarada, não é seu: é do `roteirista-ficcao-historica`.
+- Em Short ou Reel (vertical), siga também `docs/forma-do-short.md`.
 - Bash só para `.venv/bin/vp check <id>` e `.venv/bin/vp numeros <id> --escrever`. Sem rede.
 - Escreva para o ouvido. Em cada cena que vira, opina, pergunta ou traz número, a palavra que pesa fica no fim
   da frase, numa frase curta ou numa pergunta, e não no meio de vírgulas (item 9 de `roteiro-explicativo`).

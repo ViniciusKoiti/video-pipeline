@@ -1,0 +1,515 @@
+{
+  "fps": 30,
+  "durationSec": 577.582,
+  "voz": "caio-1.0 (ffprobe + Whisper)",
+  "estimated": false,
+  "scenes": {
+    "S01": {
+      "start": 0,
+      "end": 5.041
+    },
+    "S02": {
+      "start": 5.041,
+      "end": 13.197
+    },
+    "S03": {
+      "start": 13.197,
+      "end": 20.306
+    },
+    "S04": {
+      "start": 20.306,
+      "end": 24.41
+    },
+    "S05": {
+      "start": 24.41,
+      "end": 30.276
+    },
+    "S06": {
+      "start": 30.276,
+      "end": 39.908
+    },
+    "S07": {
+      "start": 39.908,
+      "end": 47.874
+    },
+    "S08": {
+      "start": 47.874,
+      "end": 61.808
+    },
+    "S10": {
+      "start": 61.808,
+      "end": 74.236
+    },
+    "S11": {
+      "start": 74.236,
+      "end": 87.48
+    },
+    "S12": {
+      "start": 87.48,
+      "end": 96.292
+    },
+    "S13": {
+      "start": 96.292,
+      "end": 109.008
+    },
+    "S14": {
+      "start": 109.008,
+      "end": 122.236
+    },
+    "S15": {
+      "start": 122.236,
+      "end": 130.568
+    },
+    "S16": {
+      "start": 130.568,
+      "end": 141.172
+    },
+    "S17": {
+      "start": 141.172,
+      "end": 149.956
+    },
+    "S18": {
+      "start": 149.956,
+      "end": 165.6
+    },
+    "S19": {
+      "start": 165.6,
+      "end": 180.332
+    },
+    "S20": {
+      "start": 180.332,
+      "end": 188.328
+    },
+    "S21": {
+      "start": 188.328,
+      "end": 198.342
+    },
+    "S22": {
+      "start": 198.342,
+      "end": 209.874
+    },
+    "S23": {
+      "start": 209.874,
+      "end": 219.102
+    },
+    "S24": {
+      "start": 219.102,
+      "end": 231.418
+    },
+    "S25": {
+      "start": 231.418,
+      "end": 243.27
+    },
+    "S26": {
+      "start": 243.27,
+      "end": 255.698
+    },
+    "S27": {
+      "start": 255.698,
+      "end": 264
+    },
+    "S28": {
+      "start": 264,
+      "end": 267.836
+    },
+    "S29": {
+      "start": 267.836,
+      "end": 281.224
+    },
+    "S30": {
+      "start": 281.224,
+      "end": 301.141
+    },
+    "S31": {
+      "start": 301.141,
+      "end": 319.777
+    },
+    "S32": {
+      "start": 319.777,
+      "end": 333.389
+    },
+    "S33": {
+      "start": 333.389,
+      "end": 335.209
+    },
+    "S34": {
+      "start": 335.209,
+      "end": 346.245
+    },
+    "S35": {
+      "start": 346.245,
+      "end": 352.257
+    },
+    "S36": {
+      "start": 352.257,
+      "end": 364.637
+    },
+    "S37": {
+      "start": 364.637,
+      "end": 374.893
+    },
+    "S38": {
+      "start": 374.893,
+      "end": 388.569
+    },
+    "S39": {
+      "start": 388.569,
+      "end": 399.173
+    },
+    "S40": {
+      "start": 399.173,
+      "end": 407.493
+    },
+    "S41": {
+      "start": 407.493,
+      "end": 411.713
+    },
+    "S42": {
+      "start": 411.713,
+      "end": 431.709
+    },
+    "S43": {
+      "start": 431.709,
+      "end": 441.793
+    },
+    "S44": {
+      "start": 441.793,
+      "end": 457.357
+    },
+    "S45": {
+      "start": 457.357,
+      "end": 466.857
+    },
+    "S46": {
+      "start": 466.857,
+      "end": 474.997
+    },
+    "S47": {
+      "start": 474.997,
+      "end": 486.449
+    },
+    "S48": {
+      "start": 486.449,
+      "end": 502.285
+    },
+    "S49": {
+      "start": 502.285,
+      "end": 504.913
+    },
+    "S51": {
+      "start": 504.913,
+      "end": 515.961
+    },
+    "S52": {
+      "start": 515.961,
+      "end": 526.165
+    },
+    "S53": {
+      "start": 526.165,
+      "end": 532.579
+    },
+    "S54": {
+      "start": 532.579,
+      "end": 537.231
+    },
+    "S55": {
+      "start": 537.231,
+      "end": 549.451
+    },
+    "S58": {
+      "start": 549.451,
+      "end": 564.261
+    },
+    "S59": {
+      "start": 564.261,
+      "end": 577.582
+    }
+  },
+  "cues": {
+    "balloon": 2.74,
+    "raiva": 7.481,
+    "escreve": 8.681,
+    "rabiscoFim": 12.341,
+    "regiao": 16.697,
+    "pior": 23.546,
+    "cava": 28.03,
+    "fundo": 29.39,
+    "computador": 83.036,
+    "quarenta": 90,
+    "sequestrar": 113.228,
+    "doze": 125.456,
+    "nome": 141.992,
+    "funcionou": 147.652,
+    "tres": 439.989,
+    "combinar": 487.449,
+    "tornar": 498.249,
+    "cava58": 551.171,
+    "fundo58": 551.691,
+    "na58": 552.511,
+    "comentarios": 564.421,
+    "quiser": 572.941,
+    "isca": 30.476,
+    "caderno6": 31.356,
+    "transmissao6": 37.036,
+    "nome6": 38.476,
+    "morrido": 40.808,
+    "condenado": 43.728,
+    "mensagem": 46.348,
+    "visto": 48.274,
+    "morte8": 48.954,
+    "japao8": 57.134,
+    "regiao8": 59.554,
+    "kanto8": 59.954,
+    "jura": 63.888,
+    "humilhado": 66.028,
+    "erro10": 68.268,
+    "depois10": 73.068,
+    "hipotese": 78.676,
+    "estudante": 80.116,
+    "light11": 81.616,
+    "rastro": 85.036,
+    "sabendo": 86.556,
+    "disfarcar": 87.7,
+    "ocupados": 95.14,
+    "pista13": 98.232,
+    "relatorio": 99.972,
+    "escolhe": 102.352,
+    "policia13": 108.032,
+    "faz14": 111.908,
+    "namorada": 115.748,
+    "perseguidor": 118.208,
+    "agente14": 120.328,
+    "escrever15": 123.856,
+    "mata15": 128.776,
+    "incluido": 129.796,
+    "mortes24": 221.282,
+    "saiu": 224.242,
+    "policia24": 226.862,
+    "conclui": 232.698,
+    "entre25": 235.398,
+    "seguia25": 241.718,
+    "noiva": 246.35,
+    "distintivo": 251.11,
+    "kira26": 255.17,
+    "finge": 257.058,
+    "descobre": 259.538,
+    "documento": 261.558,
+    "escreve27": 262.658,
+    "conhecesse": 264.36,
+    "parado": 266.82,
+    "escreveu53": 527.665,
+    "raiva53": 529.345,
+    "kanto53": 531.785,
+    "matando": 534.119,
+    "escapar": 535.899,
+    "confessa": 538.091,
+    "tenta": 539.591,
+    "baleado": 542.111,
+    "escrito": 545.151,
+    "cardiaco": 548.311
+  },
+  "textos": [
+    {
+      "scene": "S01",
+      "at": 2.74,
+      "until": 4.891,
+      "anchor": "alguém anuncia",
+      "kind": "keyword",
+      "text": "a prisão de Kira",
+      "highlight": "Kira"
+    },
+    {
+      "scene": "S03",
+      "at": 16.437,
+      "until": 20.156,
+      "anchor": "numa região do Japão",
+      "kind": "map",
+      "asset": "mapa-kanto"
+    },
+    {
+      "scene": "S04",
+      "at": 22.286,
+      "until": 24.26,
+      "anchor": "ego. Mas não foi o pior",
+      "kind": "keyword",
+      "text": "Mas não foi o pior",
+      "highlight": "pior"
+    },
+    {
+      "scene": "S17",
+      "at": 147.492,
+      "until": 149.806,
+      "anchor": "o que funcionou não foi pensar mais",
+      "kind": "keyword",
+      "text": "o que funcionou não foi pensar mais",
+      "highlight": "pensar mais"
+    },
+    {
+      "scene": "S43",
+      "at": 438.709,
+      "until": 441.643,
+      "anchor": "efeito. Três coisas tiveram",
+      "kind": "keyword",
+      "text": "Três coisas tiveram",
+      "highlight": "tiveram"
+    },
+    {
+      "scene": "S48",
+      "at": 494.009,
+      "until": 502.135,
+      "anchor": "Quem fez isso pôs menos de volta no erro",
+      "kind": "chart",
+      "title": "Quanto puseram de volta no erro",
+      "unit": "US$ milhões, em média",
+      "points": [
+        {
+          "label": "Comparação",
+          "value": 5.1
+        },
+        {
+          "label": "Cobrados pelo resultado",
+          "value": 5.8
+        },
+        {
+          "label": "Erro menos ameaçador",
+          "value": 4.3
+        },
+        {
+          "label": "Avaliados pelo processo",
+          "value": 4
+        },
+        {
+          "label": "Meta mínima",
+          "value": 3.9
+        }
+      ],
+      "highlight": "Meta mínima",
+      "source": "Itamar Simonson e Barry M. Staw"
+    },
+    {
+      "scene": "S58",
+      "at": 561.191,
+      "until": 564.111,
+      "anchor": "estão entre os fatores de associação mais forte",
+      "kind": "keyword",
+      "text": "fatores de associação mais forte",
+      "highlight": "associação"
+    },
+    {
+      "scene": "S59",
+      "at": 570.581,
+      "until": 577.432,
+      "anchor": "ou em que conseguiu parar",
+      "kind": "keyword",
+      "text": "em que conseguiu parar",
+      "highlight": "parar"
+    },
+    {
+      "scene": "S06",
+      "at": 30.276,
+      "until": 39.758,
+      "anchor": "A isca",
+      "kind": "keyword",
+      "text": "A isca",
+      "highlight": "isca"
+    },
+    {
+      "scene": "S08",
+      "at": 53.214,
+      "until": 56.314,
+      "anchor": "um poder inacreditável",
+      "kind": "keyword",
+      "text": "um poder inacreditável",
+      "highlight": "inacreditável"
+    },
+    {
+      "scene": "S08",
+      "at": 56.314,
+      "until": 57.514,
+      "anchor": "Ele já apontava o Japão",
+      "kind": "map",
+      "asset": "mapa-japao"
+    },
+    {
+      "scene": "S08",
+      "at": 57.514,
+      "until": 61.658,
+      "anchor": "e agora tinha uma região, Kanto",
+      "kind": "map",
+      "asset": "mapa-kanto-zoom"
+    },
+    {
+      "scene": "S11",
+      "at": 74.236,
+      "until": 87.33,
+      "anchor": "Mais fundo",
+      "kind": "keyword",
+      "text": "Mais fundo",
+      "highlight": "fundo"
+    },
+    {
+      "scene": "S12",
+      "at": 89.56,
+      "until": 96.142,
+      "anchor": "mais de quarenta presos",
+      "kind": "number",
+      "value": "mais de 40",
+      "label": "presos mortos em dois dias úteis, um por hora",
+      "source": "Wikipedia (en): List of Death Note episodes; NTV (site oficial do anime, cópia no Internet Archive):…"
+    },
+    {
+      "scene": "S13",
+      "at": 105.332,
+      "until": 108.858,
+      "anchor": "informação detalhada da polícia",
+      "kind": "keyword",
+      "text": "informação detalhada da polícia",
+      "highlight": "polícia"
+    },
+    {
+      "scene": "S15",
+      "at": 125.456,
+      "until": 130.418,
+      "anchor": "doze agentes do FBI no Japão",
+      "kind": "number",
+      "value": "12",
+      "label": "agentes do FBI infiltrados no Japão, todos mortos",
+      "source": "Wikipedia (en): List of Death Note episodes; NTV (site oficial do anime, cópia no Internet Archive):…"
+    },
+    {
+      "scene": "S24",
+      "at": 226.702,
+      "until": 231.268,
+      "anchor": "a polícia descobriu",
+      "kind": "keyword",
+      "text": "Kira mata também quem o enfrenta",
+      "highlight": "enfrenta"
+    },
+    {
+      "scene": "S25",
+      "at": 235.398,
+      "until": 243.12,
+      "anchor": "entre as pessoas que os agentes",
+      "kind": "keyword",
+      "text": "os agentes do FBI investigavam",
+      "highlight": "investigavam"
+    },
+    {
+      "scene": "S53",
+      "at": 529.965,
+      "until": 532.429,
+      "anchor": "e a transmissão entregou Kanto",
+      "kind": "map",
+      "asset": "mapa-kanto"
+    },
+    {
+      "scene": "S54",
+      "at": 535.439,
+      "until": 537.081,
+      "anchor": "para escapar da captura",
+      "kind": "keyword",
+      "text": "para escapar da captura",
+      "highlight": "escapar"
+    }
+  ]
+}

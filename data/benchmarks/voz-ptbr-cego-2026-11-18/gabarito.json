@@ -1,0 +1,13 @@
+{
+  "gabarito": {
+    "Y": "A",
+    "Z": "P1",
+    "X": "P2"
+  },
+  "versoes": {
+    "A": "atual (Chatterbox Multilingual V3 genérico)",
+    "P1": "pacote pt-BR oficial, mesmas entregas de hoje",
+    "P2": "pacote pt-BR oficial, s02 e s04 com entrega turn"
+  },
+  "nota": "cada fala nivelada a -16 LUFS, fim aparado; Whisper ouviu \"nome da saturção\" na s02 da P1"
+}

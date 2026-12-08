@@ -1,0 +1,34 @@
+2026-11-17T06:00:48-03:00 cpu_probe 0.044
+2026-11-17T06:10:57-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 1.6735058999999994 | turnos 35 | modelos ['claude-sonnet-5-5'] | duracao_s 231
+A rotina de hoje parou no passo 5 e não gerou voz nem render: o kit não roda nesta sessão. O `validate` do único comando de kit liberado falha com `ERR_UNKNOWN_FILE_EXTENSION: .ts`, e o tipo `flow` só existe no worktree `motion-kit-rebase`, fora das permissões.
+
+Escolhi HashMap e colisões em Java, a próxima do calendário depois do rate limiter, que ontem ficou agendado para quinta 19/11 às 12h.
+
+## Feito hoje
+- **Medição oficial:** o `medir.sh` rodou sem pedir aprovação e gravou `demo/resultado.txt` (OpenJDK 25.0.5, 20 mil chaves, 15 rodadas por modo, `cpu_probe` entre 0,043 e 0,048). Medianas por busca:
+
+| Modo | ns por busca | Em relação ao bom |
+| --- | --- | --- |
+| bom | 287 | — |
+| fraco (parte da chave) | 1201 | 4,2× |
+| constante | 95431 | 332× |
+| constante com `Comparable` | 596 | 2,1× |
+
+- **Fontes:** `fontes.md` agora inclui o JEP 180. Ele diz que o balde cheio vira árvore balanceada e que isso melhora chave `Comparable`, mas não dá o limite de entradas por balde, então a fala não cita número.
+- **Texto e plano:**
+  - Escrevi o `roteiro.md` com a lição em uma frase e o `plano-animacao.md` com o quadro de controle e a seção "Música".
+  - Música planejada com `ytal-spirit-of-fire`, mistura pendente.
+  - A narração em pt e en tem 6 cenas, glossário e humanizer aplicados.
+- **Conteúdo e números:** `content.pt.json` e `content.en.json` (provisórios), `medicao.json` pt e en, e `traducao.json`. `vp medicao` e `vp traducao` saíram sem problemas; restam dois avisos de número não lido ("15" e "25"), iguais aos dos Shorts anteriores.
+- **Registro do dia:** `data/rotina/2026-11-17.md`.
+
+## O que impede de seguir
+O kit com `flow` só roda com o Node do `nvm` apontando para `~/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs`. Não usei `dangerouslyDisableSandbox` nem outro desvio. Sem `validate`, `inspect` e `review`, o passo 5 não fecha, e a voz custaria uma chamada ao Modal por fala com o texto ainda sujeito a mudar.
+
+## Decisões suas
+1. **Liberar o kit:** autorizar em `.claude/settings.local.json` o `node` do `nvm` com o `dist/video.mjs` do worktree rebase (e esse diretório como acessível), ou rodar à mão `validate` e `inspect` dos dois `content.*.json` em `renders/short-hashmap-colisoes-java/`. O mesmo bloqueio vale para cache e GC.
+2. **Duração:** a fala estimada passa dos 35–45 s da pauta (pt ≈ 49 s, en ≈ 53 s). Para ficar em 45 s, corto a segunda metade da cena `medido`, o que tira o modo `fraco` do vídeo.
+
+Nenhum gate foi preparado hoje: não há MP4 nem pacote. Também não rodei `vp approve`, `schedule`, push nem vidIQ.
+2026-11-17T06:10:57-03:00 fim

@@ -1,0 +1,24 @@
+2026-11-29T06:00:44-03:00 cpu_probe 0.05
+2026-11-29T06:02:08-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.4520510000000001 | turnos 20 | modelos ['claude-sonnet-5-5'] | duracao_s 77
+**A rotina de 29/11 parou no passo 5 e nenhum vídeo foi produzido.** É a oitava execução parada nesse ponto.
+
+- **Máquina:** a sonda de CPU deu 0,05, dentro do limite de 0,3.
+- **Pauta:** segue o Garbage Collector em Java, ainda sem voz nem render.
+- **Bloqueio:** o comando do kit liberado para a rotina falha com `ERR_UNKNOWN_FILE_EXTENSION: .ts` no Node 22.22.1. `npx` e `uv` estão fora do PATH, e as permissões não cobrem o outro caminho do kit (`motion-kit-rebase`). Não contornei.
+- **Conferido hoje:** `vp medicao` (pt e en) e `vp traducao` (en) passaram sem problemas. Os 8 avisos em cada `vp medicao` são de números ainda não usados na fala nem na tela.
+- **Não houve:** chamada ao Modal, aprovação, agendamento, envio ao Postiz, download ou commit. O único arquivo que escrevi é `data/rotina/2026-11-29.md`.
+
+**Como quer destravar?**
+
+1. **Liberar as duas regras (recomendo)** em `permissions.allow` do `.claude/settings.local.json`:
+   ```json
+   "Bash(/home/viniciusk/.nvm/versions/node/v22.22.3/bin/node /home/viniciusk/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs *)",
+   "Bash(.venv/bin/python renders/*/palavras.py *)"
+   ```
+   A primeira ainda não foi testada nessa forma: em sessão interativa, o que funcionou foi pôr o Node do nvm no `PATH`. Se falhar, a rotina registra o erro.
+2. **Fazer o passo 5 numa sessão interativa**, como no HashMap e no Cache.
+3. **Parar a rotina até decidir:** `systemctl --user disable --now short-diario.timer`.
+
+**Prazos:** o piloto da série "lousa" (Bloom filter) está proposto para quarta, 02/12, daqui a 3 dias, e ainda não foi aprovado. A data prevista para publicar o GC (25/11) já passou, então falta decidir se ele sai no formato atual ou na série "lousa" (14/12).
+2026-11-29T06:02:08-03:00 fim

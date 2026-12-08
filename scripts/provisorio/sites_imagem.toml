@@ -24,9 +24,13 @@
 url = "https://gemini.google.com/app"
 caixa = "rich-textarea div[contenteditable='true']"
 enviar = "button[aria-label='Enviar mensagem'], button[aria-label='Send message']"
-preparo = ["button[aria-label='Envio e ferramentas']", "button[role='menuitemcheckbox']:has-text('Criar imagem')"]
+# 2026-11-28: o item do menu virou <gem-menu-item role="menuitemcheckbox">, não é mais <button>.
+preparo = ["button[aria-label='Envio e ferramentas']", "[role='menuitemcheckbox']:has-text('Criar imagem')"]
 anexo = "input[type='file']"
-anexo_botao = ["button[aria-label='Envio e ferramentas']", "[data-test-id='local-images-files-uploader-button']"]
+# 2026-11-28: o botão antigo (data-test-id local-images-files-uploader-button) ficou invisível dentro do gem-menu-item.
+anexo_botao = ["button[aria-label='Envio e ferramentas']", "gem-menu-item[aria-label^='Enviar arquivos']"]
+# 2026-11-28: o pedido enviado vira <user-query>; sem ele em 20 s, o envio se perdeu e o script reenvia.
+pergunta = "user-query"
 imagem = "model-response img"
 ocupado = "button[aria-label*='Interromper'], button[aria-label*='Parar'], button[aria-label*='Stop']"
 baixar = "img"

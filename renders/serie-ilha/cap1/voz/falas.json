@@ -1,0 +1,737 @@
+{
+ "a": {
+  "quem": "PESCADOR",
+  "voz": "pt-BR-AntonioNeural",
+  "texto": "Como é que eu compro um sapato, se o sapateiro não quer o meu peixe?",
+  "dur_ms": 3844,
+  "arquivo": "voz/a-aparada.wav",
+  "palavras": [
+   {
+    "p": "Como",
+    "ini": 0,
+    "fim": 260,
+    "ok": true
+   },
+   {
+    "p": "é",
+    "ini": 260,
+    "fim": 500,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 500,
+    "fim": 620,
+    "ok": true
+   },
+   {
+    "p": "eu",
+    "ini": 620,
+    "fim": 740,
+    "ok": true
+   },
+   {
+    "p": "compro",
+    "ini": 740,
+    "fim": 1000,
+    "ok": true
+   },
+   {
+    "p": "um",
+    "ini": 1000,
+    "fim": 1100,
+    "ok": true
+   },
+   {
+    "p": "sapato,",
+    "ini": 1100,
+    "fim": 1580,
+    "ok": true
+   },
+   {
+    "p": "se",
+    "ini": 1580,
+    "fim": 2020,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 2020,
+    "fim": 2100,
+    "ok": true
+   },
+   {
+    "p": "sapateiro",
+    "ini": 2100,
+    "fim": 2660,
+    "ok": true
+   },
+   {
+    "p": "não",
+    "ini": 2660,
+    "fim": 2820,
+    "ok": true
+   },
+   {
+    "p": "quer",
+    "ini": 2820,
+    "fim": 3060,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 3060,
+    "fim": 3220,
+    "ok": true
+   },
+   {
+    "p": "meu",
+    "ini": 3220,
+    "fim": 3300,
+    "ok": true
+   },
+   {
+    "p": "peixe?",
+    "ini": 3300,
+    "fim": 3820,
+    "ok": true
+   }
+  ]
+ },
+ "b": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Imagine tentar viver só na troca direta: você tem peixe, quer sapato, mas o sapateiro quer lenha e o lenhador quer sopa. Sem alguém querer exatamente o que o outro tem na hora, tudo trava.",
+  "dur_ms": 16276,
+  "arquivo": "voz/b-aparada.wav",
+  "palavras": [
+   {
+    "p": "Imagine",
+    "ini": 0,
+    "fim": 420,
+    "ok": true
+   },
+   {
+    "p": "tentar",
+    "ini": 420,
+    "fim": 1080,
+    "ok": true
+   },
+   {
+    "p": "viver",
+    "ini": 1080,
+    "fim": 1500,
+    "ok": true
+   },
+   {
+    "p": "só",
+    "ini": 1500,
+    "fim": 1960,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 1960,
+    "fim": 2120,
+    "ok": true
+   },
+   {
+    "p": "troca",
+    "ini": 2120,
+    "fim": 2540,
+    "ok": true
+   },
+   {
+    "p": "direta:",
+    "ini": 2540,
+    "fim": 3780,
+    "ok": true
+   },
+   {
+    "p": "você",
+    "ini": 3780,
+    "fim": 4140,
+    "ok": true
+   },
+   {
+    "p": "tem",
+    "ini": 4140,
+    "fim": 4380,
+    "ok": true
+   },
+   {
+    "p": "peixe,",
+    "ini": 4380,
+    "fim": 5320,
+    "ok": true
+   },
+   {
+    "p": "quer",
+    "ini": 5320,
+    "fim": 5540,
+    "ok": false
+   },
+   {
+    "p": "sapato,",
+    "ini": 5540,
+    "fim": 6500,
+    "ok": true
+   },
+   {
+    "p": "mas",
+    "ini": 6500,
+    "fim": 6760,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 6760,
+    "fim": 6940,
+    "ok": true
+   },
+   {
+    "p": "sapateiro",
+    "ini": 6940,
+    "fim": 7540,
+    "ok": true
+   },
+   {
+    "p": "quer",
+    "ini": 7540,
+    "fim": 7840,
+    "ok": false
+   },
+   {
+    "p": "lenha",
+    "ini": 7840,
+    "fim": 8180,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 8180,
+    "fim": 8500,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 8500,
+    "fim": 8580,
+    "ok": true
+   },
+   {
+    "p": "lenhador",
+    "ini": 8580,
+    "fim": 8940,
+    "ok": true
+   },
+   {
+    "p": "quer",
+    "ini": 8940,
+    "fim": 9260,
+    "ok": false
+   },
+   {
+    "p": "sopa.",
+    "ini": 9260,
+    "fim": 10880,
+    "ok": true
+   },
+   {
+    "p": "Sem",
+    "ini": 11200,
+    "fim": 11360,
+    "ok": true
+   },
+   {
+    "p": "alguém",
+    "ini": 11360,
+    "fim": 11740,
+    "ok": true
+   },
+   {
+    "p": "querer",
+    "ini": 11740,
+    "fim": 12140,
+    "ok": true
+   },
+   {
+    "p": "exatamente",
+    "ini": 12140,
+    "fim": 12900,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 12900,
+    "fim": 13520,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 13520,
+    "fim": 13640,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 13640,
+    "fim": 13760,
+    "ok": true
+   },
+   {
+    "p": "outro",
+    "ini": 13760,
+    "fim": 14000,
+    "ok": true
+   },
+   {
+    "p": "tem",
+    "ini": 14000,
+    "fim": 14280,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 14280,
+    "fim": 14440,
+    "ok": true
+   },
+   {
+    "p": "hora,",
+    "ini": 14440,
+    "fim": 15120,
+    "ok": true
+   },
+   {
+    "p": "tudo",
+    "ini": 15120,
+    "fim": 15560,
+    "ok": true
+   },
+   {
+    "p": "trava.",
+    "ini": 15560,
+    "fim": 16260,
+    "ok": true
+   }
+  ]
+ },
+ "c": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Para resolver esse nó na nossa ilha imaginária, eles combinam uma ficha única de troca: cem conchas no total, vinte para cada morador.",
+  "dur_ms": 9827,
+  "arquivo": "voz/c-aparada.wav",
+  "palavras": [
+   {
+    "p": "Para",
+    "ini": 0,
+    "fim": 120,
+    "ok": true
+   },
+   {
+    "p": "resolver",
+    "ini": 120,
+    "fim": 500,
+    "ok": true
+   },
+   {
+    "p": "esse",
+    "ini": 500,
+    "fim": 780,
+    "ok": true
+   },
+   {
+    "p": "nó",
+    "ini": 780,
+    "fim": 1000,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 1000,
+    "fim": 1140,
+    "ok": true
+   },
+   {
+    "p": "nossa",
+    "ini": 1140,
+    "fim": 1460,
+    "ok": true
+   },
+   {
+    "p": "ilha",
+    "ini": 1460,
+    "fim": 1760,
+    "ok": true
+   },
+   {
+    "p": "imaginária,",
+    "ini": 1760,
+    "fim": 2780,
+    "ok": true
+   },
+   {
+    "p": "eles",
+    "ini": 2780,
+    "fim": 3080,
+    "ok": true
+   },
+   {
+    "p": "combinam",
+    "ini": 3080,
+    "fim": 3640,
+    "ok": true
+   },
+   {
+    "p": "uma",
+    "ini": 3640,
+    "fim": 3900,
+    "ok": true
+   },
+   {
+    "p": "ficha",
+    "ini": 3900,
+    "fim": 4240,
+    "ok": true
+   },
+   {
+    "p": "única",
+    "ini": 4240,
+    "fim": 4620,
+    "ok": true
+   },
+   {
+    "p": "de",
+    "ini": 4620,
+    "fim": 4920,
+    "ok": true
+   },
+   {
+    "p": "troca:",
+    "ini": 4920,
+    "fim": 5800,
+    "ok": true
+   },
+   {
+    "p": "cem",
+    "ini": 5800,
+    "fim": 6080,
+    "ok": false
+   },
+   {
+    "p": "conchas",
+    "ini": 6080,
+    "fim": 6620,
+    "ok": true
+   },
+   {
+    "p": "no",
+    "ini": 6620,
+    "fim": 6940,
+    "ok": true
+   },
+   {
+    "p": "total,",
+    "ini": 6940,
+    "fim": 7800,
+    "ok": true
+   },
+   {
+    "p": "vinte",
+    "ini": 7800,
+    "fim": 8180,
+    "ok": false
+   },
+   {
+    "p": "para",
+    "ini": 8180,
+    "fim": 8840,
+    "ok": true
+   },
+   {
+    "p": "cada",
+    "ini": 8840,
+    "fim": 9120,
+    "ok": true
+   },
+   {
+    "p": "morador.",
+    "ini": 9120,
+    "fim": 9800,
+    "ok": true
+   }
+  ]
+ },
+ "d": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Agora o pescador paga dez conchas pelo sapato, o sapateiro usa as mesmas conchas para comprar lenha, e a ilha inteira começa a girar.",
+  "dur_ms": 11301,
+  "arquivo": "voz/d-aparada.wav",
+  "palavras": [
+   {
+    "p": "Agora",
+    "ini": 0,
+    "fim": 260,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 260,
+    "fim": 460,
+    "ok": true
+   },
+   {
+    "p": "pescador",
+    "ini": 460,
+    "fim": 920,
+    "ok": true
+   },
+   {
+    "p": "paga",
+    "ini": 920,
+    "fim": 1700,
+    "ok": true
+   },
+   {
+    "p": "dez",
+    "ini": 1700,
+    "fim": 2020,
+    "ok": true
+   },
+   {
+    "p": "conchas",
+    "ini": 2020,
+    "fim": 2500,
+    "ok": true
+   },
+   {
+    "p": "pelo",
+    "ini": 2500,
+    "fim": 2840,
+    "ok": true
+   },
+   {
+    "p": "sapato,",
+    "ini": 2840,
+    "fim": 4180,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 4180,
+    "fim": 4620,
+    "ok": true
+   },
+   {
+    "p": "sapateiro",
+    "ini": 4620,
+    "fim": 5320,
+    "ok": true
+   },
+   {
+    "p": "usa",
+    "ini": 5320,
+    "fim": 5920,
+    "ok": true
+   },
+   {
+    "p": "as",
+    "ini": 5920,
+    "fim": 6240,
+    "ok": true
+   },
+   {
+    "p": "mesmas",
+    "ini": 6240,
+    "fim": 6620,
+    "ok": true
+   },
+   {
+    "p": "conchas",
+    "ini": 6620,
+    "fim": 7100,
+    "ok": true
+   },
+   {
+    "p": "para",
+    "ini": 7100,
+    "fim": 7520,
+    "ok": true
+   },
+   {
+    "p": "comprar",
+    "ini": 7520,
+    "fim": 7920,
+    "ok": true
+   },
+   {
+    "p": "lenha,",
+    "ini": 8020,
+    "fim": 8420,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 8420,
+    "fim": 9260,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 9260,
+    "fim": 9420,
+    "ok": true
+   },
+   {
+    "p": "ilha",
+    "ini": 9420,
+    "fim": 9620,
+    "ok": true
+   },
+   {
+    "p": "inteira",
+    "ini": 9620,
+    "fim": 10080,
+    "ok": true
+   },
+   {
+    "p": "começa",
+    "ini": 10080,
+    "fim": 10420,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 10420,
+    "fim": 10740,
+    "ok": true
+   },
+   {
+    "p": "girar.",
+    "ini": 10740,
+    "fim": 11280,
+    "ok": true
+   }
+  ]
+ },
+ "f": {
+  "quem": "PESCADOR",
+  "voz": "pt-BR-AntonioNeural",
+  "texto": "A troca destravou, mas espera pra ver o que aconteceu quando choveram conchas. Segue o Cena e Economia.",
+  "dur_ms": 7000,
+  "arquivo": "voz/f-aparada.wav",
+  "palavras": [
+   {
+    "p": "A",
+    "ini": 0,
+    "fim": 140,
+    "ok": true
+   },
+   {
+    "p": "troca",
+    "ini": 140,
+    "fim": 500,
+    "ok": true
+   },
+   {
+    "p": "destravou,",
+    "ini": 500,
+    "fim": 1340,
+    "ok": true
+   },
+   {
+    "p": "mas",
+    "ini": 1340,
+    "fim": 1500,
+    "ok": true
+   },
+   {
+    "p": "espera",
+    "ini": 1500,
+    "fim": 1880,
+    "ok": true
+   },
+   {
+    "p": "pra",
+    "ini": 1880,
+    "fim": 2080,
+    "ok": false
+   },
+   {
+    "p": "ver",
+    "ini": 2080,
+    "fim": 2300,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 2300,
+    "fim": 2420,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 2420,
+    "fim": 2500,
+    "ok": true
+   },
+   {
+    "p": "aconteceu",
+    "ini": 2500,
+    "fim": 3000,
+    "ok": true
+   },
+   {
+    "p": "quando",
+    "ini": 3000,
+    "fim": 3300,
+    "ok": true
+   },
+   {
+    "p": "choveram",
+    "ini": 3300,
+    "fim": 3780,
+    "ok": true
+   },
+   {
+    "p": "conchas.",
+    "ini": 3780,
+    "fim": 5260,
+    "ok": true
+   },
+   {
+    "p": "Segue",
+    "ini": 5260,
+    "fim": 5680,
+    "ok": false
+   },
+   {
+    "p": "o",
+    "ini": 5680,
+    "fim": 5880,
+    "ok": true
+   },
+   {
+    "p": "Cena",
+    "ini": 5880,
+    "fim": 6180,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 6180,
+    "fim": 6280,
+    "ok": true
+   },
+   {
+    "p": "Economia.",
+    "ini": 6320,
+    "fim": 6980,
+    "ok": true
+   }
+  ]
+ }
+}

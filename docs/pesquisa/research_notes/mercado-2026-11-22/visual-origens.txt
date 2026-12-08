@@ -1,0 +1,36 @@
+Visual dos vídeos de origem das quatro pautas, 2026-11-22
+==========================================================
+
+Pergunta do dono: os vídeos em que as pautas se baseiam vão na direção de um vídeo 100% animado?
+
+Método: a folha de pré-visualização pública do YouTube (storyboard `sb0`, 320x180 por quadro, sprites de 3x3),
+lida por `yt-dlp -j --skip-download`, sem baixar o vídeo e sem login. 4 sprites espaçados por vídeo = 36 quadros,
+do começo ao fim. Folhas montadas em `data/cache/mercado-2026-11-22/folha-<id>.jpg` (bruto em `storyboard/`, fora do
+Git). Só quadros parados: movimento, ritmo de corte e som não foram vistos. "Cara de imagem gerada" é leitura pelos
+quadros, não prova.
+
+Pauta | Vídeo | Canal | O que os quadros mostram
+------|-------|-------|-------------------------
+I05 | hIjCadpoc1w | A Psique | pinturas clássicas (retratos, cenas de família, paisagem), fotos de Jung e de von Franz com citação na tela; legenda na tela; fundo escuro
+I05 | ePchV7lFnuc | Minutos de Sanidade | apresentador falando para a câmera (estante ao fundo); desenho num tablet; fotos de arquivo P&B; trechos de animação da Disney (Peter Pan)
+I26 | di4XUBcr954 | A Odisseia Interior | ilustrações em preto e branco com cara de imagem gerada (o príncipe, rostos, a Rússia na neve, o pelotão), fotos de Dostoiévski; legenda na tela; moldura escura
+I26 (perto) | 7dcqp1zuZd4 | A Psique | pinturas clássicas (inclui o retrato de Dostoiévski por Perov), recortes e aproximações; fundo escuro
+I26 (perto) | jcqFktMJrIE | Awake Diego | cenas do anime (Jujutsu Kaisen) do começo ao fim, com palavras grandes na tela
+I25 | HPWI9TMVwIk | A Psique | pinturas clássicas (retratos) e uma foto de Jung
+I25 (perto) | 6jkfz6kH7Gw | A Psique | pinturas clássicas e fotos de Jung; rótulo de arquétipo na tela ("O Tolo")
+I25 (perto) | LYlBfctqWD4 | A Odisseia Interior | ilustrações surreais com cara de imagem gerada, fotos de Jung e Freud, e gráficos simples (cabeça com feixe de luz, silhueta); legenda na tela
+I25 (perto) | aTKX0sy_3FE | Artétipos | apresentadora falando para a câmera numa biblioteca, quase o vídeo todo; NÃO é narração sem rosto
+I28 | pu4VOIeP6ys | Durma no Passado | imagens realistas de cinema com cara de geradas: aldeia na neve, fogo, gente no frio; escuro e quente; legenda na tela
+I28 | vlbcgUiDxz4 | Mistérios Medievais | o mesmo tipo: casa de pedra, lareira, vela, crianças dormindo, neve
+I28 (perto) | YlqYsYZaLp0 | Reconstrução Histórica | o mesmo tipo: Versalhes na neve, corte, campo gelado
+
+Contagem: animação própria (personagem desenhado que atua a fala), 0 de 12. Pintura clássica, 5 (todos do A
+Psique). Imagem com cara de gerada, 5 (A Odisseia Interior e os três de Idade Média). Apresentador para a câmera, 2.
+Anime de terceiros, 1. Animação de terceiros em trecho curto, 1 (Disney, no Minutos de Sanidade).
+
+O que se repete: fundo escuro, luz baixa e quente, quadro parado que fica vários segundos (o mesmo quadro aparece em
+2 ou 3 posições seguidas da folha), rosto em close.
+
+Fora desta amostra: o Filosofatos usa anime ou jogo ao fundo, sem relação com a fala
+(`docs/pesquisa/roteiro-referencias-2026-10-20.md`). O Epifania Experiência, canal de filosofia animado (boneco de
+traço, quadro branco), tem 7,86 mi no vídeo de estoicismo, de 2019 (`docs/pesquisa/animacao-epifania-2026-11-01.md`).

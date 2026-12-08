@@ -1,0 +1,10 @@
+{
+  "source": "/home/viniciusk/projetos/auto-play/renders/banco-vila-paes/short-v1/voz/F6.wav",
+  "source_sha256": "57b480fd9494e14218a3516066a2d74c437eb7dd372b3a8f61ef4165dc4af1d5",
+  "wav_sha256": "e40f8c75a297426caa359368e707e5010493b04561ea656b627b6805ad9e6421",
+  "policy": "loudnorm-v1:-16.0:-1.5:11:48000",
+  "target_lufs": -16.0,
+  "input_lufs": -18.26,
+  "output_lufs": -16.38,
+  "true_peak_dbtp": -1.5
+}

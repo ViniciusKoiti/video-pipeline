@@ -1,0 +1,11 @@
+{
+ "veredito": "segue",
+ "riscos": [
+  "Horário: 07/12/2026 12h30 de Brasília; fuso correto. Os números dos cortes não seguem a ordem das datas (2 sai depois do 3).",
+  "Canal: Instagram Nabote Songs, instagram-standalone; vídeo vertical com post_type 'post' costuma sair como Reel.",
+  "Mídia: mesmo sha256 no upload e no pacote; vídeo não aberto pelo revisor.",
+  "Legenda sem erro, link ou menção; protesto genérico, sem pessoa viva ou empresa; aviso de IA presente; o rótulo da plataforma é manual.",
+  "Gate 4: sem episódio. Cinco posts em cinco dias é cadência alta, mas não é erro. Sem duplicata; cerca de 5 dias para desfazer."
+ ],
+ "revisor": "duvida-cega"
+}

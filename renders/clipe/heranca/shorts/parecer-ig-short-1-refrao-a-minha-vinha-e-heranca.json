@@ -1,0 +1,13 @@
+{
+ "veredito": "segue",
+ "riscos": [
+  "Horário: 03/12/2026 12h30 de Brasília (15h30 UTC), fuso conferido entre post.json e pacote. Sequência dos 5 cortes de 03/12 a 07/12, um por dia.",
+  "Canal: cmv9rspfe000dl2864bagp1hs é Nabote Songs, instagram-standalone; o nome é igual ao do canal do YouTube e só os ids os separam.",
+  "Formato: post_type 'post' com vídeo vertical; o agendamento de 09/11 usou 'story'. A rede pode tratar como Reel ou feed; o dono deve confirmar.",
+  "Mídia: mesmo sha256 no upload e no pacote; duração e 9:16 não conferidas pelo revisor.",
+  "Legenda sem erro, link ou menção; 4 hashtags; aviso de IA (Suno e Google Flow) presente. A API não marca conteúdo sintético: marcar à mão na rede.",
+  "Gate 4: sem episódio; só o dono viu o vídeo.",
+  "Sem duplicata na fila; cerca de 17h para apagar o post no Postiz antes do horário."
+ ],
+ "revisor": "duvida-cega"
+}

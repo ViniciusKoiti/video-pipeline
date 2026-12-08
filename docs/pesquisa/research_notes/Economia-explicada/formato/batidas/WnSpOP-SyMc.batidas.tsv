@@ -1,0 +1,66 @@
+# assunto: mundo
+# tese: o real perde para o dólar por má gestão dos governos brasileiros, e isso tende a continuar
+# mensagem: fala ao brasileiro que guarda dinheiro em reais e pede que proteja o patrimônio em dólar, pela corretora parceira
+00:00	APLICA	0		o que dá para pagar hoje com a cédula mais alta
+00:28	PERGUNTA	0		e se a mesma cédula enchesse um carrinho de mercado inteiro?
+00:46	CONCEITO	0		era assim em 1994: real e dólar valiam o mesmo
+01:10	PROMESSA	0		explicar por que uma moeda forte perdeu tanto valor
+01:15	CONCEITO	1		inflação e hiperinflação: dinheiro que compra cada vez menos
+01:43	APLICA	1		esperar um mês podia dobrar o preço da passagem ou do carro
+02:10	APLICA	1		costume da compra mensal veio da corrida contra a remarcação
+02:33	CONCEITO	1		seis moedas diferentes circularam antes do real
+02:52	PERGUNTA	1		para que trocar de moeda tantas vezes?
+02:56	CONCEITO	1		cada troca servia para tirar zeros; quinze no total
+03:18	APLICA	1		sem os cortes, um refrigerante custaria bilhões hoje
+03:30	CONCEITO	1		cortar zeros não curava a causa; inflação acumulada foi astronômica
+04:15	PONTE	1		passa do tamanho do estrago para a origem dele
+04:19	CASO	2		ditadura toma empréstimos em dólar para obras, contando com câmbio estável
+04:43	CONCEITO	2		choque do petróleo desequilibra contas externas e enfraquece moedas de países pobres
+05:17	CASO	2		dívida cresce, governo minimiza a crise e toma ainda mais empréstimos
+06:01	CONCEITO	2		juro alto americano esfria preços lá e suga capital dos emergentes
+06:45	CASO	2		dinheiro foge, dívida sobe e o Brasil desvaloriza a moeda duas vezes
+07:13	CONCEITO	2		exportar mais sem produzir mais deixou dinheiro sobrando e preços subindo
+07:59	CASO	2		governo emite títulos para pagar juros de títulos e cai numa espiral
+08:47	PONTE	2		tudo piorou a inflação; planos falham em série até chegar o Real
+09:03	CASO	3		Real estreia em 1994 valendo um dólar e a inflação despenca
+09:22	PERGUNTA	3		por que amarrar a moeda nova ao dólar?
+09:25	CONCEITO	3		dólar barato enche o mercado de importados e derruba preços
+09:52	CASO	3		governo não consegue segurar a paridade só atraindo capital externo
+10:09	CONCEITO	3		swap cambial: vender dólares das reservas para sustentar o real
+10:30	CASO	3		corrida por importados baratos obriga o governo a queimar reservas
+10:53	OPINIAO	3		atrelar ao dólar foi jogada brilhante, mas custou caro
+11:07	CONCEITO	3		balança comercial: com o Real, importação superou exportação
+11:20	CASO	3		em 1999 Armínio Fraga solta o câmbio e o dólar quase dobra
+11:55	CONCEITO	3		câmbio livre ajusta o comércio; juro fica só para a inflação
+12:33	OPINIAO	3		o plano foi um êxito por qualquer ângulo que se olhe
+12:52	PERGUNTA	3		diante do passado, esse número parece bom, não?
+12:55	CONCEITO	3		frente ao dólar, o real perdeu poder de compra bem mais rápido
+13:25	PONTE	3		a explicação está na política econômica de cada governo seguinte
+13:30	CONCEITO	4		superávit primário: arrecadar mais do que gasta, cortando ou tributando
+14:02	PERGUNTA	4		qual caminho você imagina que o governo escolheu?
+14:04	CASO	4		FHC e Lula elevam gasto, imposto e mantêm juros altos
+14:29	CONCEITO	4		juro alto barateia o dólar, mas tira capital das empresas
+15:09	OPINIAO	4		Estado com mais caixa incha, gasta com populismo e gera inflação
+15:42	CONCEITO	4		incentivo político: gastar agrada já, e a conta sobra para o sucessor
+16:09	CASO	4		Dilma herda a conta, sofre impeachment e vê o dólar disparar
+16:59	PONTE	4		com dólar ainda mais alto depois, os sucessores foram piores? não
+17:13	CASO	5		Temer assume e aprova limite que congela o gasto público
+17:39	CONCEITO	5		com gasto contido o juro cai: dólar sobe, capital vai à produção
+18:55	OPINIAO	5		dólar caro por juro baixo é bom; antes o crescimento era ilusório
+19:55	CONCEITO	5		em 2020 o real ficou entre as moedas que mais caíram
+20:12	OPINIAO	5		culpa é da governança: instabilidade, corrupção, Estado inchado e gasto eleitoreiro
+21:02	CONCEITO	5		brasileiros buscam ativos dolarizados, e isso empurra o câmbio no longo prazo
+21:23	PONTE	5		e o que o dólar tem a ver com meu cotidiano?
+21:32	APLICA	6		pão do café encarece porque o trigo vem de fora, em dólar
+22:17	PONTE	6		então como blindar o padrão de vida contra o câmbio?
+22:28	APLICA	7		primeira saída: trocar parte da reserva por dólar em espécie
+22:40	OPINIAO	7		saída fraca: nota guardada não rende e também perde valor
+23:02	APLICA	7		segunda saída: BDRs, recibos de ações americanas comprados na bolsa daqui
+23:21	OPINIAO	7		BDRs têm pouca liquidez e pouca variedade
+23:37	APLICA	7		terceira saída: conta em corretora americana e ações compradas direto lá
+24:14	CHAMADA	7		corretora patrocinadora; abrir conta pelo link na descrição
+24:48	PONTE	7		objeção: e se o dólar já estiver caro e cair?
+24:55	OPINIAO	8		em décadas o dólar só subiu; apostar no contrário seria imprudente
+25:19	CONCEITO	8		em 2020 a confiança geral no dólar se cumpriu sozinha
+25:55	OPINIAO	8		encerra com alerta de Buffett contra apostar contra os EUA
+26:14	FIM	8		

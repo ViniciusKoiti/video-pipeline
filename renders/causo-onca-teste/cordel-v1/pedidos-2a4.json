@@ -1,0 +1,23 @@
+[
+ {
+  "id": "q2-encontro",
+  "prompt": "Crie uma nova imagem usando a imagem anexada apenas como referência de personagens e de estilo: o mesmo peão (rosto, bigode, camisa clara, lenço vermelho, calça marrom, embornal, pés descalços), a mesma onça-pintada, o mesmo chapéu de palha e o mesmo traço de cordel colorido com contornos talhados. Cena: entardecer de céu alaranjado, trilha de terra na roça. O peão, em pé e USANDO o chapéu de palha, para de repente com o embornal estufado de linguiças aparecendo pela boca da bolsa. De dentro do mato sai a onça-pintada enorme, do tamanho de um bezerro, SEM chapéu, focinho erguido farejando o cheiro da linguiça. O peão está duro de medo, olhos arregalados. Formato vertical 9:16. O desenho ocupa a tela inteira até as quatro bordas: sem margem de papel, sem moldura, sem faixa em branco. Sem nenhuma letra, palavra, número ou marca d'água. No terço de baixo, só chão e mato com pouco detalhe, para entrar legenda.",
+  "refs": [
+   "q1-gancho.png"
+  ]
+ },
+ {
+  "id": "q3-ronco",
+  "prompt": "Crie uma nova imagem usando a imagem anexada apenas como referência de personagens e de estilo: o mesmo peão (rosto, bigode, camisa clara, lenço vermelho, calça marrom, embornal, pés descalços), a mesma onça-pintada, o mesmo chapéu de palha e o mesmo traço de cordel colorido com contornos talhados. Cena: noite azul com lua cheia, a mesma jabuticabeira. A onça-pintada, SEM chapéu, dorme de barriga para cima embaixo da árvore, barriga cheia e redonda, patas moles para o ar, boca aberta roncando, restos de barbante de linguiça ao lado. Lá em cima, o peão encolhido num galho, USANDO o chapéu de palha, come uma jabuticaba com cara de quem está rezando baixinho. Formato vertical 9:16. O desenho ocupa a tela inteira até as quatro bordas: sem margem de papel, sem moldura, sem faixa em branco. Sem nenhuma letra, palavra, número ou marca d'água. No terço de baixo, só chão e mato com pouco detalhe, para entrar legenda.",
+  "refs": [
+   "q1-gancho.png"
+  ]
+ },
+ {
+  "id": "q4-fecho",
+  "prompt": "Crie uma nova imagem usando a imagem anexada apenas como referência de personagens e de estilo: o mesmo peão (rosto, bigode, camisa clara, lenço vermelho, calça marrom, embornal, pés descalços), a mesma onça-pintada, o mesmo chapéu de palha e o mesmo traço de cordel colorido com contornos talhados. Cena: manhã clara. Plano médio do peão da cintura para cima, SEM chapéu, cabelo despenteado, sorrindo de lado com ar de sabido, segurando um gomo de linguiça e guardando no bolso, olhando direto para quem assiste. Ao fundo, longe na trilha, a onça-pintada vai embora usando o chapéu de palha. Formato vertical 9:16. O desenho ocupa a tela inteira até as quatro bordas: sem margem de papel, sem moldura, sem faixa em branco. Sem nenhuma letra, palavra, número ou marca d'água. No terço de baixo, só chão e mato com pouco detalhe, para entrar legenda.",
+  "refs": [
+   "q1-gancho.png"
+  ]
+ }
+]

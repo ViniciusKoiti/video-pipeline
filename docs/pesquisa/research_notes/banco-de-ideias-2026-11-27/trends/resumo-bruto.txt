@@ -1,0 +1,329 @@
+
+## C1-youtube-5anos-como-era-amplos
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&gprop=youtube&q=idade%20m%C3%A9dia,roma%20antiga,brasil%20colonial,ditadura%20militar,anos%2090&hl=pt-BR
+consultado 2026-11-27T20:17:09.734781+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+idade média | 0.7 | 0.5 | 1.0 | 1 (13 – 19 de mar. de 2022) | 1 | 1.00
+roma antiga | 0.8 | 0.6 | 1.0 | 1 (21 – 27 de nov. de 2021) | 1 | 1.13
+brasil colonial | 0.7 | 0.5 | 1.0 | 1 (20 – 26 de mar. de 2022) | 1 | 0.98
+ditadura militar | 1.4 | 1.1 | 4.5 | 11 (4 – 10 de out. de 2026) | 4 | 2.11
+anos 90 | 67.5 | 64.8 | 68.9 | 100 (24 – 30 de dez. de 2023) | 63 | 98.24
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+idade média | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 0
+roma antiga | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 1
+brasil colonial | 0 | 0 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 0
+ditadura militar | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 3 | 3 | 1
+anos 90 | 63 | 64 | 67 | 67 | 64 | 63 | 66 | 70 | 73 | 68 | 68 | 78
+  [idade média] principais: na idade média (100); baixa idade média (16); alta idade média (13); filmes idade média (13); idade média feudalismo (11); história da idade média (9); loucura na idade média (9); loucuras na idade média (9); igreja católica na idade média (9); alta e baixa idade média (6); alta idade média e baixa idade média (6); filme loucuras na idade média (6)
+  [idade média] em_ascensao: como era a higiene na idade média (Mais 450%); filme loucuras na idade média (Mais 300%); loucuras na idade média (Mais 180%); filme loucura na idade média (Mais 170%); loucura na idade média (Mais 150%); igreja católica na idade média (Mais 90%)
+  [ditadura militar] principais: brasil ditadura militar (100); ditadura militar no brasil (92); a ditadura militar no brasil (11); ditadura civil militar (7); ditadura civil militar no brasil (4); ditadura militar no brasil documentario (3); musica ditadura militar (3); ditadura militar resumo (3); filme ditadura militar brasil (3); ditadura militar nostalgia (2); ditadura militar brasileira (2); tortura ditadura militar (2)
+  [ditadura militar] em_ascensao: periodo da ditadura militar no brasil 1964 a 1985 (Mais 1.050%); ditadura civil militar no brasil (Mais 400%); ditadura civil militar (Mais 400%); ditadura militar argentina (Mais 250%)
+  [brasil colonial] principais: pré colonial brasil (100); escravidao no brasil colonial (91); historia do brasil colonial (63); mineração brasil colonial (53); brasil colonial enem (50); periodo colonial do brasil (49); história do brasil (49); história do brasil colonial (49); escravidão no brasil colonial (47); mineração no brasil colonial (47); sistema colonial no brasil (41); período colonial no brasil (35)
+  [brasil colonial] em_ascensao: período colonial e escravidão no brasil (Mais 1.200%); escravidao no brasil colonial (Mais 900%); escravidão no brasil colonial (Mais 130%); período colonial no brasil (Mais 110%); sistema colonial no brasil (Mais 50%)
+  [roma antiga] principais: resumo roma antiga (100); grécia e roma antiga (94); roma antiga 6 ano (93); roma antiga imperio (65); roma antiga monarquia (58); roma antiga republica (52); história da roma antiga (47)
+  [roma antiga] em_ascensao: roma antiga 6 ano (Mais 70%); grécia e roma antiga (Mais 50%); história da roma antiga (Mais 50%)
+  [anos 90] principais: anos 80 (100); anos 70 80 90 (61); anos 80 e 90 (42); anos 90 internacional (24); musicas anos 90 (22); musicas anos 70 80 90 (16); rock anos 90 (15); musica anos 90 (15); internacional anos 70 80 90 (15); musica anos 70 80 90 (10); rock anos 80 e 90 (9); anos 90 dance (9)
+  [anos 90] em_ascensao: sonhei que tinha viajado pros anos 90 (Aumento repentino); eu sonhei que tinha viajado pros anos 90 (Aumento repentino); sonhei que voltei aos anos 90 (Aumento repentino); flashback 70 80 e 90 (Mais 450%); musica internacional romantica anos 70 80 90 (Mais 450%); música internacional anos 80 e 90 (Mais 300%); musica internacional anos 70 80 e 90 (Mais 300%); flashback anos 80 e 90 (Mais 300%); flashback anos 80 (Mais 250%); internacional anos 70 80 90 (Mais 250%); musica anos 70 80 90 (Mais 200%); anos 70 80 90 (Mais 130%)
+
+## C10-youtube-5anos-pensadores-limpo
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&gprop=youtube&q=idade%20m%C3%A9dia,carl%20jung,estoicismo,schopenhauer,dostoi%C3%A9vski&hl=pt-BR
+consultado 2026-11-27T20:24:46.034202+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+idade média | 9.1 | 7.1 | 10.2 | 17 (16 – 22 de mar. de 2025) | 15 | 1.00
+carl jung | 10.0 | 0.9 | 18.5 | 44 (11 – 17 de mai. de 2025) | 20 | 1.10
+estoicismo | 48.5 | 18.0 | 52.8 | 100 (1 – 7 de out. de 2023) | 58 | 5.35
+schopenhauer | 4.5 | 2.7 | 6.2 | 11 (11 – 17 de mai. de 2025) | 9 | 0.49
+dostoiévski | 1.3 | 0.1 | 2.9 | 4 (16 – 22 de fev. de 2025) | 3 | 0.14
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+idade média | 5 | 8 | 10 | 11 | 10 | 11 | 8 | 10 | 10 | 9 | 10 | 6
+carl jung | 6 | 7 | 9 | 11 | 13 | 13 | 10 | 13 | 12 | 10 | 10 | 6
+estoicismo | 41 | 44 | 47 | 42 | 47 | 47 | 46 | 57 | 58 | 58 | 52 | 43
+schopenhauer | 3 | 4 | 4 | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 3
+dostoiévski | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1
+  [idade média] principais: na idade média (100); baixa idade média (16); alta idade média (13); filmes idade média (13); idade média feudalismo (11); história da idade média (9); loucura na idade média (9); loucuras na idade média (9); igreja católica na idade média (9); alta e baixa idade média (6); alta idade média e baixa idade média (6); filme loucuras na idade média (6)
+  [idade média] em_ascensao: como era a higiene na idade média (Mais 450%); filme loucuras na idade média (Mais 300%); loucuras na idade média (Mais 180%); filme loucura na idade média (Mais 170%); loucura na idade média (Mais 150%); igreja católica na idade média (Mais 90%)
+  [estoicismo] principais: filosofia estoicismo (100); o que é o estoicismo (38); estoicismo o que é (38); estoicismo moderno (28); estoicismo marco aurelio (13); estoicismo marco aurélio (12); el estoicismo (8); uma breve história do estoicismo (8); estoicismo livros (8); livro estoicismo (7); estoicismo frases (7); o que e estoicismo (7)
+  [estoicismo] em_ascensao: estoicismo filosofía (Aumento repentino); estoicismo que es (Aumento repentino); o'que é estoicismo (Aumento repentino); estoicismo diario (Aumento repentino); lições do estoicismo (Aumento repentino); livros sobre estoicismo (Aumento repentino); estoicismo moderno (Mais 850%); el estoicismo (Mais 250%); uma breve história do estoicismo (Mais 200%); estoicismo frases (Mais 110%); o que é o estoicismo (Mais 90%); estoicismo o que é (Mais 90%)
+  [dostoiévski] principais: o idiota dostoiévski (100); fiódor dostoiévski (20); livro dostoiévski (13); livros (7); livros de dostoiévski (5); fiodor dostoiévski (3); obras de dostoiévski (3); o idiota dostoiévski resumo (2); coleção dostoiévski 200 anos (2); frases de dostoiévski (2)
+  [dostoiévski] em_ascensao: o idiota dostoiévski resumo (Aumento repentino); coleção dostoiévski 200 anos (Aumento repentino); frases de dostoiévski (Aumento repentino); o idiota dostoiévski (Mais 1.400%)
+  [schopenhauer] principais: arthur schopenhauer (100); schopenhauer filosofia (62); filosofia de schopenhauer (16); schopenhauer vontade (15); nietzsche e schopenhauer (12); livro schopenhauer (10); schopenhauer amor (8); schopenhauer philosophy (8); estratagemas de schopenhauer (8); as dores do mundo schopenhauer (7); schopenhauer livros (5); schopenhauer frases (5)
+  [schopenhauer] em_ascensao: arthur schopenhauer philosophy (Aumento repentino); schopenhauer on women (Aumento repentino); arthur schopenhauer livros (Aumento repentino); frases de arthur schopenhauer (Aumento repentino); estratagemas de schopenhauer (Mais 1.550%); schopenhauer women (Mais 950%); schopenhauer philosophy (Mais 350%); 38 estratagemas de schopenhauer (Mais 300%); as dores do mundo schopenhauer (Mais 90%); arthur schopenhauer (Mais 40%)
+  [carl jung] principais: jung carl gustav (100); carl jung sombra (74); carl jung audiobook (44); carl jung shadow (42); carl jung psychology (35); carl jung arquetipos (33); carl jung frases (19); carl jung quem foi (18); carl jung philosophy (13); carl jung español (13); carl jung interview (12); carl jung quotes (11)
+  [carl jung] em_ascensao: carl jung español (Aumento repentino); carl jung individuation (Aumento repentino); carl jung shadow work (Aumento repentino); carl jung la sombra (Aumento repentino); carl jung psychology (Mais 600%); carl jung audiobook (Mais 250%); carl jung shadow (Mais 190%); carl jung philosophy (Mais 50%)
+
+## C11-youtube-5anos-recortes-pequenos
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&gprop=youtube&q=como%20era%20a%20vida%20na%20idade%20m%C3%A9dia,higiene%20na%20idade%20m%C3%A9dia,comida%20na%20idade%20m%C3%A9dia,dormir%20na%20idade%20m%C3%A9dia,inverno%20na%20idade%20m%C3%A9dia&hl=pt-BR
+consultado 2026-11-27T20:25:27.716248+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+como era a vida na idade média | 0.3 | 0.0 | 6.1 | 36 (22 – 28 de nov. de 2026) | 36 | -
+higiene na idade média | 0.7 | 0.9 | 0.6 | 100 (30 de jun. – 6 de jul. de 2024) | 0 | -
+comida na idade média | 0.0 | 0.0 | 0.0 | 0 (21 – 27 de nov. de 2021) | 0 | -
+dormir na idade média | 0.4 | 0.0 | 0.7 | 88 (1 – 7 de jun. de 2025) | 0 | -
+inverno na idade média | 0.0 | 0.0 | 0.0 | 0 (21 – 27 de nov. de 2021) | 0 | -
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+como era a vida na idade média | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0
+higiene na idade média | 0 | 0 | 0 | 0 | 0 | 5 | 0 | 0 | 0 | 4 | 0 | 0
+comida na idade média | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+dormir na idade média | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0
+inverno na idade média | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+  [inverno na idade média] principais: (vazio)
+  [inverno na idade média] em_ascensao: (vazio)
+  [higiene na idade média] principais: como era a higiene na idade média (100)
+  [higiene na idade média] em_ascensao: como era a higiene na idade média (Mais 140%)
+  [como era a vida na idade média] principais: (vazio)
+  [como era a vida na idade média] em_ascensao: (vazio)
+  [comida na idade média] principais: (vazio)
+  [comida na idade média] em_ascensao: (vazio)
+  [dormir na idade média] principais: (vazio)
+  [dormir na idade média] em_ascensao: (vazio)
+
+## C12-youtube-5anos-frases-de-sentimento
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&gprop=youtube&q=n%C3%A3o%20tenho%20amigos,me%20sinto%20sozinho,n%C3%A3o%20tenho%20vontade%20de%20nada,me%20sinto%20vazio,crise%20dos%2030&hl=pt-BR
+consultado 2026-11-27T20:26:09.566822+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+não tenho amigos | 10.0 | 12.3 | 8.2 | 35 (5 – 11 de dez. de 2021) | 7 | -
+me sinto sozinho | 19.2 | 20.9 | 14.5 | 45 (23 – 29 de jul. de 2023) | 14 | -
+não tenho vontade de nada | 0.1 | 0.0 | 0.2 | 6 (1 – 7 de out. de 2023) | 2 | -
+me sinto vazio | 5.3 | 2.0 | 11.8 | 100 (14 – 20 de jun. de 2026) | 9 | -
+crise dos 30 | 0.2 | 0.0 | 0.2 | 7 (10 – 16 de mar. de 2024) | 1 | -
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+não tenho amigos | 12 | 9 | 7 | 10 | 9 | 10 | 9 | 10 | 9 | 10 | 12 | 13
+me sinto sozinho | 16 | 16 | 17 | 21 | 19 | 24 | 24 | 20 | 20 | 19 | 18 | 17
+não tenho vontade de nada | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+me sinto vazio | 1 | 5 | 6 | 5 | 6 | 16 | 9 | 5 | 4 | 3 | 2 | 1
+crise dos 30 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0
+  [crise dos 30] principais: crise dos 30 anos (100)
+  [crise dos 30] em_ascensao: (vazio)
+  [não tenho amigos] principais: eu não tenho amigos (100); porque não tenho amigos (20); não tenho muitos amigos (3)
+  [não tenho amigos] em_ascensao: porque não tenho amigos (Mais 90%)
+  [não tenho vontade de nada] principais: não tenho vontade de fazer nada (100)
+  [não tenho vontade de nada] em_ascensao: (vazio)
+  [me sinto vazio] principais: (vazio)
+  [me sinto vazio] em_ascensao: (vazio)
+  [me sinto sozinho] principais: eu me sinto sozinho (100); as vezes me sinto sozinho (5)
+  [me sinto sozinho] em_ascensao: (vazio)
+
+## C2-youtube-5anos-frases-do-formato
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&gprop=youtube&q=idade%20m%C3%A9dia,como%20era%20a%20vida,como%20era%20ser,como%20era%20viver,e%20se%20voc%C3%AA&hl=pt-BR
+consultado 2026-11-27T20:18:05.534740+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+idade média | 2.5 | 1.9 | 2.7 | 5 (16 – 22 de mar. de 2025) | 4 | 1.00
+como era a vida | 1.5 | 1.1 | 2.0 | 2 (15 – 21 de mai. de 2022) | 2 | 0.59
+como era ser | 2.3 | 2.0 | 2.2 | 6 (21 – 27 de abr. de 2024) | 2 | 0.92
+como era viver | 0.3 | 0.1 | 1.0 | 1 (8 – 14 de mai. de 2022) | 1 | 0.10
+e se você | 71.7 | 62.5 | 83.4 | 100 (15 – 21 de nov. de 2026) | 99 | 29.25
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+idade média | 1 | 2 | 3 | 3 | 3 | 3 | 2 | 3 | 3 | 3 | 3 | 2
+como era a vida | 1 | 1 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1
+como era ser | 2 | 2 | 2 | 3 | 3 | 3 | 2 | 2 | 2 | 2 | 2 | 2
+como era viver | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+e se você | 65 | 66 | 70 | 69 | 73 | 74 | 76 | 75 | 75 | 73 | 74 | 69
+  [idade média] principais: na idade média (100); baixa idade média (16); alta idade média (13); filmes idade média (13); idade média feudalismo (11); história da idade média (9); loucura na idade média (9); loucuras na idade média (9); igreja católica na idade média (9); alta e baixa idade média (6); alta idade média e baixa idade média (6); filme loucuras na idade média (6)
+  [idade média] em_ascensao: como era a higiene na idade média (Mais 450%); filme loucuras na idade média (Mais 300%); loucuras na idade média (Mais 180%); filme loucura na idade média (Mais 170%); loucura na idade média (Mais 150%); igreja católica na idade média (Mais 90%)
+  [como era viver] principais: (vazio)
+  [como era viver] em_ascensao: (vazio)
+  [como era a vida] principais: como era a vida na idade media (100); como era a vida dos escravos (53); como era a vida dos indios antes da chegada dos portugueses (2)
+  [como era a vida] em_ascensao: como era a vida dos indios antes da chegada dos portugueses (Aumento repentino); como era a vida na idade media (Mais 250%); como era a vida dos escravos (Mais 110%)
+  [como era ser] principais: volta ser como era antes (100); volta a ser como era antes (70); era uma vez mas como haveria de ser duas vezes ou três (57); volta a ser como era antes que eu deixo (46); ser justo e paciente como era jesus (29)
+  [como era ser] em_ascensao: era uma vez mas como haveria de ser duas vezes ou três (Mais 800%); ser justo e paciente como era jesus (Mais 50%)
+  [e se você] principais: (vazio)
+  [e se você] em_ascensao: (vazio)
+
+## C3-youtube-5anos-recortes-medievais
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&gprop=youtube&q=idade%20m%C3%A9dia,peste%20negra,castelo%20medieval,vida%20na%20idade%20m%C3%A9dia,inverno%20na%20idade%20m%C3%A9dia&hl=pt-BR
+consultado 2026-11-27T20:18:46.748418+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+idade média | 29.0 | 22.7 | 32.8 | 56 (16 – 22 de mar. de 2025) | 47 | 1.00
+peste negra | 26.9 | 26.9 | 33.8 | 100 (24 – 30 de ago. de 2025) | 30 | 0.93
+castelo medieval | 11.5 | 5.9 | 16.3 | 30 (5 – 11 de jul. de 2026) | 13 | 0.40
+vida na idade média | 0.1 | 0.0 | 0.6 | 5 (3 – 9 de mar. de 2024) | 3 | 0.00
+inverno na idade média | 0.0 | 0.0 | 0.0 | 0 (21 – 27 de nov. de 2021) | 0 | 0.00
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+idade média | 15 | 26 | 33 | 35 | 33 | 34 | 25 | 31 | 31 | 30 | 33 | 21
+peste negra | 24 | 31 | 33 | 28 | 29 | 25 | 20 | 31 | 25 | 33 | 26 | 19
+castelo medieval | 10 | 9 | 10 | 13 | 13 | 14 | 15 | 10 | 11 | 12 | 11 | 9
+vida na idade média | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+inverno na idade média | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+  [idade média] principais: na idade média (100); baixa idade média (16); alta idade média (13); filmes idade média (13); idade média feudalismo (11); história da idade média (9); loucura na idade média (9); loucuras na idade média (9); igreja católica na idade média (9); alta e baixa idade média (6); alta idade média e baixa idade média (6); filme loucuras na idade média (6)
+  [idade média] em_ascensao: como era a higiene na idade média (Mais 450%); filme loucuras na idade média (Mais 300%); loucuras na idade média (Mais 180%); filme loucura na idade média (Mais 170%); loucura na idade média (Mais 150%); igreja católica na idade média (Mais 90%)
+  [inverno na idade média] principais: (vazio)
+  [inverno na idade média] em_ascensao: (vazio)
+  [vida na idade média] principais: (vazio)
+  [vida na idade média] em_ascensao: (vazio)
+  [castelo medieval] principais: como fazer um castelo medieval (100); castelo medieval sao roque (3)
+  [castelo medieval] em_ascensao: castelo medieval sao roque (Aumento repentino)
+  [peste negra] principais: peste negra filme (100); peste negra historia (86); peste negra meme (54); história peste negra (53); mascara peste negra (52); peste negra documentario (37); máscara da peste negra (37); mascara da peste negra (31); filme a peste negra (30); peste negra idade media (29); história da peste negra (29); doença peste negra (27)
+  [peste negra] em_ascensao: peste negra nos estados unidos (Aumento repentino); peste negra voltou (Aumento repentino); dr house peste negra (Mais 900%); scp peste negra (Mais 250%); peste negra meme (Mais 200%); fantasia peste negra (Mais 150%); peste negra historia (Mais 60%); médico da peste negra (Mais 50%); filme da peste negra (Mais 50%); o que é peste negra (Mais 50%); história peste negra (Mais 40%)
+
+## C4-youtube-5anos-geracao
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&gprop=youtube&q=idade%20m%C3%A9dia,gera%C3%A7%C3%A3o%20z,vida%20adulta,n%C3%A3o%20tenho%20amigos,crise%20dos%2030&hl=pt-BR
+consultado 2026-11-27T20:19:28.516582+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+idade média | 19.0 | 14.9 | 21.6 | 37 (16 – 22 de mar. de 2025) | 31 | 1.00
+geração z | 34.3 | 34.2 | 22.7 | 100 (19 – 25 de abr. de 2026) | 23 | 1.81
+vida adulta | 5.3 | 2.9 | 7.8 | 15 (31 de mai. – 6 de jun. de 2026) | 9 | 0.28
+não tenho amigos | 5.2 | 6.4 | 4.3 | 18 (5 – 11 de dez. de 2021) | 4 | 0.27
+crise dos 30 | 0.1 | 0.0 | 0.2 | 4 (10 – 16 de mar. de 2024) | 1 | 0.00
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+idade média | 10 | 17 | 22 | 23 | 22 | 22 | 16 | 20 | 20 | 20 | 22 | 14
+geração z | 32 | 33 | 31 | 38 | 36 | 31 | 36 | 36 | 39 | 38 | 30 | 33
+vida adulta | 4 | 5 | 5 | 5 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 4
+não tenho amigos | 6 | 5 | 4 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 6 | 7
+crise dos 30 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+  [crise dos 30] principais: crise dos 30 anos (100)
+  [crise dos 30] em_ascensao: (vazio)
+  [idade média] principais: na idade média (100); baixa idade média (16); alta idade média (13); filmes idade média (13); idade média feudalismo (11); história da idade média (9); loucura na idade média (9); loucuras na idade média (9); igreja católica na idade média (9); alta e baixa idade média (6); alta idade média e baixa idade média (6); filme loucuras na idade média (6)
+  [idade média] em_ascensao: como era a higiene na idade média (Mais 450%); filme loucuras na idade média (Mais 300%); loucuras na idade média (Mais 180%); filme loucura na idade média (Mais 170%); loucura na idade média (Mais 150%); igreja católica na idade média (Mais 90%)
+  [vida adulta] principais: pequenas alegrias da vida adulta (100); autismo na vida adulta (42); emicida pequenas alegrias da vida adulta (37); tdah na vida adulta (36)
+  [vida adulta] em_ascensao: tdah na vida adulta (Mais 1.400%); autismo na vida adulta (Mais 200%); pequenas alegrias da vida adulta (Mais 70%)
+  [não tenho amigos] principais: eu não tenho amigos (100); porque não tenho amigos (20); não tenho muitos amigos (3)
+  [não tenho amigos] em_ascensao: porque não tenho amigos (Mais 90%)
+  [geração z] principais: memes da geração z (100); super poderosas geração z (91); meninas super poderosas geração z (47); geracao z (26); meme geração z (23); as meninas super poderosas geração z (20)
+  [geração z] em_ascensao: memes da geração z (Aumento repentino); meme geração z (Mais 500%); geracao z (Mais 300%)
+
+## C5-youtube-5anos-nostalgia
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&gprop=youtube&q=idade%20m%C3%A9dia,anos%2080,anos%2090,anos%202000,nostalgia&hl=pt-BR
+consultado 2026-11-27T20:20:10.175002+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+idade média | 0.5 | 0.3 | 0.5 | 1 (15 – 21 de mai. de 2022) | 1 | 1.00
+anos 80 | 63.6 | 63.7 | 69.4 | 100 (6 – 12 de set. de 2026) | 61 | 132.19
+anos 90 | 57.7 | 55.4 | 58.9 | 85 (24 – 30 de dez. de 2023) | 53 | 119.89
+anos 2000 | 11.9 | 9.0 | 15.1 | 24 (24 – 30 de set. de 2023) | 15 | 24.65
+nostalgia | 9.2 | 9.1 | 10.2 | 34 (19 – 25 de out. de 2025) | 9 | 19.20
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+idade média | 0 | 0 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 0
+anos 80 | 61 | 61 | 63 | 63 | 61 | 60 | 62 | 64 | 67 | 62 | 63 | 74
+anos 90 | 53 | 54 | 57 | 58 | 55 | 54 | 56 | 60 | 63 | 58 | 58 | 67
+anos 2000 | 10 | 11 | 11 | 11 | 11 | 11 | 11 | 12 | 14 | 14 | 12 | 12
+nostalgia | 9 | 9 | 9 | 9 | 9 | 9 | 8 | 9 | 9 | 10 | 9 | 11
+  [idade média] principais: na idade média (100); baixa idade média (16); alta idade média (13); filmes idade média (13); idade média feudalismo (11); história da idade média (9); loucura na idade média (9); loucuras na idade média (9); igreja católica na idade média (9); alta e baixa idade média (6); alta idade média e baixa idade média (6); filme loucuras na idade média (6)
+  [idade média] em_ascensao: como era a higiene na idade média (Mais 450%); filme loucuras na idade média (Mais 300%); loucuras na idade média (Mais 180%); filme loucura na idade média (Mais 170%); loucura na idade média (Mais 150%); igreja católica na idade média (Mais 90%)
+  [anos 90] principais: anos 70 80 90 (100); anos 80 e 90 (70); anos 90 internacional (40); musicas anos 90 (36); musicas anos 70 80 90 (26); rock anos 90 (24); musica anos 90 (24); internacional anos 70 80 90 (24); musica anos 70 80 90 (16); rock anos 80 e 90 (15); música anos 90 (15); dance anos 90 (14)
+  [anos 90] em_ascensao: sonhei que tinha viajado pros anos 90 (Aumento repentino); eu sonhei que tinha viajado pros anos 90 (Aumento repentino); sonhei que voltei aos anos 90 (Aumento repentino); musica internacional romantica anos 70 80 90 (Mais 450%); música internacional anos 80 e 90 (Mais 300%); musica internacional anos 70 80 e 90 (Mais 300%); flashback anos 80 e 90 (Mais 300%); internacional anos 70 80 90 (Mais 250%); música anos 70 80 e 90 (Mais 250%); flashback anos 90 (Mais 250%); musica anos 70 80 90 (Mais 200%); anos 70 80 90 (Mais 130%)
+  [anos 80] principais: anos 70 80 90 (100); anos 80 e 90 (70); anos 80 internacional (43); musicas anos 80 (42); musica anos 80 (28); rock anos 80 (28); musicas anos 70 80 90 (26); internacional anos 70 80 90 (24); música anos 80 (21); anos 80 nacional (18); melhores anos 80 (18); musica anos 70 80 90 (16)
+  [anos 80] em_ascensao: musica internacional romantica anos 70 80 90 (Mais 650%); 80 anos sorriso maroto (Mais 450%); música internacional anos 80 e 90 (Mais 450%); musica internacional anos 70 80 e 90 (Mais 400%); flashback anos 80 e 90 (Mais 400%); internacional anos 70 80 90 (Mais 350%); flex back anos 70 e 80 (Mais 350%); música anos 70 80 e 90 (Mais 350%); musica anos 70 80 90 (Mais 300%); anos 70 80 90 (Mais 200%); flashback anos 80 (Mais 170%); musicas anos 70 80 90 (Mais 120%)
+  [nostalgia] principais: canal nostalgia (100); musica nostalgia (22); nostalgia historia (17); nostalgia música (15); copa nostalgia (15); nostalgia minecraft (14); funk nostalgia (14); nostalgia dubdogz (13); retrospectiva nostalgia (12); nostalgia anos 90 (12); nostalgia games (9); nostalgia anos 80 (9)
+  [nostalgia] em_ascensao: rod wave nostalgia (Aumento repentino); nostalgia divertida mente 2 (Aumento repentino); nostalgia bad bunny (Mais 3.650%); nostalgia dubdogz (Mais 1.550%); roblox nostalgia (Mais 1.500%); summer nostalgia (Mais 1.050%); copa nostalgia (Mais 750%); nostalgia minecraft (Mais 550%); banda nostalgia (Mais 400%); future nostalgia (Mais 300%); nostalgia anos 90 (Mais 300%); nostalgia anos 80 (Mais 300%)
+  [anos 2000] principais: musicas anos 2000 (100); rock anos 2000 (75); musica anos 2000 (56); dj arana anos 2000 (49); pop anos 2000 (41); montagem anos 2000 (35); hip hop anos 2000 (30); montagem anos 2000 dj arana (27); músicas anos 2000 (25); desenho anos 2000 (11); música dos anos 2000 (11); louvores anos 90 e 2000 (4)
+  [anos 2000] em_ascensao: montagem anos 2000 dj arana (Aumento repentino); dj arana anos 2000 (Aumento repentino); montagem anos 2000 (Aumento repentino); louvores anos 90 e 2000 (Mais 150%); desenho anos 2000 (Mais 130%); música dos anos 2000 (Mais 130%)
+
+## C6-youtube-5anos-pensadores
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&gprop=youtube&q=idade%20m%C3%A9dia,jung,estoicismo,nietzsche,montaigne&hl=pt-BR
+consultado 2026-11-27T20:20:51.933379+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+idade média | 9.1 | 7.1 | 10.2 | 17 (16 – 22 de mar. de 2025) | 15 | 1.00
+jung | 35.5 | 18.7 | 45.1 | 85 (12 – 18 de jan. de 2025) | 48 | 3.92
+estoicismo | 48.5 | 18.0 | 52.9 | 100 (1 – 7 de out. de 2023) | 59 | 5.35
+nietzsche | 18.1 | 14.6 | 20.0 | 30 (26 de nov. – 2 de dez. de 2023) | 19 | 2.00
+montaigne | 0.6 | 0.3 | 0.8 | 4 (3 – 9 de set. de 2023) | 1 | 0.07
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+idade média | 5 | 8 | 10 | 11 | 10 | 11 | 8 | 10 | 10 | 9 | 10 | 6
+jung | 34 | 31 | 33 | 34 | 37 | 40 | 36 | 39 | 38 | 35 | 36 | 31
+estoicismo | 41 | 44 | 47 | 42 | 47 | 47 | 46 | 57 | 58 | 58 | 52 | 43
+nietzsche | 14 | 15 | 19 | 18 | 20 | 19 | 17 | 20 | 21 | 20 | 20 | 15
+montaigne | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 0
+  [idade média] principais: na idade média (100); baixa idade média (16); alta idade média (13); filmes idade média (13); idade média feudalismo (11); história da idade média (9); loucura na idade média (9); loucuras na idade média (9); igreja católica na idade média (9); alta e baixa idade média (6); alta idade média e baixa idade média (6); filme loucuras na idade média (6)
+  [idade média] em_ascensao: como era a higiene na idade média (Mais 450%); filme loucuras na idade média (Mais 300%); loucuras na idade média (Mais 180%); filme loucura na idade média (Mais 170%); loucura na idade média (Mais 150%); igreja católica na idade média (Mais 90%)
+  [estoicismo] principais: estoicismo filosofia (100); filosofia (96); o que é o estoicismo (36); estoicismo o que é (35); estoicismo moderno (26); estoicismo marco aurelio (13); marco aurélio estoicismo (11); el estoicismo (8); uma breve história do estoicismo (7); livros estoicismo (7); livro estoicismo (7); estoicismo frases (6)
+  [estoicismo] em_ascensao: estoicismo filosofía (Aumento repentino); que es estoicismo (Aumento repentino); o'que é estoicismo (Aumento repentino); estoicismo diario (Aumento repentino); lições do estoicismo (Aumento repentino); livros sobre estoicismo (Aumento repentino); estoicismo moderno (Mais 850%); el estoicismo (Mais 250%); uma breve história do estoicismo (Mais 200%); estoicismo frases (Mais 110%); o que é o estoicismo (Mais 90%); estoicismo o que é (Mais 90%)
+  [montaigne] principais: michel montaigne (100); michel de montaigne (82); montaigne filosofia (40); ensaios montaigne (28); red flags montaigne (23); ensaios de montaigne (13); montaigne deu o nome (9); montaigne because i love you (6); os ensaios de montaigne (5); red flags ft montaigne (4); av montaigne (2)
+  [montaigne] em_ascensao: red flags montaigne (Aumento repentino); red flags ft montaigne (Aumento repentino); av montaigne (Aumento repentino); montaigne deu o nome (Mais 450%); montaigne because i love you (Mais 60%); os ensaios de montaigne (Mais 50%)
+  [nietzsche] principais: filosofia nietzsche (100); filosofia (97); friedrich nietzsche (96); meu amigo (59); meu amigo nietzsche (51); filme nietzsche (43); quando nietzsche chorou (36); filosofia de nietzsche (28); quando nietzsche chorou filme (25); eterno retorno nietzsche (20); nietzsche audiobook (18); audiobook (18)
+  [nietzsche] em_ascensao: nietzsche e dom pedro ii (Aumento repentino); nietzsche o famoso roba brisa (Mais 750%); audiobook (Mais 200%); nietzsche audiobook (Mais 200%); nietzsche amor fati (Mais 100%); friedrich nietzsche (Mais 80%); filosofia nietzsche (Mais 40%); filosofia (Mais 40%)
+  [jung] principais: jung carl (100); jung kook (24); sungha jung (14); lee jung (12); jung hae in (10); kim jung gi (7); jung yoo jung (6); lee jung jae (5); sombra jung (5); kim yoo jung (5); jung psicologia (4); carl gustav jung (4)
+  [jung] em_ascensao: jung kook seven (Aumento repentino); standing next to you jung kook (Aumento repentino); jung hae in jung so min (Aumento repentino); jung jaeil (Aumento repentino); lee byung hun and lee jung jae (Aumento repentino); jung hae in no brasil (Aumento repentino); go youn jung (Aumento repentino); carl jung individuation (Aumento repentino); carl jung shadow work (Aumento repentino); kim jung goon (Aumento repentino); carl jung psychology (Mais 4.350%); kim yoo jung and song kang (Mais 2.900%)
+
+## C7-youtube-12meses-fortes
+https://trends.google.com/trends/explore?date=today%2012-m&geo=BR&gprop=youtube&q=idade%20m%C3%A9dia,gera%C3%A7%C3%A3o%20z,anos%202000,como%20era%20a%20vida,e%20se%20voc%C3%AA&hl=pt-BR
+consultado 2026-11-27T20:21:32.914283+00:00 | página 200
+pontos: 53 (23 – 29 de nov. de 2025 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+idade média | 2.7 | 2.5 | 2.7 | 4 (23 – 29 de nov. de 2025) | 4 | 1.00
+geração z | 4.2 | 4.4 | 3.1 | 13 (19 – 25 de abr. de 2026) | 3 | 1.55
+anos 2000 | 71.9 | 66.8 | 79.3 | 89 (11 – 17 de out. de 2026) | 78 | 26.46
+como era a vida | 1.9 | 1.6 | 2.0 | 2 (30 de nov. – 6 de dez. de 2025) | 2 | 0.69
+e se você | 77.0 | 71.1 | 83.4 | 100 (15 – 21 de nov. de 2026) | 99 | 28.33
+  [geração z] principais: super poderosas geração z (100); meninas super poderosas geração z (80); geracao z (58); memes geração z (49); memes da geração z (41); geração z no mercado de trabalho (36); geração z brasil (29); as meninas super poderosas geração z (28)
+  [geração z] em_ascensao: (vazio)
+  [idade média] principais: loucura na idade média (100); baixa idade média (97); loucuras na idade média (94); filmes idade média (91); alta idade média (82); idade média feudalismo (68); história da idade média (64); filme loucura na idade média (60); filme loucuras na idade média (53); alta idade média e baixa idade média (39); alta e baixa idade média (39); igreja católica na idade média (36)
+  [idade média] em_ascensao: o outono da idade média (Mais 450%); loucuras na idade média (Mais 70%)
+  [como era a vida] principais: como era a vida na idade media (100); como era a vida dos escravos (44)
+  [como era a vida] em_ascensao: (vazio)
+  [anos 2000] principais: musicas anos 2000 (100); rock anos 2000 (84); dance anos 2000 (64); musica anos 2000 (58); funk anos 2000 (54); pop anos 2000 (39); hip hop anos 2000 (34); músicas anos 2000 (30); rock nacional anos 2000 (29); filmes anos 2000 (24); filme anos 2000 (18); desenho anos 2000 (18)
+  [anos 2000] em_ascensao: desenhos dos anos 2000 (Mais 50%)
+  [e se você] principais: e se fosse você (100); e se magoei você sofri em dobro (3)
+  [e se você] em_ascensao: e se magoei você sofri em dobro (Mais 130%)
+
+## C8-web-5anos-como-era-amplos
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&q=idade%20m%C3%A9dia,roma%20antiga,brasil%20colonial,ditadura%20militar,anos%2090&hl=pt-BR
+consultado 2026-11-27T20:22:15.361933+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+idade média | 16.0 | 20.0 | 11.6 | 52 (22 – 28 de mai. de 2022) | 11 | 1.00
+roma antiga | 6.5 | 7.1 | 5.8 | 15 (17 – 23 de set. de 2023) | 5 | 0.41
+brasil colonial | 8.5 | 10.0 | 5.8 | 19 (28 de nov. – 4 de dez. de 2021) | 6 | 0.53
+ditadura militar | 17.1 | 17.5 | 30.6 | 100 (30 de out. – 5 de nov. de 2022) | 15 | 1.07
+anos 90 | 62.9 | 62.2 | 73.0 | 99 (6 – 12 de set. de 2026) | 67 | 3.94
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+idade média | 8 | 17 | 24 | 21 | 20 | 16 | 11 | 15 | 16 | 15 | 19 | 10
+roma antiga | 2 | 4 | 6 | 6 | 6 | 7 | 4 | 8 | 11 | 9 | 9 | 5
+brasil colonial | 3 | 6 | 9 | 9 | 10 | 9 | 5 | 10 | 12 | 10 | 12 | 5
+ditadura militar | 9 | 9 | 17 | 12 | 13 | 11 | 9 | 18 | 27 | 35 | 31 | 13
+anos 90 | 60 | 60 | 62 | 62 | 61 | 60 | 64 | 65 | 70 | 66 | 62 | 64
+  [ditadura militar] principais: ditadura militar brasil (100); ditadura militar no brasil (85); a ditadura militar no brasil (44); o que foi a ditadura militar (19); o que é ditadura militar (19); ditadura militar brasileira (13); ditadura militar 1964 (13); ditadura militar ano (13); presidente da ditadura militar (11); ditadura civil militar (11); resumo ditadura militar (11); período da ditadura militar (10)
+  [ditadura militar] em_ascensao: qual desses clássicos da literatura mundial a ditadura militar argentina proibiu (Aumento repentino); qual o clássico da literatura mundial a ditadura militar argentina proibiu (Aumento repentino); qual foi a importância dos movimentos culturais e de resistência durante a ditadura militar no brasil? (Aumento repentino); a comissão nacional da verdade demonstra como a ditadura militar (Mais 850%); quais foram os 5 presidentes da ditadura militar (Mais 450%); quando acabou a ditadura militar no brasil (Mais 250%); último presidente da ditadura militar (Mais 250%); mapa mental da ditadura militar (Mais 200%); ditadura militar mapa mental (Mais 200%); ditadura militar argentina (Mais 190%); quando acabou a ditadura militar (Mais 180%); quem foi o primeiro presidente da ditadura militar no brasil (Mais 160%)
+  [roma antiga] principais: resumo roma antiga (100); roma antiga sociedade (89); grécia e roma antiga (85); história da roma antiga (83); roma antiga mapa (80); monarquia roma antiga (71); grecia e roma antiga (70); sociedade da roma antiga (63); império romano (56); roma antiga imperio (55); política da roma antiga (43); roma antiga 6 ano (43)
+  [roma antiga] em_ascensao: cronologicamente correspondem às três fases de roma antiga (Aumento repentino); mapa mental da roma antiga (Mais 180%); hotel antiga roma (Mais 160%); roma antiga mapa mental (Mais 160%); mapa mental sobre roma antiga (Mais 150%); classe popular da roma antiga (Mais 130%); roma antiga resumo 6 ano (Mais 100%); não havia um sistema pedagógico formal estabelecido para a educação na roma antiga (Mais 90%); roma antiga mapa (Mais 80%); atividade sobre roma antiga 6 ano (Mais 60%); questões roma antiga 6 ano (Mais 50%); atividade sobre roma antiga (Mais 40%)
+  [brasil colonial] principais: período colonial no brasil (100); periodo colonial brasil (55); periodo colonial no brasil (49); escravidão no brasil colonial (35); história do brasil colonial (34); história do brasil (31); economia do brasil colonial (29); economia no brasil colonial (29); resumo brasil colonial (26); mineração brasil colonial (18); pacto colonial brasil (18); mineração no brasil colonial (18)
+  [brasil colonial] em_ascensao: qual foi o período de maior extração de ouro no brasil colonial (Mais 200%); cite as principais rebeliões ocorridas no brasil colonial (Mais 130%); mapa mental brasil colonial (Mais 130%); questões brasil colonial enem (Mais 70%); período colonial no brasil resumo (Mais 50%); período colonial e escravidão no brasil (Mais 50%); ciclo do ouro no brasil colonial (Mais 50%); bandeira brasil colonial (Mais 40%)
+  [idade média] principais: na idade média (100); o que é idade média (40); o que é a idade média (37); o que foi a idade média (30); idade média período (20); período da idade média (16); baixa idade média (14); idade média características (12); características da idade média (11); a baixa idade média (9); alta idade média (8); igreja católica idade média (7)
+  [idade média] em_ascensao: a idade média de mariana e beatriz é de 85 anos. se a média entre mariana, beatriz e fábio é 90, qual a idade de fábio? (Aumento repentino); quem eram os perseguidos pela santa inquisição na idade média (Aumento repentino); a idade média de igor e carla foi 75 se a média entre igor carla e sofia é 80 qual a idade de sofia (Aumento repentino); a idade média de paola e julia foi 85. se a média entre paola, julia e manuel é 75, qual a idade de manuel? (Aumento repentino); a idade média de igor e carla foi 75. se a média entre igor carla e sofia é 80 qual a idade de sofia (Aumento repentino); a idade média de igor e carla foi 75. se a média entre igor, carla e sofia é 80, qual a idade de sofia? (Aumento repentino); a idade média de melissa e fernanda foi 90. se a média entre melissa, fernanda e luiz é 70, qual a idade de luiz? (Aumento repentino); quem era os perseguidos pela santa inquisição na idade média (Mais 2.650%); tipo de comerciante surgido no fim da idade média (Mais 800%)
+  [anos 90] principais: anos 80 e 90 (100); anos 70 80 90 (58); musicas anos 90 (56); música anos 90 (41); músicas anos 90 (38); musica anos 90 (31); musicas anos 80 90 (29); filme anos 90 (27); filmes anos 90 (24); rock anos 90 (19); música dos anos 90 (17); festa anos 90 (16)
+  [anos 90] em_ascensao: sonhei que tinha viajado pelos anos 90 letra (Aumento repentino); louvores antigos anos 80 e 90 letra (Mais 3.350%); mpb as melhores antigas anos 70 80 90 (Mais 1.450%); desenhos animados antigos em português anos 70 80 90 (Mais 450%); 90 anos de casados bodas (Mais 350%); roupa anos 80 e 90 feminina (Mais 350%); flash back anos 70, 80 90 internacional (Mais 250%); 90 meses são quantos anos (Mais 200%); músicas anos 70 80 90 internacional (Mais 200%); roupa anos 90 feminina (Mais 180%); roupa anos 90 masculina (Mais 160%); feiticeira anos 90 (Mais 150%)
+
+## C9-youtube-5anos-passados-sem-musica
+https://trends.google.com/trends/explore?date=today%205-y&geo=BR&gprop=youtube&q=idade%20m%C3%A9dia,roma%20antiga,egito%20antigo,brasil%20colonial,ditadura%20militar&hl=pt-BR
+consultado 2026-11-27T20:24:04.046724+00:00 | página 200
+pontos: 262 (21 – 27 de nov. de 2021 a 22 – 28 de nov. de 2026)
+termo | média | 1º terço | 12 últimos | pico (quando) | último | vezes a âncora
+idade média | 5.0 | 3.9 | 5.5 | 10 (16 – 22 de mar. de 2025) | 8 | 1.00
+roma antiga | 6.2 | 5.0 | 7.6 | 12 (15 – 21 de mar. de 2026) | 9 | 1.26
+egito antigo | 10.8 | 10.0 | 9.6 | 20 (21 – 27 de jun. de 2026) | 8 | 2.18
+brasil colonial | 5.2 | 4.0 | 7.4 | 12 (24 – 30 de nov. de 2024) | 10 | 1.06
+ditadura militar | 12.3 | 8.9 | 40.7 | 100 (4 – 10 de out. de 2026) | 31 | 2.49
+média por mês do ano (sazonalidade):
+termo | jan | fev | mar | abr | mai | jun | jul | ago | set | out | nov | dez
+idade média | 3 | 4 | 6 | 6 | 6 | 6 | 4 | 5 | 5 | 5 | 6 | 4
+roma antiga | 3 | 5 | 7 | 7 | 7 | 7 | 4 | 8 | 9 | 7 | 7 | 5
+egito antigo | 8 | 10 | 13 | 13 | 14 | 14 | 10 | 11 | 10 | 9 | 9 | 8
+brasil colonial | 2 | 3 | 5 | 5 | 6 | 6 | 4 | 7 | 7 | 7 | 8 | 3
+ditadura militar | 7 | 6 | 9 | 8 | 8 | 8 | 7 | 12 | 20 | 30 | 25 | 9
+  [idade média] principais: na idade média (100); baixa idade média (16); alta idade média (13); filmes idade média (13); idade média feudalismo (11); história da idade média (9); loucura na idade média (9); loucuras na idade média (9); igreja católica na idade média (9); alta e baixa idade média (6); alta idade média e baixa idade média (6); filme loucuras na idade média (6)
+  [idade média] em_ascensao: como era a higiene na idade média (Mais 450%); filme loucuras na idade média (Mais 300%); loucuras na idade média (Mais 180%); filme loucura na idade média (Mais 170%); loucura na idade média (Mais 150%); igreja católica na idade média (Mais 90%)
+  [roma antiga] principais: resumo roma antiga (100); grécia e roma antiga (94); roma antiga 6 ano (93); roma antiga imperio (65); roma antiga monarquia (58); roma antiga republica (52); história da roma antiga (47)
+  [roma antiga] em_ascensao: roma antiga 6 ano (Mais 70%); grécia e roma antiga (Mais 50%); história da roma antiga (Mais 50%)
+  [brasil colonial] principais: brasil pré colonial (100); escravidao no brasil colonial (91); historia do brasil colonial (63); brasil colonial enem (50); periodo colonial do brasil (49); história do brasil colonial (49); escravidão no brasil colonial (47); mineração no brasil colonial (47); sistema colonial no brasil (41); período colonial no brasil (35); brasil pre colonial (32); brasil colonial resumo (21)
+  [brasil colonial] em_ascensao: período colonial e escravidão no brasil (Mais 1.200%); escravidao no brasil colonial (Mais 900%); escravidão no brasil colonial (Mais 130%); período colonial no brasil (Mais 110%); sistema colonial no brasil (Mais 50%)
+  [ditadura militar] principais: brasil ditadura militar (100); ditadura militar no brasil (93); a ditadura militar no brasil (12); ditadura civil militar (7); ditadura civil militar no brasil (4); musica ditadura militar (3); documentario ditadura militar no brasil (3); resumo ditadura militar (3); filme ditadura militar brasil (3); ditadura militar nostalgia (2); ditadura militar brasileira (2); tortura ditadura militar (2)
+  [ditadura militar] em_ascensao: periodo da ditadura militar no brasil 1964 a 1985 (Mais 1.050%); ditadura civil militar no brasil (Mais 400%); ditadura civil militar (Mais 400%); ditadura militar argentina (Mais 250%)
+  [egito antigo] principais: egito antigo documentario (100); egito antigo 6 ano (33); história do antigo egito (32); egito antigo resumo (19); mesopotâmia (17); livro dos mortos do antigo egito (8); hieroglifos egito antigo (4)
+  [egito antigo] em_ascensao: hieroglifos egito antigo (Mais 700%); livro dos mortos do antigo egito (Mais 200%); egito antigo 6 ano (Mais 110%); mesopotâmia (Mais 60%)

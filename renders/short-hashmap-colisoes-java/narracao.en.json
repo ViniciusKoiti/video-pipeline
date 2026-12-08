@@ -1,0 +1,11 @@
+{
+  "language": "en",
+  "lines": [
+    {"scene": "situacao", "text": "In an in-memory session service, I changed only the key's hashCode, and HashMap lookups got 332 times slower.", "delivery": "hook"},
+    {"scene": "balde", "text": "The hashCode picks the bucket, and with one that spreads the keys a lookup checks just one.", "delivery": "neutral"},
+    {"scene": "pilha", "text": "With the same hashCode for every key, all 20 thousand keys land in one bucket and each lookup compares about 10 thousand.", "delivery": "neutral"},
+    {"scene": "medido", "text": "In the measurement, a lookup went from 287 nanoseconds to 95 thousand, and a hashCode using only part of the key already cost 4 times more.", "delivery": "neutral"},
+    {"scene": "decisao", "text": "With a Comparable key the HashMap breaks ties and is only 2 times slower, but a constant hashCode still meets the contract, so use the whole state of the key.", "delivery": "neutral"},
+    {"scene": "fecho", "text": "How do you write the hashCode of your keys?", "delivery": "invite"}
+  ]
+}

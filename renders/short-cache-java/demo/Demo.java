@@ -25,6 +25,8 @@ public class Demo {
     static final int CONEXOES = 50;
     static final int CONSULTA_MS = 50;
     static final long VALIDADE_MS = 300;
+    // com-cache: validade longa, para a pagina nao vencer durante a preparacao das requisicoes (so os modos de expiracao usam 300 ms)
+    static long validadeMs = VALIDADE_MS;
     static final String CHAVE = "produto-42";
 
     static final Semaphore conexoes = new Semaphore(CONEXOES);
@@ -49,7 +51,7 @@ public class Demo {
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
         }
-        return new Entrada("pagina de " + chave, System.nanoTime() + VALIDADE_MS * 1_000_000);
+        return new Entrada("pagina de " + chave, System.nanoTime() + validadeMs * 1_000_000);
     }
 
     // Cache simples: acerto devolve da memoria; erro (ausente ou expirado) vai ao banco e guarda.
@@ -87,6 +89,7 @@ public class Demo {
 
         // Preparacao (fora da medicao): com cache, a pagina ja foi carregada; nos modos de expiracao, espera a validade acabar.
         if (modo.equals("com-cache")) {
+            validadeMs = 60_000;
             obterSemProtecao(CHAVE);
         } else if (modo.startsWith("expira")) {
             if (protegido) {

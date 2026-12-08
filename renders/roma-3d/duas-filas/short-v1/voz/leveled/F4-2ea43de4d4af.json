@@ -1,0 +1,10 @@
+{
+  "source": "/home/viniciusk/projetos/auto-play/renders/roma-3d/duas-filas/short-v1/voz/F4.wav",
+  "source_sha256": "9123d643150f51395c0d7538d1afc4db02c8dcd91569ba4a3352ddef9e49ec1a",
+  "wav_sha256": "166c6e11291ab42389d5ac4ffea88d818c674b1035c78d2df2a2b6ecffb4eeb3",
+  "policy": "loudnorm-v1:-16.0:-1.5:11:48000",
+  "target_lufs": -16.0,
+  "input_lufs": -17.89,
+  "output_lufs": -16.0,
+  "true_peak_dbtp": -1.99
+}

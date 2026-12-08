@@ -1,0 +1,60 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T16:45:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "Cinco moradores, um cofre vazio e uma caderneta cheia de promessas. Como uma ilha inteira conseguiu quebrar o próprio banco?\n\nHistória de ficção numa ilha imaginária, em animação 3D: a troca direta, as conchas, a caderneta, a pedra brilhante, os juros e a corrida ao cofre. Na vida real é mais bagunçado.\n\n0:00 A pergunta\n0:27 O sapato\n1:13 Todo mundo rico\n1:55 A caderneta\n3:00 A pedra brilhante\n3:43 Os juros\n4:30 A corrida ao cofre\n5:10 Em que momento você desconfiaria?\n\nEm que momento você teria desconfiado? Escreve nos comentários.\n\nNarração e vozes sintéticas (IA).\n\nModelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#economia #dinheiro #animacao",
+     "image": [
+      {
+       "id": "947514f8-6258-4f31-b9c1-ba580fb66c09",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/04/9109f41eb2afc3c3fc857b3a217285a2b.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "A ILHA QUE QUEBROU O PRÓPRIO BANCO",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "banco",
+      "label": "banco"
+     },
+     {
+      "value": "juros",
+      "label": "juros"
+     },
+     {
+      "value": "bolha",
+      "label": "bolha"
+     },
+     {
+      "value": "corrida bancária",
+      "label": "corrida bancária"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

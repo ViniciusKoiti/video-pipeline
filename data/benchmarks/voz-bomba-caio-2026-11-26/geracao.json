@@ -1,0 +1,37 @@
+[
+ {
+  "cena": "S01",
+  "entrega": "hook",
+  "texto": "E se o Brasil tivesse feito a bomba em 1990? Uma potência nuclear, com cadeira na mesa dos grandes, e o boleto chegando no dia cinco igualzinho.",
+  "segundos": 11.61,
+  "caracteres": 144
+ },
+ {
+  "cena": "S08",
+  "entrega": "neutral",
+  "texto": "<suspense>Na Serra do Cachimbo, no Pará, havia poços, um deles de uns trezentos metros.</suspense> O general responsável negou que fosse para ogivas, mas defendeu o direito de decidir por explosões pacíficas, por exemplo para extrair petróleo.",
+  "segundos": 18.12,
+  "caracteres": 243
+ },
+ {
+  "cena": "S14",
+  "entrega": "turn",
+  "texto": "<surpresa>E se Collor tivesse dito <short pause> sim?</surpresa> Em vez de jogar cal no buraco, ele aprovaria a verba, e o programa seguiria. É só isso que eu mudo.",
+  "segundos": 15.46,
+  "caracteres": 164
+ },
+ {
+  "cena": "S53",
+  "entrega": "neutral",
+  "texto": "<firme>Eu escolho o segundo caminho.</firme> Na minha leitura, o Brasil com a bomba teria a influência geopolítica para ser uma potência, como a China e como Israel, que nunca confirmou que tem a bomba.",
+  "segundos": 14.05,
+  "caracteres": 202
+ },
+ {
+  "cena": "S58",
+  "entrega": "neutral",
+  "texto": "E o resto? Cadeira na mesa dos grandes, e o boleto no dia cinco igualzinho. A fila do banco, essa continuaria do mesmo tamanho.",
+  "segundos": 10.46,
+  "caracteres": 127
+ }
+]

@@ -1,0 +1,124 @@
+{
+  "stills": [
+    {
+      "still": "01-tv-ao-vivo",
+      "frame": 96,
+      "seconds": 3.2,
+      "scene": "tv",
+      "alphaBox": {
+        "x0": 182,
+        "x1": 940,
+        "y0": 530,
+        "y1": 1206
+      },
+      "clashes": [],
+      "unsafe": false,
+      "outsideDeclared": false
+    },
+    {
+      "still": "02-light-confiante",
+      "frame": 165,
+      "seconds": 5.5,
+      "scene": "light",
+      "alphaBox": {
+        "x0": 323,
+        "x1": 758,
+        "y0": 493,
+        "y1": 1179
+      },
+      "clashes": [],
+      "unsafe": false,
+      "outsideDeclared": false
+    },
+    {
+      "still": "03-light-raiva-riscando",
+      "frame": 219,
+      "seconds": 7.3,
+      "scene": "light",
+      "alphaBox": {
+        "x0": 323,
+        "x1": 758,
+        "y0": 495,
+        "y1": 1181
+      },
+      "clashes": [],
+      "unsafe": false,
+      "outsideDeclared": false
+    },
+    {
+      "still": "04-l-aponta-kanto",
+      "frame": 438,
+      "seconds": 14.6,
+      "scene": "mapa",
+      "alphaBox": {
+        "x0": 116,
+        "x1": 722,
+        "y0": 715,
+        "y1": 1270
+      },
+      "clashes": [],
+      "unsafe": false,
+      "outsideDeclared": false
+    },
+    {
+      "still": "05-close-raiva",
+      "frame": 558,
+      "seconds": 18.6,
+      "scene": "close",
+      "alphaBox": {
+        "x0": 148,
+        "x1": 935,
+        "y0": 377,
+        "y1": 1259
+      },
+      "clashes": [],
+      "unsafe": false,
+      "outsideDeclared": false
+    },
+    {
+      "still": "06-close-choque",
+      "frame": 609,
+      "seconds": 20.3,
+      "scene": "close",
+      "alphaBox": {
+        "x0": 139,
+        "x1": 944,
+        "y0": 364,
+        "y1": 1259
+      },
+      "clashes": [],
+      "unsafe": false,
+      "outsideDeclared": false
+    },
+    {
+      "still": "07-buraco",
+      "frame": 699,
+      "seconds": 23.3,
+      "scene": "buraco",
+      "alphaBox": {
+        "x0": 141,
+        "x1": 940,
+        "y0": 670,
+        "y1": 1234
+      },
+      "clashes": [],
+      "unsafe": false,
+      "outsideDeclared": false
+    },
+    {
+      "still": "08-l-lupa-seta",
+      "frame": 954,
+      "seconds": 31.8,
+      "scene": "lupa",
+      "alphaBox": {
+        "x0": 170,
+        "x1": 793,
+        "y0": 593,
+        "y1": 1471
+      },
+      "clashes": [],
+      "unsafe": false,
+      "outsideDeclared": false
+    }
+  ]
+}

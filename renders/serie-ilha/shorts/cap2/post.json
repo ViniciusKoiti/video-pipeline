@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T22:10:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "Dê uma olhada na história completa entrando no canal.\n\nCaem mais cem conchas na ilha e todo mundo se sente rico. Só que o pescador continua pescando os mesmos dez peixes por dia.\n\nParte 2 de 6 da série da ilha. História de ficção, em animação 3D; na vida real é mais bagunçado. Narração e vozes sintéticas (IA).\n\nMúsica: Happy Tails, Blue Deer Studio (Biblioteca de Áudio do YouTube). Modelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#shorts #economia #dinheiro",
+     "image": [
+      {
+       "id": "a8bc3756-7ee1-464b-b32e-5f1437f59b1b",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/05/6b1836c10b3cc61e1055a5897a2a7ba64e.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "CHOVEU CONCHA: A ILHA FICOU MESMO RICA?",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "preços",
+      "label": "preços"
+     },
+     {
+      "value": "inflação",
+      "label": "inflação"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

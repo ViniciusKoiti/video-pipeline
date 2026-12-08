@@ -1,0 +1,737 @@
+{
+ "a": {
+  "quem": "COZINHEIRA",
+  "voz": "pt-BR-FranciscaNeural",
+  "texto": "Se todo mundo na ilha ganhar o dobro de conchas, a gente fica rico?",
+  "dur_ms": 3908,
+  "arquivo": "voz/a-aparada.wav",
+  "palavras": [
+   {
+    "p": "Se",
+    "ini": 0,
+    "fim": 180,
+    "ok": true
+   },
+   {
+    "p": "todo",
+    "ini": 180,
+    "fim": 360,
+    "ok": true
+   },
+   {
+    "p": "mundo",
+    "ini": 360,
+    "fim": 720,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 720,
+    "fim": 960,
+    "ok": true
+   },
+   {
+    "p": "ilha",
+    "ini": 960,
+    "fim": 1200,
+    "ok": true
+   },
+   {
+    "p": "ganhar",
+    "ini": 1200,
+    "fim": 1480,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 1480,
+    "fim": 1640,
+    "ok": true
+   },
+   {
+    "p": "dobro",
+    "ini": 1640,
+    "fim": 1880,
+    "ok": true
+   },
+   {
+    "p": "de",
+    "ini": 1880,
+    "fim": 2060,
+    "ok": true
+   },
+   {
+    "p": "conchas,",
+    "ini": 2060,
+    "fim": 2740,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 2740,
+    "fim": 2800,
+    "ok": true
+   },
+   {
+    "p": "gente",
+    "ini": 2800,
+    "fim": 3000,
+    "ok": true
+   },
+   {
+    "p": "fica",
+    "ini": 3000,
+    "fim": 3260,
+    "ok": true
+   },
+   {
+    "p": "rico?",
+    "ini": 3260,
+    "fim": 3880,
+    "ok": true
+   }
+  ]
+ },
+ "b": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "De repente, caem mais cem conchas na ilha. Agora existem duzentas conchas circulando, o dobro de antes. Todo mundo se sente rico.",
+  "dur_ms": 10774,
+  "arquivo": "voz/b-aparada.wav",
+  "palavras": [
+   {
+    "p": "De",
+    "ini": 0,
+    "fim": 120,
+    "ok": true
+   },
+   {
+    "p": "repente,",
+    "ini": 120,
+    "fim": 780,
+    "ok": true
+   },
+   {
+    "p": "caem",
+    "ini": 780,
+    "fim": 1480,
+    "ok": true
+   },
+   {
+    "p": "mais",
+    "ini": 1480,
+    "fim": 1660,
+    "ok": true
+   },
+   {
+    "p": "cem",
+    "ini": 1660,
+    "fim": 1980,
+    "ok": false
+   },
+   {
+    "p": "conchas",
+    "ini": 1980,
+    "fim": 2420,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 2420,
+    "fim": 2660,
+    "ok": true
+   },
+   {
+    "p": "ilha.",
+    "ini": 2660,
+    "fim": 3760,
+    "ok": true
+   },
+   {
+    "p": "Agora",
+    "ini": 3880,
+    "fim": 4120,
+    "ok": true
+   },
+   {
+    "p": "existem",
+    "ini": 4120,
+    "fim": 4700,
+    "ok": true
+   },
+   {
+    "p": "duzentas",
+    "ini": 4700,
+    "fim": 5420,
+    "ok": false
+   },
+   {
+    "p": "conchas",
+    "ini": 5420,
+    "fim": 6200,
+    "ok": true
+   },
+   {
+    "p": "circulando,",
+    "ini": 6200,
+    "fim": 7580,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 7580,
+    "fim": 8060,
+    "ok": true
+   },
+   {
+    "p": "dobro",
+    "ini": 8060,
+    "fim": 8360,
+    "ok": true
+   },
+   {
+    "p": "de",
+    "ini": 8360,
+    "fim": 8560,
+    "ok": true
+   },
+   {
+    "p": "antes.",
+    "ini": 8560,
+    "fim": 9320,
+    "ok": true
+   },
+   {
+    "p": "Todo",
+    "ini": 9320,
+    "fim": 9460,
+    "ok": true
+   },
+   {
+    "p": "mundo",
+    "ini": 9460,
+    "fim": 9660,
+    "ok": true
+   },
+   {
+    "p": "se",
+    "ini": 9660,
+    "fim": 9900,
+    "ok": true
+   },
+   {
+    "p": "sente",
+    "ini": 9900,
+    "fim": 10160,
+    "ok": true
+   },
+   {
+    "p": "rico.",
+    "ini": 10160,
+    "fim": 10760,
+    "ok": true
+   }
+  ]
+ },
+ "c": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Só que no mar não mudou nada. O pescador continua pescando os mesmos dez peixes por dia.",
+  "dur_ms": 7397,
+  "arquivo": "voz/c-aparada.wav",
+  "palavras": [
+   {
+    "p": "Só",
+    "ini": 0,
+    "fim": 140,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 140,
+    "fim": 280,
+    "ok": true
+   },
+   {
+    "p": "no",
+    "ini": 280,
+    "fim": 400,
+    "ok": true
+   },
+   {
+    "p": "mar",
+    "ini": 400,
+    "fim": 600,
+    "ok": true
+   },
+   {
+    "p": "não",
+    "ini": 600,
+    "fim": 720,
+    "ok": true
+   },
+   {
+    "p": "mudou",
+    "ini": 720,
+    "fim": 980,
+    "ok": true
+   },
+   {
+    "p": "nada.",
+    "ini": 980,
+    "fim": 2160,
+    "ok": true
+   },
+   {
+    "p": "O",
+    "ini": 2160,
+    "fim": 2400,
+    "ok": true
+   },
+   {
+    "p": "pescador",
+    "ini": 2400,
+    "fim": 2880,
+    "ok": true
+   },
+   {
+    "p": "continua",
+    "ini": 2880,
+    "fim": 3620,
+    "ok": true
+   },
+   {
+    "p": "pescando",
+    "ini": 3620,
+    "fim": 4460,
+    "ok": true
+   },
+   {
+    "p": "os",
+    "ini": 4460,
+    "fim": 4940,
+    "ok": true
+   },
+   {
+    "p": "mesmos",
+    "ini": 4940,
+    "fim": 5400,
+    "ok": true
+   },
+   {
+    "p": "dez",
+    "ini": 5400,
+    "fim": 5720,
+    "ok": true
+   },
+   {
+    "p": "peixes",
+    "ini": 5720,
+    "fim": 6260,
+    "ok": true
+   },
+   {
+    "p": "por",
+    "ini": 6260,
+    "fim": 6880,
+    "ok": true
+   },
+   {
+    "p": "dia.",
+    "ini": 6880,
+    "fim": 7380,
+    "ok": true
+   }
+  ]
+ },
+ "d": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Com o dobro de conchas disputando a mesma comida, quem quer garantir o jantar oferece mais. O preço do peixe pode sair de dez e ir parar em vinte. Mais concha não pesca mais peixe, e o preço tende a esticar.",
+  "dur_ms": 16899,
+  "arquivo": "voz/d-aparada.wav",
+  "palavras": [
+   {
+    "p": "Com",
+    "ini": 0,
+    "fim": 140,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 140,
+    "fim": 300,
+    "ok": true
+   },
+   {
+    "p": "dobro",
+    "ini": 300,
+    "fim": 560,
+    "ok": true
+   },
+   {
+    "p": "de",
+    "ini": 560,
+    "fim": 760,
+    "ok": true
+   },
+   {
+    "p": "conchas",
+    "ini": 760,
+    "fim": 1100,
+    "ok": true
+   },
+   {
+    "p": "disputando",
+    "ini": 1100,
+    "fim": 1940,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 1940,
+    "fim": 2180,
+    "ok": true
+   },
+   {
+    "p": "mesma",
+    "ini": 2180,
+    "fim": 2360,
+    "ok": true
+   },
+   {
+    "p": "comida,",
+    "ini": 2360,
+    "fim": 3440,
+    "ok": true
+   },
+   {
+    "p": "quem",
+    "ini": 3440,
+    "fim": 3540,
+    "ok": true
+   },
+   {
+    "p": "quer",
+    "ini": 3540,
+    "fim": 3760,
+    "ok": true
+   },
+   {
+    "p": "garantir",
+    "ini": 3760,
+    "fim": 4220,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 4220,
+    "fim": 4320,
+    "ok": true
+   },
+   {
+    "p": "jantar",
+    "ini": 4320,
+    "fim": 4740,
+    "ok": true
+   },
+   {
+    "p": "oferece",
+    "ini": 4740,
+    "fim": 5360,
+    "ok": true
+   },
+   {
+    "p": "mais.",
+    "ini": 5460,
+    "fim": 6780,
+    "ok": true
+   },
+   {
+    "p": "O",
+    "ini": 7340,
+    "fim": 7440,
+    "ok": true
+   },
+   {
+    "p": "preço",
+    "ini": 7440,
+    "fim": 7700,
+    "ok": true
+   },
+   {
+    "p": "do",
+    "ini": 7700,
+    "fim": 7880,
+    "ok": true
+   },
+   {
+    "p": "peixe",
+    "ini": 7880,
+    "fim": 8220,
+    "ok": true
+   },
+   {
+    "p": "pode",
+    "ini": 8220,
+    "fim": 8480,
+    "ok": true
+   },
+   {
+    "p": "sair",
+    "ini": 8480,
+    "fim": 8760,
+    "ok": true
+   },
+   {
+    "p": "de",
+    "ini": 8760,
+    "fim": 8920,
+    "ok": true
+   },
+   {
+    "p": "dez",
+    "ini": 8920,
+    "fim": 9200,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 9200,
+    "fim": 9980,
+    "ok": true
+   },
+   {
+    "p": "ir",
+    "ini": 9980,
+    "fim": 10120,
+    "ok": true
+   },
+   {
+    "p": "parar",
+    "ini": 10120,
+    "fim": 10440,
+    "ok": true
+   },
+   {
+    "p": "em",
+    "ini": 10440,
+    "fim": 10840,
+    "ok": true
+   },
+   {
+    "p": "vinte.",
+    "ini": 10840,
+    "fim": 12400,
+    "ok": false
+   },
+   {
+    "p": "Mais",
+    "ini": 12400,
+    "fim": 12600,
+    "ok": true
+   },
+   {
+    "p": "concha",
+    "ini": 12600,
+    "fim": 13040,
+    "ok": true
+   },
+   {
+    "p": "não",
+    "ini": 13040,
+    "fim": 13340,
+    "ok": true
+   },
+   {
+    "p": "pesca",
+    "ini": 13340,
+    "fim": 13700,
+    "ok": true
+   },
+   {
+    "p": "mais",
+    "ini": 13700,
+    "fim": 13960,
+    "ok": true
+   },
+   {
+    "p": "peixe,",
+    "ini": 13960,
+    "fim": 14860,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 14860,
+    "fim": 15060,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 15060,
+    "fim": 15140,
+    "ok": true
+   },
+   {
+    "p": "preço",
+    "ini": 15140,
+    "fim": 15400,
+    "ok": true
+   },
+   {
+    "p": "tende",
+    "ini": 15400,
+    "fim": 15980,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 15980,
+    "fim": 16240,
+    "ok": true
+   },
+   {
+    "p": "esticar.",
+    "ini": 16240,
+    "fim": 16880,
+    "ok": true
+   }
+  ]
+ },
+ "f": {
+  "quem": "COZINHEIRA",
+  "voz": "pt-BR-FranciscaNeural",
+  "texto": "Dobrou a concha, mas não dobrou a comida. Quer ver como um cofre mudou tudo depois? Segue o Cena e Economia.",
+  "dur_ms": 7033,
+  "arquivo": "voz/f-aparada.wav",
+  "palavras": [
+   {
+    "p": "Dobrou",
+    "ini": 0,
+    "fim": 340,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 340,
+    "fim": 500,
+    "ok": true
+   },
+   {
+    "p": "concha,",
+    "ini": 500,
+    "fim": 1020,
+    "ok": true
+   },
+   {
+    "p": "mas",
+    "ini": 1020,
+    "fim": 1140,
+    "ok": true
+   },
+   {
+    "p": "não",
+    "ini": 1140,
+    "fim": 1300,
+    "ok": true
+   },
+   {
+    "p": "dobrou",
+    "ini": 1300,
+    "fim": 1660,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 1660,
+    "fim": 1780,
+    "ok": true
+   },
+   {
+    "p": "comida.",
+    "ini": 1780,
+    "fim": 2580,
+    "ok": true
+   },
+   {
+    "p": "Quer",
+    "ini": 2580,
+    "fim": 2640,
+    "ok": true
+   },
+   {
+    "p": "ver",
+    "ini": 2640,
+    "fim": 2940,
+    "ok": true
+   },
+   {
+    "p": "como",
+    "ini": 2940,
+    "fim": 3180,
+    "ok": true
+   },
+   {
+    "p": "um",
+    "ini": 3180,
+    "fim": 3380,
+    "ok": true
+   },
+   {
+    "p": "cofre",
+    "ini": 3380,
+    "fim": 3620,
+    "ok": true
+   },
+   {
+    "p": "mudou",
+    "ini": 3620,
+    "fim": 3960,
+    "ok": true
+   },
+   {
+    "p": "tudo",
+    "ini": 3960,
+    "fim": 4240,
+    "ok": true
+   },
+   {
+    "p": "depois?",
+    "ini": 4240,
+    "fim": 5180,
+    "ok": true
+   },
+   {
+    "p": "Segue",
+    "ini": 5380,
+    "fim": 5640,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 5640,
+    "fim": 5800,
+    "ok": true
+   },
+   {
+    "p": "Cena",
+    "ini": 5800,
+    "fim": 6160,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 6160,
+    "fim": 6260,
+    "ok": true
+   },
+   {
+    "p": "Economia.",
+    "ini": 6260,
+    "fim": 7020,
+    "ok": true
+   }
+  ]
+ }
+}

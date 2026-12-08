@@ -1,0 +1,577 @@
+{
+ "total_ms": 37568,
+ "cenas": [
+  {
+   "n": 1,
+   "inicio": 450,
+   "fim": 3269,
+   "palavras": [
+    {
+     "text": "Em",
+     "start_ms": 450,
+     "end_ms": 577
+    },
+    {
+     "text": "Roma,",
+     "start_ms": 577,
+     "end_ms": 995
+    },
+    {
+     "text": "ser",
+     "start_ms": 995,
+     "end_ms": 1159
+    },
+    {
+     "text": "rico",
+     "start_ms": 1159,
+     "end_ms": 1468
+    },
+    {
+     "text": "não",
+     "start_ms": 1468,
+     "end_ms": 1977
+    },
+    {
+     "text": "livrava",
+     "start_ms": 1977,
+     "end_ms": 2413
+    },
+    {
+     "text": "ninguém",
+     "start_ms": 2413,
+     "end_ms": 2613
+    },
+    {
+     "text": "da",
+     "start_ms": 2613,
+     "end_ms": 2813
+    },
+    {
+     "text": "fila.",
+     "start_ms": 2813,
+     "end_ms": 3250
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "inicio": 3649,
+   "fim": 11537,
+   "palavras": [
+    {
+     "text": "Antes",
+     "start_ms": 3649,
+     "end_ms": 3921
+    },
+    {
+     "text": "do",
+     "start_ms": 3921,
+     "end_ms": 4103
+    },
+    {
+     "text": "sol,",
+     "start_ms": 4103,
+     "end_ms": 4605
+    },
+    {
+     "text": "uma",
+     "start_ms": 4681,
+     "end_ms": 4823
+    },
+    {
+     "text": "fila",
+     "start_ms": 4823,
+     "end_ms": 5241
+    },
+    {
+     "text": "de",
+     "start_ms": 5241,
+     "end_ms": 5387
+    },
+    {
+     "text": "homens",
+     "start_ms": 5387,
+     "end_ms": 5696
+    },
+    {
+     "text": "de",
+     "start_ms": 5696,
+     "end_ms": 5805
+    },
+    {
+     "text": "toga",
+     "start_ms": 5805,
+     "end_ms": 6187
+    },
+    {
+     "text": "espera",
+     "start_ms": 6187,
+     "end_ms": 6623
+    },
+    {
+     "text": "na",
+     "start_ms": 6623,
+     "end_ms": 6841
+    },
+    {
+     "text": "porta",
+     "start_ms": 6841,
+     "end_ms": 7114
+    },
+    {
+     "text": "da",
+     "start_ms": 7114,
+     "end_ms": 7350
+    },
+    {
+     "text": "casa",
+     "start_ms": 7350,
+     "end_ms": 7641
+    },
+    {
+     "text": "do",
+     "start_ms": 7641,
+     "end_ms": 7859
+    },
+    {
+     "text": "seu",
+     "start_ms": 7859,
+     "end_ms": 8041
+    },
+    {
+     "text": "pai.",
+     "start_ms": 8041,
+     "end_ms": 8985
+    },
+    {
+     "text": "Cada",
+     "start_ms": 9067,
+     "end_ms": 9212
+    },
+    {
+     "text": "um",
+     "start_ms": 9212,
+     "end_ms": 9412
+    },
+    {
+     "text": "pede",
+     "start_ms": 9412,
+     "end_ms": 9721
+    },
+    {
+     "text": "um",
+     "start_ms": 9721,
+     "end_ms": 9848
+    },
+    {
+     "text": "favor,",
+     "start_ms": 9848,
+     "end_ms": 10103
+    },
+    {
+     "text": "e",
+     "start_ms": 10103,
+     "end_ms": 10599
+    },
+    {
+     "text": "volta",
+     "start_ms": 10599,
+     "end_ms": 10818
+    },
+    {
+     "text": "amanhã.",
+     "start_ms": 10818,
+     "end_ms": 11508
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "inicio": 11917,
+   "fim": 16430,
+   "palavras": [
+    {
+     "text": "Mas",
+     "start_ms": 11917,
+     "end_ms": 12098
+    },
+    {
+     "text": "o",
+     "start_ms": 12098,
+     "end_ms": 12226
+    },
+    {
+     "text": "seu",
+     "start_ms": 12226,
+     "end_ms": 12316
+    },
+    {
+     "text": "pai",
+     "start_ms": 12316,
+     "end_ms": 12535
+    },
+    {
+     "text": "também",
+     "start_ms": 12535,
+     "end_ms": 12735
+    },
+    {
+     "text": "está",
+     "start_ms": 12735,
+     "end_ms": 12953
+    },
+    {
+     "text": "numa",
+     "start_ms": 12953,
+     "end_ms": 13080
+    },
+    {
+     "text": "fila:",
+     "start_ms": 13080,
+     "end_ms": 13571
+    },
+    {
+     "text": "de",
+     "start_ms": 13571,
+     "end_ms": 13820
+    },
+    {
+     "text": "toga,",
+     "start_ms": 13820,
+     "end_ms": 14202
+    },
+    {
+     "text": "na",
+     "start_ms": 14202,
+     "end_ms": 14540
+    },
+    {
+     "text": "porta",
+     "start_ms": 14540,
+     "end_ms": 14795
+    },
+    {
+     "text": "de",
+     "start_ms": 14795,
+     "end_ms": 15013
+    },
+    {
+     "text": "alguém",
+     "start_ms": 15013,
+     "end_ms": 15249
+    },
+    {
+     "text": "mais",
+     "start_ms": 15249,
+     "end_ms": 15704
+    },
+    {
+     "text": "poderoso.",
+     "start_ms": 15704,
+     "end_ms": 16413
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "inicio": 16810,
+   "fim": 27689,
+   "palavras": [
+    {
+     "text": "O",
+     "start_ms": 16810,
+     "end_ms": 16937
+    },
+    {
+     "text": "dinheiro",
+     "start_ms": 16937,
+     "end_ms": 17209
+    },
+    {
+     "text": "dele",
+     "start_ms": 17209,
+     "end_ms": 17700
+    },
+    {
+     "text": "não",
+     "start_ms": 17700,
+     "end_ms": 18262
+    },
+    {
+     "text": "segura",
+     "start_ms": 18262,
+     "end_ms": 18789
+    },
+    {
+     "text": "o",
+     "start_ms": 18789,
+     "end_ms": 18935
+    },
+    {
+     "text": "fogo",
+     "start_ms": 18935,
+     "end_ms": 19371
+    },
+    {
+     "text": "da",
+     "start_ms": 19371,
+     "end_ms": 19517
+    },
+    {
+     "text": "casa",
+     "start_ms": 19517,
+     "end_ms": 19826
+    },
+    {
+     "text": "vizinha,",
+     "start_ms": 19826,
+     "end_ms": 20633
+    },
+    {
+     "text": "nem",
+     "start_ms": 20699,
+     "end_ms": 21152
+    },
+    {
+     "text": "o",
+     "start_ms": 21152,
+     "end_ms": 21261
+    },
+    {
+     "text": "Tibre",
+     "start_ms": 21261,
+     "end_ms": 21716
+    },
+    {
+     "text": "quando",
+     "start_ms": 21716,
+     "end_ms": 21916
+    },
+    {
+     "text": "sobe.",
+     "start_ms": 21916,
+     "end_ms": 22649
+    },
+    {
+     "text": "E",
+     "start_ms": 22727,
+     "end_ms": 22807
+    },
+    {
+     "text": "também",
+     "start_ms": 22807,
+     "end_ms": 23043
+    },
+    {
+     "text": "não",
+     "start_ms": 23116,
+     "end_ms": 23189
+    },
+    {
+     "text": "segura",
+     "start_ms": 23189,
+     "end_ms": 23607
+    },
+    {
+     "text": "um",
+     "start_ms": 23607,
+     "end_ms": 23789
+    },
+    {
+     "text": "homem",
+     "start_ms": 23789,
+     "end_ms": 24025
+    },
+    {
+     "text": "poderoso",
+     "start_ms": 24025,
+     "end_ms": 24825
+    },
+    {
+     "text": "que,",
+     "start_ms": 24825,
+     "end_ms": 25098
+    },
+    {
+     "text": "um",
+     "start_ms": 25098,
+     "end_ms": 25389
+    },
+    {
+     "text": "dia,",
+     "start_ms": 25389,
+     "end_ms": 25698
+    },
+    {
+     "text": "deixa",
+     "start_ms": 25698,
+     "end_ms": 26498
+    },
+    {
+     "text": "de",
+     "start_ms": 26498,
+     "end_ms": 26680
+    },
+    {
+     "text": "gostar",
+     "start_ms": 26680,
+     "end_ms": 27170
+    },
+    {
+     "text": "dele.",
+     "start_ms": 27170,
+     "end_ms": 27661
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "inicio": 28139,
+   "fim": 33804,
+   "palavras": [
+    {
+     "text": "Quando",
+     "start_ms": 28139,
+     "end_ms": 28302
+    },
+    {
+     "text": "a",
+     "start_ms": 28302,
+     "end_ms": 28429
+    },
+    {
+     "text": "casa",
+     "start_ms": 28429,
+     "end_ms": 28629
+    },
+    {
+     "text": "for",
+     "start_ms": 28629,
+     "end_ms": 28920
+    },
+    {
+     "text": "sua,",
+     "start_ms": 28920,
+     "end_ms": 29284
+    },
+    {
+     "text": "serão",
+     "start_ms": 29284,
+     "end_ms": 29557
+    },
+    {
+     "text": "duas",
+     "start_ms": 29557,
+     "end_ms": 29775
+    },
+    {
+     "text": "filas:",
+     "start_ms": 29775,
+     "end_ms": 30557
+    },
+    {
+     "text": "a",
+     "start_ms": 30766,
+     "end_ms": 30856
+    },
+    {
+     "text": "que",
+     "start_ms": 30856,
+     "end_ms": 30947
+    },
+    {
+     "text": "espera",
+     "start_ms": 30947,
+     "end_ms": 31219
+    },
+    {
+     "text": "na",
+     "start_ms": 31219,
+     "end_ms": 31383
+    },
+    {
+     "text": "sua",
+     "start_ms": 31383,
+     "end_ms": 31547
+    },
+    {
+     "text": "porta",
+     "start_ms": 31547,
+     "end_ms": 31965
+    },
+    {
+     "text": "e",
+     "start_ms": 31965,
+     "end_ms": 32319
+    },
+    {
+     "text": "a",
+     "start_ms": 32319,
+     "end_ms": 32409
+    },
+    {
+     "text": "porta",
+     "start_ms": 32409,
+     "end_ms": 32628
+    },
+    {
+     "text": "onde",
+     "start_ms": 32628,
+     "end_ms": 32809
+    },
+    {
+     "text": "você",
+     "start_ms": 32809,
+     "end_ms": 33119
+    },
+    {
+     "text": "vai",
+     "start_ms": 33119,
+     "end_ms": 33246
+    },
+    {
+     "text": "esperar.",
+     "start_ms": 33246,
+     "end_ms": 33773
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "inicio": 34254,
+   "fim": 35968,
+   "palavras": [
+    {
+     "text": "A",
+     "start_ms": 34254,
+     "end_ms": 34363
+    },
+    {
+     "text": "casa",
+     "start_ms": 34363,
+     "end_ms": 34544
+    },
+    {
+     "text": "inteira",
+     "start_ms": 34544,
+     "end_ms": 34981
+    },
+    {
+     "text": "está",
+     "start_ms": 34981,
+     "end_ms": 35235
+    },
+    {
+     "text": "no",
+     "start_ms": 35235,
+     "end_ms": 35417
+    },
+    {
+     "text": "canal.",
+     "start_ms": 35417,
+     "end_ms": 35944
+    }
+   ]
+  }
+ ]
+}

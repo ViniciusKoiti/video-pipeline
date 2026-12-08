@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ficha",
+    "prompt": "Character sheet based on the attached drawing of a capybara: terracotta-brown fur (#A8593C), darker rounded muzzle (#8C4532), small round ears, small dark oval eyes with expressive eyebrows, big head, short legs, mustard-yellow short-sleeve t-shirt (#E0B13B), petrol-blue shorts (#2F6178), bare feet. Three full-body views side by side, front, side and three-quarter, same height and same ground line, neutral standing pose, plain cream background, flat solid colors, thick uniform dark navy outline, no shadows, no text. Keep the proportions of the attached drawing; the only new item is a simple brown leather tool belt holding a small wooden mallet.",
+    "refs": [
+      "../../../data/cache/teste-gemini-capivara-2026-11-13/refs/capivara-kit-folha.png"
+    ]
+  }
+]

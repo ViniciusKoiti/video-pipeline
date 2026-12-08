@@ -29,6 +29,12 @@ código e os ADRs já superaram não fica aqui: o Git guarda o histórico (`git 
 | [inventario-constantes-2026-11-01.md](inventario-constantes-2026-11-01.md) | Inventário de constantes |
 | [qualidade-tipagem-2026-11-01.md](qualidade-tipagem-2026-11-01.md) | Linha de base da tipagem |
 
+## Planos (em andamento)
+
+| Documento | Assunto |
+|---|---|
+| [analise-scripts-de-producao-2026-12-05.md](analise-scripts-de-producao-2026-12-05.md) | Scripts criados nos episódios e em `renders/`: duplicação medida e abstrações propostas (à decisão do dono) |
+
 ## Diagramas
 
 Fontes e saídas em [diagramas/](diagramas/) (ver o [README da pasta](diagramas/README.md)): `puml/`,

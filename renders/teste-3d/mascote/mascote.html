@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#222}</style>
+<script type="importmap">{"imports":{"three":"../three/node_modules/three/build/three.module.js","three/addons/":"../three/node_modules/three/examples/jsm/"}}</script>
+</head><body><script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import * as SkeletonUtils from "three/addons/utils/SkeletonUtils.js";
+const q = new URLSearchParams(location.search);
+const tex = q.get("tex"); const anim = q.get("anim") || "idle";
+const r = new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:true}); r.setSize(900, 600); r.outputColorSpace = THREE.SRGBColorSpace;
+r.toneMapping = THREE.NeutralToneMapping; document.body.appendChild(r.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color("#a9d8f5");
+scene.add(new THREE.HemisphereLight("#ffffff", "#7a8f6b", 1.6)); const sol = new THREE.DirectionalLight("#fff1d6", 2.2); sol.position.set(3,5,4); scene.add(sol);
+const gltf = await new GLTFLoader().loadAsync("../assets/chars/character-male-d.glb");
+if (tex) { const t = await new THREE.TextureLoader().loadAsync(tex); t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.NearestFilter;
+  gltf.scene.traverse(n => { if (n.isMesh) { n.material = n.material.clone(); n.material.map = t; } }); }
+// Roupa de época por regra: só a malha do corpo; coluna do terno (x 224-255) por altura -> túnica/calça/sapato;
+// camisa (x 448-511, y >= 384) -> linho; gravata (x 448-511, y 256-383) -> túnica. Cabelo (x 0-63, y 256-383) na cabeça.
+const roupa = JSON.parse(q.get("roupa") || "null");
+const hex = (h) => new THREE.Color(h);
+function vestir(mesh, cab) {
+  const m = mesh.material = mesh.material.clone();
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, {
+      cTunica: { value: hex(roupa.tunica) }, cCalca: { value: hex(roupa.calca) }, cSapato: { value: hex(roupa.sapato) },
+      cGola: { value: hex(roupa.gola) }, cCabelo: { value: hex(roupa.cabelo) }, yCalca: { value: roupa.y_calca },
+      ySapato: { value: roupa.y_sapato }, ehCabeca: { value: cab ? 1 : 0 },
+      cCinto: { value: hex(roupa.cinto) }, yCinto: { value: roupa.y_cinto } });
+    sh.vertexShader = "varying float vY;\n" + sh.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvY = position.y;");
+    sh.fragmentShader = "varying float vY; uniform vec3 cTunica, cCalca, cSapato, cGola, cCabelo; uniform float yCalca, ySapato, ehCabeca, yCinto; uniform vec3 cCinto;\n" +
+      sh.fragmentShader.replace("#include <map_fragment>", `#include <map_fragment>
+        { vec2 uv = vMapUv; float lum = dot(diffuseColor.rgb, vec3(0.333)) ;
+          float px = uv.x * 512.0, py = uv.y * 512.0;
+          if (ehCabeca > 0.5) {
+            if (px < 64.0 && py >= 256.0 && py < 384.0) diffuseColor.rgb = cCabelo * (lum / 0.42);
+          } else {
+            if (px >= 224.0 && px < 256.0 && py >= 384.0) {
+              vec3 alvo = vY < ySapato ? cSapato : (vY < yCalca ? cCalca : (abs(vY - yCinto) < 0.009 ? cCinto : cTunica));
+              diffuseColor.rgb = alvo * (lum / 0.045);
+            } else if (px >= 448.0 && py >= 384.0) { diffuseColor.rgb = cGola * (lum / 0.85); }
+            else if (px >= 448.0 && py >= 256.0 && py < 384.0) { diffuseColor.rgb = cGola * 0.9; }
+          } }`);
+  };
+}
+if (roupa) gltf.scene.traverse(n => { if (n.isMesh) vestir(n, /head/.test(n.name)); });
+const views = [0, 45, 180];
+const grupo = new THREE.Group(); scene.add(grupo);
+const objs = views.map((deg, i) => { const o = i === 0 ? gltf.scene : (await_clone(gltf.scene)); o.position.x = (i - 1) * 0.9; o.rotation.y = deg * Math.PI / 180; grupo.add(o); return o; });
+function await_clone(s) { return SkeletonUtils.clone(s); }
+const cam = new THREE.PerspectiveCamera(30, 1.5, 0.1, 50); cam.position.set(0, 0.6, 3.4); cam.lookAt(0, 0.42, 0);
+const clip = gltf.animations.find(a => a.name === anim);
+const prop = JSON.parse(q.get("prop") || "null");
+function proporcionar(o) {  // depois do mixer: a animação reescreve escala e posição dos ossos
+  if (!prop) return;
+  const osso = (n) => o.getObjectByName(n);
+  for (const n of ["leg-left", "leg-right"]) osso(n).scale.y *= prop.pernas;
+  osso("torso").scale.y *= prop.tronco;
+  for (const n of ["arm-left", "arm-right"]) osso(n).scale.y /= prop.tronco;
+  const h = osso("head"); h.scale.y /= prop.tronco; h.scale.multiplyScalar(prop.cabeca);
+}
+objs.forEach(o => { const m = new THREE.AnimationMixer(o); const a = m.clipAction(clip); a.play(); a.time = 0.3; m.update(0); proporcionar(o);
+  if (prop) o.position.y = 0.176 * (prop.pernas - 1); });
+r.render(scene, cam); window.png = r.domElement.toDataURL("image/png");
+</script></body></html>

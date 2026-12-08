@@ -1,0 +1,21 @@
+{
+  "veredito": "segue",
+  "riscos": [
+    "Ter 01/12/2026, 12h00 de Brasília (15h00 UTC): post.json e o último pacote deste JSON (linha 527 do registro.jsonl) coincidem; não achei agenda*.md nas pastas do render para comparar.",
+    "O pacote foi gravado em 30/11 às 22h04 de Brasília, cerca de 14 h antes; se o envio ficar para depois das 11h00 de 01/12, sobra menos de uma hora para apagar o post no Postiz.",
+    "Gate 4 'sem episódio' (linha 527): o código não conferiu a aprovação, só o dono pode ter visto o vídeo, não há relatório checks do render, e eu só vi as folhas folha-v1.jpg e folha-v1-transicoes.jpg, sem assistir ao MP4 nem ouvir o áudio.",
+    "Fatos sem fonte conferida: 1766, o limite de sete janelas, 'você escapa dessa cobrança', 'quase dois terços' (fala e tela), '1851' (tela) e os tijolos que continuam lá vêm de resumos de busca com as páginas não abertas (roteiro.md, cabeçalho; storyboard-v2.md, 'Fatos'); não achei sources.json, fichas nem registro de que a lista 'Conferir antes de publicar' foi feita.",
+    "A regra 2.2 do CLAUDE.md exige fonte para fato falado e dado na tela; a dispensa 'sem fichamento por decisão do dono' é só uma nota nos arquivos do Short, e o texto está gravado no vídeo, então abrir as páginas antes de tornar público.",
+    "A legenda diz 'e a saída foi o tijolo' sem ressalva, e o storyboard-validacao.md (seção 7) registra que nem toda janela tapada tem essa origem; as cinco casas de oito que tapam janela na cena 5 são ilustração, não dado.",
+    "Voz a ouvir: o Whisper transcreveu 'já entrou na conta' (o roteiro diz 'entram'), 'sete anelas' e 'Te jolou o janela?' (voz.log e tempos.json); não achei nova conferência de narracao-final.wav depois de o ritmo.py cortar pausas, acelerar a 1,10 e acertar tempos de palavras à mão, então ouvir as falas 2, 5 e 7.",
+    "Licenças sem registro por ativo: o boneco Kenney como CC0 só aparece citado no storyboard-validacao.md, e não achei registro de licença do modelo character-male-d.glb nem da fonte fonte.woff2 (carregados pelo cena.js); o kit de efeitos tem LICENSE CC0 em data/sfx/kit; o render.py mistura só voz e efeitos, sem música.",
+    "settings.type 'private': o vídeo sobe privado e não fica público sozinho; há janela para conferir processamento e verificações no Studio, e a publicação tem de ser feita à mão.",
+    "A legenda declara animação ilustrativa e voz sintética, mas a API não marca conteúdo alterado ou sintético: conferir essa marcação no Studio; se o Postiz der ERROR, olhar o Studio antes de reenviar.",
+    "Embalagem não conferida contra publicacao.md (não há episódio): há 5 tags e 3 hashtags, não é corte de um longo e não há teste A/B previsto nos arquivos vistos.",
+    "Conferido: canal 'Cena e Economia' (cmw8qk1ti0010n16tajrnny0l), mesmo nome e id de pacotes anteriores, com settings.__type 'youtube' e não direcionado a crianças.",
+    "Conferido: id e path da mídia iguais em post.json, upload.json e na linha 526 (upload de short-v1/saida/v1.mp4), e sha256 94bb04d2 igual no upload e no pacote (não recalculei do disco).",
+    "Conferido: não há linha 'agendado' anterior neste canal para 01/12 nem outro envio deste arquivo no registro (o último 'agendado' do canal que achei é de 22/11, linha 415).",
+    "Conferido: legenda igual no pacote e no post.json, sem erro de digitação, link, @menção nem afirmação sobre pessoa viva ou empresa; título igual ao do roteiro.md; textos de tela nas folhas sem erro; a narração segue a versão B do storyboard-v2.md e o voz.py, e o roteiro.md ainda mostra as falas antigas das cenas 2 e 6."
+  ],
+  "revisor": "duvida-cega"
+}

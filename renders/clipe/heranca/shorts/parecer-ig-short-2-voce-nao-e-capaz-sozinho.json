@@ -1,0 +1,12 @@
+{
+ "veredito": "segue",
+ "riscos": [
+  "Horário: 05/12/2026 12h30 de Brasília; confere com o pacote. O short-2 sai depois do short-3: confirmar que a ordem é intencional.",
+  "Canal: Instagram Nabote Songs, instagram-standalone, post_type 'post'; o YouTube homônimo tem outro id.",
+  "Mídia: id, path e sha256 do upload batem com o pacote; hash local não recalculado pelo revisor.",
+  "Legenda: as duas falas citadas existem na letra e caem dentro do corte; sem erro, link ou menção; aviso de IA presente; marcar conteúdo sintético à mão.",
+  "Licença do Suno: plano não registrado em LICENCAS.md; decisão do dono.",
+  "Gate 4: sem episódio; só o dono viu o vídeo. Sem duplicata; cerca de 65 h para desfazer."
+ ],
+ "revisor": "duvida-cega"
+}

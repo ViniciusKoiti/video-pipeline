@@ -1,0 +1,23 @@
+{
+ "veredito": "segue",
+ "riscos": [
+  "Horário: sexta-feira 04/12/2026, 17h25 de Brasília (20h25 UTC). O date de /home/viniciusk/projetos/auto-play/renders/serie-ilha/cap3/post.json bate com o o_que.data do pacote deste JSON em data/publicacoes/registro.jsonl (linha 614). Não há agenda*.md em renders/serie-ilha para confirmar o horário pretendido.",
+  "Pacote: a última linha 'pacote' do registro é a do capítulo 6 (linha 620), não a deste JSON. A conferência usou a linha 614, que tem a mesma data, legenda e mídia; o hash do payload não foi recalculado.",
+  "Tempo para desfazer: o pacote foi gravado às 16h13 de Brasília (19h13 UTC), 71 minutos antes do horário, e esta revisão não tem relógio. É provável que reste menos de uma hora para apagar o post no Postiz; confira se 17h25 ainda está no futuro.",
+  "Canal e mídia: settings.__type é youtube e o id cmw8qk1ti0010n16tajrnny0l aparece no pacote como Cena e Economia. A mídia 54d05f47 tem id e caminho iguais em post.json, upload.json e na linha 'upload' (613). O arquivo cap3/saida/cap3-completo.mp4 tem sha256 77f5f58e... igual no upload e no pacote, e não há linha 'agendado' anterior com essa mídia. O hash do arquivo em disco não foi recalculado e não achei relatório de conferência do render.",
+  "Mesmo canal no mesmo dia: o registro já tem 'agendado' no Cena e Economia para 04/12 às 00h20 (linha 603, capítulo 1) e às 16h45 (linha 610, longo ilha-longo-v3), este último 40 minutos antes deste post. O longo repete o capítulo 3, menos o fecho, entre 1:55 e 3:00.",
+  "Fila do dia: há pacotes para os capítulos 2, 4, 5 e 6 às 17h20, 17h30, 17h35 e 17h40 (linhas 612, 616, 618 e 620), ainda sem 'agendado' no registro. Se todos forem agendados, serão sete envios no canal em 04/12; se o capítulo 2 ficar de fora, o 3 entra sem o anterior.",
+  "Capítulo 1: as notas de memória do projeto dizem que o post apareceu como ERROR no Postiz por volta das 02h de 04/12; não achei isso no registro nem na pasta da série. Consulte a fila (vp postiz posts) e o Studio antes de somar envios ou reenviar.",
+  "Corte e formato: cap3-completo.mp4 é 16:9 (cap3/render.py, 1920x1080), tem cerca de 74 s e inclui o fecho 3.F de 64,6 s em diante, que o storyboard-v2.md marca como 'só no Short'. Sai como vídeo horizontal comum, não como Short 9:16, e o cap3-longo.mp4 (sem o fecho) está na mesma pasta. Trocar o arquivo depois exige apagar e reenviar.",
+  "Contador na tela: depois de mostrar ANOTADAS 360, o contador volta para ANOTADAS 200 no começo da cena 3.4 (cerca de 45,6 s a 52,9 s) e só então retorna a 360 (comum/cap3.js linha 98 e cap3/saida/q3/folha.jpg). Pode ser lido como erro de conta.",
+  "Texto na tela: comum/cap3.js mostra 'PAGOU SÓ NO PAPEL', enquanto a fala diz que o construtor 'pode pagar' (mudança registrada no storyboard-v2.md para deixar o empréstimo inteiro para a pedra). Vale o dono confirmar.",
+  "Versão da imagem: a folha cap3/saida/q2/folha.jpg ainda mostra '200 REAIS', que se confunde com a moeda; q3 e o código atual mostram '200 DE VERDADE'. Não assisti ao MP4, então confira em cerca de 47 s qual texto saiu.",
+  "Voz: o comum/LEIA.md diz que ninguém ouviu as vozes nem os efeitos. cap3/voz/falas.json marca 'ok': false em 'num', 'cento e sessenta', 'Segue' e 'Cena', e o tempo.json dá cerca de 2 s à palavra 'E,' (35,4 s a 37,4 s), possível pausa estranha. O mesmo LEIA.md diz que a voz do Lenhador (Humberto) foi escolha do Claude, não do dono.",
+  "Gate 4: 'sem episódio', então o código não conferiu nada e só o dono pode ter visto o vídeo. Esta revisão leu arquivos e quadros parados, sem assistir nem ouvir.",
+  "Legenda: lida inteira, sem erro de digitação, link, @menção, texto de outro corte ou afirmação sobre pessoa ou empresa real. Os números (360 na caderneta, 200 no cofre) batem com a narração, ela declara ficção e 'Narração e vozes sintéticas (IA)', e os créditos CC0 constam em arte-3d/FONTES.md (Kenney) e comum/LEIA.md (SFX Kit).",
+  "Título: 'DINHEIRO EXTRA: COMO SAIU UM EMPRÉSTIMO SEM MEXER NAS CONCHAS?' abre com 'dinheiro extra', que pode ser lido como promessa de renda extra, e não indica que é ficção nem o capítulo 3.",
+  "Studio: a API não marca conteúdo sintético, então a marcação é manual. selfDeclaredMadeForKids está 'no' num desenho 3D com bonecos de aparência infantil; vale o dono confirmar essa classificação.",
+  "Embalagem não conferida contra publicacao.md (não existe, sem episódio): settings.type é 'private' (não sai público na hora e permite conferir no Studio), há 3 hashtags e 5 tags, mas a legenda não traz link do longo, de outro vídeo ou de playlist do canal, e não há plano de teste A/B."
+ ],
+ "revisor": "duvida-cega"
+}

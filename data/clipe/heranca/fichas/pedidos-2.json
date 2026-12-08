@@ -1,0 +1,17 @@
+[
+ {
+  "id": "ficha-nabote-folha",
+  "refs": [
+   "ficha-teste-curto.png"
+  ],
+  "prompt": "The attached image shows Nabote. Draw exactly this same man as a character sheet: Woodcut print in the style of Brazilian cordel (xilogravura): bold black carved lines on off-white paper, plain paper background with no scenery and no border, the man drawn three times side by side, full body, front view, three-quarter view and back view, same straw hat, shirt, trousers and sandals. No text."
+ },
+ {
+  "id": "ficha-estado-a",
+  "prompt": "Woodcut print in the style of Brazilian cordel (xilogravura): bold black carved lines on off-white paper, small dark red accents. Character sheet on a plain paper background, no scenery, no border: a tall imposing figure in a long heavy dark cloak and a massive crown, the face hidden in solid black shadow with no features, drawn three times side by side, full body, front view, three-quarter view and back view. No text."
+ },
+ {
+  "id": "ficha-estado-b",
+  "prompt": "Woodcut print in the style of Brazilian cordel (xilogravura): bold black carved lines on off-white paper, small dark red accents. Character sheet on a plain paper background, no scenery, no border: a faceless ruler in a long dark robe with a high stiff collar and a heavy crown, face replaced by solid black shadow, drawn three times side by side, full body, front view, three-quarter view and back view. No text."
+ }
+]

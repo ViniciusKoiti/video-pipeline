@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-01T12:00:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "Uma janela a mais mudava a conta, e a saída foi o tijolo. Você taparia a sua?\n\nAnimação 3D ilustrativa. Narração com voz sintética (IA).\n\n#shorts #economia #historia",
+     "image": [
+      {
+       "id": "0f6c07ee-47c7-43b6-95f2-d7f005efaa1c",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/01/9bee1699eb7895fe102e390fa53976364.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "TIJOLO NA JANELA: O TRUQUE CONTRA O IMPOSTO",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "imposto das janelas",
+      "label": "imposto das janelas"
+     },
+     {
+      "value": "história dos impostos",
+      "label": "história dos impostos"
+     },
+     {
+      "value": "inglaterra",
+      "label": "inglaterra"
+     },
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "curiosidades históricas",
+      "label": "curiosidades históricas"
+     }
+    ]
+   }
+  }
+ ]
+}

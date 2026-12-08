@@ -1,0 +1,599 @@
+{
+ "total_ms": 43483,
+ "cenas": [
+  {
+   "n": 1,
+   "inicio": 400,
+   "fim": 2634,
+   "palavras": [
+    {
+     "text": "Esse",
+     "start_ms": 400,
+     "end_ms": 563
+    },
+    {
+     "text": "dinheiro",
+     "start_ms": 563,
+     "end_ms": 836
+    },
+    {
+     "text": "não",
+     "start_ms": 836,
+     "end_ms": 1018
+    },
+    {
+     "text": "existia",
+     "start_ms": 1018,
+     "end_ms": 1509
+    },
+    {
+     "text": "um",
+     "start_ms": 1509,
+     "end_ms": 1636
+    },
+    {
+     "text": "segundo",
+     "start_ms": 1636,
+     "end_ms": 1963
+    },
+    {
+     "text": "atrás.",
+     "start_ms": 1963,
+     "end_ms": 2600
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "inicio": 2784,
+   "fim": 9422,
+   "palavras": [
+    {
+     "text": "Volta",
+     "start_ms": 2784,
+     "end_ms": 3111
+    },
+    {
+     "text": "um",
+     "start_ms": 3111,
+     "end_ms": 3220
+    },
+    {
+     "text": "pouco.",
+     "start_ms": 3220,
+     "end_ms": 3821
+    },
+    {
+     "text": "A",
+     "start_ms": 3966,
+     "end_ms": 4021
+    },
+    {
+     "text": "vila",
+     "start_ms": 4021,
+     "end_ms": 4239
+    },
+    {
+     "text": "tem",
+     "start_ms": 4239,
+     "end_ms": 4548
+    },
+    {
+     "text": "dez",
+     "start_ms": 4548,
+     "end_ms": 4948
+    },
+    {
+     "text": "moedas",
+     "start_ms": 4948,
+     "end_ms": 5530
+    },
+    {
+     "text": "e",
+     "start_ms": 5530,
+     "end_ms": 5984
+    },
+    {
+     "text": "assa",
+     "start_ms": 5984,
+     "end_ms": 6239
+    },
+    {
+     "text": "dez",
+     "start_ms": 6239,
+     "end_ms": 6512
+    },
+    {
+     "text": "pães.",
+     "start_ms": 6512,
+     "end_ms": 7543
+    },
+    {
+     "text": "Cada",
+     "start_ms": 7620,
+     "end_ms": 7764
+    },
+    {
+     "text": "pão",
+     "start_ms": 7764,
+     "end_ms": 8019
+    },
+    {
+     "text": "custa",
+     "start_ms": 8019,
+     "end_ms": 8455
+    },
+    {
+     "text": "uma",
+     "start_ms": 8455,
+     "end_ms": 8764
+    },
+    {
+     "text": "moeda.",
+     "start_ms": 8764,
+     "end_ms": 9401
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "inicio": 9602,
+   "fim": 18750,
+   "palavras": [
+    {
+     "text": "Você",
+     "start_ms": 9602,
+     "end_ms": 9929
+    },
+    {
+     "text": "é",
+     "start_ms": 9929,
+     "end_ms": 10129
+    },
+    {
+     "text": "o",
+     "start_ms": 10129,
+     "end_ms": 10220
+    },
+    {
+     "text": "padeiro",
+     "start_ms": 10220,
+     "end_ms": 10729
+    },
+    {
+     "text": "e",
+     "start_ms": 10729,
+     "end_ms": 10983
+    },
+    {
+     "text": "pede",
+     "start_ms": 10983,
+     "end_ms": 11274
+    },
+    {
+     "text": "dez",
+     "start_ms": 11274,
+     "end_ms": 11692
+    },
+    {
+     "text": "moedas",
+     "start_ms": 11692,
+     "end_ms": 12202
+    },
+    {
+     "text": "emprestadas.",
+     "start_ms": 12202,
+     "end_ms": 13216
+    },
+    {
+     "text": "O",
+     "start_ms": 13325,
+     "end_ms": 13403
+    },
+    {
+     "text": "banco",
+     "start_ms": 13403,
+     "end_ms": 13621
+    },
+    {
+     "text": "não",
+     "start_ms": 13621,
+     "end_ms": 13822
+    },
+    {
+     "text": "tira",
+     "start_ms": 13822,
+     "end_ms": 14203
+    },
+    {
+     "text": "da",
+     "start_ms": 14203,
+     "end_ms": 14385
+    },
+    {
+     "text": "conta",
+     "start_ms": 14385,
+     "end_ms": 14676
+    },
+    {
+     "text": "de",
+     "start_ms": 14676,
+     "end_ms": 14840
+    },
+    {
+     "text": "ninguém:",
+     "start_ms": 14840,
+     "end_ms": 15403
+    },
+    {
+     "text": "ele",
+     "start_ms": 15403,
+     "end_ms": 15585
+    },
+    {
+     "text": "anota",
+     "start_ms": 15585,
+     "end_ms": 16040
+    },
+    {
+     "text": "o",
+     "start_ms": 16040,
+     "end_ms": 16258
+    },
+    {
+     "text": "valor",
+     "start_ms": 16258,
+     "end_ms": 16549
+    },
+    {
+     "text": "na",
+     "start_ms": 16549,
+     "end_ms": 16803
+    },
+    {
+     "text": "sua.",
+     "start_ms": 16803,
+     "end_ms": 17422
+    },
+    {
+     "text": "Agora",
+     "start_ms": 17550,
+     "end_ms": 17746
+    },
+    {
+     "text": "a",
+     "start_ms": 17746,
+     "end_ms": 17946
+    },
+    {
+     "text": "vila",
+     "start_ms": 17946,
+     "end_ms": 18037
+    },
+    {
+     "text": "tem",
+     "start_ms": 18037,
+     "end_ms": 18219
+    },
+    {
+     "text": "vinte.",
+     "start_ms": 18219,
+     "end_ms": 18728
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "inicio": 18930,
+   "fim": 26235,
+   "palavras": [
+    {
+     "text": "Se",
+     "start_ms": 18930,
+     "end_ms": 19075
+    },
+    {
+     "text": "você",
+     "start_ms": 19075,
+     "end_ms": 19239
+    },
+    {
+     "text": "gasta",
+     "start_ms": 19239,
+     "end_ms": 19475
+    },
+    {
+     "text": "tudo",
+     "start_ms": 19475,
+     "end_ms": 19802
+    },
+    {
+     "text": "em",
+     "start_ms": 19802,
+     "end_ms": 20002
+    },
+    {
+     "text": "festa,",
+     "start_ms": 20002,
+     "end_ms": 20602
+    },
+    {
+     "text": "são",
+     "start_ms": 20679,
+     "end_ms": 21015
+    },
+    {
+     "text": "vinte",
+     "start_ms": 21015,
+     "end_ms": 21674
+    },
+    {
+     "text": "moedas",
+     "start_ms": 21674,
+     "end_ms": 22129
+    },
+    {
+     "text": "atrás",
+     "start_ms": 22129,
+     "end_ms": 22438
+    },
+    {
+     "text": "dos",
+     "start_ms": 22438,
+     "end_ms": 22729
+    },
+    {
+     "text": "mesmos",
+     "start_ms": 22729,
+     "end_ms": 23110
+    },
+    {
+     "text": "dez",
+     "start_ms": 23110,
+     "end_ms": 23347
+    },
+    {
+     "text": "pães.",
+     "start_ms": 23347,
+     "end_ms": 24480
+    },
+    {
+     "text": "O",
+     "start_ms": 24628,
+     "end_ms": 24719
+    },
+    {
+     "text": "pão",
+     "start_ms": 24719,
+     "end_ms": 24937
+    },
+    {
+     "text": "pode",
+     "start_ms": 24937,
+     "end_ms": 25390
+    },
+    {
+     "text": "ir",
+     "start_ms": 25390,
+     "end_ms": 25572
+    },
+    {
+     "text": "a",
+     "start_ms": 25572,
+     "end_ms": 25681
+    },
+    {
+     "text": "duas.",
+     "start_ms": 25681,
+     "end_ms": 26209
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "inicio": 26855,
+   "fim": 35086,
+   "palavras": [
+    {
+     "text": "Volta.",
+     "start_ms": 26855,
+     "end_ms": 28163
+    },
+    {
+     "text": "Se",
+     "start_ms": 28185,
+     "end_ms": 28308
+    },
+    {
+     "text": "você",
+     "start_ms": 28308,
+     "end_ms": 28544
+    },
+    {
+     "text": "constrói",
+     "start_ms": 28544,
+     "end_ms": 29090
+    },
+    {
+     "text": "um",
+     "start_ms": 29090,
+     "end_ms": 29163
+    },
+    {
+     "text": "forno,",
+     "start_ms": 29163,
+     "end_ms": 29744
+    },
+    {
+     "text": "a",
+     "start_ms": 29744,
+     "end_ms": 29835
+    },
+    {
+     "text": "vila",
+     "start_ms": 29835,
+     "end_ms": 30072
+    },
+    {
+     "text": "assa",
+     "start_ms": 30072,
+     "end_ms": 30399
+    },
+    {
+     "text": "vinte",
+     "start_ms": 30399,
+     "end_ms": 30635
+    },
+    {
+     "text": "pães.",
+     "start_ms": 30635,
+     "end_ms": 31573
+    },
+    {
+     "text": "Mais",
+     "start_ms": 31573,
+     "end_ms": 32045
+    },
+    {
+     "text": "dinheiro,",
+     "start_ms": 32045,
+     "end_ms": 32797
+    },
+    {
+     "text": "mais",
+     "start_ms": 32797,
+     "end_ms": 33015
+    },
+    {
+     "text": "pão,",
+     "start_ms": 33015,
+     "end_ms": 33343
+    },
+    {
+     "text": "e",
+     "start_ms": 33343,
+     "end_ms": 33749
+    },
+    {
+     "text": "o",
+     "start_ms": 33749,
+     "end_ms": 33858
+    },
+    {
+     "text": "preço",
+     "start_ms": 33858,
+     "end_ms": 34113
+    },
+    {
+     "text": "se",
+     "start_ms": 34313,
+     "end_ms": 34440
+    },
+    {
+     "text": "segura.",
+     "start_ms": 34440,
+     "end_ms": 35076
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "inicio": 35266,
+   "fim": 39409,
+   "palavras": [
+    {
+     "text": "Na",
+     "start_ms": 35266,
+     "end_ms": 35393
+    },
+    {
+     "text": "vida",
+     "start_ms": 35393,
+     "end_ms": 35538
+    },
+    {
+     "text": "real",
+     "start_ms": 35538,
+     "end_ms": 35829
+    },
+    {
+     "text": "é",
+     "start_ms": 35829,
+     "end_ms": 35920
+    },
+    {
+     "text": "mais",
+     "start_ms": 35920,
+     "end_ms": 36102
+    },
+    {
+     "text": "bagunçado.",
+     "start_ms": 36102,
+     "end_ms": 36865
+    },
+    {
+     "text": "Mas",
+     "start_ms": 36978,
+     "end_ms": 37070
+    },
+    {
+     "text": "vale",
+     "start_ms": 37070,
+     "end_ms": 37270
+    },
+    {
+     "text": "perguntar:",
+     "start_ms": 37270,
+     "end_ms": 38054
+    },
+    {
+     "text": "veio",
+     "start_ms": 38113,
+     "end_ms": 38326
+    },
+    {
+     "text": "produção",
+     "start_ms": 38326,
+     "end_ms": 38763
+    },
+    {
+     "text": "junto?",
+     "start_ms": 38763,
+     "end_ms": 39381
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "inicio": 39659,
+   "fim": 41983,
+   "palavras": [
+    {
+     "text": "Seu",
+     "start_ms": 39659,
+     "end_ms": 39822
+    },
+    {
+     "text": "empréstimo:",
+     "start_ms": 39822,
+     "end_ms": 40804
+    },
+    {
+     "text": "festa",
+     "start_ms": 40804,
+     "end_ms": 41131
+    },
+    {
+     "text": "ou",
+     "start_ms": 41131,
+     "end_ms": 41404
+    },
+    {
+     "text": "forno?",
+     "start_ms": 41404,
+     "end_ms": 41949
+    }
+   ]
+  }
+ ]
+}

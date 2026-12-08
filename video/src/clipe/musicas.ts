@@ -1,3 +1,4 @@
+import heranca from "./heranca/letra.json";
 import planilha from "./letra.json";
 import putas from "./putas/letra.json";
 import vinha from "./vinha/letra.json";
@@ -6,8 +7,15 @@ import vinha from "./vinha/letra.json";
 // tipográficas, cores e brasão do Nabote. Cada letra vem de `scripts/ferramentas/clipe_tempos.py`.
 
 export type Palavra = {t: string; ini: number; ok: boolean};
-export type Linha = {secao: string; vez: number; texto: string; ini: number; fim: number; palavras: Palavra[]};
+// `voz` (de `clipe_tempos.py`) diz quem canta o verso, quando a letra marca ("Nabote", "The State").
+export type Linha = {
+  secao: string; vez: number; texto: string; voz?: string; ini: number; fim: number; palavras: Palavra[];
+};
 export type Efeito = "apaga" | "mosaico" | "tacha" | "contorno";
+// Clipe de vídeo atrás da letra entre `ini` e `fim` (s da música): sem som (só toca a faixa), com véu escuro embaixo, e
+// a letra desce para o terço de baixo (no vertical o clipe vira uma faixa 16:9). `arquivo` fica no publicDir (`video/public/`).
+// `ritmo` (opcional) é a velocidade do clipe: 0,56 estica um clipe de 10 s por 18 s, em câmera lenta.
+export type Fundo = {arquivo: string; ini: number; fim: number; ritmo?: number};
 
 export type Musica = {
   titulo: string;
@@ -30,6 +38,10 @@ export type Musica = {
   destaque?: Set<string>;
   // Versos (começo do texto normalizado) que quebram em fileiras curtas no horizontal, para o gancho ganhar tamanho.
   empilha?: string[];
+  // Voz (campo `voz` das linhas) que canta inteira na serifada dourada, a do poder: o Estado, nos diálogos.
+  vozPoder?: string;
+  // Clipes de vídeo de fundo (por exemplo do Flow) nos trechos em que a letra desce para o terço de baixo.
+  fundos?: Fundo[];
   // Como o clipe completo termina: o último verso com o brasão grande ("Nabote.") ou, a partir de `fechoEm`
   // segundos, a tela do brasão com o título.
   fim: {tipo: "verso"} | {tipo: "titulo"; fechoEm: number};
@@ -93,5 +105,42 @@ export const MUSICAS: Record<string, Musica> = {
     mono: ["intro", "ponte", "fala"],
     // A última fala termina em ~161 s e a banda segue até ~168 s: a tela do brasão com o título entra aí.
     fim: {tipo: "titulo", fechoEm: 162.0},
+  },
+  heranca: {
+    titulo: "Minha Vinha é Herança",
+    duracao: heranca.duracao,
+    linhas: heranca.linhas as Linha[],
+    // A intro foi cortada pela metade (`corte.json`, -20,1 s): letra, clipes, cauda e fecho já estão nos tempos da
+    // faixa curta. A última fala (~265 s) acaba antes de um golpe final em ~268 s e a faixa termina em ~270,4 s: o som
+    // dos cortes passa para a faixa em 265,9 s. Cauda e fecho medidos pelo volume por segundo, não ouvidos.
+    cauda: 265.9,
+    // O Estado e o que ele reivindica: coroa, lei, decreto, tribunal, o próprio poder.
+    poder: new Set([
+      "rei", "palacio", "coroa", "lei", "decreto", "soberano", "tribunal", "imposto", "trono", "tutela", "acordo",
+      "governar", "leviata", "poder", "ouro", "prata", "muralha", "gestao",
+    ]),
+    sangue: new Set(["ladrao", "usurpacao", "prisao", "jaula", "chicote", "acusacao", "tirania", "mal", "forja"]),
+    efeitos: [["eunaopreciso", "contorno"]],
+    // O gancho do título ("A minha vinha é herança") vai sobre o fundo vermelho.
+    refraoSangue: ["aminhavinhaeheranca"],
+    // As duas vozes se distinguem pela fonte (Estado em Cinzel, Nabote em Anton), então nada fica em monoespaçada.
+    mono: [],
+    vozPoder: "The State",
+    // Os 10 clipes do Flow do storyboard (xilogravura de cordel atrás da letra); tempos em `storyboard.md`.
+    // O clipe 3 termina em 40,1 s, quando o verso 1 volta à tipografia; o 7 cobre o solo todo em câmera lenta.
+    fundos: [
+      {arquivo: "heranca/clipe-1.mp4", ini: 0.0, fim: 10.0},
+      {arquivo: "heranca/clipe-2.mp4", ini: 20.5, fim: 30.5},
+      {arquivo: "heranca/clipe-3.mp4", ini: 30.5, fim: 40.1},
+      {arquivo: "heranca/clipe-4.mp4", ini: 100.9, fim: 110.9},
+      {arquivo: "heranca/clipe-5.mp4", ini: 120.9, fim: 130.9},
+      {arquivo: "heranca/clipe-6.mp4", ini: 162.9, fim: 172.9},
+      {arquivo: "heranca/clipe-7.mp4", ini: 184.3, fim: 202.3, ritmo: 10 / 18},
+      {arquivo: "heranca/clipe-8.mp4", ini: 202.3, fim: 212.3},
+      {arquivo: "heranca/clipe-9.mp4", ini: 222.3, fim: 232.3},
+      {arquivo: "heranca/clipe-10.mp4", ini: 255.9, fim: 265.9},
+    ],
+    // Entre a última fala e a parada, a tela do brasão com o título.
+    fim: {tipo: "titulo", fechoEm: 265.9},
   },
 };

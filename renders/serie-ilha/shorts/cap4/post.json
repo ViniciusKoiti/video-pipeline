@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T22:20:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmw8qk1ti0010n16tajrnny0l"
+   },
+   "value": [
+    {
+     "content": "Dê uma olhada na história completa entrando no canal.\n\nUma pedra brilhante que não mata fome nem constrói casa passa de mão em mão, cada vez mais cara.\n\nParte 4 de 6 da série da ilha. História de ficção, em animação 3D; na vida real é mais bagunçado. Narração e vozes sintéticas (IA).\n\nMúsica: Happy Tails, Blue Deer Studio (Biblioteca de Áudio do YouTube). Modelos 3D: Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).\n\n#shorts #economia #dinheiro",
+     "image": [
+      {
+       "id": "77f0521f-1e54-426c-ab0b-098b5d1a61a9",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/05/fe6129ebb694cf2269ced9b3713d8323.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "PEDRA INÚTIL: VOCÊ PAGARIA 160 CONCHAS NELA?",
+    "type": "private",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "economia",
+      "label": "economia"
+     },
+     {
+      "value": "dinheiro",
+      "label": "dinheiro"
+     },
+     {
+      "value": "bolha",
+      "label": "bolha"
+     },
+     {
+      "value": "crédito",
+      "label": "crédito"
+     },
+     {
+      "value": "animação 3d",
+      "label": "animação 3d"
+     }
+    ]
+   }
+  }
+ ]
+}

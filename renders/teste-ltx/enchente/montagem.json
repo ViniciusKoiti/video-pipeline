@@ -1,0 +1,318 @@
+{
+ "cenas": {
+  "E1": {
+   "tentativa": 1,
+   "inicio": 2.4,
+   "duracao": 3.0,
+   "chuva": 0.12,
+   "rio": 0.35,
+   "sons": [
+    [
+     "everyday-props/props-splash.wav",
+     0.1,
+     1.2
+    ],
+    [
+     "everyday-props/props-drip.wav",
+     1.5,
+     1.0
+    ]
+   ],
+   "falas": [
+    [
+     "susto",
+     0.15,
+     1.2
+    ],
+    [
+     "esforco",
+     1.9,
+     0.55
+    ]
+   ]
+  },
+  "E2": {
+   "tentativa": 1,
+   "inicio": 0.0,
+   "duracao": 2.4,
+   "chuva": 0.4,
+   "rio": 0.5,
+   "sons": [
+    [
+     "cinematic-hits/cinematic-thunder-big.wav",
+     0.1,
+     0.7
+    ]
+   ]
+  },
+  "E3": {
+   "tentativa": 1,
+   "inicio": 2.0,
+   "duracao": 5.0,
+   "chuva": 0.25,
+   "rio": 0.4,
+   "sons": [
+    [
+     "impacts/impact-medium-soft.wav",
+     2.6,
+     1.1
+    ],
+    [
+     "everyday-props/props-splash.wav",
+     2.8,
+     1.6
+    ],
+    [
+     "impacts/impact-medium-soft.wav",
+     3.0,
+     0.6
+    ]
+   ],
+   "falas": [
+    [
+     "esforco",
+     0.5,
+     0.55
+    ],
+    [
+     "esforco",
+     1.5,
+     0.55
+    ],
+    [
+     "susto",
+     2.55,
+     1.2
+    ],
+    [
+     "tristeza",
+     3.8,
+     1.2
+    ]
+   ]
+  },
+  "E4": {
+   "tentativa": 1,
+   "inicio": 0.3,
+   "duracao": 4.5,
+   "chuva": 0.1,
+   "rio": 0.15,
+   "sons": [
+    [
+     "everyday-props/props-drip.wav",
+     0.4,
+     1.0
+    ],
+    [
+     "notifications/notification-success-sparkle.wav",
+     2.6,
+     0.35
+    ]
+   ],
+   "falas": [
+    [
+     "suspiro",
+     0.25,
+     0.9
+    ],
+    [
+     "haam",
+     1.55,
+     0.8
+    ],
+    [
+     "aha",
+     2.6,
+     1.1
+    ]
+   ]
+  },
+  "E5": {
+   "tentativa": 1,
+   "inicio": 3.0,
+   "duracao": 5.0,
+   "chuva": 0.15,
+   "rio": 0.15,
+   "sons": [
+    [
+     "impacts/impact-medium-soft.wav",
+     0.05,
+     0.9
+    ],
+    [
+     "foley/foley-wood-touch.wav",
+     0.05,
+     1.2
+    ],
+    [
+     "impacts/impact-medium-soft.wav",
+     0.67,
+     0.9
+    ],
+    [
+     "foley/foley-wood-touch.wav",
+     0.67,
+     1.2
+    ],
+    [
+     "impacts/impact-medium-soft.wav",
+     1.9,
+     0.9
+    ],
+    [
+     "foley/foley-wood-touch.wav",
+     1.9,
+     1.2
+    ],
+    [
+     "impacts/impact-medium-soft.wav",
+     3.0,
+     0.9
+    ],
+    [
+     "foley/foley-wood-touch.wav",
+     3.0,
+     1.2
+    ],
+    [
+     "impacts/impact-medium-soft.wav",
+     4.2,
+     0.9
+    ],
+    [
+     "foley/foley-wood-touch.wav",
+     4.2,
+     1.2
+    ]
+   ],
+   "falas": [
+    [
+     "uf",
+     1.76,
+     0.55
+    ],
+    [
+     "uf",
+     4.06,
+     0.55
+    ]
+   ]
+  },
+  "E6": {
+   "tentativa": 1,
+   "inicio": 1.5,
+   "duracao": 4.5,
+   "chuva": 0.15,
+   "rio": 0.15,
+   "sons": [
+    [
+     "foley/foley-wood-slide.wav",
+     1.8,
+     1.8
+    ],
+    [
+     "foley/foley-wood-touch.wav",
+     2.5,
+     1.5
+    ]
+   ],
+   "falas": [
+    [
+     "esforco",
+     1.45,
+     0.42
+    ]
+   ]
+  },
+  "E7": {
+   "tentativa": 1,
+   "inicio": 0.0,
+   "duracao": 2.4,
+   "chuva": 0.15,
+   "rio": 0.22,
+   "sons": [
+    [
+     "foley/foley-wood-touch.wav",
+     1.6,
+     0.6
+    ]
+   ]
+  },
+  "E8": {
+   "tentativa": 1,
+   "inicio": 0.0,
+   "duracao": 6.4,
+   "chuva": 0.3,
+   "rio": 0.35,
+   "sons": [
+    [
+     "cinematic-hits/cinematic-thunder-big.wav",
+     2.6,
+     0.35
+    ]
+   ],
+   "falas": [
+    [
+     "contente",
+     0.8,
+     1.0
+    ],
+    [
+     "suspiro",
+     4.8,
+     0.95
+    ]
+   ]
+  }
+ },
+ "vozes": {
+  "haam": {
+   "arquivo": "huh.wav",
+   "semitons": -1,
+   "ritmo": 0.8,
+   "ganho_db": 17.1
+  },
+  "susto": {
+   "arquivo": "cute_08.ogg",
+   "semitons": -3,
+   "ritmo": 1.0,
+   "ganho_db": 8.5
+  },
+  "tristeza": {
+   "arquivo": "cute_01.ogg",
+   "semitons": -5,
+   "ritmo": 0.7,
+   "ganho_db": 6.1
+  },
+  "suspiro": {
+   "arquivo": "cute_10.ogg",
+   "semitons": -5,
+   "ritmo": 0.65,
+   "ganho_db": 9.9
+  },
+  "aha": {
+   "arquivo": "cute_02.ogg",
+   "semitons": -2,
+   "ritmo": 0.95,
+   "ganho_db": 9.4
+  },
+  "esforco": {
+   "arquivo": "grunt_02.ogg",
+   "semitons": 4,
+   "ritmo": 1.1,
+   "ganho_db": 5.2
+  },
+  "uf": {
+   "arquivo": "hurt_04.ogg",
+   "semitons": 3,
+   "ritmo": 1.0,
+   "ganho_db": -3.0
+  },
+  "contente": {
+   "arquivo": "cute_09.ogg",
+   "semitons": -4,
+   "ritmo": 0.8,
+   "ganho_db": 8.1
+  }
+ }
+}

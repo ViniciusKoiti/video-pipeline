@@ -1,0 +1,743 @@
+{
+ "a": {
+  "quem": "SAPATEIRO",
+  "voz": "pt-BR-DonatoNeural",
+  "texto": "Por que subir os juros pode murchar uma bolha?",
+  "dur_ms": 2348,
+  "arquivo": "voz/a-aparada.wav",
+  "palavras": [
+   {
+    "p": "Por",
+    "ini": 0,
+    "fim": 180,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 180,
+    "fim": 320,
+    "ok": true
+   },
+   {
+    "p": "subir",
+    "ini": 320,
+    "fim": 560,
+    "ok": true
+   },
+   {
+    "p": "os",
+    "ini": 560,
+    "fim": 780,
+    "ok": true
+   },
+   {
+    "p": "juros",
+    "ini": 780,
+    "fim": 1000,
+    "ok": true
+   },
+   {
+    "p": "pode",
+    "ini": 1000,
+    "fim": 1300,
+    "ok": true
+   },
+   {
+    "p": "murchar",
+    "ini": 1300,
+    "fim": 1700,
+    "ok": true
+   },
+   {
+    "p": "uma",
+    "ini": 1700,
+    "fim": 1860,
+    "ok": true
+   },
+   {
+    "p": "bolha?",
+    "ini": 1860,
+    "fim": 2320,
+    "ok": true
+   }
+  ]
+ },
+ "b": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Vendo os preços e o crédito saírem do controle, o guardião da ilha entra em cena e sobe os juros. Agora, pegar emprestado na caderneta fica caro, e deixar conchas paradas passa a render bem.",
+  "dur_ms": 17937,
+  "arquivo": "voz/b-aparada.wav",
+  "palavras": [
+   {
+    "p": "Vendo",
+    "ini": 0,
+    "fim": 300,
+    "ok": true
+   },
+   {
+    "p": "os",
+    "ini": 300,
+    "fim": 480,
+    "ok": true
+   },
+   {
+    "p": "preços",
+    "ini": 480,
+    "fim": 880,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 880,
+    "fim": 1100,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 1100,
+    "fim": 1180,
+    "ok": true
+   },
+   {
+    "p": "crédito",
+    "ini": 1180,
+    "fim": 1680,
+    "ok": true
+   },
+   {
+    "p": "saírem",
+    "ini": 1680,
+    "fim": 2140,
+    "ok": true
+   },
+   {
+    "p": "do",
+    "ini": 2140,
+    "fim": 2300,
+    "ok": true
+   },
+   {
+    "p": "controle,",
+    "ini": 2300,
+    "fim": 3360,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 3360,
+    "fim": 3540,
+    "ok": true
+   },
+   {
+    "p": "guardião",
+    "ini": 3540,
+    "fim": 3920,
+    "ok": true
+   },
+   {
+    "p": "da",
+    "ini": 3920,
+    "fim": 4140,
+    "ok": true
+   },
+   {
+    "p": "ilha",
+    "ini": 4140,
+    "fim": 4480,
+    "ok": true
+   },
+   {
+    "p": "entra",
+    "ini": 4480,
+    "fim": 4880,
+    "ok": true
+   },
+   {
+    "p": "em",
+    "ini": 4880,
+    "fim": 5060,
+    "ok": true
+   },
+   {
+    "p": "cena",
+    "ini": 5060,
+    "fim": 5400,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 5400,
+    "fim": 5920,
+    "ok": true
+   },
+   {
+    "p": "sobe",
+    "ini": 5920,
+    "fim": 6300,
+    "ok": true
+   },
+   {
+    "p": "os",
+    "ini": 6300,
+    "fim": 6440,
+    "ok": true
+   },
+   {
+    "p": "juros.",
+    "ini": 6440,
+    "fim": 7460,
+    "ok": true
+   },
+   {
+    "p": "Agora,",
+    "ini": 7720,
+    "fim": 8660,
+    "ok": true
+   },
+   {
+    "p": "pegar",
+    "ini": 8660,
+    "fim": 9280,
+    "ok": true
+   },
+   {
+    "p": "emprestado",
+    "ini": 9280,
+    "fim": 10280,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 10280,
+    "fim": 10480,
+    "ok": true
+   },
+   {
+    "p": "caderneta",
+    "ini": 10480,
+    "fim": 11160,
+    "ok": true
+   },
+   {
+    "p": "fica",
+    "ini": 11160,
+    "fim": 12080,
+    "ok": true
+   },
+   {
+    "p": "caro,",
+    "ini": 12080,
+    "fim": 12600,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 12600,
+    "fim": 13380,
+    "ok": true
+   },
+   {
+    "p": "deixar",
+    "ini": 13380,
+    "fim": 13760,
+    "ok": true
+   },
+   {
+    "p": "conchas",
+    "ini": 13760,
+    "fim": 14300,
+    "ok": true
+   },
+   {
+    "p": "paradas",
+    "ini": 14300,
+    "fim": 14980,
+    "ok": true
+   },
+   {
+    "p": "passa",
+    "ini": 14980,
+    "fim": 15900,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 15900,
+    "fim": 16320,
+    "ok": true
+   },
+   {
+    "p": "render",
+    "ini": 16320,
+    "fim": 16720,
+    "ok": true
+   },
+   {
+    "p": "bem.",
+    "ini": 17400,
+    "fim": 17920,
+    "ok": true
+   }
+  ]
+ },
+ "c": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Quando o construtor tenta passar a pedra adiante por cento e sessenta, ninguém mais quer se endividar por ela. Sem compradores novos, o preço despenca, mas a dívida na caderneta continua inteira.",
+  "dur_ms": 15884,
+  "arquivo": "voz/c-aparada.wav",
+  "palavras": [
+   {
+    "p": "Quando",
+    "ini": 0,
+    "fim": 200,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 200,
+    "fim": 320,
+    "ok": true
+   },
+   {
+    "p": "construtor",
+    "ini": 320,
+    "fim": 800,
+    "ok": true
+   },
+   {
+    "p": "tenta",
+    "ini": 800,
+    "fim": 1220,
+    "ok": true
+   },
+   {
+    "p": "passar",
+    "ini": 1220,
+    "fim": 1500,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 1500,
+    "fim": 1700,
+    "ok": true
+   },
+   {
+    "p": "pedra",
+    "ini": 1700,
+    "fim": 2060,
+    "ok": true
+   },
+   {
+    "p": "adiante",
+    "ini": 2060,
+    "fim": 2560,
+    "ok": true
+   },
+   {
+    "p": "por",
+    "ini": 2560,
+    "fim": 2900,
+    "ok": true
+   },
+   {
+    "p": "cento",
+    "ini": 2900,
+    "fim": 3380,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 3380,
+    "fim": 3500,
+    "ok": true
+   },
+   {
+    "p": "sessenta,",
+    "ini": 3500,
+    "fim": 4660,
+    "ok": true
+   },
+   {
+    "p": "ninguém",
+    "ini": 5080,
+    "fim": 5080,
+    "ok": true
+   },
+   {
+    "p": "mais",
+    "ini": 5080,
+    "fim": 5560,
+    "ok": true
+   },
+   {
+    "p": "quer",
+    "ini": 5560,
+    "fim": 5920,
+    "ok": true
+   },
+   {
+    "p": "se",
+    "ini": 5920,
+    "fim": 6140,
+    "ok": true
+   },
+   {
+    "p": "endividar",
+    "ini": 6140,
+    "fim": 6620,
+    "ok": true
+   },
+   {
+    "p": "por",
+    "ini": 6620,
+    "fim": 6840,
+    "ok": true
+   },
+   {
+    "p": "ela.",
+    "ini": 6840,
+    "fim": 8160,
+    "ok": true
+   },
+   {
+    "p": "Sem",
+    "ini": 8580,
+    "fim": 8760,
+    "ok": true
+   },
+   {
+    "p": "compradores",
+    "ini": 8760,
+    "fim": 9520,
+    "ok": true
+   },
+   {
+    "p": "novos,",
+    "ini": 9520,
+    "fim": 10580,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 10580,
+    "fim": 10680,
+    "ok": true
+   },
+   {
+    "p": "preço",
+    "ini": 10680,
+    "fim": 11000,
+    "ok": true
+   },
+   {
+    "p": "despenca,",
+    "ini": 11000,
+    "fim": 12220,
+    "ok": true
+   },
+   {
+    "p": "mas",
+    "ini": 12220,
+    "fim": 12540,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 12540,
+    "fim": 12700,
+    "ok": true
+   },
+   {
+    "p": "dívida",
+    "ini": 12700,
+    "fim": 13240,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 13240,
+    "fim": 13440,
+    "ok": true
+   },
+   {
+    "p": "caderneta",
+    "ini": 13440,
+    "fim": 14160,
+    "ok": true
+   },
+   {
+    "p": "continua",
+    "ini": 14160,
+    "fim": 14980,
+    "ok": true
+   },
+   {
+    "p": "inteira.",
+    "ini": 14980,
+    "fim": 15860,
+    "ok": true
+   }
+  ]
+ },
+ "d": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Juro alto freia o crédito, esfria o entusiasmo e mostra o que tinha valor real e o que era só euforia.",
+  "dur_ms": 8185,
+  "arquivo": "voz/d-aparada.wav",
+  "palavras": [
+   {
+    "p": "Juro",
+    "ini": 0,
+    "fim": 160,
+    "ok": true
+   },
+   {
+    "p": "alto",
+    "ini": 160,
+    "fim": 820,
+    "ok": true
+   },
+   {
+    "p": "freia",
+    "ini": 820,
+    "fim": 1060,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 1060,
+    "fim": 1120,
+    "ok": true
+   },
+   {
+    "p": "crédito,",
+    "ini": 1120,
+    "fim": 2240,
+    "ok": true
+   },
+   {
+    "p": "esfria",
+    "ini": 2240,
+    "fim": 2680,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 2680,
+    "fim": 3000,
+    "ok": true
+   },
+   {
+    "p": "entusiasmo",
+    "ini": 3000,
+    "fim": 3820,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 3820,
+    "fim": 4240,
+    "ok": true
+   },
+   {
+    "p": "mostra",
+    "ini": 4240,
+    "fim": 4560,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 4560,
+    "fim": 5040,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 5040,
+    "fim": 5220,
+    "ok": true
+   },
+   {
+    "p": "tinha",
+    "ini": 5220,
+    "fim": 5900,
+    "ok": true
+   },
+   {
+    "p": "valor",
+    "ini": 5900,
+    "fim": 6120,
+    "ok": true
+   },
+   {
+    "p": "real",
+    "ini": 6120,
+    "fim": 6440,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 6440,
+    "fim": 6960,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 6960,
+    "fim": 7060,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 7060,
+    "fim": 7160,
+    "ok": true
+   },
+   {
+    "p": "era",
+    "ini": 7160,
+    "fim": 7300,
+    "ok": true
+   },
+   {
+    "p": "só",
+    "ini": 7300,
+    "fim": 7520,
+    "ok": true
+   },
+   {
+    "p": "euforia.",
+    "ini": 7520,
+    "fim": 8160,
+    "ok": true
+   }
+  ]
+ },
+ "f": {
+  "quem": "SAPATEIRO",
+  "voz": "pt-BR-DonatoNeural",
+  "texto": "A pedra encalhou, a dívida ficou, e todo mundo correu pro cofre. Segue o Cena e Economia pro final.",
+  "dur_ms": 6548,
+  "arquivo": "voz/f-aparada.wav",
+  "palavras": [
+   {
+    "p": "A",
+    "ini": 0,
+    "fim": 140,
+    "ok": true
+   },
+   {
+    "p": "pedra",
+    "ini": 140,
+    "fim": 400,
+    "ok": true
+   },
+   {
+    "p": "encalhou,",
+    "ini": 400,
+    "fim": 1100,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 1100,
+    "fim": 1220,
+    "ok": true
+   },
+   {
+    "p": "dívida",
+    "ini": 1220,
+    "fim": 1420,
+    "ok": true
+   },
+   {
+    "p": "ficou,",
+    "ini": 1420,
+    "fim": 2120,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 2120,
+    "fim": 2260,
+    "ok": true
+   },
+   {
+    "p": "todo",
+    "ini": 2260,
+    "fim": 2420,
+    "ok": true
+   },
+   {
+    "p": "mundo",
+    "ini": 2420,
+    "fim": 2760,
+    "ok": true
+   },
+   {
+    "p": "correu",
+    "ini": 2760,
+    "fim": 3160,
+    "ok": true
+   },
+   {
+    "p": "pro",
+    "ini": 3160,
+    "fim": 3280,
+    "ok": true
+   },
+   {
+    "p": "cofre.",
+    "ini": 3280,
+    "fim": 4540,
+    "ok": true
+   },
+   {
+    "p": "Segue",
+    "ini": 4640,
+    "fim": 4940,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 4940,
+    "fim": 5080,
+    "ok": true
+   },
+   {
+    "p": "Cena",
+    "ini": 5080,
+    "fim": 5360,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 5360,
+    "fim": 5440,
+    "ok": true
+   },
+   {
+    "p": "Economia",
+    "ini": 5440,
+    "fim": 5880,
+    "ok": true
+   },
+   {
+    "p": "pro",
+    "ini": 5880,
+    "fim": 6060,
+    "ok": true
+   },
+   {
+    "p": "final.",
+    "ini": 6060,
+    "fim": 6520,
+    "ok": true
+   }
+  ]
+ }
+}

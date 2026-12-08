@@ -1,0 +1,25 @@
+[
+ {
+  "id": "e3-v2",
+  "prompt": "Edit the first attached image and keep everything else exactly the same (composition, pose, hut, wall, sky, painting style, vertical 9:16). Make only two changes:\n1. The capybara must carry exactly one wooden mallet on its belt: remove the mallet on the right side of the belt and leave a small leather pouch there.\n2. The brown flood on the right side of the stone wall must clearly look like deep moving water, not like a block of earth: wavy water surface, ripples, foam and small splashes against the stones.",
+  "refs": [
+   "imagens/e3.png"
+  ]
+ },
+ {
+  "id": "e5-v2",
+  "prompt": "Create one illustration for a picture book, vertical 9:16. The first attached image is the character sheet: draw the capybara exactly like it (same face, small solid dark oval eyes with no white around them, thick dark eyebrows, mustard-yellow t-shirt, blue shorts, bare feet, brown tool belt). The second attached image is only a reference for the painting style, colors and the hut; do not copy its composition.\n\nScene: a close side view in muddy shallow flood water. The capybara stands on the left, facing right, and holds one wooden mallet with both hands in front of its body, raised high so that the head of the mallet is directly above the top of a thick wooden post. That post stands upright in the water right in front of the capybara, on the right, and reaches the capybara's waist. Further back, three other thick wooden posts already stand upright in a straight row. The mallet is in the hands, so there is no mallet on the belt. Focused look.\n\nStyle: characters in flat solid colors with a thick dark navy outline; background hand-painted in gouache with soft brush strokes and muted colors, rainy grey light. No text or logos. Draw only the characters described. Keep the main subject in the center and leave the bottom of the picture simple.",
+  "refs": [
+   "imagens/ficha.png",
+   "imagens/e2.png"
+  ]
+ },
+ {
+  "id": "e7",
+  "prompt": "Create one illustration for a picture book, vertical 9:16. The first attached image is the character sheet: draw the capybara exactly like it (same face, small solid dark oval eyes with no white around them, thick dark eyebrows, mustard-yellow t-shirt, blue shorts, bare feet, brown tool belt). The second attached image is only a reference for the painting style, colors and the hut; do not copy its composition.\n\nScene: a medium wide view on a rainy day. The small hut now stands on a wooden platform on tall wooden posts, high above the muddy flood water, which flows between the posts. The hut keeps its light-brown plank walls, golden straw roof, round window with a wooden frame and cross, and plain wooden door. The capybara stands on a wooden ladder and holds the last bundle of golden straw over the roof, where a small gap in the straw is still open. The whole house and the posts are visible. Exactly one wooden mallet on the belt.\n\nStyle: characters in flat solid colors with a thick dark navy outline; background hand-painted in gouache with soft brush strokes and muted colors, rainy grey light. No text or logos. Draw only the characters described. Keep the main subject in the center and leave the bottom of the picture simple.",
+  "refs": [
+   "imagens/ficha.png",
+   "imagens/e2.png"
+  ]
+ }
+]

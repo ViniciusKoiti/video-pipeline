@@ -267,3 +267,33 @@ def test_unknown_track_missing_episode_and_a_held_lock_are_errors_without_side_e
     with env.store.lock(EP), pytest.raises(EpisodeLocked):
         env.install()
     assert env.assets() == []
+
+
+# --- Pastas por gênero ou clima (emenda de 2026-11-22 da ADR 030) ------------------------------
+
+
+def test_a_track_added_in_a_folder_keeps_the_asset_beside_it_and_installs_flat(env: Env) -> None:
+    track, _ = env.add(folder="lofi")
+    assert track.file == "lofi/ytal-alias.mp3"
+    files = sorted(p.relative_to(env.music).as_posix() for p in env.music.rglob("*") if p.is_file())
+    assert files == ["catalog.json", "lofi/ytal-alias.json", "lofi/ytal-alias.mp3"]
+    assert env.install() is TrackInstallAction.INSTALLED
+    assert env.assets() == ["ytal-alias.json", "ytal-alias.mp3"]  # no episódio, sem a pasta
+
+
+@pytest.mark.parametrize("folder", ["../fora", "a/b", "..", "c\\d"])
+def test_a_folder_that_is_not_a_single_name_is_refused_before_copying(env: Env, folder: str) -> None:
+    with pytest.raises(MusicCatalogError, match="use um nome só"):
+        env.add(folder=folder)
+    assert not env.music.exists() or list(env.music.rglob("*")) == []
+
+
+def test_a_catalog_path_outside_the_music_folder_is_refused(env: Env) -> None:
+    env.add()
+    path = env.music / "catalog.json"
+    data = json.loads(path.read_text())
+    data["tracks"][0]["file"] = "../fora.mp3"
+    path.write_text(json.dumps(data))
+    with pytest.raises(MusicCatalogError, match="fora de data/music/"):
+        env.install()
+    assert env.assets() == []

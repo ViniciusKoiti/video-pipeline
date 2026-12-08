@@ -1,0 +1,20 @@
+{
+  "nota": "Ordem das zonas tirada das cenas S15 a S18 do roteiro aprovado de sono-truque-militar-pt. Os rótulos só nomeiam a parte do corpo. Tempos de demonstração (8 s), não os da voz.",
+  "quadros": 192,
+  "fps": 24,
+  "camera": {"de": [0.10, -0.05, 3.45], "ate": [0.16, 0.0, 3.2], "alvo_de": [0, 0.08, 0.1], "alvo_ate": [0, 0.08, 0.1]},
+  "rotulo": {"pos": [0, 1.06, 0.2], "tamanho": 0.085},
+  "zonas": [
+    {"rotulo": "TESTA", "ate": 1.0, "entra": 8, "sai": 30},
+    {"rotulo": "MANDÍBULA", "ate": 2.0, "entra": 30, "sai": 52},
+    {"rotulo": "OMBROS", "ate": 3.0, "entra": 52, "sai": 72},
+    {"rotulo": "BRAÇOS E MÃOS", "ate": 5.0, "entra": 72, "sai": 100},
+    {"rotulo": "PEITO", "ate": 6.0, "entra": 100, "sai": 118},
+    {"rotulo": "BARRIGA", "ate": 7.0, "entra": 118, "sai": 142},
+    {"rotulo": "PERNA DIREITA", "ate": 8.0, "entra": 142, "sai": 157},
+    {"rotulo": "PERNA ESQUERDA", "ate": 9.0, "entra": 157, "sai": 172},
+    {"rotulo": "PÉS", "ate": 10.5, "entra": 172, "sai": 190}
+  ],
+  "respiracao": {"entra": 100, "sai": 142},
+  "pes_caem": {"entra": 174, "sai": 188}
+}

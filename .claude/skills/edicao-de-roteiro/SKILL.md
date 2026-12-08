@@ -55,7 +55,8 @@ quando passa em tudo.
 acaba, mesmo no meio de uma cena. Meça pela melhor fonte que existir, nesta ordem: `captions.srt` (voz real);
 o ritmo de voz medido que o outline declarar; o bloco de números do `outline.md` ("Estimativa a N caracteres
 por segundo"; a 14, são 420 caracteres); 420 caracteres. Diga no arquivo qual usou. No Short ou Reel, o recorte é a primeira
-cena e os testes valem para ela.
+cena e os testes valem para ela, junto com os itens 1, 2, 7 e 8 de `docs/forma-do-short.md` (conflito na primeira
+cena sem ré antes dele, ressalva fora do fecho, pergunta final com dois lados).
 
 **Os quatro testes**, cada um respondido com `passa` ou `falha` e o trecho literal. Teste que passa por pouco
 é `passa` com uma nota explicando o risco:

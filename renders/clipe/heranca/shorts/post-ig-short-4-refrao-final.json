@@ -1,0 +1,28 @@
+{
+ "type": "schedule",
+ "date": "2026-12-06T12:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmv9rspfe000dl2864bagp1hs"
+   },
+   "value": [
+    {
+     "content": "Refrão final de \"Minha Vinha é Herança\" — Nabote.\nPode vir com coroa e lei, a minha vinha não se entrega ao leviatã.\nMúsica e cenas geradas com IA (Suno e Google Flow).\n#Nabote #MinhaVinhaÉHerança #RapDeProtesto #CordelBrasil",
+     "image": [
+      {
+       "id": "73180e8b-9cbb-4be5-8347-d21b96fb6bbd",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/02/a8f1668a1fa671b024e77374a22b7b13.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "instagram-standalone",
+    "post_type": "post"
+   }
+  }
+ ]
+}

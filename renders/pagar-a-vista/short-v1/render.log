@@ -1,0 +1,23 @@
+127.0.0.1 - - [01/Dec/2026 11:19:41] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:19:41] "GET /cena.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:19:41] "GET /vendor/three/build/three.module.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:19:41] "GET /vendor/three/examples/jsm/utils/BufferGeometryUtils.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:19:41] "GET /vendor/three/examples/jsm/loaders/GLTFLoader.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:19:41] "GET /fonte.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:19:41] "GET /tempos-final.json HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:19:42] "GET /chars/character-male-d.glb HTTP/1.1" 200 -
+127.0.0.1 - - [01/Dec/2026 11:19:42] "GET /chars/Textures/colormap.png HTTP/1.1" 200 -
+quadro 0/1143 (3 s)
+quadro 100/1143 (107 s)
+quadro 200/1143 (189 s)
+quadro 300/1143 (279 s)
+quadro 400/1143 (413 s)
+quadro 500/1143 (527 s)
+quadro 600/1143 (649 s)
+quadro 700/1143 (773 s)
+quadro 800/1143 (911 s)
+quadro 900/1143 (1060 s)
+quadro 1000/1143 (1294 s)
+quadro 1100/1143 (1680 s)
+{'quadros': 1143, 'total': 1143, 'render_s': 1812.6, 's_por_quadro': 1.586}
+/home/viniciusk/projetos/auto-play/renders/pagar-a-vista/short-v1/saida/v1.mp4 | efeitos: 79

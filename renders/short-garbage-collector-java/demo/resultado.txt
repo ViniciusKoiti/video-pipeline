@@ -1,0 +1,55 @@
+# 2026-11-26T06:06:39-03:00 | openjdk version "25.0.5.1" 2026-11-17 | AMD Ryzen 7 5700U with Radeon Graphics | 12 processadores visiveis | memoria 11.7 GiB | huge pages transparentes: enabled=madvise shmem=never
+# heap -Xms2g -Xmx2g -XX:+AlwaysPreTouch nos dois | cache de 300000 entradas de 1 KB vivo, 4 trocadas por requisicao | 200 blocos de 1 KB alocados por requisicao | 2000 requisicoes/s em 4 threads, latencia contada do horario marcado | 5 s de aquecimento + 15 s medidos | sem rede nem banco | sonda abaixo de 0.12 s antes de cada rodada, pausa de 10 s | 15 rodadas
+rodada=1 cpu_probe=0.054 coletor=g1 requisicoes=30000 mediana_ms=0.200 p99_ms=0.440 p999_ms=21.633 maximo_ms=28.522 cpu_s=3.74 inicio_s=6.734 fim_s=21.734 paradas=5 parada_mediana_ms=23.462 parada_max_ms=27.967 parada_total_ms=109.311 pausas_full=0 esperas_alocacao=0
+rodada=1 cpu_probe=0.054 coletor=zgc requisicoes=30000 mediana_ms=0.213 p99_ms=0.384 p999_ms=0.473 maximo_ms=2.805 cpu_s=3.68 inicio_s=8.078 fim_s=23.078 paradas=14 parada_mediana_ms=0.021 parada_max_ms=0.093 parada_total_ms=0.340 pausas_full=0 esperas_alocacao=0
+rodada=2 cpu_probe=0.060 coletor=zgc requisicoes=30000 mediana_ms=0.218 p99_ms=0.371 p999_ms=0.470 maximo_ms=2.811 cpu_s=3.84 inicio_s=9.916 fim_s=24.916 paradas=19 parada_mediana_ms=0.020 parada_max_ms=0.077 parada_total_ms=0.457 pausas_full=0 esperas_alocacao=0
+rodada=2 cpu_probe=0.060 coletor=g1 requisicoes=30000 mediana_ms=0.202 p99_ms=0.449 p999_ms=21.674 maximo_ms=30.268 cpu_s=3.80 inicio_s=6.555 fim_s=21.555 paradas=5 parada_mediana_ms=21.175 parada_max_ms=29.565 parada_total_ms=109.371 pausas_full=0 esperas_alocacao=0
+rodada=3 cpu_probe=0.063 coletor=g1 requisicoes=30000 mediana_ms=0.201 p99_ms=0.448 p999_ms=21.243 maximo_ms=28.829 cpu_s=3.83 inicio_s=7.299 fim_s=22.299 paradas=5 parada_mediana_ms=22.522 parada_max_ms=28.307 parada_total_ms=109.105 pausas_full=0 esperas_alocacao=0
+rodada=3 cpu_probe=0.063 coletor=zgc requisicoes=30000 mediana_ms=0.215 p99_ms=0.378 p999_ms=0.600 maximo_ms=2.275 cpu_s=3.71 inicio_s=7.770 fim_s=22.770 paradas=14 parada_mediana_ms=0.021 parada_max_ms=0.093 parada_total_ms=0.341 pausas_full=0 esperas_alocacao=0
+rodada=4 cpu_probe=0.058 coletor=zgc requisicoes=30000 mediana_ms=0.213 p99_ms=0.405 p999_ms=0.678 maximo_ms=1.537 cpu_s=3.90 inicio_s=9.283 fim_s=24.283 paradas=14 parada_mediana_ms=0.020 parada_max_ms=0.024 parada_total_ms=0.270 pausas_full=0 esperas_alocacao=0
+rodada=4 cpu_probe=0.058 coletor=g1 requisicoes=30000 mediana_ms=0.199 p99_ms=0.573 p999_ms=20.062 maximo_ms=27.205 cpu_s=3.79 inicio_s=6.678 fim_s=21.678 paradas=5 parada_mediana_ms=19.422 parada_max_ms=26.566 parada_total_ms=101.239 pausas_full=0 esperas_alocacao=0
+rodada=5 cpu_probe=0.062 coletor=g1 requisicoes=30000 mediana_ms=0.203 p99_ms=0.468 p999_ms=20.868 maximo_ms=31.566 cpu_s=3.85 inicio_s=7.002 fim_s=22.002 paradas=6 parada_mediana_ms=18.977 parada_max_ms=30.829 parada_total_ms=118.507 pausas_full=0 esperas_alocacao=0
+rodada=5 cpu_probe=0.062 coletor=zgc requisicoes=30000 mediana_ms=0.216 p99_ms=0.434 p999_ms=0.561 maximo_ms=0.827 cpu_s=3.98 inicio_s=8.112 fim_s=23.112 paradas=14 parada_mediana_ms=0.019 parada_max_ms=0.028 parada_total_ms=0.269 pausas_full=0 esperas_alocacao=0
+rodada=6 cpu_probe=0.060 coletor=zgc requisicoes=30000 mediana_ms=0.213 p99_ms=0.384 p999_ms=0.467 maximo_ms=0.999 cpu_s=3.64 inicio_s=8.477 fim_s=23.477 paradas=14 parada_mediana_ms=0.025 parada_max_ms=0.035 parada_total_ms=0.349 pausas_full=0 esperas_alocacao=0
+rodada=6 cpu_probe=0.060 coletor=g1 requisicoes=30000 mediana_ms=0.194 p99_ms=0.355 p999_ms=16.788 maximo_ms=24.269 cpu_s=3.42 inicio_s=6.529 fim_s=21.529 paradas=5 parada_mediana_ms=18.592 parada_max_ms=23.609 parada_total_ms=88.140 pausas_full=0 esperas_alocacao=0
+rodada=7 cpu_probe=0.062 coletor=g1 requisicoes=30000 mediana_ms=0.201 p99_ms=0.421 p999_ms=16.351 maximo_ms=24.395 cpu_s=3.56 inicio_s=6.736 fim_s=21.736 paradas=5 parada_mediana_ms=17.210 parada_max_ms=23.791 parada_total_ms=88.305 pausas_full=0 esperas_alocacao=0
+rodada=7 cpu_probe=0.062 coletor=zgc requisicoes=30000 mediana_ms=0.200 p99_ms=0.340 p999_ms=0.444 maximo_ms=1.315 cpu_s=3.39 inicio_s=7.983 fim_s=22.983 paradas=15 parada_mediana_ms=0.018 parada_max_ms=0.026 parada_total_ms=0.277 pausas_full=0 esperas_alocacao=0
+rodada=8 cpu_probe=0.062 coletor=zgc requisicoes=30000 mediana_ms=0.202 p99_ms=0.343 p999_ms=0.506 maximo_ms=2.921 cpu_s=3.68 inicio_s=8.413 fim_s=23.413 paradas=14 parada_mediana_ms=0.024 parada_max_ms=0.045 parada_total_ms=0.354 pausas_full=0 esperas_alocacao=0
+rodada=8 cpu_probe=0.062 coletor=g1 requisicoes=30000 mediana_ms=0.199 p99_ms=0.420 p999_ms=18.741 maximo_ms=26.417 cpu_s=3.62 inicio_s=6.538 fim_s=21.538 paradas=6 parada_mediana_ms=19.043 parada_max_ms=25.718 parada_total_ms=112.449 pausas_full=0 esperas_alocacao=0
+rodada=9 cpu_probe=0.059 coletor=g1 requisicoes=30000 mediana_ms=0.195 p99_ms=0.350 p999_ms=16.494 maximo_ms=23.778 cpu_s=3.44 inicio_s=6.734 fim_s=21.734 paradas=5 parada_mediana_ms=18.643 parada_max_ms=23.166 parada_total_ms=88.664 pausas_full=0 esperas_alocacao=0
+rodada=9 cpu_probe=0.059 coletor=zgc requisicoes=30000 mediana_ms=0.203 p99_ms=0.342 p999_ms=0.458 maximo_ms=0.976 cpu_s=3.52 inicio_s=8.013 fim_s=23.013 paradas=14 parada_mediana_ms=0.019 parada_max_ms=0.028 parada_total_ms=0.277 pausas_full=0 esperas_alocacao=0
+rodada=10 cpu_probe=0.059 coletor=zgc requisicoes=30000 mediana_ms=0.209 p99_ms=0.351 p999_ms=0.444 maximo_ms=3.252 cpu_s=3.64 inicio_s=8.491 fim_s=23.491 paradas=14 parada_mediana_ms=0.022 parada_max_ms=0.066 parada_total_ms=0.338 pausas_full=0 esperas_alocacao=0
+rodada=10 cpu_probe=0.059 coletor=g1 requisicoes=30000 mediana_ms=0.210 p99_ms=0.402 p999_ms=18.190 maximo_ms=24.446 cpu_s=3.52 inicio_s=6.470 fim_s=21.470 paradas=5 parada_mediana_ms=19.127 parada_max_ms=23.776 parada_total_ms=93.161 pausas_full=0 esperas_alocacao=0
+rodada=11 cpu_probe=0.057 coletor=g1 requisicoes=30000 mediana_ms=0.196 p99_ms=0.561 p999_ms=16.611 maximo_ms=23.669 cpu_s=3.53 inicio_s=7.058 fim_s=22.058 paradas=5 parada_mediana_ms=17.085 parada_max_ms=23.089 parada_total_ms=88.591 pausas_full=0 esperas_alocacao=0
+rodada=11 cpu_probe=0.057 coletor=zgc requisicoes=30000 mediana_ms=0.210 p99_ms=0.397 p999_ms=0.495 maximo_ms=1.780 cpu_s=4.07 inicio_s=7.741 fim_s=22.741 paradas=14 parada_mediana_ms=0.021 parada_max_ms=0.077 parada_total_ms=0.370 pausas_full=0 esperas_alocacao=0
+rodada=12 cpu_probe=0.061 coletor=zgc requisicoes=30000 mediana_ms=0.210 p99_ms=0.376 p999_ms=0.555 maximo_ms=1.423 cpu_s=3.65 inicio_s=8.603 fim_s=23.603 paradas=14 parada_mediana_ms=0.021 parada_max_ms=0.066 parada_total_ms=0.380 pausas_full=0 esperas_alocacao=0
+rodada=12 cpu_probe=0.061 coletor=g1 requisicoes=30000 mediana_ms=0.196 p99_ms=0.370 p999_ms=16.687 maximo_ms=23.702 cpu_s=3.49 inicio_s=6.559 fim_s=21.559 paradas=5 parada_mediana_ms=17.991 parada_max_ms=23.214 parada_total_ms=88.634 pausas_full=0 esperas_alocacao=0
+rodada=13 cpu_probe=0.062 coletor=g1 requisicoes=30000 mediana_ms=0.195 p99_ms=0.413 p999_ms=16.560 maximo_ms=23.575 cpu_s=3.38 inicio_s=6.853 fim_s=21.853 paradas=5 parada_mediana_ms=19.122 parada_max_ms=22.946 parada_total_ms=88.261 pausas_full=0 esperas_alocacao=0
+rodada=13 cpu_probe=0.062 coletor=zgc requisicoes=30000 mediana_ms=0.206 p99_ms=0.346 p999_ms=0.449 maximo_ms=1.496 cpu_s=3.62 inicio_s=7.761 fim_s=22.761 paradas=14 parada_mediana_ms=0.021 parada_max_ms=0.034 parada_total_ms=0.287 pausas_full=0 esperas_alocacao=0
+rodada=14 cpu_probe=0.060 coletor=zgc requisicoes=30000 mediana_ms=0.203 p99_ms=0.345 p999_ms=0.478 maximo_ms=1.038 cpu_s=3.44 inicio_s=8.281 fim_s=23.281 paradas=17 parada_mediana_ms=0.021 parada_max_ms=0.028 parada_total_ms=0.337 pausas_full=0 esperas_alocacao=0
+rodada=14 cpu_probe=0.060 coletor=g1 requisicoes=30000 mediana_ms=0.191 p99_ms=0.404 p999_ms=15.968 maximo_ms=23.148 cpu_s=3.36 inicio_s=6.561 fim_s=21.561 paradas=5 parada_mediana_ms=16.803 parada_max_ms=22.574 parada_total_ms=86.319 pausas_full=0 esperas_alocacao=0
+rodada=15 cpu_probe=0.060 coletor=g1 requisicoes=30000 mediana_ms=0.205 p99_ms=0.374 p999_ms=16.622 maximo_ms=22.918 cpu_s=3.47 inicio_s=6.678 fim_s=21.678 paradas=5 parada_mediana_ms=18.629 parada_max_ms=22.377 parada_total_ms=88.300 pausas_full=0 esperas_alocacao=0
+rodada=15 cpu_probe=0.060 coletor=zgc requisicoes=30000 mediana_ms=0.198 p99_ms=0.389 p999_ms=0.493 maximo_ms=0.867 cpu_s=3.49 inicio_s=7.733 fim_s=22.733 paradas=14 parada_mediana_ms=0.020 parada_max_ms=0.026 parada_total_ms=0.266 pausas_full=0 esperas_alocacao=0
+## cpu_probe ao fim: 0.057
+## resumo g1 mediana_ms mediana=0.199 minimo=0.191 maximo=0.210
+## resumo g1 p99_ms mediana=0.420 minimo=0.350 maximo=0.573
+## resumo g1 p999_ms mediana=16.788 minimo=15.968 maximo=21.674
+## resumo g1 maximo_ms mediana=24.395 minimo=22.918 maximo=31.566
+## resumo g1 cpu_s mediana=3.53 minimo=3.36 maximo=3.85
+## resumo g1 paradas mediana=5 minimo=5 maximo=6
+## resumo g1 parada_mediana_ms mediana=18.977 minimo=16.803 maximo=23.462
+## resumo g1 parada_max_ms mediana=23.776 minimo=22.377 maximo=30.829
+## resumo g1 parada_total_ms mediana=88.664 minimo=86.319 maximo=118.507
+## resumo g1 pausas_full mediana=0 minimo=0 maximo=0
+## resumo g1 esperas_alocacao mediana=0 minimo=0 maximo=0
+## resumo zgc mediana_ms mediana=0.210 minimo=0.198 maximo=0.218
+## resumo zgc p99_ms mediana=0.376 minimo=0.340 maximo=0.434
+## resumo zgc p999_ms mediana=0.478 minimo=0.444 maximo=0.678
+## resumo zgc maximo_ms mediana=1.496 minimo=0.827 maximo=3.252
+## resumo zgc cpu_s mediana=3.65 minimo=3.39 maximo=4.07
+## resumo zgc paradas mediana=14 minimo=14 maximo=19
+## resumo zgc parada_mediana_ms mediana=0.021 minimo=0.018 maximo=0.025
+## resumo zgc parada_max_ms mediana=0.035 minimo=0.024 maximo=0.093
+## resumo zgc parada_total_ms mediana=0.338 minimo=0.266 maximo=0.457
+## resumo zgc pausas_full mediana=0 minimo=0 maximo=0
+## resumo zgc esperas_alocacao mediana=0 minimo=0 maximo=0

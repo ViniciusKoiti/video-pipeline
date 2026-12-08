@@ -1,0 +1,12 @@
+<!doctype html><html><head><script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script></head><body><script type="module">
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import * as THREE from "three";
+const M = "./pacotes/kenney-mini/Models/GLB%20format/";
+const nomes = ["male-a","male-b","male-d","male-e","male-f","female-a","female-b","female-d"];
+const gl = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); gl.setSize(320, 320, false); gl.toneMapping = THREE.NeutralToneMapping;
+const out = document.createElement("canvas"); out.width = 1280; out.height = 640; const x = out.getContext("2d");
+const cena = new THREE.Scene(); cena.background = new THREE.Color("#7ec3e8"); cena.add(new THREE.HemisphereLight(0xffffff, 0xc09060, 2.0)); const s = new THREE.DirectionalLight(0xffffff, 1.6); s.position.set(1, 2, 3); cena.add(s);
+const cam = new THREE.PerspectiveCamera(28, 1, 0.01, 20); cam.position.set(0.35, 0.55, 1.8); cam.lookAt(0, 0.37, 0);
+for (let i = 0; i < nomes.length; i++) { const g = await new GLTFLoader().loadAsync(M + "character-" + nomes[i] + ".glb"); const m = new THREE.AnimationMixer(g.scene); m.clipAction(g.animations.find(c => c.name === "idle")).play(); m.update(0); cena.add(g.scene); gl.render(cena, cam); x.drawImage(gl.domElement, (i % 4) * 320, Math.floor(i / 4) * 320); x.fillStyle = "#000"; x.font = "bold 22px sans-serif"; x.fillText(nomes[i], (i % 4) * 320 + 10, Math.floor(i / 4) * 320 + 28); cena.remove(g.scene); }
+window.r = out.toDataURL("image/jpeg", 0.92);
+</script></body></html>

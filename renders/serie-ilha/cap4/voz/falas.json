@@ -1,0 +1,701 @@
+{
+ "a": {
+  "quem": "CONSTRUTOR",
+  "voz": "pt-BR-FabioNeural",
+  "texto": "Você pagaria cento e sessenta conchas numa pedra que não serve pra nada?",
+  "dur_ms": 3989,
+  "arquivo": "voz/a-aparada.wav",
+  "palavras": [
+   {
+    "p": "Você",
+    "ini": 0,
+    "fim": 300,
+    "ok": true
+   },
+   {
+    "p": "pagaria",
+    "ini": 300,
+    "fim": 740,
+    "ok": true
+   },
+   {
+    "p": "cento",
+    "ini": 740,
+    "fim": 951,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 951,
+    "fim": 1022,
+    "ok": false
+   },
+   {
+    "p": "sessenta",
+    "ini": 1022,
+    "fim": 1340,
+    "ok": false
+   },
+   {
+    "p": "conchas",
+    "ini": 1340,
+    "fim": 1980,
+    "ok": true
+   },
+   {
+    "p": "numa",
+    "ini": 1980,
+    "fim": 2200,
+    "ok": true
+   },
+   {
+    "p": "pedra",
+    "ini": 2200,
+    "fim": 2640,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 2640,
+    "fim": 2800,
+    "ok": true
+   },
+   {
+    "p": "não",
+    "ini": 2800,
+    "fim": 2940,
+    "ok": true
+   },
+   {
+    "p": "serve",
+    "ini": 2940,
+    "fim": 3280,
+    "ok": true
+   },
+   {
+    "p": "pra",
+    "ini": 3280,
+    "fim": 3520,
+    "ok": false
+   },
+   {
+    "p": "nada?",
+    "ini": 3520,
+    "fim": 3960,
+    "ok": true
+   }
+  ]
+ },
+ "b": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Com crédito fácil na caderneta, alguém encontra uma pedra brilhante na areia. Ela não mata fome nem constrói casa, mas chama atenção.",
+  "dur_ms": 10251,
+  "arquivo": "voz/b-aparada.wav",
+  "palavras": [
+   {
+    "p": "Com",
+    "ini": 0,
+    "fim": 120,
+    "ok": true
+   },
+   {
+    "p": "crédito",
+    "ini": 120,
+    "fim": 580,
+    "ok": true
+   },
+   {
+    "p": "fácil",
+    "ini": 580,
+    "fim": 1020,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 1020,
+    "fim": 1220,
+    "ok": true
+   },
+   {
+    "p": "caderneta,",
+    "ini": 1220,
+    "fim": 2420,
+    "ok": true
+   },
+   {
+    "p": "alguém",
+    "ini": 2420,
+    "fim": 2740,
+    "ok": true
+   },
+   {
+    "p": "encontra",
+    "ini": 2740,
+    "fim": 3120,
+    "ok": true
+   },
+   {
+    "p": "uma",
+    "ini": 3120,
+    "fim": 3360,
+    "ok": true
+   },
+   {
+    "p": "pedra",
+    "ini": 3360,
+    "fim": 3720,
+    "ok": true
+   },
+   {
+    "p": "brilhante",
+    "ini": 3720,
+    "fim": 4240,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 4240,
+    "fim": 4480,
+    "ok": true
+   },
+   {
+    "p": "areia.",
+    "ini": 4480,
+    "fim": 6040,
+    "ok": true
+   },
+   {
+    "p": "Ela",
+    "ini": 6040,
+    "fim": 6300,
+    "ok": true
+   },
+   {
+    "p": "não",
+    "ini": 6300,
+    "fim": 6500,
+    "ok": true
+   },
+   {
+    "p": "mata",
+    "ini": 6500,
+    "fim": 6720,
+    "ok": true
+   },
+   {
+    "p": "fome",
+    "ini": 6940,
+    "fim": 7140,
+    "ok": true
+   },
+   {
+    "p": "nem",
+    "ini": 7140,
+    "fim": 7520,
+    "ok": true
+   },
+   {
+    "p": "constrói",
+    "ini": 7520,
+    "fim": 8080,
+    "ok": true
+   },
+   {
+    "p": "casa,",
+    "ini": 8080,
+    "fim": 8720,
+    "ok": true
+   },
+   {
+    "p": "mas",
+    "ini": 8720,
+    "fim": 9060,
+    "ok": true
+   },
+   {
+    "p": "chama",
+    "ini": 9060,
+    "fim": 9480,
+    "ok": true
+   },
+   {
+    "p": "atenção.",
+    "ini": 9480,
+    "fim": 10240,
+    "ok": true
+   }
+  ]
+ },
+ "c": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "O sapateiro oferece vinte na caderneta. No dia seguinte, o lenhador paga quarenta. A cozinheira sobe para oitenta. E o construtor larga a obra e põe o empréstimo inteiro nela: cento e sessenta.",
+  "dur_ms": 14594,
+  "arquivo": "voz/c-aparada.wav",
+  "palavras": [
+   {
+    "p": "O",
+    "ini": 0,
+    "fim": 120,
+    "ok": true
+   },
+   {
+    "p": "sapateiro",
+    "ini": 120,
+    "fim": 660,
+    "ok": true
+   },
+   {
+    "p": "oferece",
+    "ini": 660,
+    "fim": 1140,
+    "ok": true
+   },
+   {
+    "p": "vinte",
+    "ini": 1140,
+    "fim": 1500,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 1500,
+    "fim": 1680,
+    "ok": true
+   },
+   {
+    "p": "caderneta.",
+    "ini": 1680,
+    "fim": 3140,
+    "ok": true
+   },
+   {
+    "p": "No",
+    "ini": 3140,
+    "fim": 3460,
+    "ok": true
+   },
+   {
+    "p": "dia",
+    "ini": 3460,
+    "fim": 3640,
+    "ok": true
+   },
+   {
+    "p": "seguinte,",
+    "ini": 3640,
+    "fim": 3960,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 3960,
+    "fim": 4240,
+    "ok": true
+   },
+   {
+    "p": "lenhador",
+    "ini": 4240,
+    "fim": 4620,
+    "ok": true
+   },
+   {
+    "p": "paga",
+    "ini": 4620,
+    "fim": 5220,
+    "ok": true
+   },
+   {
+    "p": "quarenta.",
+    "ini": 5220,
+    "fim": 6180,
+    "ok": true
+   },
+   {
+    "p": "A",
+    "ini": 6240,
+    "fim": 6340,
+    "ok": true
+   },
+   {
+    "p": "cozinheira",
+    "ini": 6340,
+    "fim": 6840,
+    "ok": true
+   },
+   {
+    "p": "sobe",
+    "ini": 6840,
+    "fim": 7380,
+    "ok": true
+   },
+   {
+    "p": "para",
+    "ini": 7380,
+    "fim": 7860,
+    "ok": true
+   },
+   {
+    "p": "oitenta.",
+    "ini": 7860,
+    "fim": 8380,
+    "ok": true
+   },
+   {
+    "p": "E",
+    "ini": 8380,
+    "fim": 8920,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 8920,
+    "fim": 9000,
+    "ok": true
+   },
+   {
+    "p": "construtor",
+    "ini": 9000,
+    "fim": 9520,
+    "ok": true
+   },
+   {
+    "p": "larga",
+    "ini": 9520,
+    "fim": 10120,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 10120,
+    "fim": 10200,
+    "ok": true
+   },
+   {
+    "p": "obra",
+    "ini": 10200,
+    "fim": 10480,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 10480,
+    "fim": 11180,
+    "ok": true
+   },
+   {
+    "p": "põe",
+    "ini": 11180,
+    "fim": 11500,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 11500,
+    "fim": 11560,
+    "ok": true
+   },
+   {
+    "p": "empréstimo",
+    "ini": 11560,
+    "fim": 12100,
+    "ok": true
+   },
+   {
+    "p": "inteiro",
+    "ini": 12100,
+    "fim": 12480,
+    "ok": true
+   },
+   {
+    "p": "nela:",
+    "ini": 12500,
+    "fim": 13480,
+    "ok": true
+   },
+   {
+    "p": "cento",
+    "ini": 13480,
+    "fim": 13880,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 13880,
+    "fim": 13960,
+    "ok": true
+   },
+   {
+    "p": "sessenta.",
+    "ini": 13960,
+    "fim": 14580,
+    "ok": true
+   }
+  ]
+ },
+ "d": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Ninguém queria a pedra de verdade. Todo mundo só comprava porque tinha certeza de que o próximo pagaria ainda mais caro. A bolha estava pronta.",
+  "dur_ms": 10838,
+  "arquivo": "voz/d-aparada.wav",
+  "palavras": [
+   {
+    "p": "Ninguém",
+    "ini": 0,
+    "fim": 240,
+    "ok": true
+   },
+   {
+    "p": "queria",
+    "ini": 240,
+    "fim": 540,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 540,
+    "fim": 760,
+    "ok": true
+   },
+   {
+    "p": "pedra",
+    "ini": 760,
+    "fim": 1020,
+    "ok": true
+   },
+   {
+    "p": "de",
+    "ini": 1020,
+    "fim": 1140,
+    "ok": true
+   },
+   {
+    "p": "verdade.",
+    "ini": 1140,
+    "fim": 2400,
+    "ok": true
+   },
+   {
+    "p": "Todo",
+    "ini": 2480,
+    "fim": 2560,
+    "ok": true
+   },
+   {
+    "p": "mundo",
+    "ini": 2560,
+    "fim": 2880,
+    "ok": true
+   },
+   {
+    "p": "só",
+    "ini": 2880,
+    "fim": 3160,
+    "ok": true
+   },
+   {
+    "p": "comprava",
+    "ini": 3160,
+    "fim": 3800,
+    "ok": true
+   },
+   {
+    "p": "porque",
+    "ini": 3800,
+    "fim": 4200,
+    "ok": true
+   },
+   {
+    "p": "tinha",
+    "ini": 4200,
+    "fim": 4420,
+    "ok": true
+   },
+   {
+    "p": "certeza",
+    "ini": 4420,
+    "fim": 4860,
+    "ok": true
+   },
+   {
+    "p": "de",
+    "ini": 4860,
+    "fim": 5140,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 5140,
+    "fim": 5240,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 5240,
+    "fim": 5340,
+    "ok": true
+   },
+   {
+    "p": "próximo",
+    "ini": 5340,
+    "fim": 5700,
+    "ok": true
+   },
+   {
+    "p": "pagaria",
+    "ini": 5700,
+    "fim": 6740,
+    "ok": true
+   },
+   {
+    "p": "ainda",
+    "ini": 6740,
+    "fim": 7280,
+    "ok": true
+   },
+   {
+    "p": "mais",
+    "ini": 7280,
+    "fim": 7680,
+    "ok": true
+   },
+   {
+    "p": "caro.",
+    "ini": 7680,
+    "fim": 8660,
+    "ok": true
+   },
+   {
+    "p": "A",
+    "ini": 8760,
+    "fim": 8900,
+    "ok": true
+   },
+   {
+    "p": "bolha",
+    "ini": 8900,
+    "fim": 9220,
+    "ok": true
+   },
+   {
+    "p": "estava",
+    "ini": 9220,
+    "fim": 9760,
+    "ok": true
+   },
+   {
+    "p": "pronta.",
+    "ini": 9760,
+    "fim": 10820,
+    "ok": true
+   }
+  ]
+ },
+ "f": {
+  "quem": "CONSTRUTOR",
+  "voz": "pt-BR-FabioNeural",
+  "texto": "Eu achava que ia vender por trezentas, até o guardião aparecer. Segue o Cena e Economia.",
+  "dur_ms": 6746,
+  "arquivo": "voz/f-aparada.wav",
+  "palavras": [
+   {
+    "p": "Eu",
+    "ini": 0,
+    "fim": 200,
+    "ok": true
+   },
+   {
+    "p": "achava",
+    "ini": 200,
+    "fim": 620,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 620,
+    "fim": 820,
+    "ok": true
+   },
+   {
+    "p": "ia",
+    "ini": 820,
+    "fim": 1000,
+    "ok": true
+   },
+   {
+    "p": "vender",
+    "ini": 1000,
+    "fim": 1300,
+    "ok": true
+   },
+   {
+    "p": "por",
+    "ini": 1300,
+    "fim": 1600,
+    "ok": true
+   },
+   {
+    "p": "trezentas,",
+    "ini": 1600,
+    "fim": 2500,
+    "ok": false
+   },
+   {
+    "p": "até",
+    "ini": 2500,
+    "fim": 2780,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 2780,
+    "fim": 2940,
+    "ok": true
+   },
+   {
+    "p": "guardião",
+    "ini": 2940,
+    "fim": 3340,
+    "ok": true
+   },
+   {
+    "p": "aparecer.",
+    "ini": 3340,
+    "fim": 4860,
+    "ok": true
+   },
+   {
+    "p": "Segue",
+    "ini": 4920,
+    "fim": 5280,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 5280,
+    "fim": 5460,
+    "ok": true
+   },
+   {
+    "p": "Cena",
+    "ini": 5460,
+    "fim": 5820,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 5820,
+    "fim": 5960,
+    "ok": true
+   },
+   {
+    "p": "Economia.",
+    "ini": 5960,
+    "fim": 6720,
+    "ok": true
+   }
+  ]
+ }
+}

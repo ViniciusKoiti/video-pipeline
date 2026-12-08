@@ -1,0 +1,12 @@
+{
+  "gabarito": {
+    "X": "A",
+    "Z": "B",
+    "Y": "C"
+  },
+  "versoes": {
+    "A": "atual (s02 e s04 neutral)",
+    "B": "s02 e s04 com turn + pausa antes de \"Mas não foi o pior\"",
+    "C": "B 7% mais devagar (atempo 0,93)"
+  }
+}

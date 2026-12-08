@@ -16,6 +16,8 @@ Para ferramentas do dono, a frase é "eu construí": o conteúdo e os números v
 O primeiro caso é o teaser do motion-kit
 (`data/episodes/teaser-motion-kit/`, posts em `renders/teaser-motion-kit/`, doc
 `docs/divulgacao/teaser-15s-2026-10-25.md` no repositório do kit): copie a forma dele.
+Vale também a forma comum de todo Short em `docs/forma-do-short.md` (abertura, conflito, ritmo, trilha, legenda,
+área segura e fecho); esta skill detalha como cumpri-la no `motion-video`.
 
 ## Entrada
 

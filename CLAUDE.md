@@ -122,6 +122,9 @@ ainda sem comando.
   mesmo personagem chamando para o canal (voz clonada, `invite`, ~4–5 s para passar no nivelamento da ADR 054; a
   frase varia a cada Short). A descrição abre com "Dê uma olhada na história completa na descrição ou entrando no
   canal" e o link do longo. Um pedido só no fecho (ADR 028).
+- **Forma de todo Short e Reel (dono, 2026-12-03):** `docs/forma-do-short.md` (primeiro quadro claro, conflito na
+  primeira cena, ritmo da voz, trilha, legenda em blocos na área segura, ressalva no rodapé, pergunta com dois lados
+  e fim na última palavra). Vale para qualquer motor; a skill do formato detalha.
 - **Estados e cache (`manifest.json`):** `pending → running → needs_review → approved → completed` (ou `failed`).
   Cache por `(episode_id, step, input_hash)` com trava única em `.lock`. Etapas por cena (ADR 040) refazem apenas
   cenas pendentes/falhas. Trocar imagem refaz só montagem e prévia; mudar a fala refaz voz da cena, tempo,

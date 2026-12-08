@@ -1,0 +1,3 @@
+imagens_navegador: 2 falhas seguidas; conferir seletores com `mapear`
+  ficha-nabote-folha: falhou (sem imagem nova (teto 180 s); tela data/cache/falhas-imagens/ficha-nabote-folha-083841.png; conversa https://gemini.google.com/app/03a15889d3ee6121; resposta: 'O Gemini disse\n\nI encountered an error doing what you asked. Could you try again? [img=0]')
+  ficha-estado-a: falhou (sem imagem nova (teto 180 s); tela data/cache/falhas-imagens/ficha-estado-a-084050.png; conversa https://gemini.google.com/app; resposta: 'O Gemini disse\n\nI seem to be encountering an error. Can I try something else for you? [img=0]')

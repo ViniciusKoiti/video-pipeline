@@ -1,0 +1,28 @@
+{
+ "type": "schedule",
+ "date": "2026-12-07T12:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmv9rspfe000dl2864bagp1hs"
+   },
+   "value": [
+    {
+     "content": "Final de \"Minha Vinha é Herança\" — Nabote.\nFalso rei aqui não tem vez, não!\nMúsica e cenas geradas com IA (Suno e Google Flow).\n#Nabote #MinhaVinhaÉHerança #RapDeProtesto #CordelBrasil",
+     "image": [
+      {
+       "id": "55cf7bf0-f2fc-4803-8034-b75f415abb3e",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/02/544aeabd555336310f076dfc489c382e5.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "instagram-standalone",
+    "post_type": "post"
+   }
+  }
+ ]
+}

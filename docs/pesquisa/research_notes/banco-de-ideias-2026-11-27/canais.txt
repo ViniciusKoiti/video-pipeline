@@ -1,0 +1,955 @@
+Aba Vídeos de cada canal, lida com Playwright em 2026-11-27 (ver LEIA.md).
+Colunas: views | vezes a mediana | idade | duração | id | título.
+Mediana: longos (5 min ou mais) com 14 dias ou mais entre os lidos em "Mais recentes".
+Views arredondadas pelo YouTube. Títulos como o YouTube mostra em português (pode ser tradução).
+
+# A Odisseia Interior | chave=a-odisseia-interior | id=UC_OeX47D8gD8Ma82gd-lpXA | 231 mil inscritos | 329 vídeos | lidos=90 (3 páginas) | longos=90 | sem_views=0 | mediana=24.000 (n=85)
+## Em alta (ordenação do YouTube, primeira página)
+## Últimos 62 dias, do mais visto ao menos visto (32 longos)
+   276.000 |   11.5x |     há 2 meses |   20:04 | di4XUBcr954 | O IDIOTA de Dostoiévski: Por Que Pessoas Boas São Humilhadas?
+   227.000 |    9.5x |     há 2 meses |   14:53 | PVVK-8wGXlA | Por Que Mudar É Tão Difícil? | A Filosofia de Santo Agostinho Sobre a Fraqueza Humana
+   212.000 |    8.8x |     há 2 meses |   23:07 | hvMdJejCudo | Por Que o Ser Humano Criou Deus? | A Psicologia Por Trás da Religião em Todas as Culturas
+   119.000 |    5.0x |   há 4 semanas |   16:28 | WLvUYJP0NhA | A Falha Moral Que Faz Você Admirar Quem Tem Dinheiro | Adam Smith
+   108.000 |    4.5x |     há 2 meses |   17:48 | QDgUMIFaJWc | O Homem Que Chegou à Conclusão Mais Sombria Sobre a Vida | Philipp Mainländer
+   101.000 |    4.2x |   há 2 semanas |   19:14 | CReIjvh_cXc | Você Já Tem o Suficiente, Mas Sua Mente Não Aceita Isso | Epicuro
+    86.000 |    3.6x |     há 2 meses |   18:14 | MId6dGu0TVY | A Verdade Sobre a Morte Que Pode Mudar Como Você Vive | A Filosofia de Spinoza
+    79.000 |    3.3x |       há 1 mês |   19:22 | o_cJg5Irorc | O Mundo Está Doente, Você Não Precisa Adoecer Junto | Voltaire
+    55.000 |    2.3x |     há 13 dias |   17:47 | getopuyb3aQ | Por Que Este Mundo Não Foi Feito Para Você Ser Feliz | Schopenhauer
+    52.000 |    2.2x |     há 2 meses |   17:44 | BEdrVz9K7kM | O JOGO DA VIDA: Por Que Você Luta Tanto e Não Sai do Lugar? | Florence Scovel Shinn
+    51.000 |    2.1x |   há 3 semanas |   18:40 | I9PcZeH5kKE | Por Que Não Há Nada de Errado em Ser Medíocre | Albert Camus
+    40.000 |    1.7x |   há 2 semanas |   18:19 | 1Pny6yG0Dts | Você Quer Mudar, Mas Ainda Gosta do Que Te Prende | Confissões De Santo Agostinho
+    40.000 |    1.7x |       há 1 mês |   18:36 | 4ek_3v38BL8 | Daqui a 100 Anos, Quem Vai Se Lembrar de Você? | Marco Aurélio
+    38.000 |    1.6x |     há 2 meses |   16:26 | gZUyHAfCUW0 | SAPIENS: Uma Breve História da Humanidade | 300 Mil Anos em 16 Minutos (Yuval Noah Harari)
+    36.000 |    1.5x |       há 1 mês |   16:27 | _GqWfP75TRs | Seu Antigo Eu Precisa Morrer Para Você Viver | Nietzsche
+    35.000 |    1.5x |       há 1 mês |   18:28 | qwyIu_gfLpU | O Perigo de Entender Tudo Sobre Uma Coisa e Pouco Sobre Si Mesmo | Schrödinger
+    32.000 |    1.3x |       há 1 mês |   18:09 | Wwq6ohjin3s | DEMOCRACIA: A Crítica de Sócrates Que Questiona o Poder da Maioria
+    31.000 |    1.3x |       há 1 mês |   17:14 | fGClVn04Ol4 | O Perigo de Acreditar Que Você é Uma Boa Pessoa (Você Não é)
+    30.000 |    1.2x |      há 5 dias |   18:44 | RtTG-vz3F00 | E Se Tudo Pelo Que Você Lutou Não Valer Nada? | Tolstói e A Morte De Ivan Ilitch
+    29.000 |    1.2x |     há 2 meses |   20:14 | Bsy3y1h0fMU | Você Não Tem Pouco Tempo, Está Desperdiçando Muito | A Filosofia de Sêneca
+
+# A Psique | chave=a-psique | id=UCD9y0Ek291a7GXC8YmJa1pQ | 417 mil inscritos | 134 vídeos | lidos=90 (3 páginas) | longos=89 | sem_views=1 | mediana=28.000 (n=85)
+## Em alta (ordenação do YouTube, primeira página)
+ 3.100.000 |  110.7x |       há 1 ano |   17:17 | LWuZr9304Y4 | Quando Você Para de se Importar, Tudo Começa a Dar Certo – A Filosofia de Michel de Montaigne
+ 1.300.000 |   46.4x |      há 2 anos |   21:18 | lEqEv4uGefo | Carl Jung - Como o seu lado Obscuro pode revelar o propósito de sua vida ( Filosofia Junguiana )
+ 1.300.000 |   46.4x |       há 1 ano |   17:14 | 9OZVki8ScsA | Schopenhauer REVELA Por Que Pessoas INTELIGENTES Evitam a Vida Social
+ sem views |       - |     há 8 meses |   23:42 | 7dcqp1zuZd4 | O Paradoxo de Ser uma Boa Pessoa | O Alerta de Dostoiévski para a Sociedade
+   631.000 |   22.5x |      há 2 anos |    8:17 | -pb-9eb0NDU | Como a Busca pelo Prazer pode Arruinar nossa Vida | Aldous Huxley e a escravidão moderna
+   614.000 |   21.9x |       há 1 ano |   23:28 | 6UDKcpjy06A | O AVISO de Dietrich Bonhoeffer Sobre a Aterrorizante Teoria da Estupidez
+   606.000 |   21.6x |       há 1 ano |   12:23 | DLxGCYbRLNA | Carl Jung - A Vida Começa Quando Você Se Encontra
+   565.000 |   20.2x |      há 2 anos |   21:04 | Mt04sHEed_M | Como Pessoas BOAS se tornam MÁS
+   559.000 |   20.0x |    há 11 meses |   26:05 | S8qslYHwi1A | A Filosofia de Dostoiévski: o homem que compreendeu a vida melhor do que ninguém
+   496.000 |   17.7x |      há 2 anos |   25:14 | T7dqkBUR4oE | A Psicologia de um Viciado - Carl Jung e Gabor Maté
+   448.000 |   16.0x |      há 2 anos |    9:30 | hIjCadpoc1w | Carl Jung e O problema do Homem-Criança ( Puer-Aeternus )
+   406.000 |   14.5x |       há 1 ano |   16:43 | Q8sl9aSYq0g | VIVA PARA VOCÊ, NÃO PARA OS OUTROS: Como parar de ser Escravo das Opiniões de outras pessoas
+   404.000 |   14.4x |      há 2 anos |   29:54 | 796jF1stiDU | Por que Nietzsche Odiava as pessoas Fracas
+   387.000 |   13.8x |      há 2 anos |   14:44 | FniaWRVwE6Y | Como a Solidão Promove a Grandeza ? Nietzsche
+   374.000 |   13.4x |       há 1 ano |   24:31 | he3l4DYhEqo | PSICOSE EM MASSA: Como uma sociedade inteira se torna MENTALMENTE DOENTE
+   323.000 |   11.5x |      há 2 anos |   18:18 | 9363F0qqMyM | Como encontrar e Viver seu verdadeiro Eu! | Nietzsche (existencialismo)
+   321.000 |   11.5x |      há 2 anos |   23:05 | ThFSVT8et7o | Por que NIETZSCHE ficou LOUCO ? - A Triste VIDA de Friedrich Nietzsche
+   321.000 |   11.5x |       há 1 ano |   18:59 | V3JVfiuF70g | Carl Jung: Por que você nunca será livre até saber disso
+   320.000 |   11.4x |       há 1 ano |   16:35 | NSoYRP-bksQ | O Filósofo que RESOLVEU o Sentido da Vida? - Liev Tolstoy
+   311.000 |   11.1x |       há 1 ano |   14:48 | 0m6T2MjTjME | Por que Pessoas Estúpidas pensam que são INTELIGENTES - O Efeito Dunning-Kruger
+## Últimos 62 dias, do mais visto ao menos visto (13 longos)
+    75.000 |    2.7x |     há 2 meses |   21:14 | WM41tewOLv4 | Por Que Estamos Aqui? A resposta Incômoda dos Maiores Pensadores ( Filosofia Existencial )
+    61.000 |    2.2x |     há 2 meses |   23:36 | Uw6UowQe8ls | Schopenhauer: O Homem que Desvendou a Origem do Sofrimento Humano
+    51.000 |    1.8x |     há 2 meses |   19:31 | USO1JA44Eyg | O Que o Inconsciente Tenta Dizer Enquanto Você Dorme? - A Mensagens Secreta dos Sonhos
+    39.000 |    1.4x |       há 1 mês |   13:49 | RicG2h_z7HA | Desencanto: O Momento em Que Você Percebe Como o Mundo Realmente É
+    35.000 |    1.2x |       há 1 mês |   30:44 | aqPNGVn2ZMY | Por Que pessoas Profundas sentem que Não Pertecem a Sociedade?
+    31.000 |    1.1x |     há 2 meses |   16:36 | aL-m1FKpzE4 | 1984 é Agora? - O Alerta de George Orwell que o Mundo Não Quis Ouvir
+    28.000 |    1.0x |     há 2 meses |   27:07 | Qa5W6X90NNQ | Quanto Mais Você Agrada os Outros, Mais Se Perde | Hermann Hesse "Demian"
+    16.000 |    0.6x |   há 4 semanas |   34:48 | 87Fup90AHxk | Por Que Você Não Consegue Escapar da Própria Consciência? - Dostoiévski ( Crime e Castigo )
+    15.000 |    0.5x |      há 2 dias |   22:00 | Z35YhNxDOXI | O EGO: Seu Maior Inimigo Mora Dentro de Você
+    12.000 |    0.4x |      há 9 dias |   27:13 | HPWI9TMVwIk | COMPLEXOS: As Forças Invisíveis Que Controlam Suas Reações
+    11.000 |    0.4x |     há 12 dias |   23:27 | Qnj06LMtrbI | O Perigo de Querer Salvar Todo Mundo | Dostoiévski
+     9.700 |    0.3x |      há 5 dias |   23:24 | bmGjXvI7omY | Como seu Inconsciente Sabota seus Maiores Desejos
+     8.800 |    0.3x |   há 2 semanas |   19:53 | oT8UgUsjOKE | Por Que Pessoas Inteligentes tomam decisões Estúpidas?
+
+# Ampulheta | chave=ampulheta | id=UCuxZX3lVzWZPOAbLi5N8ufQ | 37,2 mil inscritos | 78 vídeos | lidos=11 (1 páginas) | longos=11 | sem_views=0 | mediana=412.000 (n=7)
+## Em alta (ordenação do YouTube, primeira página)
+ 1.600.000 |    3.9x |       há 1 mês |   49:02 | mTVdsVL8Y0U | SEGUNDA GUERRA MUNDIAL: do primeiro tiro ao último dia
+   892.000 |    2.2x |   há 3 semanas |   37:15 | lGbl3BFD17k | QUEM FOI HITLER: a história completa
+   734.000 |    1.8x |   há 4 semanas |   68:53 | qH45eSbWHaA | RESUMO DA IDADE MÉDIA
+   412.000 |    1.0x |   há 3 semanas |   22:16 | P0VF4KHaBHk | PESTE NEGRA: a história completa
+   201.000 |    0.5x |   há 2 semanas |   96:13 | 9Fwdr-ZSeJQ | PRIMEIRA GUERRA MUNDIAL: a história completa
+    72.000 |    0.2x |     há 11 dias |   66:56 | kDl98Nfm71I | HIROSHIMA E NAGASAKI: a história completa
+    69.000 |    0.2x |   há 2 semanas |   80:05 | joGp8dSOdYI | VIKINGS: a história completa
+    56.000 |    0.1x |       há 1 mês |   30:57 | 6HrCdP_4RZk | Como Roma Transformou a Morte em Espetáculo
+    36.000 |    0.1x |      há 7 dias |   73:50 | FhbBy1EUx08 | QUEM FOI GÊNGIS KHAN: a história completa
+    31.000 |    0.1x |      há 4 dias |   39:46 | P8B8cvxmVjM | COMO ERA A VIDA NAS TRINCHEIRAS da Primeira Guerra
+     2.200 |    0.0x |     há 3 horas |   71:09 | 1P7_LCqht60 | GUERRA FRIA: a história completa
+## Últimos 62 dias, do mais visto ao menos visto (11 longos)
+ 1.600.000 |    3.9x |       há 1 mês |   49:02 | mTVdsVL8Y0U | SEGUNDA GUERRA MUNDIAL: do primeiro tiro ao último dia
+   892.000 |    2.2x |   há 3 semanas |   37:15 | lGbl3BFD17k | QUEM FOI HITLER: a história completa
+   734.000 |    1.8x |   há 4 semanas |   68:53 | qH45eSbWHaA | RESUMO DA IDADE MÉDIA
+   412.000 |    1.0x |   há 3 semanas |   22:16 | P0VF4KHaBHk | PESTE NEGRA: a história completa
+   201.000 |    0.5x |   há 2 semanas |   96:13 | 9Fwdr-ZSeJQ | PRIMEIRA GUERRA MUNDIAL: a história completa
+    72.000 |    0.2x |     há 11 dias |   66:56 | kDl98Nfm71I | HIROSHIMA E NAGASAKI: a história completa
+    69.000 |    0.2x |   há 2 semanas |   80:05 | joGp8dSOdYI | VIKINGS: a história completa
+    56.000 |    0.1x |       há 1 mês |   30:57 | 6HrCdP_4RZk | Como Roma Transformou a Morte em Espetáculo
+    36.000 |    0.1x |      há 7 dias |   73:50 | FhbBy1EUx08 | QUEM FOI GÊNGIS KHAN: a história completa
+    31.000 |    0.1x |      há 4 dias |   39:46 | P8B8cvxmVjM | COMO ERA A VIDA NAS TRINCHEIRAS da Primeira Guerra
+     2.200 |    0.0x |     há 3 horas |   71:09 | 1P7_LCqht60 | GUERRA FRIA: a história completa
+
+# Atila Iamarino | chave=atila-iamarino | id=UCSTlOTcyUmzvhQi6F8lFi5w | 1,74 mi de inscritos | 490 vídeos | lidos=90 (3 páginas) | longos=89 | sem_views=1 | mediana=170.000 (n=87)
+## Em alta (ordenação do YouTube, primeira página)
+## Últimos 62 dias, do mais visto ao menos visto (14 longos)
+ 2.100.000 |   12.4x |       há 1 mês |   37:19 | YHqZPfxfUXI | Finalmente a bolha da IA vai estourar
+ 1.500.000 |    8.8x |     há 2 meses |   22:00 | hXyfjqFXZmk | Tem que fechar mesmo
+   893.000 |    5.3x |     há 2 meses |   37:09 | 6k1q5L-ZV28 | O futuro é elétrico
+   810.000 |    4.8x |       há 1 mês |   11:00 | kghRIM9dA8o | Pátria, Família, Eugenia e Negócios
+   727.000 |    4.3x |     há 2 meses |   24:05 | cePKyMja4eU | O poder da TESTOSTERONA
+   569.000 |    3.3x |   há 4 semanas |   23:51 | B6ULA4eUS9M | Porque estamos pior que nossos pais
+   460.000 |    2.7x |       há 1 mês |   19:51 | x9kwi18WkWg | A crise da gasolina
+   441.000 |    2.6x |     há 2 meses |   22:42 | qCWoBakme0U | A ilusão do livre mercado
+   396.000 |    2.3x |   há 3 semanas |   24:03 | WRzwZ0KLS5A | A real sobre os peptídeos
+   308.000 |    1.8x |   há 2 semanas |   22:18 | ZUm1UfhoJS4 | O grande vencedor das eleições
+   307.000 |    1.8x |      há 7 dias |   14:04 | zn20zvpgGCI | A real traição da Nvidia
+   251.000 |    1.5x |       há 1 mês |   19:24 | 44WGCzGdG_M | Como é o paraíso dos bilionários?
+   170.000 |    1.0x |       há 1 mês |   84:24 | oD1NMV6Xw6w | A precarização mundial do trabalho
+    58.000 |    0.3x |     há 4 horas |   25:20 | j1AVWj6JVms | Fomos superados pela IA?
+
+# Avesso | chave=avesso | id=UC2Ed8YFfFjJ8O693J4kfBZw | 1,59 mil inscritos | 17 vídeos | lidos=17 (1 páginas) | longos=16 | sem_views=1 | mediana=2.400 (n=12)
+## Em alta (ordenação do YouTube, primeira página)
+   313.000 |  130.4x |   há 3 semanas |   34:19 | suV2TVrBOCg | Como Era Realmente a Vida Dentro de um Castelo Medieval no Inverno Anos 1200
+    42.000 |   17.5x |      há 9 dias |   34:51 | XozUzRR6JQk | Como as Aldeias Medievais Sobreviviam ao Inverno sem Aquecimento?
+    24.000 |   10.0x |   há 2 semanas |   38:05 | fYnxSNPzyu4 | Como Funcionavam Realmente os Castelos Medievais
+    18.000 |    7.5x |     há 12 dias |   33:23 | U8wDh_tBEB4 | Como os Humanos Sobreviveram Realmente a Noites de −40° Dentro de um Enorme Castelo Medieval?
+    13.000 |    5.4x |   há 3 semanas |   37:51 | BCEmuQrgMhE | Como Você Achava Que Era a Vida em um Castelo Medieval no Ano de 1200?
+    11.000 |    4.6x |   há 2 semanas |   32:36 | ML2Hduo6Xpc | A Incrível Mudança Dos Castelos Em 400 Anos
+     9.100 |    3.8x |   há 3 semanas |   38:52 | IhdJ_BfB5iY | Por Que Você NÃO Sobreviveria a Uma Noite numa Taverna Medieval
+     5.600 |    2.3x |      há 3 dias |   33:36 | CvV9mKi5V4w | Como Aldeias Medievais Sobreviveram a Invernos Mortais Sem Aquecimento em 1315?
+     3.800 |    1.6x |      há 6 dias |   38:26 | FEqLDv8P9Qw | 7 Dias Sobrevivendo à Peste Negra na Londres Medieval | 1348 Documentário Completo
+     2.400 |    1.0x |       há 1 mês |   47:10 | so38hHSN_sw | Como você acha que a Nobreza realmente vivia nos Castelos Medievais?
+     1.700 |    0.7x |       há 1 mês |   46:07 | xQlGQV7O3sk | Como os castelos medievais alcançavam 18 °C no inverno
+     1.600 |    0.7x |     há 2 meses |   54:22 | kmnjtdNjKdE | Por que as yurtas da Mongólia aguentam -49°C sem congelar?
+ sem views |       - |       há 1 mês |   29:38 | Gc9RwHEXAYQ | O Que Aconteceria Se um Asteroide Atingisse o Oceano
+       998 |    0.4x |     há 2 meses |   43:19 | Oyx2Zj5NuR4 | Por que as casas na Groenlândia não congelam com −50 °C lá fora?
+       789 |    0.3x |       há 1 mês |   37:10 | VbITrl4OgWM | 6 castelos que não podem ser tomados de assalto
+       640 |    0.3x |   há 4 semanas |   46:44 | qp_1Ywi0Euo | 6 Fortalezas IMPOSSÍVEIS de Construir. Como Conseguiram?
+       206 |    0.1x |     há 2 meses |   53:15 | vrQn8ZgOBks | Como os animais ajudam a sobreviver ao inverno em Ladakh a -30°C
+## Últimos 62 dias, do mais visto ao menos visto (16 longos)
+   313.000 |  130.4x |   há 3 semanas |   34:19 | suV2TVrBOCg | Como Era Realmente a Vida Dentro de um Castelo Medieval no Inverno Anos 1200
+    42.000 |   17.5x |      há 9 dias |   34:51 | XozUzRR6JQk | Como as Aldeias Medievais Sobreviviam ao Inverno sem Aquecimento?
+    24.000 |   10.0x |   há 2 semanas |   38:05 | fYnxSNPzyu4 | Como Funcionavam Realmente os Castelos Medievais
+    18.000 |    7.5x |     há 12 dias |   33:23 | U8wDh_tBEB4 | Como os Humanos Sobreviveram Realmente a Noites de −40° Dentro de um Enorme Castelo Medieval?
+    13.000 |    5.4x |   há 3 semanas |   37:51 | BCEmuQrgMhE | Como Você Achava Que Era a Vida em um Castelo Medieval no Ano de 1200?
+    11.000 |    4.6x |   há 2 semanas |   32:36 | ML2Hduo6Xpc | A Incrível Mudança Dos Castelos Em 400 Anos
+     9.100 |    3.8x |   há 3 semanas |   38:52 | IhdJ_BfB5iY | Por Que Você NÃO Sobreviveria a Uma Noite numa Taverna Medieval
+     5.600 |    2.3x |      há 3 dias |   33:36 | CvV9mKi5V4w | Como Aldeias Medievais Sobreviveram a Invernos Mortais Sem Aquecimento em 1315?
+     3.800 |    1.6x |      há 6 dias |   38:26 | FEqLDv8P9Qw | 7 Dias Sobrevivendo à Peste Negra na Londres Medieval | 1348 Documentário Completo
+     2.400 |    1.0x |       há 1 mês |   47:10 | so38hHSN_sw | Como você acha que a Nobreza realmente vivia nos Castelos Medievais?
+     1.700 |    0.7x |       há 1 mês |   46:07 | xQlGQV7O3sk | Como os castelos medievais alcançavam 18 °C no inverno
+     1.600 |    0.7x |     há 2 meses |   54:22 | kmnjtdNjKdE | Por que as yurtas da Mongólia aguentam -49°C sem congelar?
+       998 |    0.4x |     há 2 meses |   43:19 | Oyx2Zj5NuR4 | Por que as casas na Groenlândia não congelam com −50 °C lá fora?
+       789 |    0.3x |       há 1 mês |   37:10 | VbITrl4OgWM | 6 castelos que não podem ser tomados de assalto
+       640 |    0.3x |   há 4 semanas |   46:44 | qp_1Ywi0Euo | 6 Fortalezas IMPOSSÍVEIS de Construir. Como Conseguiram?
+       206 |    0.1x |     há 2 meses |   53:15 | vrQn8ZgOBks | Como os animais ajudam a sobreviver ao inverno em Ladakh a -30°C
+
+# Before 2000s | chave=before-2000s | id=UCtvi1WblOFbniFE9OCgN_GA | 10,4 mil inscritos | 156 vídeos | lidos=90 (3 páginas) | longos=89 | sem_views=1 | mediana=2.100 (n=80)
+## Em alta (ordenação do YouTube, primeira página)
+   398.000 |  189.5x |     há 8 meses |    7:09 | tqCb4Mzy_Nw | Inglaterra em 1408: Sem conforto, apenas trabalho – A sobrevivência de uma mulher medieval
+   140.000 |   66.7x |     há 2 meses |   20:36 | A4j3EVOFDPY | O que aconteceria se você tentasse atravessar a Inglaterra medieval? (1348)
+   121.000 |   57.6x |     há 8 meses |   10:07 | dF3HgfhRVKw | Inglaterra, 1403: Sem Privacidade, Apenas Lares Superlotados — Por Dentro das Casas Medievais dos...
+   121.000 |   57.6x |     há 9 meses |   10:07 | tG0QL0R7v6U | Inglaterra, 1420: Sem Aquecimento, Apenas Sobrevivência – A Vida em um Inverno Medieval
+   114.000 |   54.3x |       há 1 mês |   14:01 | 0nDno30AYsQ | Como era realmente passar uma semana chuvosa dentro de uma casa medieval
+    99.000 |   47.1x |     há 8 meses |    8:07 | 9kZkL1w_h9s | 1418 England: No Sun, Only Fire – How England Lived Without Light
+    96.000 |   45.7x |     há 8 meses |    7:42 | DOQkMVEW1Vc | Anos 1100: O que os aldeões comiam nas tavernas medievais (Inglaterra)
+    62.000 |   29.5x |     há 2 meses |   20:46 | reRx0XpcqJg | Como era realmente casar na Idade Média (1415)
+    49.000 |   23.3x |     há 8 meses |   10:50 | khknFenigvA | Inglaterra em 1416: Sem ultrassom, apenas instinto — A realidade da gravidez medieval
+    43.000 |   20.5x |     há 2 meses |   13:25 | mc-hKCFvne4 | O que acontecia com o seu corpo após um dia comendo na Londres medieval?
+    38.000 |   18.1x |     há 2 meses |   23:35 | icyoYhoVZx8 | Quando o marido partia para a guerra — O que acontecia com uma mulher medieval deixada para trás?
+    36.000 |   17.1x |   há 3 semanas |   26:05 | rGA2lQe0MPA | O que acontecia com as crianças que perdiam ambos os pais na Inglaterra medieval? (1290)
+    35.000 |   16.7x |      há 7 dias |   26:33 | zmzpSy-8-Sw | O que aconteceria se você passasse o dia de Natal na Inglaterra medieval? (1412)
+    32.000 |   15.2x |     há 8 meses |    8:17 | Kb_ItFbaZIk | 1408 England: A Wedding Day in Medieval England
+    29.000 |   13.8x |     há 2 meses |   20:36 | kCRjei8vD4s | O que acontecia quando o dinheiro acabava na Inglaterra medieval?
+    28.000 |   13.3x |       há 1 mês |   13:20 | HkCWn1Ite1I | Como era realmente passar o dia de Natal em uma vila medieval (1250)
+    26.000 |   12.4x |       há 1 mês |   18:06 | KA89AHZKZsY | Como era realmente usar um banheiro medieval na Inglaterra dos anos 1300
+    24.000 |   11.4x |   há 2 semanas |   23:26 | wJcErcWfEis | Como era realmente comer a ceia de Natal sendo um camponês medieval
+    21.000 |   10.0x |     há 2 meses |   12:20 | MHIcLRoCtEg | O que acontecia com quem não tinha casa na Londres Vitoriana — 1883
+    20.000 |    9.5x |     há 8 meses |   10:22 | tA68ytbtAEw | Parto na Idade Média: Sem Hospitais | A Realidade do Nascimento na Inglaterra Medieval
+## Últimos 62 dias, do mais visto ao menos visto (58 longos)
+   140.000 |   66.7x |     há 2 meses |   20:36 | A4j3EVOFDPY | O que aconteceria se você tentasse atravessar a Inglaterra medieval? (1348)
+   114.000 |   54.3x |       há 1 mês |   14:01 | 0nDno30AYsQ | Como era realmente passar uma semana chuvosa dentro de uma casa medieval
+    62.000 |   29.5x |     há 2 meses |   20:46 | reRx0XpcqJg | Como era realmente casar na Idade Média (1415)
+    43.000 |   20.5x |     há 2 meses |   13:25 | mc-hKCFvne4 | O que acontecia com o seu corpo após um dia comendo na Londres medieval?
+    38.000 |   18.1x |     há 2 meses |   23:35 | icyoYhoVZx8 | Quando o marido partia para a guerra — O que acontecia com uma mulher medieval deixada para trás?
+    36.000 |   17.1x |   há 3 semanas |   26:05 | rGA2lQe0MPA | O que acontecia com as crianças que perdiam ambos os pais na Inglaterra medieval? (1290)
+    35.000 |   16.7x |      há 7 dias |   26:33 | zmzpSy-8-Sw | O que aconteceria se você passasse o dia de Natal na Inglaterra medieval? (1412)
+    29.000 |   13.8x |     há 2 meses |   20:36 | kCRjei8vD4s | O que acontecia quando o dinheiro acabava na Inglaterra medieval?
+    28.000 |   13.3x |       há 1 mês |   13:20 | HkCWn1Ite1I | Como era realmente passar o dia de Natal em uma vila medieval (1250)
+    26.000 |   12.4x |       há 1 mês |   18:06 | KA89AHZKZsY | Como era realmente usar um banheiro medieval na Inglaterra dos anos 1300
+    24.000 |   11.4x |   há 2 semanas |   23:26 | wJcErcWfEis | Como era realmente comer a ceia de Natal sendo um camponês medieval
+    21.000 |   10.0x |     há 2 meses |   12:20 | MHIcLRoCtEg | O que acontecia com quem não tinha casa na Londres Vitoriana — 1883
+    20.000 |    9.5x |       há 1 mês |   12:12 | bSqrNTAg8wg | Como era realmente um dia de igreja na Inglaterra medieval
+    19.000 |    9.0x |      há 2 dias |   26:47 | Y5hXYcLilik | Onde você dormiria se ficasse preso à noite na Idade Média?
+    16.000 |    7.6x |      há 5 dias |   27:23 | A6iULVhgQ10 | Como era realmente uma noite de inverno em uma taverna medieval (1209)
+    11.000 |    5.2x |       há 1 mês |   11:03 | u5237FZHjDg | O que aconteceria se você tivesse que passar uma noite sem eletricidade na Inglaterra de 1400?
+     9.300 |    4.4x |   há 2 semanas |   20:49 | 3yn-SGoqlRQ | O que aconteceria se você morasse em uma casa Tudor em 1555?
+     8.900 |    4.2x |       há 1 mês |   13:05 | Y1AeK8N4kmc | O que acontecia quando um viajante medieval chegava ao vilarejo após o anoitecer?
+     8.200 |    3.9x |     há 2 meses |   17:46 | zWka4akR_S8 | Como as pessoas sobreviviam ao inverno brutal de 1420 na Inglaterra medieval?
+     7.300 |    3.5x |       há 1 mês |   23:01 | ubEDXFJ3C9Y | O que aconteceria se você tivesse que sobreviver uma semana na Inglaterra medieval sem fogo?
+
+# Canal Top10 | chave=canal-top10 | id=UC9A70zHWT__VE5oWmTg2-xA | 10 mi de inscritos | 687 vídeos | lidos=90 (3 páginas) | longos=82 | sem_views=8 | mediana=127.000 (n=52)
+## Em alta (ordenação do YouTube, primeira página)
+## Últimos 62 dias, do mais visto ao menos visto (82 longos)
+ 1.500.000 |   11.8x |       há 1 mês |   40:12 | ZZJDr6QQ9lk | O Chinês que Acerta Tudo Faz Novas Previsões para 2029
+   774.000 |    6.1x |       há 1 mês |   27:56 | L37pIayXsRM | 3 anos de Milei: o que sobrou da economia argentina?
+   646.000 |    5.1x |     há 13 dias |   24:03 | vJIvEN0q2Xs | O sequestro que arrastou Bukele para o caos do Haiti.
+   558.000 |    4.4x |       há 1 mês |   17:02 | 4FwY2__KC40 | Por que o Rio Grande do Sul é tão diferente?
+   460.000 |    3.6x |   há 3 semanas |   30:14 | I-xRMJzjM2M | 77 dias sem ver o céu: A rotina num Submarino Nuclear
+   433.000 |    3.4x |   há 3 semanas |   22:19 | BGLQFO31yAU | Eleições 2026: o que acontece quando quem perde se declara presidente?
+   384.000 |    3.0x |   há 2 semanas |   16:32 | R6cBrMwTBxI | Kratom: a planta da Ásia que virou o novo pesadelo dos EUA
+   365.000 |    2.9x |   há 3 semanas |   20:23 | Np67m0rt4ik | “O mercado odeia o Lula?”: A verdade por trás do pânico na bolsa
+   327.000 |    2.6x |   há 3 semanas |   27:09 | XT7nLYSAp78 | Risco de “pato manco”: o que Trump pode perder nas eleições desta terça
+   324.000 |    2.6x |   há 2 semanas |   21:41 | xVv9_MPuN4I | O Jatinho que Despencou na Flórida: O Que a Investigação Já Descobriu
+   323.000 |    2.5x |       há 1 mês |   29:47 | LNKWYz3M8no | Lula x Flávio Bolsonaro: os planos de governo
+   255.000 |    2.0x |   há 4 semanas |  180:00 | dXe3j-5Vymk | 3 HORAS DE CURIOSIDADES DE GEOPOLÍTICA 🌎🤯
+   237.000 |    1.9x |   há 4 semanas |   25:58 | 61Dy2PxZ-os | 13 de novembro de 2026: a ciência previu o fim do mundo?
+   235.000 |    1.9x |       há 1 mês |   33:32 | jwlWw9A0aXg | A verdade sobre o novo surto de Ebola na África
+   231.000 |    1.8x |   há 2 semanas |   22:45 | SZuWSoV3zrk | O Reino Unido vai entrar em guerra com a Rússia em 2029? Entenda
+   229.000 |    1.8x |       há 1 mês |   69:09 | 57x7ef8LDr0 | A China agora é a maior potência do mundo?
+   217.000 |    1.7x |     há 10 dias |   26:41 | DyUM47B9Oow | França: A única potência nuclear da UE está preparada?
+   209.000 |    1.6x |   há 2 semanas |   22:05 | u1Rd9ucplNI | Por que governos estão pedindo para estocar comida?
+   187.000 |    1.5x |       há 1 mês |   77:35 | Uq1or_1KnpY | 1 HORA DE LIMITES DO CORPO HUMANO 🧠🤯
+   184.000 |    1.4x |       há 1 mês |   76:16 | kt_EqHwm7VI | 1 HORA DE CURIOSIDADES DE GEOPOLÍTICA 🌎🤯 #2
+
+# Coelho negro | chave=coelho-negro | id=UCPGAbgM-il6BuBzx_Ud9CFw | 2,42 mil inscritos | 9 vídeos | lidos=9 (1 páginas) | longos=9 | sem_views=0 | mediana=37.000 (n=8)
+## Em alta (ordenação do YouTube, primeira página)
+   298.000 |    8.1x |     há 3 meses |    8:56 | SMQxHSZpazg | Pintura Que Enganou Todo Mundo por 128 Anos
+   170.000 |    4.6x |       há 1 mês |   15:54 | E8XF5odSeZE | Por que esse monstro aparecia em toda parte na idade média? 
+   142.000 |    3.8x |   há 3 semanas |   13:16 | S121FNc9CY0 | Idade Média: O Paraíso para Psicopatas
+    37.000 |    1.0x |     há 3 meses |    7:51 | MxJv5-CgcOI | O Detalhe que Torna Essa Pintura IMPOSSÍVEL
+     2.000 |    0.1x |   há 4 semanas |    9:33 | avfSR9dXfRE | Por que Darwin odiava os pavões?
+     1.200 |    0.0x |     há 2 meses |    8:29 | 6wEpi0mSKHU | A pintura que deixa toda mulher desconfortável !
+     1.200 |    0.0x |     há 3 meses |   10:59 | I3th4xUHO9g | A pintura que revelou Hitler antes de nascer
+     1.100 |    0.0x |       há 1 mês |   14:33 | QulfJQu-_kY | A pintura que revelou o “BOM” Satanás 
+       250 |    0.0x |      há 3 dias |   15:32 | MW-CG5VtF8s | O animal que não deveria estar na Colômbia 
+## Últimos 62 dias, do mais visto ao menos visto (6 longos)
+   170.000 |    4.6x |       há 1 mês |   15:54 | E8XF5odSeZE | Por que esse monstro aparecia em toda parte na idade média? 
+   142.000 |    3.8x |   há 3 semanas |   13:16 | S121FNc9CY0 | Idade Média: O Paraíso para Psicopatas
+     2.000 |    0.1x |   há 4 semanas |    9:33 | avfSR9dXfRE | Por que Darwin odiava os pavões?
+     1.200 |    0.0x |     há 2 meses |    8:29 | 6wEpi0mSKHU | A pintura que deixa toda mulher desconfortável !
+     1.100 |    0.0x |       há 1 mês |   14:33 | QulfJQu-_kY | A pintura que revelou o “BOM” Satanás 
+       250 |    0.0x |      há 3 dias |   15:32 | MW-CG5VtF8s | O animal que não deveria estar na Colômbia 
+
+# Coisas que o Tempo Guardou | chave=coisas-que-o-tempo-guardou | id=UCQC75nldC0TD_yttsCiNikw | 442 inscritos | 10 vídeos | lidos=10 (1 páginas) | longos=10 | sem_views=0 | mediana=2.700 (n=4)
+## Em alta (ordenação do YouTube, primeira página)
+   184.000 |   68.1x |   há 2 semanas |   20:20 | 6dgr0QK-VVM | COMO ERA SER CRIANÇA NOS ANOS 80 E 90? 🇧🇷 | Uma viagem no tempo
+     2.700 |    1.0x |   há 3 semanas |   24:50 | 1Mjeh2CcHr4 | Como Era o Brasil em 1982? 30 Coisas de Uma Época Sem Internet
+     1.900 |    0.7x |   há 2 semanas |   17:09 | WnYXUHpQvB8 | Você Teve Uma Dessas? As Motos que Marcaram os Anos 80 e 90
+       616 |    0.2x |   há 3 semanas |   12:59 | rkRhb4RqsOA | O que os Papas vieram fazer no Brasil? A resposta emociona!
+       395 |    0.1x |      há 9 dias |   15:29 | bpSJoJcTQd8 | 10 Coisas dos Anos 80 e 90 Que Sumiram e Você Nem Percebeu
+       269 |    0.1x |    há 20 horas |   15:34 | KlkCawjMsyU | 30 coisas dos anos 80 que sumiram de vez!
+       215 |    0.1x |     há 10 dias |   11:49 | 6Z4GWXjABFQ | Motor AP: A História do Motor que Conquistou o Brasil
+       215 |    0.1x |      há 7 dias |   13:28 | ssrm0TVKP2o | Como Era o Brasil no Ano 2000? Internet Discada, Bug do Milênio e Muito Mais
+       165 |    0.1x |      há 7 dias |    9:09 | a9Pp-RDdEdI | Inflação nos Anos 90: Como Era Viver com Preços Subindo 80% ao Mês?
+        69 |    0.0x |      há 8 dias |   16:16 | _jcE9JVex8g | 16 Serial Killers Brasileiros: Os Casos que Chocaram o País
+## Últimos 62 dias, do mais visto ao menos visto (10 longos)
+   184.000 |   68.1x |   há 2 semanas |   20:20 | 6dgr0QK-VVM | COMO ERA SER CRIANÇA NOS ANOS 80 E 90? 🇧🇷 | Uma viagem no tempo
+     2.700 |    1.0x |   há 3 semanas |   24:50 | 1Mjeh2CcHr4 | Como Era o Brasil em 1982? 30 Coisas de Uma Época Sem Internet
+     1.900 |    0.7x |   há 2 semanas |   17:09 | WnYXUHpQvB8 | Você Teve Uma Dessas? As Motos que Marcaram os Anos 80 e 90
+       616 |    0.2x |   há 3 semanas |   12:59 | rkRhb4RqsOA | O que os Papas vieram fazer no Brasil? A resposta emociona!
+       395 |    0.1x |      há 9 dias |   15:29 | bpSJoJcTQd8 | 10 Coisas dos Anos 80 e 90 Que Sumiram e Você Nem Percebeu
+       269 |    0.1x |    há 20 horas |   15:34 | KlkCawjMsyU | 30 coisas dos anos 80 que sumiram de vez!
+       215 |    0.1x |      há 7 dias |   13:28 | ssrm0TVKP2o | Como Era o Brasil no Ano 2000? Internet Discada, Bug do Milênio e Muito Mais
+       215 |    0.1x |     há 10 dias |   11:49 | 6Z4GWXjABFQ | Motor AP: A História do Motor que Conquistou o Brasil
+       165 |    0.1x |      há 7 dias |    9:09 | a9Pp-RDdEdI | Inflação nos Anos 90: Como Era Viver com Preços Subindo 80% ao Mês?
+        69 |    0.0x |      há 8 dias |   16:16 | _jcE9JVex8g | 16 Serial Killers Brasileiros: Os Casos que Chocaram o País
+
+# Crônicas de Ferro | chave=cronicas-de-ferro | id=UCKx1OcYY6zFNl8v05ujzjsA | 32,5 mil inscritos | 9 vídeos | lidos=9 (1 páginas) | longos=9 | sem_views=0 | mediana=52.000 (n=9)
+## Em alta (ordenação do YouTube, primeira página)
+ 1.500.000 |   28.8x |     há 8 meses |   18:50 | uEDDMWJ04Vo | Toda a história do Irã em 20 minutos
+   209.000 |    4.0x |     há 8 meses |   28:00 | Lw7izeRQBsI | Por que você não sobreviveria à higiene da Idade Média em 1348?
+   197.000 |    3.8x |     há 8 meses |   16:37 | v7909YL0kW0 | Por que os castelos medievais não congelavam — nem mesmo nos invernos mais rigorosos
+    65.000 |    1.2x |     há 8 meses |   16:34 | _MAuURM3WSQ | 1540: Ouro, Seda e Mau Cheiro Real — A Vida Imunda da Corte Tudor
+    52.000 |    1.0x |     há 6 meses |   17:53 | RmPzNpijPw4 | Por que você não sobreviveria a um banquete real Tudor (1530)
+     8.300 |    0.2x |     há 8 meses |   22:25 | JbGxbxJX_rA | Toda a história da Etiópia em 20 minutos
+     5.100 |    0.1x |     há 7 meses |   24:38 | 1KbCxa5iDwI | Toda a história de como o Irã se tornou um país proibido
+     4.300 |    0.1x |     há 7 meses |   15:39 | LP2g_OnkoPU | O que acontecia com seu corpo quando você ficava doente no mundo medieval
+     2.200 |    0.0x |     há 5 meses |   26:57 | QPjB9b5bfqE | Roma Te Esqueceu: Como Era Sobreviver na Muralha de Adriano
+## Últimos 62 dias, do mais visto ao menos visto (0 longos)
+
+# Durma no Passado | chave=durma-no-passado | id=UClaS3ZlziA22_bwGiMHrBxA | 20,4 mil inscritos | 6 vídeos | lidos=6 (1 páginas) | longos=6 | sem_views=0 | mediana=332.000 (n=2)
+## Em alta (ordenação do YouTube, primeira página)
+## Últimos 62 dias, do mais visto ao menos visto (5 longos)
+     8.800 |    0.0x |      há 6 dias |   45:29 | JMQ8DmZxBcQ | Por Que Ninguém Viajava à NOITE na Idade Média? (Lobos, Ladrões e Escuridão Total)
+     7.000 |    0.0x |      há 9 dias |   47:56 | 6cr4tKHm6Ps | Você Aguentaria Viver no RIO DE JANEIRO do Brasil Imperial? (Luxo na Corte, Caos nas Ruas)
+     2.400 |    0.0x |   há 2 semanas |   40:55 | FjJbsKt_ZxU | COMO ERA SER RICO na IDADE MÉDIA (Luxo Existia, Mas Não Como Você Imagina)
+       541 |    0.0x |      há 3 dias |   55:09 | PwpaE4JRKso | Como Era REALMENTE Ser REI na Idade Média (Ouro, Poder e Nenhuma Noite em Paz)
+       281 |    0.0x |       há 1 dia |   37:30 | c8oBBU4g4Ds | Desde QUANDO o Ser Humano Bebe CAFÉ? (E Por Que Já Foi PROIBIDO)
+
+# E Se Fosse Você? | chave=e-se-fosse-voce | id=UCfPTsEI-IQCKER5BnRjcOkQ | 2,97 mil inscritos | 16 vídeos | lidos=16 (1 páginas) | longos=16 | sem_views=0 | mediana=2.400 (n=6)
+## Em alta (ordenação do YouTube, primeira página)
+   356.000 |  148.3x |   há 2 semanas |    8:41 | INqSZPa2PEI | E Se Você ACORDASSE no Brasil de 1500?
+   111.000 |   46.2x |     há 13 dias |   12:17 | PZ2YvtwQbnY | E Se Você Fosse o Único Homem Numa Ilha de 100 GUERREIRAS Vikings?
+    68.000 |   28.3x |      há 9 dias |   13:34 | AeYfqx6QPOg | VOCÊ FEZ 100 FLEXÕES Por Dia e Isso Aconteceu...
+    65.000 |   27.1x |     há 10 dias |   14:30 | 5PUKJZjh2aU | E Se Você e a Sua Crush Ficassem Presos Numa Sauna?
+    25.000 |   10.4x |      há 3 dias |   16:27 | srZ3skcyXCQ | VOCÊ APRENDEU Todos os Estilos de Luta e isso aconteceu...
+    21.000 |    8.8x |     há 11 dias |   10:43 | FuA8ywQgVMY | PERDIDO Com sua Crush em uma ILHA DESERTA
+    18.000 |    7.5x |      há 8 dias |   14:19 | L-7_dp97kh8 | E se você fosse o ÚNICO HOMEM em um prisão só de mulheres?
+    17.000 |    7.1x |      há 6 dias |   13:36 | s-TJmk3GaCg | Todos os HOMENS e MULHERES foram SEPARADOS
+     3.900 |    1.6x |     há 12 dias |   10:23 | D3bxduicJN4 | E Se Você Tivesse o ULTRA INSTINTO na Vida Real?
+     3.600 |    1.5x |   há 2 semanas |   10:08 | Kiq-je6vpnI | E se VOCÊ tivesse 500 de CARISMA?
+     2.400 |    1.0x |   há 2 semanas |   10:15 | SVFWaD3iSc4 | E Se Você Pudesse Ver Quem REALMENTE Gosta de Você?
+     2.000 |    0.8x |      há 2 dias |   12:07 | 4X7xq-AYxSs | Sua CRUSH Ficou Presa com VOCÊ Numa FONTE TERMAL
+     1.600 |    0.7x |   há 2 semanas |   11:20 | 4TLPyoyl5VI | E se você voltasse pro 6º ano com todas as suas memórias?
+     1.300 |    0.5x |   há 2 semanas |    8:38 | yr5R0CnACTY | ELE Não consegue MORRER...
+       763 |    0.3x |   há 2 semanas |    9:18 | wRNg0BU_0-c | E se você GANHASSE na MEGA DA VIRADA?
+       108 |    0.0x |     há 3 horas |   13:54 | kP3bpl5dvbw | Você Ficou 6 MESES SEM CELULAR e SUA CRUSH se Apaixonou
+## Últimos 62 dias, do mais visto ao menos visto (16 longos)
+   356.000 |  148.3x |   há 2 semanas |    8:41 | INqSZPa2PEI | E Se Você ACORDASSE no Brasil de 1500?
+   111.000 |   46.2x |     há 13 dias |   12:17 | PZ2YvtwQbnY | E Se Você Fosse o Único Homem Numa Ilha de 100 GUERREIRAS Vikings?
+    68.000 |   28.3x |      há 9 dias |   13:34 | AeYfqx6QPOg | VOCÊ FEZ 100 FLEXÕES Por Dia e Isso Aconteceu...
+    65.000 |   27.1x |     há 10 dias |   14:30 | 5PUKJZjh2aU | E Se Você e a Sua Crush Ficassem Presos Numa Sauna?
+    25.000 |   10.4x |      há 3 dias |   16:27 | srZ3skcyXCQ | VOCÊ APRENDEU Todos os Estilos de Luta e isso aconteceu...
+    21.000 |    8.8x |     há 11 dias |   10:43 | FuA8ywQgVMY | PERDIDO Com sua Crush em uma ILHA DESERTA
+    18.000 |    7.5x |      há 8 dias |   14:19 | L-7_dp97kh8 | E se você fosse o ÚNICO HOMEM em um prisão só de mulheres?
+    17.000 |    7.1x |      há 6 dias |   13:36 | s-TJmk3GaCg | Todos os HOMENS e MULHERES foram SEPARADOS
+     3.900 |    1.6x |     há 12 dias |   10:23 | D3bxduicJN4 | E Se Você Tivesse o ULTRA INSTINTO na Vida Real?
+     3.600 |    1.5x |   há 2 semanas |   10:08 | Kiq-je6vpnI | E se VOCÊ tivesse 500 de CARISMA?
+     2.400 |    1.0x |   há 2 semanas |   10:15 | SVFWaD3iSc4 | E Se Você Pudesse Ver Quem REALMENTE Gosta de Você?
+     2.000 |    0.8x |      há 2 dias |   12:07 | 4X7xq-AYxSs | Sua CRUSH Ficou Presa com VOCÊ Numa FONTE TERMAL
+     1.600 |    0.7x |   há 2 semanas |   11:20 | 4TLPyoyl5VI | E se você voltasse pro 6º ano com todas as suas memórias?
+     1.300 |    0.5x |   há 2 semanas |    8:38 | yr5R0CnACTY | ELE Não consegue MORRER...
+       763 |    0.3x |   há 2 semanas |    9:18 | wRNg0BU_0-c | E se você GANHASSE na MEGA DA VIRADA?
+       108 |    0.0x |     há 3 horas |   13:54 | kP3bpl5dvbw | Você Ficou 6 MESES SEM CELULAR e SUA CRUSH se Apaixonou
+
+# ElHistorian | chave=elhistorian | id=UCKg3Gl33YTC5m8PvRVLDqmg | 2,94 mil inscritos | 22 vídeos | lidos=22 (1 páginas) | longos=21 | sem_views=0 | mediana=16.000 (n=7)
+## Em alta (ordenação do YouTube, primeira página)
+   219.000 |   13.7x |   há 3 semanas |   58:26 | LXJI33ijaUQ | Segunda Guerra Mundial: a semana de 1941 que decidiu a guerra?
+    65.000 |    4.1x |   há 2 semanas |   78:37 | 52TY3RdXIaM | IDADE MÉDIA: 1000 ANOS EM 78 MINUTOS
+    17.000 |    1.1x |   há 2 semanas |   34:10 | tI0t5JAS1_A | PESTE NEGRA: a história completa, contada por quem estava lá
+    16.000 |    1.0x |   há 2 semanas |   46:51 | 6ex1QYgjoXk | GUERRA FRIA: as noites em que o mundo quase acabou
+    10.000 |    0.6x |     há 11 dias |   67:07 | ME54iiohPsw | GUERRA DO PARAGUAI: a história completa, do primeiro navio ao último
+    10.000 |    0.6x |     há 13 dias |   53:56 | JcEhYOJNcAo | AS CRUZADAS: 200 anos de guerra por Jerusalém, do começo ao fim
+     9.100 |    0.6x |   há 2 semanas |   46:37 | QAxkrR353As | NAPOLEÃO: a história completa do imperador que conquistou a Europa
+     8.300 |    0.5x |      há 6 dias |   61:05 | V9T6UaZhocU | HISTÓRIA DO BRASIL: a história completa, de 1500 a 1988
+     5.300 |    0.3x |     há 10 dias |   80:06 | V-PCtnDdh5Q | A VERDADE SOBRE O TITANIC: a história completa, do estaleiro ao fundo do mar
+     5.200 |    0.3x |   há 2 semanas |   46:38 | SlPk8O6eHMI | QUEM FOI HITLER antes do poder: a história completa
+     4.400 |    0.3x |      há 4 dias |   73:09 | 662_ZrAYvio | QUEM FOI STALIN: a história completa
+     4.400 |    0.3x |     há 12 dias |   88:53 | rBrlwEU0cXk | Primeira Guerra Mundial: a história completa — do Natal de 1914 a Versalhes
+     2.400 |    0.1x |      há 9 dias |   76:54 | tXsCzvhm7WU | HIROSHIMA E NAGASAKI: 43 segundos que mudaram o mundo — a história completa
+     2.000 |    0.1x |     há 13 dias |   46:53 | pJdAwru5Qdk | IMPÉRIO MONGOL: a história completa, de Gengis Cã ao último cã
+     1.700 |    0.1x |   há 2 semanas |   46:21 | OI7oUOZbpL8 | EGITO ANTIGO: a história completa, de Narmer a Cleópatra
+     1.600 |    0.1x |      há 7 dias |   88:09 | gbXlH_2zAIE | REVOLUÇÃO FRANCESA: a história completa — e o que ela mudou no Brasil
+     1.300 |    0.1x |       há 1 dia |   46:08 | 00ob1C0xUpA | CHERNOBYL: por que desligar o reator acelerou o desastre?
+       634 |    0.0x |      há 3 dias |   49:49 | BVwD_sPmXqU | JÚLIO CÉSAR: como seu assassinato abriu caminho para Augusto
+       543 |    0.0x |      há 3 dias |   80:51 | kA7Z52PeEhI | GUERRA DE CANUDOS: por que a República enviou quatro expedições?
+       499 |    0.0x |      há 2 dias |   51:32 | Me80s2xTEhY | Como se vivia nas ruínas de Berlim depois da Segunda Guerra Mundial?
+## Últimos 62 dias, do mais visto ao menos visto (21 longos)
+   219.000 |   13.7x |   há 3 semanas |   58:26 | LXJI33ijaUQ | Segunda Guerra Mundial: a semana de 1941 que decidiu a guerra?
+    65.000 |    4.1x |   há 2 semanas |   78:37 | 52TY3RdXIaM | IDADE MÉDIA: 1000 ANOS EM 78 MINUTOS
+    17.000 |    1.1x |   há 2 semanas |   34:10 | tI0t5JAS1_A | PESTE NEGRA: a história completa, contada por quem estava lá
+    16.000 |    1.0x |   há 2 semanas |   46:51 | 6ex1QYgjoXk | GUERRA FRIA: as noites em que o mundo quase acabou
+    10.000 |    0.6x |     há 11 dias |   67:07 | ME54iiohPsw | GUERRA DO PARAGUAI: a história completa, do primeiro navio ao último
+    10.000 |    0.6x |     há 13 dias |   53:56 | JcEhYOJNcAo | AS CRUZADAS: 200 anos de guerra por Jerusalém, do começo ao fim
+     9.100 |    0.6x |   há 2 semanas |   46:37 | QAxkrR353As | NAPOLEÃO: a história completa do imperador que conquistou a Europa
+     8.300 |    0.5x |      há 6 dias |   61:05 | V9T6UaZhocU | HISTÓRIA DO BRASIL: a história completa, de 1500 a 1988
+     5.300 |    0.3x |     há 10 dias |   80:06 | V-PCtnDdh5Q | A VERDADE SOBRE O TITANIC: a história completa, do estaleiro ao fundo do mar
+     5.200 |    0.3x |   há 2 semanas |   46:38 | SlPk8O6eHMI | QUEM FOI HITLER antes do poder: a história completa
+     4.400 |    0.3x |      há 4 dias |   73:09 | 662_ZrAYvio | QUEM FOI STALIN: a história completa
+     4.400 |    0.3x |     há 12 dias |   88:53 | rBrlwEU0cXk | Primeira Guerra Mundial: a história completa — do Natal de 1914 a Versalhes
+     2.400 |    0.1x |      há 9 dias |   76:54 | tXsCzvhm7WU | HIROSHIMA E NAGASAKI: 43 segundos que mudaram o mundo — a história completa
+     2.000 |    0.1x |     há 13 dias |   46:53 | pJdAwru5Qdk | IMPÉRIO MONGOL: a história completa, de Gengis Cã ao último cã
+     1.700 |    0.1x |   há 2 semanas |   46:21 | OI7oUOZbpL8 | EGITO ANTIGO: a história completa, de Narmer a Cleópatra
+     1.600 |    0.1x |      há 7 dias |   88:09 | gbXlH_2zAIE | REVOLUÇÃO FRANCESA: a história completa — e o que ela mudou no Brasil
+     1.300 |    0.1x |       há 1 dia |   46:08 | 00ob1C0xUpA | CHERNOBYL: por que desligar o reator acelerou o desastre?
+       634 |    0.0x |      há 3 dias |   49:49 | BVwD_sPmXqU | JÚLIO CÉSAR: como seu assassinato abriu caminho para Augusto
+       543 |    0.0x |      há 3 dias |   80:51 | kA7Z52PeEhI | GUERRA DE CANUDOS: por que a República enviou quatro expedições?
+       499 |    0.0x |      há 2 dias |   51:32 | Me80s2xTEhY | Como se vivia nas ruínas de Berlim depois da Segunda Guerra Mundial?
+
+# Era Esquecida do Brasil | chave=era-esquecida-do-brasil | id=UCIOawG5h_mpoOGYf8q3HnUg | 7,31 mil inscritos | 57 vídeos | lidos=57 (2 páginas) | longos=57 | sem_views=0 | mediana=650 (n=55)
+## Em alta (ordenação do YouTube, primeira página)
+ 1.200.000 | 1846.2x |     há 2 meses |   15:34 | 540WYF6EKJE | Como Era Viver no Brasil Durante a Ditadura Militar (1964–1985) Rotina, Repressão e Segredos
+   121.000 |  186.2x |     há 3 meses |   19:35 | UmG110rOieg | Como Foi a Morte de Santos Dumont  Os Últimos Dias do Pai da Aviação e o Mistério da Tragédia
+    24.000 |   36.9x |     há 7 meses |   16:33 | bRbXir-A4mY | Como Era Viver no Brasil Pré-Colonial (antes de 1500) Aldeias, Adaptação e Mistérios
+     2.200 |    3.4x |     há 4 meses |   17:29 | uIiFT9YtgN8 | São Paulo Colonial Roças, Taipas e Casas de Tropeiro nos Anos 1700
+     1.800 |    2.8x |     há 7 meses |   21:29 | KXmS-63gxxc | Assim Era um Dia no Brasil Colonial | 1600 | A Rotina Real que Ninguém Imagina
+     1.500 |    2.3x |     há 2 meses |   18:21 | ltiV4uKaBaY | Como Era Viver no Brasil Imperial (1822–1889) Riqueza, Escravidão e Vida Cotidiana
+     1.400 |    2.2x |       há 1 mês |   20:00 | gTXZClbSIx8 | Como Era Viver no Brasil Durante a República Populista (1946–1964) Rotina, Política e Transformações
+     1.300 |    2.0x |       há 1 mês |   15:00 | MCrGND_UkzQ | O Que Comiam os Escravizados no Brasil Império A Realidade da Alimentação
+     1.300 |    2.0x |       há 1 mês |   18:36 | 9tDnWHpkPhY | Como Era Viver no Brasil nos Anos 1980 Crise, Medo e Segredos de Uma Geração
+     1.200 |    1.8x |       há 1 mês |   19:09 | 2-pp29e23b8 | Como Era Viver no Brasil Durante a República Velha (1889–1930) Poder, Pobreza e Mistérios
+     1.100 |    1.7x |     há 7 meses |   32:57 | jIqhCsl5eB8 | Brasil na Era Vargas: Casas, Ruas e Rotina da População
+     1.100 |    1.7x |     há 7 meses |   20:01 | XtDr8pPhv7I | Assim Era a Vida no Brasil Colonial | 1600 | O Dia a Dia Brutal nas Primeiras Vilas
+     1.100 |    1.7x |     há 2 meses |   14:26 | StSExJW87-k | Como Foi a Morte de Maria Bonita  O Ataque que Mudou a História do Cangaço
+       980 |    1.5x |     há 2 meses |   22:14 | o-kLp9oSZj4 | Como Era Viver no Brasil Colonial (1500–1822) Trabalho, Escravidão e Segredos
+       964 |    1.5x |     há 6 meses |   19:16 | HgqsBFjRpYE | Como Era Dormir no Brasil Colonial
+       959 |    1.5x |       há 1 mês |   20:20 | gOeIdT3C54g | Como Era Viver no Brasil nos Anos 1950 Costumes, Trabalho e Uma Vida Muito Diferente
+       899 |    1.4x |     há 3 meses |   14:10 | RvHV-EbCWtk | Como Foi a Morte de Getúlio Vargas  O Suicídio que Mudou a História do Brasil
+       849 |    1.3x |     há 2 meses |   14:49 | LjdyTyz5qUE | Como Foi a Morte de Ayrton Senna — O Acidente, o Resgate e Seus Últimos Momentos
+       851 |    1.3x |     há 8 meses |   17:45 | lQ6pdh47EPU | Brasil Colonial: Engenhos, Casas e Vilas nos Anos 1600
+       825 |    1.3x |     há 7 meses |   14:49 | ZEfDcGqC0RU | Como Era as casas no Brasil Colonial de 1600?
+## Últimos 62 dias, do mais visto ao menos visto (23 longos)
+ 1.200.000 | 1846.2x |     há 2 meses |   15:34 | 540WYF6EKJE | Como Era Viver no Brasil Durante a Ditadura Militar (1964–1985) Rotina, Repressão e Segredos
+     1.500 |    2.3x |     há 2 meses |   18:21 | ltiV4uKaBaY | Como Era Viver no Brasil Imperial (1822–1889) Riqueza, Escravidão e Vida Cotidiana
+     1.400 |    2.2x |       há 1 mês |   20:00 | gTXZClbSIx8 | Como Era Viver no Brasil Durante a República Populista (1946–1964) Rotina, Política e Transformações
+     1.300 |    2.0x |       há 1 mês |   15:00 | MCrGND_UkzQ | O Que Comiam os Escravizados no Brasil Império A Realidade da Alimentação
+     1.300 |    2.0x |       há 1 mês |   18:36 | 9tDnWHpkPhY | Como Era Viver no Brasil nos Anos 1980 Crise, Medo e Segredos de Uma Geração
+     1.200 |    1.8x |       há 1 mês |   19:09 | 2-pp29e23b8 | Como Era Viver no Brasil Durante a República Velha (1889–1930) Poder, Pobreza e Mistérios
+     1.100 |    1.7x |     há 2 meses |   14:26 | StSExJW87-k | Como Foi a Morte de Maria Bonita  O Ataque que Mudou a História do Cangaço
+       980 |    1.5x |     há 2 meses |   22:14 | o-kLp9oSZj4 | Como Era Viver no Brasil Colonial (1500–1822) Trabalho, Escravidão e Segredos
+       959 |    1.5x |       há 1 mês |   20:20 | gOeIdT3C54g | Como Era Viver no Brasil nos Anos 1950 Costumes, Trabalho e Uma Vida Muito Diferente
+       849 |    1.3x |     há 2 meses |   14:49 | LjdyTyz5qUE | Como Foi a Morte de Ayrton Senna — O Acidente, o Resgate e Seus Últimos Momentos
+       684 |    1.1x |     há 2 meses |   16:10 | XtQfo3vjph8 | Como Foi a Morte de Anita Garibaldi  A Fuga, a Guerra e a Tragédia no Sul do Brasil
+       662 |    1.0x |     há 2 meses |   13:22 | cC9-Z-sKNrA | O Último Voo de Santos Dumont — A História Que Poucos Conhecem
+       633 |    1.0x |     há 2 meses |   13:09 | 11-2QN4F2qQ | Como Foi a Morte de Tiradentes  A Conspiração, a Prisão e a Execução que Marcou o Brasil
+       462 |    0.7x |   há 2 semanas |   19:10 | aKkCkTchAbo | Ditadura Militar vs. República Populista Segredos da Vida Cotidiana Comparada
+       440 |    0.7x |     há 2 meses |   13:04 | NHU9q2jzE4A | Como Foi a Morte de Antônio Conselheiro  O Cerco de Canudos e o Fim da Resistência
+       382 |    0.6x |     há 2 meses |   10:36 | sZR9Ok4gXUE | O Lado Sombrio da Vida de Santos Dumont
+       371 |    0.6x |   há 2 semanas |   17:47 | mbl7Giodf0k | Como Era Dormir no Brasil Colonial Camas, Quartos e a Rotina Durante a Noite
+       274 |    0.4x |   há 3 semanas |   17:22 | Bh7pQYyh_Xo | Como Era Ser Mulher no Brasil da República Velha Desafios, Trabalho e Cotidiano
+       250 |    0.4x |     há 2 meses |   12:55 | wk6rVWRGGLw | Por Que Santos Dumont Desistiu da Aviação
+       168 |    0.3x |     há 2 meses |   13:33 | E7zE0CgVkgo | Santos Dumont Contra os Irmãos Wright — Quem Inventou o Avião?
+
+# ESCURIDÃO MEDIEVAL | chave=escuridao-medieval | id=UCdZXDlfwZP1NBk8URS7a2JQ | 6,62 mil inscritos | 58 vídeos | lidos=58 (2 páginas) | longos=57 | sem_views=1 | mediana=992 (n=57)
+## Em alta (ordenação do YouTube, primeira página)
+   212.000 |  213.7x |     há 7 meses |   31:20 | MA_UUATG-0E | COMO A CARNE MEDIEVAL DURAVA ANOS ENQUANTO O BACON MODERNO ESTRAGA RÁPIDO
+   105.000 |  105.8x |     há 9 meses |   43:22 | dd-ra43KkCw | COMO A GENTE DORMIA NA IDADE MÉDIA A -50°C GRAUS SEM MORRER DE FRIO
+    26.000 |   26.2x |     há 8 meses |   37:51 | lRpJVmBSfRk | O SEGREDO DO PÃO MEDIEVAL QUE O PÃO MODERNO PERDEU
+    26.000 |   26.2x |     há 8 meses |   40:01 | dniLFTegnrQ | Como Bandidos Medievais Sobreviviam aos Invernos Mortais nas Florestas
+    23.000 |   23.2x |     há 7 meses |   30:14 | hI68Zo6Uu5c | 15 INVENÇÕES MEDIEVAIS PROIBIDAS QUE CIENTISTAS MODERNOS CHAMAM DE GENIAIS
+    22.000 |   22.2x |     há 8 meses |   33:16 | mbP0AgpmhCQ | 12 TECNOLOGIAS INCRÍVEIS DOS ROMANOS QUE FUNCIONAVAM SEM ELETRICIDADE E FORAM ESQUECIDAS
+    13.000 |   13.1x |     há 8 meses |   56:28 | fE_NgBzCLaQ | POR QUE VOCÊ NÃO SOBREVIVERIA NEM 24 HORAS NA IDADE MÉDIA
+    10.000 |   10.1x |     há 8 meses |   40:02 | ZolSmHwHAak | COMO ROMA TRANSFORMAVA HOMENS COMUNS EM SOLDADOS INCANSÁVEIS
+     9.600 |    9.7x |     há 7 meses |   36:37 | rVySO5CLPaA | OS 12 GUERREIROS MAIS TEMIDOS QUE A HISTÓRIA JÁ VIU
+     8.400 |    8.5x |     há 8 meses |   31:41 | Lhecpm89by8 | COMO REIS MEDIEVAIS CONSTRUÍAM CASTELOS COLOSSAIS DO NADA
+     8.200 |    8.3x |     há 7 meses |   40:24 | _KML0qbznNQ | 15 ALIMENTOS DA IDADE MÉDIA QUE NUNCA ESTRAGAVAM E ERAM TESOUROS DOS CAMPONESES
+     8.200 |    8.3x |     há 7 meses |   31:36 | 7lhoo_FIg3M | O QUE REALMENTE ACONTECEU COM A METADE DESAPARECIDA DO COLISEU? O MISTÉRIO DA IDADE MÉDIA
+     7.700 |    7.8x |     há 7 meses |   35:52 | L0EEpZYX02E | 10 ARMAS PROIBIDAS QUE GUERREIROS MEDIEVAIS USARAM MESMO ASSIM EM BATALHA
+     7.500 |    7.6x |     há 7 meses |   29:05 | Sh7mYQTbbQk | 10 Animais Que Camponeses da Idade Média Criavam em Apenas Um Pequeno Sítio
+     6.700 |    6.8x |     há 9 meses |   29:07 | H81x6m8tDIs | COMO OS ROMANOS CRIARAM CAMINHOS QUE SÃO USADOS ATÉ HOJE 2.000 ANOS DEPOIS
+     6.300 |    6.4x |     há 7 meses |   38:41 | ZvEmFQtwtSA | O CONHECIMENTO SOBRE MADEIRA QUE OS CONSTRUTORES MEDIEVAIS TINHAM E NÓS PERDEMOS
+     5.600 |    5.6x |     há 7 meses |   39:49 | ZRfrQDdiLx4 | 15 RECEITAS MEDIEVAIS BARATAS QUE O TEMPO ESQUECEU… MAS QUE MERECEM VOLTAR
+     5.200 |    5.2x |     há 8 meses |   31:35 | XPQ_JkeSMHs | 20  TÉCNICAS DE CONSTRUÇÃO MEDIEVAIS QUE FORAM PROIBIDAS... E QUE HOJE IMPRESSIONAM OS CIENTISTAS
+     4.500 |    4.5x |     há 7 meses |   37:36 | UkfqvRjHCnc | POR QUE O FERRO MEDIEVAL DURAVA SÉCULOS ENQUANTO O MODERNO ENFERRUJA EM 2 ANOS
+     4.400 |    4.4x |     há 7 meses |   38:47 | h3x0Y2luzZQ | 7 MITOS SOBRE CERCOS MEDIEVAIS QUE OS FILMES FAZEM VOCÊ ACREDITAR
+## Últimos 62 dias, do mais visto ao menos visto (0 longos)
+
+# ESPELHO DA MENTE | chave=espelho-da-mente | id=UCZcVv4p2qgyvXCLh7HbY2Xg | 293 mil inscritos | 331 vídeos | lidos=90 (3 páginas) | longos=89 | sem_views=1 | mediana=31.000 (n=80)
+## Em alta (ordenação do YouTube, primeira página)
+## Últimos 62 dias, do mais visto ao menos visto (48 longos)
+   368.000 |   11.9x |       há 1 mês |   24:20 | 51t2DH2JE48 | Como sobreviver em um mundo que não joga limpo - Maquiavel
+   265.000 |    8.5x |     há 2 meses |   21:02 | fFkYiI85GTo | A mentalidade que faz qualquer coisa dar certo
+   173.000 |    5.6x |     há 2 meses |   23:22 | bxPXPvNS8tw | A Arte de se Manter Calmo Enquanto o Mundo Desmorona
+   169.000 |    5.5x |       há 1 mês |   23:47 | _Fac8sVRHdM | Por Que Homens Perigosos Nunca Reagem?
+   144.000 |    4.6x |     há 2 meses |   22:18 | vCDBj2C9xGw | O Segredo Psicológico do Homem que Não Teme Nada
+    83.000 |    2.7x |       há 1 mês |   23:17 | pwqdk6NaeR8 | A mentalidade que faz você aproveitar a vida novamente — Carl Jung
+    83.000 |    2.7x |     há 2 meses |   22:59 | -ZSBMfNPZQs | 10 Sinais de que você não é normal — (você é raro)
+    83.000 |    2.7x |     há 2 meses |   21:04 | arb7R-oX3M4 | O Perigo de Decidir Sua Vida na Solidão da Madrugada
+    77.000 |    2.5x |       há 1 mês |   23:35 | NQze9xc2Zvs | Tem algo estranho acontecendo com o Mundo e Você já percebeu
+    76.000 |    2.5x |   há 4 semanas |   21:57 | iU2hC2xsngc | Finja ser comum. Observe tudo. Vença em silêncio.
+    74.000 |    2.4x |   há 3 semanas |   23:11 | QzpZDmwqYQE | Kakistocracia - Porque somos governados pelos piores?
+    74.000 |    2.4x |   há 3 semanas |   21:39 | eIr4YmgIZRQ | A habilidade mais importante que um homem pode desenvolver
+    61.000 |    2.0x |       há 1 mês |   23:04 | cp3MhuO4trc | Não Seja Agradável, Seja Inegável – Maquiavel
+    55.000 |    1.8x |     há 2 meses |   25:28 | oJerD6u_WKU | Nem todo sentimento merece sua atenção – Carl Jung
+    54.000 |    1.7x |     há 2 meses |   23:07 | 0EYieUQkqzA | O Segredo da Transformação Silenciosa | Carl Jung
+    50.000 |    1.6x |     há 13 dias |   22:32 | duyVJRrEi1Q | O nível mais alto que um ser humano pode alcançar
+    50.000 |    1.6x |       há 1 mês |   26:12 | szAannQQRI8 | Você mudou, aja como tal — Carl Jung
+    45.000 |    1.5x |       há 1 mês |   25:59 | opY6Li0ezzs | O Cansaço de Debater com Quem Já Decidiu Não Entender
+    43.000 |    1.4x |   há 2 semanas |   21:57 | QErVKIXTQWA | Não mendigue atenção. Imponha presença. | Maquiavel
+    41.000 |    1.3x |     há 2 meses |   22:31 | k05hfPYr1Kg | Descubra o Poder que Só Nasce na Solidão — Maquiavel
+
+# Filosofatos | chave=filosofatos | id=UCJTwI-poPqq46asRTpdbXWQ | 484 mil inscritos | 268 vídeos | lidos=90 (3 páginas) | longos=82 | sem_views=8 | mediana=152.000 (n=77)
+## Em alta (ordenação do YouTube, primeira página)
+## Últimos 62 dias, do mais visto ao menos visto (37 longos)
+   656.000 |    4.3x |   há 2 semanas |   21:31 | sA9g6D8OYiA | A Geração Z é a primeira geração sem sentido (pra ouvir enquanto faz outra coisa)
+   508.000 |    3.3x |     há 2 meses |   20:49 | P7YLVLjUVu0 | A psicologia das pessoas que não postam fotos nas redes sociais (pra ouvir enquanto faz outra coias)
+   393.000 |    2.6x |     há 2 meses |   22:45 | _wkpaPhYaLU | Como se fabrica um fascista? (pra ouvir enquanto faz outra coisa)
+   373.000 |    2.5x |       há 1 mês |   21:00 | LqK6INtUDos | O choque de não correr atrás de nada (pra ouvir enquanto faz outra coisa)
+   326.000 |    2.1x |       há 1 mês |   22:30 | h_tEk0JrtRQ | As Piores Consequências de Perseguir Atenção Afeto e Carinho
+   289.000 |    1.9x |       há 1 mês |   24:11 | aAGrjUEChgM | Eu li o Manifesto Comunista pra você não precisar
+   260.000 |    1.7x |   há 2 semanas |   25:08 | Lv0nbHH1JTc | COMO MUDAR (RAPIDO) DE VIDA DA NOITE PRO DIA
+   243.000 |    1.6x |       há 1 mês |   20:05 | 7dx3H8YmB8c | Marco Aurélio: como pensar com clareza e por que quase ninguém consegue?
+   239.000 |    1.6x |       há 1 mês |   23:45 | r5JSeYAveiw | Um anime que te ensina como fazer as pazes com o PASSADO (pra ouvir enquanto faz outra coisa)
+   230.000 |    1.5x |     há 2 meses |   23:40 | 4YDCskeIGKM | O Homem Mais Odiado da História Estava Certo (pra ouvir enquanto faz outra coisa)
+   216.000 |    1.4x |     há 2 meses |   21:36 | NhryejxJHNs | Estar Perdido Agora É a Sua Maior Vantagem
+   190.000 |    1.2x |       há 1 mês |   20:51 | ipuIH4QCM5o | Quem decide quem é louco? (pra ouvir enquanto faz outra coisa)
+   187.000 |    1.2x |   há 3 semanas |   18:38 | Ip7cLqMQzX4 | por que algumas pessoas não comemoram aniversário? (pra ouvir enquanto faz outra coisa)
+   180.000 |    1.2x |       há 1 mês |  148:04 | DdRaxATOsZk | Os principais sistemas de pensamento que moldaram a filosofia  (pra ouvir enquanto faz outra coisa)
+   173.000 |    1.1x |       há 1 mês |   19:56 | USCP9xpQ4y8 | A Psicologia Do Dinheiro em 20 Minutos | (pra ouvir enquanto faz outra coisa)
+   170.000 |    1.1x |       há 1 mês |   21:35 | KD4RmffPRgU | A pessoa que você mais odeia é você virado ao contrário (pra ouvir enquanto faz outra coisa)
+   167.000 |    1.1x |       há 1 mês |   20:27 | 3J2-9BoOQiY | Se te afeta, você pode proibir? (pra ouvir enquanto faz outra coisa)
+   161.000 |    1.1x |       há 1 mês |   20:48 | pADMQZ1hJXQ | A parte de você que você finge que não existe — Carl Jungg
+   160.000 |    1.1x |     há 2 meses |   21:04 | J1lHxNMxTbQ | Produtividade: a doença que você chama de virtude (pra ouvir enquanto faz outra coisa)
+   152.000 |    1.0x |     há 2 meses |   23:42 | x5OYtuxX8Oc | Immanuel Kant : A filosofia completa sobre a razão (pra ouvir enquanto faz outra coisa)
+
+# Godelino | chave=godelino | id=UC2anG0FQjQyhif82El_sS9g | 1,74 mil inscritos | 21 vídeos | lidos=10 (1 páginas) | longos=10 | sem_views=0 | mediana=36.000 (n=4)
+## Em alta (ordenação do YouTube, primeira página)
+   129.000 |    3.6x |   há 2 semanas |   17:19 | gBHPvH1KCfM | Por que era HORRÍVEL ser CONCUBINA na China (e morrer com o imperador)
+    44.000 |    1.2x |     há 10 dias |   12:29 | kiprbjdLIeE | Por que era HORRÍVEL ser uma menina VENDIDA (na China antiga)
+    43.000 |    1.2x |      há 4 dias |   12:55 | IfHE0LHvpxw | Por que era HORRÍVEL ter os pés QUEBRADOS (na China antiga)
+    36.000 |    1.0x |   há 2 semanas |   18:43 | 9RJLfR180hE | Por que era HORRÍVEL ser uma esposa ALUGADA (na China antiga)
+    31.000 |    0.9x |       há 1 dia |   15:55 | _ZpqHU1LDY4 | Por que era HORRÍVEL ser criada para casar com o IRMÃO (na China antiga)
+    23.000 |    0.6x |      há 6 dias |   10:35 | 8WG-Md53M4I | Por que era HORRÍVEL amamentar o filho do IMPERADOR (na China antiga)
+    13.000 |    0.4x |   há 2 semanas |   15:38 | 7buaNM_oheM | Por que era HORRÍVEL ser um EUNUCO (eles guardavam uma parte do corpo num POTE)
+    11.000 |    0.3x |     há 12 dias |   12:14 | 5UzjWphCHss | Por que era HORRIVEL ser esposa de um MORTO
+     1.500 |    0.0x |   há 2 semanas |   13:24 | LkEXapvcWOk | Você Morreu no Japão: 10 Julgamentos e 8 Andares de Inferno
+     1.200 |    0.0x |     há 11 dias |   12:28 | rj6LEeoY1IE | Você Morreu no México Antigo: 9 Níveis de Inferno em 4 Anos
+## Últimos 62 dias, do mais visto ao menos visto (10 longos)
+   129.000 |    3.6x |   há 2 semanas |   17:19 | gBHPvH1KCfM | Por que era HORRÍVEL ser CONCUBINA na China (e morrer com o imperador)
+    44.000 |    1.2x |     há 10 dias |   12:29 | kiprbjdLIeE | Por que era HORRÍVEL ser uma menina VENDIDA (na China antiga)
+    43.000 |    1.2x |      há 4 dias |   12:55 | IfHE0LHvpxw | Por que era HORRÍVEL ter os pés QUEBRADOS (na China antiga)
+    36.000 |    1.0x |   há 2 semanas |   18:43 | 9RJLfR180hE | Por que era HORRÍVEL ser uma esposa ALUGADA (na China antiga)
+    31.000 |    0.9x |       há 1 dia |   15:55 | _ZpqHU1LDY4 | Por que era HORRÍVEL ser criada para casar com o IRMÃO (na China antiga)
+    23.000 |    0.6x |      há 6 dias |   10:35 | 8WG-Md53M4I | Por que era HORRÍVEL amamentar o filho do IMPERADOR (na China antiga)
+    13.000 |    0.4x |   há 2 semanas |   15:38 | 7buaNM_oheM | Por que era HORRÍVEL ser um EUNUCO (eles guardavam uma parte do corpo num POTE)
+    11.000 |    0.3x |     há 12 dias |   12:14 | 5UzjWphCHss | Por que era HORRIVEL ser esposa de um MORTO
+     1.500 |    0.0x |   há 2 semanas |   13:24 | LkEXapvcWOk | Você Morreu no Japão: 10 Julgamentos e 8 Andares de Inferno
+     1.200 |    0.0x |     há 11 dias |   12:28 | rj6LEeoY1IE | Você Morreu no México Antigo: 9 Níveis de Inferno em 4 Anos
+
+# Histórias Atemporais | chave=historias-atemporais | id=UC8Q97bRXTh0y-h4TDBDctrA | 267 inscritos | 16 vídeos | lidos=11 (1 páginas) | longos=10 | sem_views=1 | mediana=4.800 (n=6)
+## Em alta (ordenação do YouTube, primeira página)
+    35.000 |    7.3x |   há 4 semanas |    9:18 | LRz8hfvLnlQ | Como Era Viver no Brasil Durante a Ditadura Militar?
+     5.300 |    1.1x |   há 4 semanas |   12:05 | Hjw5Y4Mj9Tk | Quando os Humanos Antigos Começaram a Beber Álcool?
+     4.800 |    1.0x |   há 3 semanas |    9:47 | 922YniJzWUY | Como os Humanos da Pré-História Mantinham Seus Filhos Vivos?
+     2.200 |    0.5x |      há 7 dias |    9:53 | kfL_U0NXjhE | Por que os humanos antigos passaram de negros para brancos?
+ sem views |       - |   há 2 semanas |    9:54 | TRWEGgmSpoE | Como as mulheres da antiguidade lidavam com a menstruação?
+       474 |    0.1x |   há 3 semanas |   11:09 | q2agTkki4YI | O que os humanos antigos faziam o dia todo?
+       217 |    0.0x |   há 3 semanas |   14:59 | 3Ntnh619308 | Por que os Humanos Fazem Amor Apenas por Prazer?
+       208 |    0.0x |    há 20 horas |   16:02 | zBHPQyIHFPo | Quanto Tempo Você Sobreviveria em Cada Era da Terra?
+       106 |    0.0x |      há 5 dias |   12:32 | pxJs8TrIXU8 | Quando os Humanos Antigos Começaram a FUMAR?
+        39 |    0.0x |   há 2 semanas |    9:51 | 4kGnYAO01xs | Por que os predadores selvagens nunca atacam humanos adormecidos?
+        22 |    0.0x |      há 9 dias |    9:58 | vgcDEkG4Mqg | Como os Humanos Foram Parar no Brasil?
+## Últimos 62 dias, do mais visto ao menos visto (10 longos)
+    35.000 |    7.3x |   há 4 semanas |    9:18 | LRz8hfvLnlQ | Como Era Viver no Brasil Durante a Ditadura Militar?
+     5.300 |    1.1x |   há 4 semanas |   12:05 | Hjw5Y4Mj9Tk | Quando os Humanos Antigos Começaram a Beber Álcool?
+     4.800 |    1.0x |   há 3 semanas |    9:47 | 922YniJzWUY | Como os Humanos da Pré-História Mantinham Seus Filhos Vivos?
+     2.200 |    0.5x |      há 7 dias |    9:53 | kfL_U0NXjhE | Por que os humanos antigos passaram de negros para brancos?
+       474 |    0.1x |   há 3 semanas |   11:09 | q2agTkki4YI | O que os humanos antigos faziam o dia todo?
+       217 |    0.0x |   há 3 semanas |   14:59 | 3Ntnh619308 | Por que os Humanos Fazem Amor Apenas por Prazer?
+       208 |    0.0x |    há 20 horas |   16:02 | zBHPQyIHFPo | Quanto Tempo Você Sobreviveria em Cada Era da Terra?
+       106 |    0.0x |      há 5 dias |   12:32 | pxJs8TrIXU8 | Quando os Humanos Antigos Começaram a FUMAR?
+        39 |    0.0x |   há 2 semanas |    9:51 | 4kGnYAO01xs | Por que os predadores selvagens nunca atacam humanos adormecidos?
+        22 |    0.0x |      há 9 dias |    9:58 | vgcDEkG4Mqg | Como os Humanos Foram Parar no Brasil?
+
+# Histórias da Antiguidade | chave=historias-da-antiguidade | id=UCYQHlva_Jq_zmSVfcvZiU3Q | 84 inscritos | 16 vídeos | lidos=13 (1 páginas) | longos=13 | sem_views=0 | mediana=155 (n=10)
+## Em alta (ordenação do YouTube, primeira página)
+     7.300 |   47.1x |   há 4 semanas |   27:15 | bH_tCmyl8gU | Como Era a Noite na Idade Média? A Escuridão Escondia uma Realidade Assustadora
+     7.000 |   45.2x |   há 2 semanas |   50:55 | GpaxpwY0Yfw | A Estação da Morte: O Terror do Inverno Medieval
+       327 |    2.1x |   há 4 semanas |   17:45 | 4jOBDMhTj3Q | Por Que Dormir na Idade Média Podia Te Matar
+       222 |    1.4x |      há 7 dias |   10:35 | Hz57p9AUVPo | O Que Acontecia Dentro dos Castelos Quando o Inverno Medieval Chegava
+       207 |    1.3x |     há 12 dias |   14:58 | 4fG5YhGldVE | Ratos, Lama e Peste: O cotidiano brutal da Europa no ano de 1352.
+       163 |    1.1x |   há 3 semanas |   15:00 | QfXi_abqO34 | Como Era a VERDADEIRA Roma Antiga
+       155 |    1.0x |   há 2 semanas |   16:21 | P19gQYy-jE4 | O Ano em que o Sol Apagou (E o Mundo Virou um Inferno) 536 d.C
+       136 |    0.9x |   há 3 semanas |   22:02 | YmtL4FeIpD8 | Por Que os Camponeses Dormiam com Animais na Mesma Cama?
+       132 |    0.9x |   há 3 semanas |   29:21 | KWA3q-4Ixtw | COMO REALMENTE ERA A CASA DE UM CAMPONES NA IDADE MÉDIA
+        95 |    0.6x |   há 4 semanas |   16:01 | DXVZwAMB6LU | 1346: O Ano em Que a Peste Negra Começou a Mudar a História da Humanidade
+        60 |    0.4x |      há 2 dias |   12:42 | 0qC-NLyjv3U | Como era sobreviver a um dia comum na Londres Medieval
+        28 |    0.2x |   há 2 semanas |   10:37 | yO7q8DgQlrU | Como Era Sobreviver ao FRIO EXTREMO em 20.000 a.C.
+        19 |    0.1x |   há 4 semanas |   17:32 | m8qeTM6KRbk | A Verdadeira História dos Vikings: O Terror que Redesenhou o Mapa da Europa
+## Últimos 62 dias, do mais visto ao menos visto (13 longos)
+     7.300 |   47.1x |   há 4 semanas |   27:15 | bH_tCmyl8gU | Como Era a Noite na Idade Média? A Escuridão Escondia uma Realidade Assustadora
+     7.000 |   45.2x |   há 2 semanas |   50:55 | GpaxpwY0Yfw | A Estação da Morte: O Terror do Inverno Medieval
+       327 |    2.1x |   há 4 semanas |   17:45 | 4jOBDMhTj3Q | Por Que Dormir na Idade Média Podia Te Matar
+       222 |    1.4x |      há 7 dias |   10:35 | Hz57p9AUVPo | O Que Acontecia Dentro dos Castelos Quando o Inverno Medieval Chegava
+       207 |    1.3x |     há 12 dias |   14:58 | 4fG5YhGldVE | Ratos, Lama e Peste: O cotidiano brutal da Europa no ano de 1352.
+       163 |    1.1x |   há 3 semanas |   15:00 | QfXi_abqO34 | Como Era a VERDADEIRA Roma Antiga
+       155 |    1.0x |   há 2 semanas |   16:21 | P19gQYy-jE4 | O Ano em que o Sol Apagou (E o Mundo Virou um Inferno) 536 d.C
+       136 |    0.9x |   há 3 semanas |   22:02 | YmtL4FeIpD8 | Por Que os Camponeses Dormiam com Animais na Mesma Cama?
+       132 |    0.9x |   há 3 semanas |   29:21 | KWA3q-4Ixtw | COMO REALMENTE ERA A CASA DE UM CAMPONES NA IDADE MÉDIA
+        95 |    0.6x |   há 4 semanas |   16:01 | DXVZwAMB6LU | 1346: O Ano em Que a Peste Negra Começou a Mudar a História da Humanidade
+        60 |    0.4x |      há 2 dias |   12:42 | 0qC-NLyjv3U | Como era sobreviver a um dia comum na Londres Medieval
+        28 |    0.2x |   há 2 semanas |   10:37 | yO7q8DgQlrU | Como Era Sobreviver ao FRIO EXTREMO em 20.000 a.C.
+        19 |    0.1x |   há 4 semanas |   17:32 | m8qeTM6KRbk | A Verdadeira História dos Vikings: O Terror que Redesenhou o Mapa da Europa
+
+# Imagina Só | chave=imagina-so | id=UCHXFqJ7MiB6gRQUU0p-JpRQ | 22,4 mil inscritos | 38 vídeos | lidos=22 (1 páginas) | longos=22 | sem_views=0 | mediana=41.000 (n=17)
+## Em alta (ordenação do YouTube, primeira página)
+ 1.100.000 |   26.8x |      há 7 dias |   13:02 | 1Fx-5u_pQMc | E se você voltasse pra 5ª série com a mente de um JOGADOR?
+   748.000 |   18.2x |   há 2 semanas |   13:59 | ytSjyQin8iY | E se você nascesse em 1340 com TODAS as memórias de 2026?
+   707.000 |   17.2x |       há 1 mês |    7:32 | mslxDUR5mjU | DUAS pessoas poderiam RECOMEÇAR A HUMANIDADE?
+   600.000 |   14.6x |   há 3 semanas |   11:51 | Nsqh6cvOKUk | E se você VOLTASSE pra 5ª série com TODAS as suas MEMÓRIAS?
+   157.000 |    3.8x |       há 1 mês |    6:13 | TTx1mONkZ-Q | E se sua mente fosse 10 vezes mais rápida?
+    89.000 |    2.2x |      há 5 dias |   17:14 | CCU6twmecZk | E se você NASCESSE na pré-história com TODAS as memórias de 2026?
+    89.000 |    2.2x |     há 13 dias |   13:12 | 2sG9Fkn0HfQ | E se NINGUÉM pudesse mentir… MENOS VOCÊ?
+    85.000 |    2.1x |       há 1 mês |   12:05 | kg3eNxHM9fs | E se você fosse 10 vezes mais rápido?
+    60.000 |    1.5x |   há 2 semanas |    9:29 | medztnInO2Q | E se você voltasse pra 5ª série com a mente de um ADVOGADO?
+    51.000 |    1.2x |   há 4 semanas |   14:09 | rMCBGiOmQT4 | E se o seu SOCO fosse 10x mais FORTE?
+    50.000 |    1.2x |       há 1 mês |   12:46 | oYJDuOj0_8k | E se você nascesse num mundo de heróis… com um poder que não pode usar?
+    41.000 |    1.0x |       há 1 mês |    6:20 | VgFKmgdVE80 | E se 1 SEGUNDO parecesse 10? — Parte 2
+    29.000 |    0.7x |       há 1 mês |   13:23 | IeqDl-5ZEU4 | E SE você fosse 100x mais RÁPIDO? – Parte 2.
+    27.000 |    0.7x |   há 4 semanas |    8:12 | SVLsynhNJ0Q | E se você tivesse sentido aranha?
+    20.000 |    0.5x |     há 10 dias |   15:26 | n_6Hf2vwJZU | E se você VOLTASSE pra 1939 com TODAS as memórias?
+    20.000 |    0.5x |       há 1 mês |    8:32 | iwx1FEbvkuY | E se um SEGUNDO parecesse uma ETERNIDADE?-FINAL
+    20.000 |    0.5x |   há 3 semanas |    9:45 | UFHzH03yj6E | E se TODOS os humanos DESAPARECESSEM AGORA?
+    18.000 |    0.4x |   há 3 semanas |   12:29 | qPBtGkFI7d4 | E se você pudesse ver quem está A FIM de você?
+    14.000 |    0.3x |   há 2 semanas |    8:01 | P_8YS1CYxiA | E se os humanos vivessem DEBAIXO D'ÁGUA?
+    10.000 |    0.2x |   há 3 semanas |    9:00 | rYHdbKMiAsg | E se você fosse ENTERRADO VIVO?
+## Últimos 62 dias, do mais visto ao menos visto (22 longos)
+ 1.100.000 |   26.8x |      há 7 dias |   13:02 | 1Fx-5u_pQMc | E se você voltasse pra 5ª série com a mente de um JOGADOR?
+   748.000 |   18.2x |   há 2 semanas |   13:59 | ytSjyQin8iY | E se você nascesse em 1340 com TODAS as memórias de 2026?
+   707.000 |   17.2x |       há 1 mês |    7:32 | mslxDUR5mjU | DUAS pessoas poderiam RECOMEÇAR A HUMANIDADE?
+   600.000 |   14.6x |   há 3 semanas |   11:51 | Nsqh6cvOKUk | E se você VOLTASSE pra 5ª série com TODAS as suas MEMÓRIAS?
+   157.000 |    3.8x |       há 1 mês |    6:13 | TTx1mONkZ-Q | E se sua mente fosse 10 vezes mais rápida?
+    89.000 |    2.2x |      há 5 dias |   17:14 | CCU6twmecZk | E se você NASCESSE na pré-história com TODAS as memórias de 2026?
+    89.000 |    2.2x |     há 13 dias |   13:12 | 2sG9Fkn0HfQ | E se NINGUÉM pudesse mentir… MENOS VOCÊ?
+    85.000 |    2.1x |       há 1 mês |   12:05 | kg3eNxHM9fs | E se você fosse 10 vezes mais rápido?
+    60.000 |    1.5x |   há 2 semanas |    9:29 | medztnInO2Q | E se você voltasse pra 5ª série com a mente de um ADVOGADO?
+    51.000 |    1.2x |   há 4 semanas |   14:09 | rMCBGiOmQT4 | E se o seu SOCO fosse 10x mais FORTE?
+    50.000 |    1.2x |       há 1 mês |   12:46 | oYJDuOj0_8k | E se você nascesse num mundo de heróis… com um poder que não pode usar?
+    41.000 |    1.0x |       há 1 mês |    6:20 | VgFKmgdVE80 | E se 1 SEGUNDO parecesse 10? — Parte 2
+    29.000 |    0.7x |       há 1 mês |   13:23 | IeqDl-5ZEU4 | E SE você fosse 100x mais RÁPIDO? – Parte 2.
+    27.000 |    0.7x |   há 4 semanas |    8:12 | SVLsynhNJ0Q | E se você tivesse sentido aranha?
+    20.000 |    0.5x |     há 10 dias |   15:26 | n_6Hf2vwJZU | E se você VOLTASSE pra 1939 com TODAS as memórias?
+    20.000 |    0.5x |   há 3 semanas |    9:45 | UFHzH03yj6E | E se TODOS os humanos DESAPARECESSEM AGORA?
+    20.000 |    0.5x |       há 1 mês |    8:32 | iwx1FEbvkuY | E se um SEGUNDO parecesse uma ETERNIDADE?-FINAL
+    18.000 |    0.4x |   há 3 semanas |   12:29 | qPBtGkFI7d4 | E se você pudesse ver quem está A FIM de você?
+    14.000 |    0.3x |   há 2 semanas |    8:01 | P_8YS1CYxiA | E se os humanos vivessem DEBAIXO D'ÁGUA?
+    10.000 |    0.2x |   há 3 semanas |    9:00 | rYHdbKMiAsg | E se você fosse ENTERRADO VIVO?
+
+# Ludoviajante | chave=ludoviajante | id=UCFzODWkN1gXm4ryOgLK8Deg | 1,75 mi de inscritos | 92 vídeos | lidos=90 (3 páginas) | longos=82 | sem_views=1 | mediana=574.000 (n=82)
+## Em alta (ordenação do YouTube, primeira página)
+ 4.900.000 |    8.5x |      há 5 anos |   11:32 | zg4OOqw8BoU | Carta aberta para o vazio (e pra quem se perdeu nele)
+ 3.800.000 |    6.6x |      há 6 anos |   17:33 | k2FHq_pXElk | Por que a gente ama? | A ilusão mais poderosa da mente
+ 3.200.000 |    5.6x |      há 3 anos |    9:01 | N9WrRz5f7LQ | Assista quando estiver deprimido
+ 2.700.000 |    4.7x |       há 1 ano |   35:46 | 45u2eqABBRk | Pra você que pensa e sente demais | A filosofia da ansiedade
+ 2.700.000 |    4.7x |      há 5 anos |   23:08 | RwT-j75J6Mk | Você conhece a si mesmo? | Uma investigação filosófica
+ 2.600.000 |    4.5x |      há 3 anos |   14:50 | czfbY18UPqU | Toda escolha é a escolha certa | A Filosofia de Kierkegaard
+ 2.600.000 |    4.5x |      há 2 anos |   13:21 | 2YtBZaqe3Mo | Assista quando estiver cansado da vida | A filosofia de Sartre
+ 2.500.000 |    4.4x |      há 4 anos |   16:18 | z9WbCnMfZms | Assista quando a vida não fizer sentido | A filosofia de Van Gogh
+ 2.200.000 |    3.8x |      há 6 anos |   13:35 | rrXFBSD0nRw | Como a vida moderna esgota a sua mente | Teoria do Superestímulo
+ 2.200.000 |    3.8x |      há 7 anos |    6:20 | odqOtLDhOzc | Qualia: por que é difícil explicar o que você sente?
+ 2.000.000 |    3.5x |      há 8 anos |    7:53 | FsDA0LRBsrE | olá, pessoa exausta [depressão, apatia e desabafo]
+ 1.600.000 |    2.8x |      há 2 anos |   17:16 | WIj_3AIKcE8 | Como a vida moderna destrói seu foco - e o que fazer | Geração TDAH
+ 1.500.000 |    2.6x |      há 5 anos |    8:20 | cXpPTJ4dHDg | O que fazer quando o desânimo toma conta? | Overwhelmed
+ 1.500.000 |    2.6x |      há 4 anos |   10:00 | HiU-JYxAmuQ | Como ser mais gentil consigo mesmo? [desabafo de alguém com TDAH]
+ 1.300.000 |    2.3x |      há 5 anos |   10:25 | z4plH2K2uHY | A fórmula de Nietzsche para amar a vida | AMOR FATI
+ 1.300.000 |    2.3x |      há 4 anos |    9:06 | TcKfYARcWEo | Sobre sentimentos difíceis de superar (ou explicar)
+ 1.200.000 |    2.1x |      há 4 anos |    9:46 | TZXXsqcQJv8 | O que torna alguém irresistível? (e outros dilemas) | ludoresponde #20
+ 1.200.000 |    2.1x |      há 7 anos |    8:42 | 0m09iKAcMzU | Por que tem tanta gente se sentindo vazia? | ludoresponde #4
+ 1.200.000 |    2.1x |      há 4 anos |   10:22 | 9EstiZv_sj0 | E quando você cansa de si mesmo? | A arte de se re-imaginar
+ 1.200.000 |    2.1x |   há 3 semanas |   25:29 | Kb940yReAhU | A razão pela qual você ainda pensa “naquela pessoa”
+## Últimos 62 dias, do mais visto ao menos visto (1 longos)
+ 1.200.000 |    2.1x |   há 3 semanas |   25:29 | Kb940yReAhU | A razão pela qual você ainda pensa “naquela pessoa”
+
+# Medievalismo | chave=medievalismo | id=UCqlKk8y_7EtIzHBAqyWbifg | 148 inscritos | 43 vídeos | lidos=43 (2 páginas) | longos=43 | sem_views=0 | mediana=277 (n=41)
+## Em alta (ordenação do YouTube, primeira página)
+     2.700 |    9.7x |   há 2 semanas |    9:47 | 8iGWXAPDEfw | Por Que Dormir na Idade Média Era Muito Mais Estranho do Que Parece
+     2.100 |    7.6x |       há 1 mês |    7:23 | XrUmcASYNpc | Por que na Idade do Bronze a População quase chegou ao fim?
+     2.100 |    7.6x |      há 4 dias |   11:40 | 6Ocwgy0_x_c | 5 Alimentos BIZARROS que as Pessoas Comiam nas Tavernas
+     1.300 |    4.7x |     há 3 meses |    8:44 | -2t4qST2F1I | Como Era Viver na Primeira Civilização do Mundo?
+     1.300 |    4.7x |       há 1 mês |    8:58 | NkQ5uyUsFDs | A Besta de Gévaudan que ATERRORIZOU a França no Século 18
+     1.200 |    4.3x |       há 1 mês |    8:33 | iUIbcuc81dM | Como Aconteceu a Primeira Batalha da História - Egito vs. Cananeus
+     1.100 |    4.0x |       há 1 mês |    8:16 | FbIRcZoE0KY | Por que a Geração Z não sobreviveria 24 horas na Idade Média
+       893 |    3.2x |     há 2 meses |    8:44 | -ij7lpWr164 | Como ERAM DE VERDADE os Hotéis do Velho Oeste
+       664 |    2.4x |     há 2 meses |    8:42 | 4rGpFmjSJJU | As Coisas que os Animais Pensam dos Humanos
+       597 |    2.2x |       há 1 mês |    8:31 | MAJAbGUJLFo | Como era a Vida de um Barão Medieval na Idade Média
+       539 |    1.9x |       há 1 mês |    8:31 | yriyTAC5TQU | Esses Cavaleiros eram TEMIDOS em toda a Europa na Era Medieval
+       539 |    1.9x |     há 2 meses |    8:16 | sYV0NBOCqoU | O 5 Reis Mais Brutais da História da Europa
+       405 |    1.5x |   há 2 semanas |    9:54 | _zmT5svMBKU | Como Era Ser Preso em uma Masmorra Medieval
+       363 |    1.3x |       há 1 mês |    9:32 | k28KSoRzBYs | Como REALMENTE FOI Viver em Israel na Era do Rei Salomão
+       359 |    1.3x |     há 2 meses |    8:32 | OM1UXDOcBTs | Como Roma Conquistou a Grécia
+       348 |    1.3x |     há 2 meses |    9:10 | kgKQb7mfd5A | O que os Camponeses Faziam para Sobreviver ao Inverno na Idade Média ?
+       317 |    1.1x |     há 2 meses |    8:06 | 5u437L2bkos | O Que Fez o Progresso Humano Explodir nos Últimos 10.000 Anos?
+       307 |    1.1x |       há 1 mês |   11:10 | RPoPWJLuIFs | Como os Vikings Aqueciam as Cabanas em um Inverno de -30°C Sem ELETRICIDADE
+       299 |    1.1x |     há 2 meses |    8:27 | kFZNbY1e06s | Toda a História do Rei Balduíno IV em 8 minutos
+       287 |    1.0x |     há 2 meses |    8:46 | -xo2aVXHCvo | Como Era Viver na Civilização do Egito Antes de Cristo?
+## Últimos 62 dias, do mais visto ao menos visto (39 longos)
+     2.700 |    9.7x |   há 2 semanas |    9:47 | 8iGWXAPDEfw | Por Que Dormir na Idade Média Era Muito Mais Estranho do Que Parece
+     2.100 |    7.6x |      há 4 dias |   11:40 | 6Ocwgy0_x_c | 5 Alimentos BIZARROS que as Pessoas Comiam nas Tavernas
+     2.100 |    7.6x |       há 1 mês |    7:23 | XrUmcASYNpc | Por que na Idade do Bronze a População quase chegou ao fim?
+     1.300 |    4.7x |       há 1 mês |    8:58 | NkQ5uyUsFDs | A Besta de Gévaudan que ATERRORIZOU a França no Século 18
+     1.200 |    4.3x |       há 1 mês |    8:33 | iUIbcuc81dM | Como Aconteceu a Primeira Batalha da História - Egito vs. Cananeus
+     1.100 |    4.0x |       há 1 mês |    8:16 | FbIRcZoE0KY | Por que a Geração Z não sobreviveria 24 horas na Idade Média
+       893 |    3.2x |     há 2 meses |    8:44 | -ij7lpWr164 | Como ERAM DE VERDADE os Hotéis do Velho Oeste
+       664 |    2.4x |     há 2 meses |    8:42 | 4rGpFmjSJJU | As Coisas que os Animais Pensam dos Humanos
+       597 |    2.2x |       há 1 mês |    8:31 | MAJAbGUJLFo | Como era a Vida de um Barão Medieval na Idade Média
+       539 |    1.9x |       há 1 mês |    8:31 | yriyTAC5TQU | Esses Cavaleiros eram TEMIDOS em toda a Europa na Era Medieval
+       539 |    1.9x |     há 2 meses |    8:16 | sYV0NBOCqoU | O 5 Reis Mais Brutais da História da Europa
+       405 |    1.5x |   há 2 semanas |    9:54 | _zmT5svMBKU | Como Era Ser Preso em uma Masmorra Medieval
+       363 |    1.3x |       há 1 mês |    9:32 | k28KSoRzBYs | Como REALMENTE FOI Viver em Israel na Era do Rei Salomão
+       359 |    1.3x |     há 2 meses |    8:32 | OM1UXDOcBTs | Como Roma Conquistou a Grécia
+       348 |    1.3x |     há 2 meses |    9:10 | kgKQb7mfd5A | O que os Camponeses Faziam para Sobreviver ao Inverno na Idade Média ?
+       317 |    1.1x |     há 2 meses |    8:06 | 5u437L2bkos | O Que Fez o Progresso Humano Explodir nos Últimos 10.000 Anos?
+       307 |    1.1x |       há 1 mês |   11:10 | RPoPWJLuIFs | Como os Vikings Aqueciam as Cabanas em um Inverno de -30°C Sem ELETRICIDADE
+       299 |    1.1x |     há 2 meses |    8:27 | kFZNbY1e06s | Toda a História do Rei Balduíno IV em 8 minutos
+       287 |    1.0x |     há 2 meses |    8:46 | -xo2aVXHCvo | Como Era Viver na Civilização do Egito Antes de Cristo?
+       286 |    1.0x |     há 2 meses |    9:25 | Pvtb1F8FE80 | Toda a História do Verdadeiro Drácula na Transilvânia
+
+# Memória Desbloqueada | chave=memoria-desbloqueada | id=UC5YQ52VqREna8ivc8acsKeQ | 24,2 mil inscritos | 23 vídeos | lidos=23 (1 páginas) | longos=22 | sem_views=1 | mediana=81.000 (n=19)
+## Em alta (ordenação do YouTube, primeira página)
+ sem views |       - |       há 1 mês |   26:31 | fpBXVH13P6k | Como Era a Vida no Brasil em 1975? Uma Viagem Nostálgica aos Anos 70
+   795.000 |    9.8x |     há 2 meses |   18:46 | GYIbrSwlDT8 | 1999: Como Era a Vida no Brasil Antes dos Anos 2000? | Nostalgia dos Anos 90
+   526.000 |    6.5x |       há 1 mês |   32:53 | ZmuBcmKtH38 | 1991: Como Era a Vida no Brasil no Começo de uma Nova Década?
+   444.000 |    5.5x |     há 3 meses |   13:40 | gH3UJCw33HE | Brasil em 1994: Como Era a Vida? Nostalgia dos Anos 90 Que Marcou Uma Geração
+   220.000 |    2.7x |     há 2 meses |   22:58 | C2IQ5OPnGy0 | Como Era Viver no Brasil em 2000? Quando o Futuro Finalmente Chegou
+   210.000 |    2.6x |   há 3 semanas |   27:42 | PG8UfYxTqf8 | Como Era a Vida no Brasil nos Anos 60? Nostalgia de Um Tempo Que Não Volta Mais
+   175.000 |    2.2x |     há 13 dias |   28:39 | I9-7Y_AZ44E | Como Era a Vida no Brasil em 1971? Quando Tudo Ainda Era em Preto e Branco
+    97.000 |    1.2x |     há 3 meses |   15:15 | 5-HNwuCX5D0 | Como Era a Vida no Brasil em 1979? Nostalgia e o Fim dos Anos 70
+    92.000 |    1.1x |     há 2 meses |   28:44 | TXEtI0YkEfw | 1998: Como Era Viver no Brasil? O Último Brasil Antes da Internet Mudar Tudo
+    84.000 |    1.0x |     há 2 meses |   24:20 | fN-5wnHHDJ8 | TV COLOSSO: O Auge e o Fim do Programa Que Marcou os Anos 90 | DM Doc
+    81.000 |    1.0x |       há 1 mês |   21:59 | ttkhhutb15k | Como era VIVER na Ditadura Militar (1964–1985): o Brasil que a TV não mostrava
+    81.000 |    1.0x |     há 3 meses |   15:08 | Qc51x-4FXDE | Como Era a Vida no Brasil em 1988? Uma Viagem ao Coração dos Anos 80 l Senna, Xuxa e Vale Tudo
+    79.000 |    1.0x |     há 2 meses |   40:27 | mtFPjR9Imjg | 15 Produtos Famosos dos Anos 80 que SIMPLESMENTE SUMIRAM!
+    57.000 |    0.7x |       há 1 mês |   21:39 | spNaFRR6MZE | Cavaleiros do Zodíaco - Como o Anime Virou Uma Febre Nacional
+    32.000 |    0.4x |       há 1 mês |   31:45 | uGY16XDX6SE | TODA AQUELA SAUDADE DOS ANOS: 60, 70, 80 E 90... DO QUE VOCÊ MAIS SENTE FALTA?
+    24.000 |    0.3x |     há 2 meses |   14:39 | gY3zHozDw7E | Como Era a Vida no Brasil em 1985? Nostalgia dos Anos 80 | Senna, Rock in Rio e Roque Santeiro
+    23.000 |    0.3x |     há 2 meses |   16:06 | a5kF0_Effb0 | Como Era a Vida no Brasil em 1990? Nostalgia e o Começo dos Anos 90
+    22.000 |    0.3x |     há 2 meses |   30:32 | AmKUlChBE9U | Como Era a Vida no Brasil em 1982? Nostalgia dos Anos 80 | Copa de 82, Zico e Chacrinha
+    20.000 |    0.2x |     há 2 meses |   15:00 | d2TUkWqGMuM | 12 COISAS dos ANOS 90 Que SIMPLISMENTE DESAPARECERAM | Nostalgia
+    20.000 |    0.2x |      há 7 dias |   30:03 | yVzyeb-WVaE | De VOLTA ao BRASIL dos ANOS 70: Uma ÉPOCA de OURO Que DEIXOU SAUDADE!
+## Últimos 62 dias, do mais visto ao menos visto (18 longos)
+   795.000 |    9.8x |     há 2 meses |   18:46 | GYIbrSwlDT8 | 1999: Como Era a Vida no Brasil Antes dos Anos 2000? | Nostalgia dos Anos 90
+   526.000 |    6.5x |       há 1 mês |   32:53 | ZmuBcmKtH38 | 1991: Como Era a Vida no Brasil no Começo de uma Nova Década?
+   220.000 |    2.7x |     há 2 meses |   22:58 | C2IQ5OPnGy0 | Como Era Viver no Brasil em 2000? Quando o Futuro Finalmente Chegou
+   210.000 |    2.6x |   há 3 semanas |   27:42 | PG8UfYxTqf8 | Como Era a Vida no Brasil nos Anos 60? Nostalgia de Um Tempo Que Não Volta Mais
+   175.000 |    2.2x |     há 13 dias |   28:39 | I9-7Y_AZ44E | Como Era a Vida no Brasil em 1971? Quando Tudo Ainda Era em Preto e Branco
+    92.000 |    1.1x |     há 2 meses |   28:44 | TXEtI0YkEfw | 1998: Como Era Viver no Brasil? O Último Brasil Antes da Internet Mudar Tudo
+    84.000 |    1.0x |     há 2 meses |   24:20 | fN-5wnHHDJ8 | TV COLOSSO: O Auge e o Fim do Programa Que Marcou os Anos 90 | DM Doc
+    81.000 |    1.0x |       há 1 mês |   21:59 | ttkhhutb15k | Como era VIVER na Ditadura Militar (1964–1985): o Brasil que a TV não mostrava
+    79.000 |    1.0x |     há 2 meses |   40:27 | mtFPjR9Imjg | 15 Produtos Famosos dos Anos 80 que SIMPLESMENTE SUMIRAM!
+    57.000 |    0.7x |       há 1 mês |   21:39 | spNaFRR6MZE | Cavaleiros do Zodíaco - Como o Anime Virou Uma Febre Nacional
+    32.000 |    0.4x |       há 1 mês |   31:45 | uGY16XDX6SE | TODA AQUELA SAUDADE DOS ANOS: 60, 70, 80 E 90... DO QUE VOCÊ MAIS SENTE FALTA?
+    24.000 |    0.3x |     há 2 meses |   14:39 | gY3zHozDw7E | Como Era a Vida no Brasil em 1985? Nostalgia dos Anos 80 | Senna, Rock in Rio e Roque Santeiro
+    23.000 |    0.3x |     há 2 meses |   16:06 | a5kF0_Effb0 | Como Era a Vida no Brasil em 1990? Nostalgia e o Começo dos Anos 90
+    22.000 |    0.3x |     há 2 meses |   30:32 | AmKUlChBE9U | Como Era a Vida no Brasil em 1982? Nostalgia dos Anos 80 | Copa de 82, Zico e Chacrinha
+    20.000 |    0.2x |      há 7 dias |   30:03 | yVzyeb-WVaE | De VOLTA ao BRASIL dos ANOS 70: Uma ÉPOCA de OURO Que DEIXOU SAUDADE!
+    20.000 |    0.2x |     há 2 meses |   15:00 | d2TUkWqGMuM | 12 COISAS dos ANOS 90 Que SIMPLISMENTE DESAPARECERAM | Nostalgia
+     4.800 |    0.1x |      há 2 dias |   18:14 | oh4bCqW4i3s | Como Era o Natal nos Anos 80 e 90? Você Vai Lembrar de Tudo
+     2.300 |    0.0x |   há 3 semanas |   24:36 | 5PLuSs7dJiw | 15 Brinquedos de Natal Que Toda Criança Sonhava Ganhar nos Anos 80
+
+# Memória do Brasil | chave=memoria-do-brasil | id=UC7-UbWbTBHSnUmC2F2srsvg | 15,5 mil inscritos | 52 vídeos | lidos=44 (2 páginas) | longos=41 | sem_views=2 | mediana=11.000 (n=37)
+## Em alta (ordenação do YouTube, primeira página)
+   653.000 |   59.4x |     há 5 meses |   21:27 | b0lSRBYUmh0 | 1988: Você Vai Se Emocionar Com Tudo o Que Existia Nesse Ano
+   542.000 |   49.3x |     há 5 meses |   21:33 | i9cgGDmxXTo | Como Era a Vida no Brasil em 1989? O Último Ano dos Anos 80
+   389.000 |   35.4x |     há 8 meses |   16:16 | pgCySlBYKLM | Como Era Viver no Brasil em 1980? Salário, Preços, TV, Carros e Muito Mais
+   384.000 |   34.9x |     há 5 meses |   20:04 | 8euRbGtign4 | 1984: O Ano Que Mudou Uma Geração | Você Viveu Isso?
+   268.000 |   24.4x |     há 5 meses |   21:15 | hn0QTkFoyXk | 1991: Você Se Lembra Como Era Viver Nesse Ano?
+   148.000 |   13.5x |     há 7 meses |   19:43 | WQC3EhE1HYo | 1982 NÃO ERA COMO VOCÊ IMAGINA…
+   147.000 |   13.4x |     há 3 meses |   22:09 | rEEJHkO3Jvs | Como Era Viver no Brasil em 1995? Você Lembra?
+    69.000 |    6.3x |     há 5 meses |   18:01 | mxTEwm9N8Wg | 1987: O Ano Que Você Nunca Esqueceu | Uma Viagem ao Brasil e ao Mundo dos Anos 80
+    63.000 |    5.7x |     há 3 meses |   21:49 | eyISFX6_AYs | Como Era Viver no Brasil em 1994 | O Ano que Mudou o País Para Sempre
+    54.000 |    4.9x |     há 2 meses |   29:00 | I46PhN-1FqY | Como Era Viver no Brasil em 1997 | O Ano em Que o Futuro Começou a Chegar
+    40.000 |    3.6x |     há 4 meses |   21:23 | KmN_uyeKaO0 | Como Era Viver no Brasil em 1993 | O Último Ano Antes do Plano Real
+    33.000 |    3.0x |     há 3 meses |   25:43 | Vz6jkR8ZsG8 | Esses Objetos Fizeram Parte da Nossa Vida... E Hoje Quase Ninguém Tem
+    31.000 |    2.8x |     há 7 meses |   23:40 | VqUwSQWkyUs | 1981: O Ano Que Mudou o Mundo (E Ninguém Percebeu)
+    20.000 |    1.8x |   há 4 semanas |   24:31 | -tW5w3SJiuE | Como Era o Brasil em 1999 | O Fim de uma Década Inesquecível
+    17.000 |    1.5x |     há 8 meses |   11:27 | fIWr9lP2R_s | 🚨 1985: O Brasil Que Você NÃO Lembra (Mas Deveria)
+    16.000 |    1.5x |     há 3 meses |   20:58 | lqVDZH3Gvc0 | Como Era Viver no Brasil em 1982 | O Cotidiano que Esquecemos
+    15.000 |    1.4x |     há 2 meses |   21:20 | NnTuT4Oabc0 | Como Era Viver no Brasil em 1996 | Um Ano que Nunca Saiu da Memória
+    14.000 |    1.3x |     há 2 meses |   22:20 | e0I5z3XzBKc | Como Era Viver no Brasil em 1985 | As Coisas Simples que Você Talvez Tenha Esquecido
+    11.000 |    1.0x |     há 5 meses |   22:12 | iiGFQmoF0Yo | 1986: O Ano Em Que Tudo Aconteceu | Quem Viveu Não Esquece
+     8.500 |    0.8x |       há 1 mês |   23:30 | OxLmvv7J674 | Como Era Assistir TV no Brasil nos Anos 90 | Quando a Televisão Mudou Tudo
+## Últimos 62 dias, do mais visto ao menos visto (16 longos)
+    54.000 |    4.9x |     há 2 meses |   29:00 | I46PhN-1FqY | Como Era Viver no Brasil em 1997 | O Ano em Que o Futuro Começou a Chegar
+    20.000 |    1.8x |   há 4 semanas |   24:31 | -tW5w3SJiuE | Como Era o Brasil em 1999 | O Fim de uma Década Inesquecível
+    15.000 |    1.4x |     há 2 meses |   21:20 | NnTuT4Oabc0 | Como Era Viver no Brasil em 1996 | Um Ano que Nunca Saiu da Memória
+    14.000 |    1.3x |     há 2 meses |   22:20 | e0I5z3XzBKc | Como Era Viver no Brasil em 1985 | As Coisas Simples que Você Talvez Tenha Esquecido
+     8.500 |    0.8x |       há 1 mês |   23:30 | OxLmvv7J674 | Como Era Assistir TV no Brasil nos Anos 90 | Quando a Televisão Mudou Tudo
+     6.800 |    0.6x |       há 1 mês |   27:05 | Zx-CPnZoQto | Como Era Viver no Brasil em 1998 | O Ano em que o Futuro Começou
+     3.100 |    0.3x |   há 2 semanas |   30:18 | _lN5bHjvxpc | COMO ERA VIVER NO BRASIL NO ANO 2000? | Os Preços, a TV e os Costumes de Uma Época
+     1.200 |    0.1x |       há 1 mês |   22:14 | pwrSLQ1bZgE | Como Era o Brasil em 1973? O Ano em que o Futuro Parecia Ter Chegado
+       869 |    0.1x |   há 3 semanas |   25:14 | 3Fn2YPKRwo0 | A TV Brasileira dos Anos 90 Foi Longe Demais pela Audiência?
+       801 |    0.1x |       há 1 mês |   19:23 | NrbY5zweso8 | Brasil em 1980: Como Era um Dia na Vida dos Brasileiros?
+       725 |    0.1x |   há 2 semanas |   36:17 | JW3QpSmlpeA | VOCÊ SE LEMBRA DE 1990? Uma Viagem Pelas Lembranças de Uma Época
+       692 |    0.1x |      há 4 dias |   36:20 | yVmX8v94fRw | Como Era Viver no Brasil em 2001? O Ano que Mudou o Mundo
+       599 |    0.1x |       há 1 mês |   21:14 | uTZb6Kzj7js | Quando as Novelas Brasileiras Precisaram Mudar Tudo
+       371 |    0.0x |      há 2 dias |   14:42 | whMY5NzuJ6g | AS MAIORES BRIGAS DA TV BRASILEIRA: QUANDO TUDO SAIU DO CONTROLE
+       341 |    0.0x |     há 12 dias |   34:59 | 6bpCUcFLBvs | 1994: O ANO EM QUE O BRASIL CHOROU, COMEMOROU E MUDOU
+       154 |    0.0x |    há 20 horas |   18:21 | t-4zW-mi3YM | Você Não Vai Acreditar na História de Padre Quevedo, o Homem que Desafiou a Televisão Brasileira
+
+# MenteWise | chave=mentewise | id=UC_AEwZmYRW2KaBH1S_hs5IQ | 1,61 mil inscritos | 11 vídeos | lidos=11 (1 páginas) | longos=7 | sem_views=0 | mediana=3.900 (n=6)
+## Em alta (ordenação do YouTube, primeira página)
+   249.000 |   63.8x |   há 4 semanas |    9:56 | Sf6mn0PBzZk | Se você é ambicioso, mas preguiçoso, assista a esta lição de samurai (Método Kaizen para o Sucesso)
+     4.000 |    1.0x |     há 6 meses |    7:55 | to4Dzni1MKc | Estratégia de carreira para pessoas com muitos interesses
+     3.900 |    1.0x |   há 3 semanas |    5:39 | eU8t2eKRu28 | Como se apaixonar pela sua vida novamente
+     3.500 |    0.9x |       há 1 ano |    5:45 | uyeVKeb80Yw | 2 HOBBIES Que Você Precisa Aprender Em 2025 (e se tornar uma pessoa maneira)
+     2.700 |    0.7x |    há 10 meses |   10:21 | Y5uN6fDRg-Y | Se você leva 2026 a sério, adote estes 7 hábitos agora mesmo
+     2.400 |    0.6x |     há 5 meses |    4:43 | Ax9E70XCS_0 | E se der certo?
+     2.300 |    0.6x |     há 11 dias |    7:45 | niwZech7HzI | Se você encontrou este vídeo antes de dezembro, sua vida está prestes a mudar (David Goggins)
+     1.400 |    0.4x |   há 2 semanas |    9:38 | L5ZIyA1R834 | Assim que você receber o dinheiro, atualize estas 7 coisas imediatamente.
+       366 |    0.1x |      há 8 dias |    3:11 | ei6Xl7lxT-Q | Arrisque tudo por um sonho que só você enxerga
+       270 |    0.1x |   há 3 semanas |    4:09 | xpZ2H8Lww6s | Somos muito bons em justificar o nosso próprio fracasso
+       270 |    0.1x |   há 3 semanas |    2:13 | X6R6rTdetkY | Como forçar seu cérebro a desejar fazer coisas difíceis
+## Últimos 62 dias, do mais visto ao menos visto (4 longos)
+   249.000 |   63.8x |   há 4 semanas |    9:56 | Sf6mn0PBzZk | Se você é ambicioso, mas preguiçoso, assista a esta lição de samurai (Método Kaizen para o Sucesso)
+     3.900 |    1.0x |   há 3 semanas |    5:39 | eU8t2eKRu28 | Como se apaixonar pela sua vida novamente
+     2.300 |    0.6x |     há 11 dias |    7:45 | niwZech7HzI | Se você encontrou este vídeo antes de dezembro, sua vida está prestes a mudar (David Goggins)
+     1.400 |    0.4x |   há 2 semanas |    9:38 | L5ZIyA1R834 | Assim que você receber o dinheiro, atualize estas 7 coisas imediatamente.
+
+# Minutos de Sanidade | chave=minutos-de-sanidade | id=UCSgjZJ7tDvZ_0d56-Vsaf0g | 155 mil inscritos | 407 vídeos | lidos=90 (3 páginas) | longos=85 | sem_views=2 | mediana=4.200 (n=83)
+## Em alta (ordenação do YouTube, primeira página)
+   860.000 |  204.8x |      há 5 anos |   10:09 | nVUcEA5QhnA | 9 Tipos de Inteligência, 9 Personagens | Teoria das Inteligências Múltiplas | PSICOLOGIA
+   479.000 |  114.0x |      há 5 anos |    9:12 | VxBZx4ANybM | O que realmente aconteceu em Psicopata Americano? | ANÁLISE PSICOLÓGICA e FINAL EXPLICADO
+   278.000 |   66.2x |      há 4 anos |    6:59 | HoB-OYQpsSg | Pearl (2022) é a representação mais fiel do TRANSTORNO NARCISISTA do cinema? | ANÁLISE PSICOLÓGICA
+   263.000 |   62.6x |      há 4 anos |    8:07 | KgLP-H_nsrI | Afinal, qual era o poder de Mirabel em Encanto? | ANÁLISE PSICOLÓGICA e FINAL EXPLICADO
+   255.000 |   60.7x |      há 4 dias |   10:02 | eI-PjiA4XVU | Se eu soubesse disso, teria parado de beber antes
+   182.000 |   43.3x |     há 2 meses |   12:20 | ePchV7lFnuc | O adulto que parece adulto, mas não amadureceu
+   153.000 |   36.4x |      há 5 anos |    8:08 | IK922smlco0 | Por que a representação do autismo na ficção é tão problemática? | PSICOLOGIA
+   148.000 |   35.2x |      há 5 anos |   16:28 | hHn9djMGYL0 | A humanidade poética de BoJack Horseman | ANÁLISE PSICOLÓGICA
+   148.000 |   35.2x |      há 4 anos |    8:05 | mRJozMQpEuI | A psicologia em Ataque dos Cães (The Power of the Dog) | FINAL EXPLICADO e ANÁLISE PSICOLÓGICA
+   137.000 |   32.6x |      há 2 anos |    8:04 | Rpfq7Lt4yig | Psicólogo analisa "Bebê Rena" | ANÁLISE PSICOLÓGICA da série da Netflix "Baby Reindeer" (2024)
+   136.000 |   32.4x |      há 5 anos |   10:01 | N4EiebCXCY4 | Por que Nick continua com Amy em Garota Exemplar? | ANÁLISE PSICOLÓGICA e Final Explicado
+   133.000 |   31.7x |      há 5 anos |   16:56 | p6HkeHIjWuY | Final EXPLICADO de "Onde os Fracos Não Têm Vez"  (No Country for Old Men) | ANÁLISE PSICOLÓGICA
+   131.000 |   31.2x |       há 1 ano |    7:48 | ot1OQe94nps | Por que TODO homem deve assistir a 'Um Homem Diferente' (2024), o novo filme da A24
+   125.000 |   29.8x |      há 5 anos |   10:10 | BhIPb1Qvtgk | Os transtornos mentais de Nina Sayers em Cisne Negro | ANÁLISE PSICOLÓGICA e PSICODIAGNÓSTICO
+   122.000 |   29.0x |      há 5 anos |    8:05 | XxDWTCJUHV0 | Clube da Luta: muito mais do que uma crítica ao consumismo | ANÁLISE PSICOLÓGICA e FINAL EXPLICADO
+   119.000 |   28.3x |      há 5 anos |    8:31 | Bp_L8f6Ehzw | Psicólogo analisa Joe Goldberg e Love Quinn de You (Você) | ANÁLISE PSICOLÓGICA
+   118.000 |   28.1x |      há 4 anos |    8:07 | w6yTLp11URg | Um Lugar bem Longe Daqui | FINAL EXPLICADO e ANÁLISE PSICOLÓGICA de Where The Crawdads Sing
+   116.000 |   27.6x |      há 3 anos |    9:07 | mWIUFExFx7Q | O real significado de The Menu (2022) | ANÁLISE PSICOLÓGICA e FINAL EXPLICADO de O Menu
+   109.000 |   26.0x |      há 4 anos |    7:14 | 3PGSj_15mE0 | O que "Closer - Perto Demais" nos ensina sobre relacionamentos  | ANÁLISE PSICOLÓGICA
+   108.000 |   25.7x |      há 4 anos |    7:16 | 836eXb1ZL1U | Animais Noturnos e seus símbolos | ANÁLISE PSICOLÓGICA e FINAL EXPLICADO
+## Últimos 62 dias, do mais visto ao menos visto (12 longos)
+   255.000 |   60.7x |      há 4 dias |   10:02 | eI-PjiA4XVU | Se eu soubesse disso, teria parado de beber antes
+   182.000 |   43.3x |     há 2 meses |   12:20 | ePchV7lFnuc | O adulto que parece adulto, mas não amadureceu
+    15.000 |    3.6x |   há 3 semanas |    8:47 | 0D6AX2ITqQE | Como uma geração LGBT se enxergava em filmes que não falavam sobre ela
+    12.000 |    2.9x |     há 2 meses |   12:41 | UcH76EmkcYk | O difícil não é parar de beber. É parar de querer beber.
+     9.000 |    2.1x |   há 2 semanas |   13:08 | 3vSu0V35pBA | Seth Rogen e a MACONHA: mais criativo ou só parece?
+     8.700 |    2.1x |       há 1 mês |    9:28 | XRMsAw1tp6I | 5 formas de AUTOSSABOTAGEM masculina explicadas por personagens
+     8.400 |    2.0x |     há 11 dias |   10:01 | pWKAvhs9r1w | A Nintendo está se tornando a nova Disney?
+     8.100 |    1.9x |     há 2 meses |    8:46 | ixr_4uMDEKQ | Você provavelmente entendeu só metade do plot twist de 'O Sexto Sentido'
+     7.000 |    1.7x |       há 1 mês |    8:08 | w_fwAJYG92A | O livro que dá nome ao que você já sentiu, mas nunca soube explicar
+     6.600 |    1.6x |     há 2 meses |   11:51 | CQRafcCQgFs | 'Paris, Texas': um dos finais MAIS AMBÍGUOS do cinema
+     4.600 |    1.1x |       há 1 mês |   12:18 | t8g_Cb6xNWE | A coragem de ser ruim em alguma coisa
+     4.200 |    1.0x |       há 1 mês |   10:54 | RF5N8fWOZmc | Eu venci a procrastinação. E criei outro problema.
+
+# Nathan M.B.C | chave=nathan-mbc | id=UCMZGiqyW-3MjHhXfrwD-kQQ | 533 mil inscritos | 474 vídeos | lidos=90 (3 páginas) | longos=90 | sem_views=0 | mediana=114.000 (n=83)
+## Em alta (ordenação do YouTube, primeira página)
+   999.000 |    8.8x |      há 2 anos |   14:44 | CBC3jNVvHWU | 5 coisas que fazem as pessoas TEREM NOJO de você !
+   912.000 |    8.0x |       há 1 ano |   14:14 | e-atFzLc964 | 6 Sinais que você é um HOMEM BONITO (e nem sabe disso)
+   852.000 |    7.5x |       há 1 ano |   15:13 | IVzBzdG9Qek | VEJA ISSO quando tiver vontade de BATER UMA
+   804.000 |    7.1x |      há 2 anos |   15:55 | a4HgCPQJWRQ | 6 sinais que ELA NÃO GOSTA DE VOCÊ !
+   723.000 |    6.3x |       há 1 ano |   14:23 | 2WEhso9AhZA | Todo mundo SABE que você ASSISTE PORNOGRAFIA
+   693.000 |    6.1x |       há 1 mês |   15:53 | zLPcOqqy8xg | Quer ARRUINAR SUA VIDA ? ESTUDE PRA CONCURSO
+   653.000 |    5.7x |     há 6 meses |   22:40 | i0Khb_Hq1pc | Você nunca mais vai ver PORNOGRAFIA depois de ouvir minha história
+   649.000 |    5.7x |       há 1 ano |   15:00 | kBgHhTyr6C8 | 5 coisas que fazem as pessoas te acharem ESTRANHO
+   640.000 |    5.6x |       há 1 ano |   12:33 | UdcnQ06Qk9I | o lado negro de parar com PORNOGRAFIA que NINGUÉM te conta
+   629.000 |    5.5x |       há 1 ano |   13:23 | xH_0IS_juLs | 4 erros que DESTROEM seu potencial de FICAR MAIS BONITO
+   621.000 |    5.4x |      há 2 anos |   12:53 | gU7rl7qrgJk | 6 sinais que ELA GOSTA DE VOCÊ !
+   606.000 |    5.3x |       há 1 ano |   13:55 | 6JZg4uHjiww | 6 REDFLAGS FEMININAS (fuja dessa mulher)
+   593.000 |    5.2x |      há 3 anos |   11:16 | po5xMyw-qag | Como você está DESTRUINDO seu potencial de ficar MAIS ALTO (Não cometa esses 4 erros)
+   556.000 |    4.9x |      há 2 anos |   14:52 | Dnt24eYDIb8 | Quer ARRUINAR a sua vida? Trabalhe na ESCALA 6X1
+   549.000 |    4.8x |      há 2 anos |   12:22 | g2EXmQXCEj4 | Como ter uma BOA CONVERSA (Nunca fique Sem Assunto)
+   538.000 |    4.7x |       há 1 ano |   13:43 | rqujHClGzsU | Quando uma MULHER TE OLHAR é isso que você deve fazer!
+   504.000 |    4.4x |    há 10 meses |   12:22 | e_C6_hV__64 | Como REALMENTE ESTUDAR (para passar em qualquer prova)
+   496.000 |    4.4x |       há 1 ano |   12:45 | xCavGG-KWCo | 5 sinais que você tem TESTOSTERONA BAIXA
+   477.000 |    4.2x |       há 1 ano |   11:25 | OtEV2qtrg5Y | 6 GREENFLAGS FEMININAS (fique com essa mulher)
+   475.000 |    4.2x |      há 2 anos |   12:13 | jI5d0v4n7To | Se você tem medo de falar com mulheres VEJA ISSO
+## Últimos 62 dias, do mais visto ao menos visto (44 longos)
+   693.000 |    6.1x |       há 1 mês |   15:53 | zLPcOqqy8xg | Quer ARRUINAR SUA VIDA ? ESTUDE PRA CONCURSO
+   380.000 |    3.3x |   há 3 semanas |   18:33 | pyTfAmZlIKU | Quer ARRUINAR SUA VIDA ? ASSISTA GORE
+   321.000 |    2.8x |     há 2 meses |   13:15 | xaBHTTP8tx4 | Por que MULHER ODEIA HOMEM QUE JOGA VIDEOGAME
+   309.000 |    2.7x |      há 8 dias |   14:22 | 9l8y4clTHms | 5 coisas que HOMENS CARENTES fazem (e todo mundo percebe)
+   241.000 |    2.1x |     há 2 meses |   16:30 | JbRH237FBpE | Como FALAR com QUALQUER PESSOA em QUALQUER LUGAR
+   237.000 |    2.1x |     há 2 meses |   14:20 | VMNKkXkbr94 | Por que o ESTOICISMO NÃO FUNCIONA NO BRASIL
+   232.000 |    2.0x |     há 2 meses |   13:37 | dbN64X2pLa0 | Por que você NÃO ATRAI MULHER DO SEU TIPO
+   210.000 |    1.8x |      há 3 dias |   16:04 | YvzY6dE24Xc | É JOVEM ? NUNCA SEJA LEAL A UMA EMPRESA !
+   207.000 |    1.8x |       há 1 mês |   15:41 | zy9e97UlrCc | Você é HOMEM ? Você tem que FICAR COM MULHER MAIS VELHA
+   202.000 |    1.8x |     há 2 meses |   16:55 | vwXobD1WlA4 | 6 Jeitos que a ESCOLA te programou para SER FRACO
+   190.000 |    1.7x |       há 1 mês |   16:27 | HU0gHpopNVI | A RETENÇÃO SEMINAL VAI ARRUINAR SUA VIDA (no fap)
+   186.000 |    1.6x |       há 1 mês |   16:45 | kwVCGfeXbqg | LOOKS MAXXING NÃO FUNCIONA NO BRASIL
+   178.000 |    1.6x |   há 4 semanas |   15:25 | YlPTpvCJFuo | Não sabe o QUE FAZER DA VIDA ? VEJA ISSO
+   175.000 |    1.5x |   há 2 semanas |   10:55 | fFsiZk0PwHg | ISSO está deixando seu ROSTO MAIS FEIO (e você nem percebe)
+   175.000 |    1.5x |       há 1 mês |   15:54 | uJBn8rvw2bA | Por que o homem ESCOLHE SER TRISTE ? (inclusive você)
+   172.000 |    1.5x |   há 3 semanas |   16:13 | 7MlgZ0o43xs | Por que MULHER ODEIA HOMEM que SE ESFORÇA DEMAIS
+   169.000 |    1.5x |     há 2 meses |   15:04 | wWnvoVzRAt8 | Testei o MÉTODO WIM HOF por 30 dias E ISSO ACONTECEU
+   154.000 |    1.4x |     há 2 meses |   13:43 | kFZdBhRU92E | A PIOR FRASE QUE UM HOMEM PODE DIZER
+   153.000 |    1.3x |     há 2 meses |   14:43 | iLfx3_pWl7k | Você deveria ser um HOMEM PERFORMÁTICO
+   138.000 |    1.2x |     há 2 meses |   16:35 | iHmpkEm_rBg | VEJA ISSO se acha que É TARDE DEMAIS
+
+# Noites do Passado | chave=noites-do-passado | id=UCO1t37yNPhRmmDa66lVXnGw | 1,24 mil inscritos | 26 vídeos | lidos=26 (1 páginas) | longos=26 | sem_views=0 | mediana=12.000 (n=25)
+## Em alta (ordenação do YouTube, primeira página)
+   203.000 |   16.9x |     há 3 meses |   19:29 | 7WWvUCuzlXU | DORMIR na Idade Média Podia te MATAR? | Noites do Passado
+    89.000 |    7.4x |       há 1 mês |   27:39 | b_wUWeilK3s | Por que DORMIR no INVERNO era tão DIFÍCIL na Idade Média? | Noites do Passado
+    41.000 |    3.4x |     há 2 meses |   26:56 | 4v9lV2eB5YE | DORMIR numa ESTALAGEM MEDIEVAL era SEGURO? | Noites do Passado
+    39.000 |    3.2x |       há 1 mês |   27:40 | YQw-7qC5miY | Por que os VIGIAS não podiam DORMIR na Idade Média? | Noites do Passado
+    31.000 |    2.6x |       há 1 mês |   28:15 | BXNGaK3Yhnc | DORMIR numa PEREGRINAÇÃO MEDIEVAL era SEGURO? | Noites do Passado
+    28.000 |    2.3x |       há 1 mês |   28:06 | 6gvdNkUiCeo | Onde DORMIAM os SERVOS de um CASTELO MEDIEVAL? | Noites do Passado.
+    24.000 |    2.0x |     há 3 meses |   19:30 | zRa2kAAsRoU | DORMIR num Navio MEDIEVAL Era uma Sentença? | Noites do Passado
+    23.000 |    1.9x |       há 1 mês |   26:04 | ueMdShkBsqg | Como era DORMIR numa CASA MEDIEVAL durante uma TEMPESTADE? | Noites do Passado
+    21.000 |    1.8x |     há 2 meses |   30:15 | FBg--cd4LMw | Por que DORMIR numa CARROÇA era tão DIFÍCIL? | Noites do Passado
+    20.000 |    1.7x |       há 1 mês |   28:39 | eSt36BV8QKk | Como era IR AO BANHEIRO à NOITE na Idade Média? | Noites do Passado
+    18.000 |    1.5x |     há 11 dias |   26:03 | ixX6-GXshsM | DORMIR numa TAVERNA MEDIEVAL no INVERNO era POSSÍVEL? | Noites do Passado
+    17.000 |    1.4x |       há 1 mês |   27:14 | e-nEreFBvUo | O que ACONTECIA se você SAÍSSE à NOITE na Idade Média? | Noites do Passado
+    14.000 |    1.2x |   há 2 semanas |   27:35 | 3EGviAUWetc | DORMIR como NOBRE num CASTELO era mesmo CONFORTÁVEL? | Noites do Passado
+    12.000 |    1.0x |   há 2 semanas |   27:03 | xvD09cISbcI | Como era DORMIR numa ESTRADA CONGELADA na Idade Média?
+     8.900 |    0.7x |       há 1 mês |   26:45 | 9trNPjX5nBU | DORMIR num ACAMPAMENTO MEDIEVAL era SEGURO? | Noites do Passado
+     5.900 |    0.5x |   há 4 semanas |   26:35 | WbeMGo6W39g | O que ACONTECIA se um LADRÃO entrasse numa CASA MEDIEVAL à NOITE? | Noites do Passado
+     5.800 |    0.5x |     há 2 meses |   26:41 | FEXwrzQ1CkM | DORMIR num MOSTEIRO era um SACRIFÍCIO? | Noites do Passado
+     4.500 |    0.4x |   há 3 semanas |   26:35 | lTIXxSvaQbo | COMO era passar a NOITE SEM COMIDA numa CASA MEDIEVAL? | Noites do Passado
+     4.400 |    0.4x |     há 2 meses |   30:18 | 1u7d4KKmLl8 | DORMIR em DUAS VEZES era NORMAL na Idade Média? | Noites do Passado
+     4.000 |    0.3x |     há 2 meses |   22:02 | 7IWbvYQXA7Q | Por que os CAMPONESES Dormiam com os ANIMAIS? | Noites do Passado
+## Últimos 62 dias, do mais visto ao menos visto (23 longos)
+    89.000 |    7.4x |       há 1 mês |   27:39 | b_wUWeilK3s | Por que DORMIR no INVERNO era tão DIFÍCIL na Idade Média? | Noites do Passado
+    41.000 |    3.4x |     há 2 meses |   26:56 | 4v9lV2eB5YE | DORMIR numa ESTALAGEM MEDIEVAL era SEGURO? | Noites do Passado
+    39.000 |    3.2x |       há 1 mês |   27:40 | YQw-7qC5miY | Por que os VIGIAS não podiam DORMIR na Idade Média? | Noites do Passado
+    31.000 |    2.6x |       há 1 mês |   28:15 | BXNGaK3Yhnc | DORMIR numa PEREGRINAÇÃO MEDIEVAL era SEGURO? | Noites do Passado
+    28.000 |    2.3x |       há 1 mês |   28:06 | 6gvdNkUiCeo | Onde DORMIAM os SERVOS de um CASTELO MEDIEVAL? | Noites do Passado.
+    23.000 |    1.9x |       há 1 mês |   26:04 | ueMdShkBsqg | Como era DORMIR numa CASA MEDIEVAL durante uma TEMPESTADE? | Noites do Passado
+    21.000 |    1.8x |     há 2 meses |   30:15 | FBg--cd4LMw | Por que DORMIR numa CARROÇA era tão DIFÍCIL? | Noites do Passado
+    20.000 |    1.7x |       há 1 mês |   28:39 | eSt36BV8QKk | Como era IR AO BANHEIRO à NOITE na Idade Média? | Noites do Passado
+    18.000 |    1.5x |     há 11 dias |   26:03 | ixX6-GXshsM | DORMIR numa TAVERNA MEDIEVAL no INVERNO era POSSÍVEL? | Noites do Passado
+    17.000 |    1.4x |       há 1 mês |   27:14 | e-nEreFBvUo | O que ACONTECIA se você SAÍSSE à NOITE na Idade Média? | Noites do Passado
+    14.000 |    1.2x |   há 2 semanas |   27:35 | 3EGviAUWetc | DORMIR como NOBRE num CASTELO era mesmo CONFORTÁVEL? | Noites do Passado
+    12.000 |    1.0x |   há 2 semanas |   27:03 | xvD09cISbcI | Como era DORMIR numa ESTRADA CONGELADA na Idade Média?
+     8.900 |    0.7x |       há 1 mês |   26:45 | 9trNPjX5nBU | DORMIR num ACAMPAMENTO MEDIEVAL era SEGURO? | Noites do Passado
+     5.900 |    0.5x |   há 4 semanas |   26:35 | WbeMGo6W39g | O que ACONTECIA se um LADRÃO entrasse numa CASA MEDIEVAL à NOITE? | Noites do Passado
+     5.800 |    0.5x |     há 2 meses |   26:41 | FEXwrzQ1CkM | DORMIR num MOSTEIRO era um SACRIFÍCIO? | Noites do Passado
+     4.500 |    0.4x |   há 3 semanas |   26:35 | lTIXxSvaQbo | COMO era passar a NOITE SEM COMIDA numa CASA MEDIEVAL? | Noites do Passado
+     4.400 |    0.4x |     há 2 meses |   30:18 | 1u7d4KKmLl8 | DORMIR em DUAS VEZES era NORMAL na Idade Média? | Noites do Passado
+     4.000 |    0.3x |     há 2 meses |   22:02 | 7IWbvYQXA7Q | Por que os CAMPONESES Dormiam com os ANIMAIS? | Noites do Passado
+     2.900 |    0.2x |     há 2 meses |   29:26 | JyT7sA_Uv0A | DORMIR no CHÃO era NORMAL na Idade Média? | Noites do Passado
+     2.400 |    0.2x |   há 3 semanas |   26:57 | OtEfZoHBt3E | O que ACONTECIA se sua CASA PEGASSE FOGO enquanto você DORMIA na Idade Média? | Noites do Passado
+
+# Reconstrução Histórica | chave=reconstrucao-historica | id=UCUVUfcIsKhA5DwE1DWFop-Q | 71,2 mil inscritos | 284 vídeos | lidos=90 (3 páginas) | longos=90 | sem_views=0 | mediana=8.100 (n=77)
+## Em alta (ordenação do YouTube, primeira página)
+   800.000 |   98.8x |     há 7 meses |   23:29 | 2dqGsuQrxeM | Como Era a Vida em um Castelo Medieval no Ano de 1200 — Antes da Guerra Chegar aos Portões
+   749.000 |   92.5x |     há 8 meses |   21:18 | TZmBBvx-zaw | O Que Maria COZINHAVA Para Jesus Todos Os Dias: Receitas Bíblicas Reveladas
+   636.000 |   78.5x |     há 8 meses |   24:23 | Q9SICRUCnZo | As Casas Judaicas No Tempo De Jesus, Há Mais De 2.000 Anos | Documentário Bíblico
+   586.000 |   72.3x |     há 5 meses |   23:05 | fPgp14fkWpg | Por Que Você Não Sobreviveria ao Banquete Real da Rainha Elizabeth I (1570)
+   554.000 |   68.4x |     há 5 meses |   26:09 | qQCi9Gmk0tg | Assim Era Sobreviver a Uma Noite numa Taverna Medieval | Por Que Você Imploraria por Comida Moderna
+   504.000 |   62.2x |     há 6 meses |   22:09 | V6Fa5Vr4VGs | Assim Era a Vida Dentro de uma Fazenda no Brasil Colonial em 1800 (Luxo, Poeira e Trabalho Forçado)
+   437.000 |   54.0x |     há 8 meses |   23:05 | y9HduOtAzz4 | Como Era Viver em uma Casa Vitoriana na Inglaterra (1880)
+   421.000 |   52.0x |     há 7 meses |   21:21 | 4BmrcZ-TEtQ | Os Vikings | Como Desapareceu o Povo Mais Temido do Mundo
+   369.000 |   45.6x |     há 6 meses |   26:41 | 47vEa_vsE4Y | Assim Era a Vida Dentro de uma Casa no Brasil Colonial em 1700 (Calor, Escravidão e Sobrevivência)
+   348.000 |   43.0x |     há 5 meses |   19:45 | lomeAgzDZLg | Como os NEANDERTAIS Dormiam a -40°C Há 30.000 Anos SEM CONGELAR?
+   310.000 |   38.3x |     há 7 meses |   23:29 | KWgOCmykvjw | O Que Maria Realmente Fez Depois que Jesus Morreu — Os 30 Anos que Ninguém Fala
+   301.000 |   37.2x |     há 2 meses |   29:13 | VHpFPEcwyp0 | Como Funcionava REALMENTE a Escravidão no Brasil Colonial
+   257.000 |   31.7x |     há 3 meses |   19:21 | RJf4xQZ36LM | O Lado Nojento de Elizabeth I Revelado Pelas Pessoas que a Serviam
+   251.000 |   31.0x |     há 5 meses |   17:21 | Kmlh-MLiqH4 | Você Não Sobreviveria Uma Noite No Farol Mais Aterrorizante Do Mundo - Farol de Longships 1873
+   227.000 |   28.0x |     há 3 meses |   20:49 | 3OVZlhKL8wE | Como os Guerreiros Comanches Dormiam em Segurança Cercados por Lobos
+   217.000 |   26.8x |     há 8 meses |   23:45 | 8NU_LKL-i5Y | Assim Era a Páscoa nos Tempos da Bíblia | 33 d.C. | Jerusalém na Ressurreição de Jesus
+   196.000 |   24.2x |     há 7 meses |   23:29 | wT0rx6K8-Ww | POR DENTRO da Higiene no Império Romano (Banhos Públicos Revelados)
+   190.000 |   23.5x |     há 9 meses |   17:45 | JIXJ5GbZ6rs | Por Que As Choças Dos Camponeses Medievais Não Congelavam — Nem Durante A Pequena Idade Do Gelo
+   173.000 |   21.4x |     há 5 meses |   21:45 | Spu06A_x_VA | Como Era Viver em uma Caverna Durante a Era do Gelo?
+   166.000 |   20.5x |     há 5 meses |   23:29 | P53nMlb1Qd4 | 1880: Assim os Servos Preparavam os Casamentos da Aristocracia na Era Vitoriana | Londres
+## Últimos 62 dias, do mais visto ao menos visto (80 longos)
+   301.000 |   37.2x |     há 2 meses |   29:13 | VHpFPEcwyp0 | Como Funcionava REALMENTE a Escravidão no Brasil Colonial
+   150.000 |   18.5x |       há 1 mês |   25:05 | YlqYsYZaLp0 | 1709: Como Era o Inverno no Palácio de Versalhes Durante o Reinado de Luís XIV
+   112.000 |   13.8x |     há 2 meses |   26:41 | upWvHxvBSVA | O que os Escravos Comiam Enquanto Trabalhavam nos Engenhos do Brasil Colonial
+    88.000 |   10.9x |       há 1 mês |   23:05 | 778-lfwDp-Y | Uma Noite A −40°C Dentro De Um Castelo Medieval
+    75.000 |    9.3x |       há 1 mês |   28:49 | 0Ch6VRw5rfE | Por Que Você Não Sobreviveria a um Inverno em um Navio da Marinha Real Britânica (1805)
+    63.000 |    7.8x |       há 1 mês |   31:05 | WW4ihEt4GbA | Como os Camponeses Medievais Sobreviviam aos Invernos Congelantes Sem Aquecimento (1408)
+    59.000 |    7.3x |   há 3 semanas |   26:48 | YWiDsP_RjmI | A Realidade Sombria da Beleza em Versalhes (1700)
+    52.000 |    6.4x |     há 2 meses |   29:21 | 8sCyRH2cht0 | Por Dentro de uma Casa REAL de Camponeses Medievais — Como Ela Era de Verdade
+    41.000 |    5.1x |   há 2 semanas |   63:20 | b0Q0keBeM-Q | A Realidade Sombria de Ser Mulher no Palácio de Versalhes (1700)
+    38.000 |    4.7x |     há 2 meses |   23:05 | kh_u-ViL9Oc | Assim Viviam as Escravas Domésticas nas Casas-Grandes do Brasil
+    36.000 |    4.4x |     há 2 meses |   25:45 | ItETixn24fI | 133 Dias Sozinho no Oceano Atlântico: A Incrível História Real de Sobrevivência
+    33.000 |    4.1x |     há 2 meses |   21:05 | 8aGIPH7oWgk | Como Foi o Funeral do Rei Luís XIV em Versalhes Após Sua Morte em 1715?
+    32.000 |    4.0x |       há 1 mês |   24:25 | pQhvBEsVLIE | 1540: Como Era a Hora do Banho de Uma Nobre na Inglaterra dos Tudor
+    32.000 |    4.0x |     há 2 meses |   26:25 | a5VE7bUB2c8 | Assim Era a Casa de Júlio César Há 2.000 Anos | O Homem Que Dominou Roma
+    31.000 |    3.8x |     há 2 meses |   20:25 | rNVWypU2e7w | Assim Era a Vida Dentro de um Pub em Manchester, Inglaterra, em 1850
+    28.000 |    3.5x |       há 1 mês |   20:09 | uOstZfRNiNs | Frio, Mau Cheiro E Banheiros Sobre As Muralhas: Como Era Viver De Verdade Nos Castelos
+    26.000 |    3.2x |       há 1 mês |   20:31 | x-HdfeMlhH4 | O Que Acontecia no Último Dia de um Soldado Romano Antes da Aposentadoria?
+    23.000 |    2.8x |       há 1 mês |   25:29 | XvPpxiapO8E | 1360: Como Era o Dia a Dia de um Rei Medieval Dentro de Seu Castelo
+    23.000 |    2.8x |       há 1 mês |   21:29 | gddlakjN4nU | O Que a Princesa Isabel Realmente Comia no Século XIX
+    21.000 |    2.6x |     há 2 meses |   28:25 | -KUuJl3Y47Q | Era Assim Que as Pessoas Viviam Dentro de uma Taverna na Roma Antiga em 100 d.C
+
+# Xadrez do Poder | chave=xadrez-do-poder | id=UCVP7HCOMeLk7aQo-X-dVmLw | 43 inscritos | 13 vídeos | lidos=11 (1 páginas) | longos=7 | sem_views=1 | mediana=185 (n=7)
+## Em alta (ordenação do YouTube, primeira página)
+ sem views |       - |     há 4 meses |    4:44 | coJ-ma0gU2M | Como destruir um país sem disparar uma única Bala! #history #curiosidades #brasil
+       810 |    4.4x |     há 3 meses |    6:59 | 8YfobcGqDkE | Como Funcionavam as 7 Classes Sociais da Idade Média — A Sociedade Medieval Explicada
+       637 |    3.4x |       há 1 mês |    4:55 | bklAY9Ki4IU | China x EUA A Guerra pelo Poder que Pode Redesenhar o Mundo.
+       432 |    2.3x |     há 4 meses |    7:25 | 5dISYphxJ60 | Como 10 Pessoas Desapareceram... Mas o Navio Continuou Navegando — O Mistério do Mary Celeste
+       420 |    2.3x |     há 3 meses |    5:42 | ndvGzAtmyvA | Cada sistemas de Governo que o Brasil Já Teve | Explicado
+       219 |    1.2x |     há 3 meses |    4:21 | fThQwcLzyD8 | Por que a África foi dividida desse jeito A história por trás das fronteiras #africa #colonialismo
+       185 |    1.0x |     há 2 meses |   10:13 | ecrGDUmgtkk | STALIN: COMO UM HOMEM CHEGOU AO PODER ABSOLUTO
+       121 |    0.7x |     há 3 meses |    6:46 | eSN9G6ukEOY | Como uma Única Decisão Isolou o Império Brasileiro — O Preço da Abolição
+        51 |    0.3x |     há 2 meses |    7:36 | kLjEAwv2GaI | A VERDADE POR TRÁS DO 7 DE SETEMBRO  A Independência do Brasil como você não aprendeu
+        32 |    0.2x |       há 1 mês |    6:05 | CBXi-KakX0c | A Armadilha das Terras Raras, Brasil Rico, indústria Fraca ?
+        23 |    0.1x |       há 1 mês |    3:59 | ohFjQC6BLPE | Uma grande onda da Direita na América Latina entenda.
+## Últimos 62 dias, do mais visto ao menos visto (3 longos)
+       185 |    1.0x |     há 2 meses |   10:13 | ecrGDUmgtkk | STALIN: COMO UM HOMEM CHEGOU AO PODER ABSOLUTO
+        51 |    0.3x |     há 2 meses |    7:36 | kLjEAwv2GaI | A VERDADE POR TRÁS DO 7 DE SETEMBRO  A Independência do Brasil como você não aprendeu
+        32 |    0.2x |       há 1 mês |    6:05 | CBXi-KakX0c | A Armadilha das Terras Raras, Brasil Rico, indústria Fraca ?
+

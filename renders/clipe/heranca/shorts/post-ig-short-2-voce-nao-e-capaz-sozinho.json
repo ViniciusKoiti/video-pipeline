@@ -1,0 +1,28 @@
+{
+ "type": "schedule",
+ "date": "2026-12-05T12:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmv9rspfe000dl2864bagp1hs"
+   },
+   "value": [
+    {
+     "content": "Diálogo de \"Minha Vinha é Herança\" — Nabote e o Estado.\n\"Entrega a chave da tua terra que eu te trago a paz.\" / \"Pode guardar tua promessa, eu não me vendo por teto!\"\nMúsica e cenas geradas com IA (Suno e Google Flow).\n#Nabote #MinhaVinhaÉHerança #RapDeProtesto #CordelBrasil",
+     "image": [
+      {
+       "id": "7c5bd291-39ed-4cf9-a8fc-192ff1e47dba",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/02/b0f1439489c44faae1010131f37ff856a8.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "instagram-standalone",
+    "post_type": "post"
+   }
+  }
+ ]
+}

@@ -1,0 +1,656 @@
+{
+ "a": {
+  "quem": "DONO DO COFRE",
+  "voz": "pt-BR-JulioNeural",
+  "texto": "E se todo mundo vier buscar as conchas no mesmo dia?",
+  "dur_ms": 3140,
+  "arquivo": "voz/a-aparada.wav",
+  "palavras": [
+   {
+    "p": "E",
+    "ini": 0,
+    "fim": 180,
+    "ok": true
+   },
+   {
+    "p": "se",
+    "ini": 180,
+    "fim": 260,
+    "ok": true
+   },
+   {
+    "p": "todo",
+    "ini": 260,
+    "fim": 480,
+    "ok": true
+   },
+   {
+    "p": "mundo",
+    "ini": 480,
+    "fim": 820,
+    "ok": true
+   },
+   {
+    "p": "vier",
+    "ini": 820,
+    "fim": 1080,
+    "ok": true
+   },
+   {
+    "p": "buscar",
+    "ini": 1080,
+    "fim": 1380,
+    "ok": true
+   },
+   {
+    "p": "as",
+    "ini": 1380,
+    "fim": 1720,
+    "ok": true
+   },
+   {
+    "p": "conchas",
+    "ini": 1720,
+    "fim": 2060,
+    "ok": true
+   },
+   {
+    "p": "no",
+    "ini": 2060,
+    "fim": 2300,
+    "ok": true
+   },
+   {
+    "p": "mesmo",
+    "ini": 2300,
+    "fim": 2560,
+    "ok": true
+   },
+   {
+    "p": "dia?",
+    "ini": 2560,
+    "fim": 3120,
+    "ok": true
+   }
+  ]
+ },
+ "b": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "O construtor não consegue pagar as cento e sessenta. A notícia corre a praia, e cada um pensa a mesma coisa: será que a minha concha ainda está lá?",
+  "dur_ms": 8838,
+  "arquivo": "voz/b-aparada.wav",
+  "palavras": [
+   {
+    "p": "O",
+    "ini": 0,
+    "fim": 100,
+    "ok": true
+   },
+   {
+    "p": "construtor",
+    "ini": 100,
+    "fim": 660,
+    "ok": true
+   },
+   {
+    "p": "não",
+    "ini": 660,
+    "fim": 860,
+    "ok": true
+   },
+   {
+    "p": "consegue",
+    "ini": 860,
+    "fim": 1300,
+    "ok": true
+   },
+   {
+    "p": "pagar",
+    "ini": 1300,
+    "fim": 1540,
+    "ok": true
+   },
+   {
+    "p": "as",
+    "ini": 1540,
+    "fim": 1822,
+    "ok": false
+   },
+   {
+    "p": "cento",
+    "ini": 1822,
+    "fim": 2388,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 2388,
+    "fim": 2577,
+    "ok": false
+   },
+   {
+    "p": "sessenta.",
+    "ini": 2577,
+    "fim": 3520,
+    "ok": false
+   },
+   {
+    "p": "A",
+    "ini": 3520,
+    "fim": 3560,
+    "ok": true
+   },
+   {
+    "p": "notícia",
+    "ini": 3560,
+    "fim": 3980,
+    "ok": true
+   },
+   {
+    "p": "corre",
+    "ini": 3980,
+    "fim": 4300,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 4300,
+    "fim": 4480,
+    "ok": true
+   },
+   {
+    "p": "praia,",
+    "ini": 4480,
+    "fim": 4860,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 4860,
+    "fim": 5360,
+    "ok": true
+   },
+   {
+    "p": "cada",
+    "ini": 5360,
+    "fim": 5540,
+    "ok": true
+   },
+   {
+    "p": "um",
+    "ini": 5540,
+    "fim": 5700,
+    "ok": true
+   },
+   {
+    "p": "pensa",
+    "ini": 5700,
+    "fim": 5900,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 5900,
+    "fim": 6080,
+    "ok": true
+   },
+   {
+    "p": "mesma",
+    "ini": 6080,
+    "fim": 6200,
+    "ok": true
+   },
+   {
+    "p": "coisa:",
+    "ini": 6200,
+    "fim": 6820,
+    "ok": true
+   },
+   {
+    "p": "será",
+    "ini": 6840,
+    "fim": 7020,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 7020,
+    "fim": 7200,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 7200,
+    "fim": 7260,
+    "ok": true
+   },
+   {
+    "p": "minha",
+    "ini": 7260,
+    "fim": 7360,
+    "ok": true
+   },
+   {
+    "p": "concha",
+    "ini": 7360,
+    "fim": 7820,
+    "ok": true
+   },
+   {
+    "p": "ainda",
+    "ini": 7820,
+    "fim": 8180,
+    "ok": true
+   },
+   {
+    "p": "está",
+    "ini": 8180,
+    "fim": 8440,
+    "ok": true
+   },
+   {
+    "p": "lá?",
+    "ini": 8440,
+    "fim": 8820,
+    "ok": true
+   }
+  ]
+ },
+ "c": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Quem chega primeiro leva. A pilha vai baixando, e a fila continua.",
+  "dur_ms": 6105,
+  "arquivo": "voz/c-aparada.wav",
+  "palavras": [
+   {
+    "p": "Quem",
+    "ini": 0,
+    "fim": 140,
+    "ok": true
+   },
+   {
+    "p": "chega",
+    "ini": 140,
+    "fim": 440,
+    "ok": true
+   },
+   {
+    "p": "primeiro",
+    "ini": 440,
+    "fim": 860,
+    "ok": true
+   },
+   {
+    "p": "leva.",
+    "ini": 860,
+    "fim": 2420,
+    "ok": true
+   },
+   {
+    "p": "A",
+    "ini": 2420,
+    "fim": 2740,
+    "ok": true
+   },
+   {
+    "p": "pilha",
+    "ini": 2740,
+    "fim": 2980,
+    "ok": true
+   },
+   {
+    "p": "vai",
+    "ini": 2980,
+    "fim": 3160,
+    "ok": true
+   },
+   {
+    "p": "baixando,",
+    "ini": 3160,
+    "fim": 3700,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 3700,
+    "fim": 4980,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 4980,
+    "fim": 5120,
+    "ok": true
+   },
+   {
+    "p": "fila",
+    "ini": 5120,
+    "fim": 5380,
+    "ok": true
+   },
+   {
+    "p": "continua.",
+    "ini": 5380,
+    "fim": 6080,
+    "ok": true
+   }
+  ]
+ },
+ "d": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "A caderneta prometia trezentas e sessenta. No cofre havia duzentas. Faltam exatamente cento e sessenta: a dívida da pedra.",
+  "dur_ms": 11940,
+  "arquivo": "voz/d-aparada.wav",
+  "palavras": [
+   {
+    "p": "A",
+    "ini": 0,
+    "fim": 60,
+    "ok": true
+   },
+   {
+    "p": "caderneta",
+    "ini": 60,
+    "fim": 620,
+    "ok": true
+   },
+   {
+    "p": "prometia",
+    "ini": 620,
+    "fim": 1320,
+    "ok": true
+   },
+   {
+    "p": "trezentas",
+    "ini": 1320,
+    "fim": 2183,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 2183,
+    "fim": 2356,
+    "ok": false
+   },
+   {
+    "p": "sessenta.",
+    "ini": 2356,
+    "fim": 3220,
+    "ok": false
+   },
+   {
+    "p": "No",
+    "ini": 3220,
+    "fim": 4220,
+    "ok": true
+   },
+   {
+    "p": "cofre",
+    "ini": 4220,
+    "fim": 4660,
+    "ok": true
+   },
+   {
+    "p": "havia",
+    "ini": 4660,
+    "fim": 4920,
+    "ok": true
+   },
+   {
+    "p": "duzentas.",
+    "ini": 4920,
+    "fim": 6740,
+    "ok": false
+   },
+   {
+    "p": "Faltam",
+    "ini": 6740,
+    "fim": 7320,
+    "ok": true
+   },
+   {
+    "p": "exatamente",
+    "ini": 7320,
+    "fim": 7940,
+    "ok": true
+   },
+   {
+    "p": "cento",
+    "ini": 7940,
+    "fim": 8646,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 8646,
+    "fim": 8882,
+    "ok": false
+   },
+   {
+    "p": "sessenta:",
+    "ini": 8882,
+    "fim": 10060,
+    "ok": false
+   },
+   {
+    "p": "a",
+    "ini": 10060,
+    "fim": 10240,
+    "ok": true
+   },
+   {
+    "p": "dívida",
+    "ini": 10240,
+    "fim": 10680,
+    "ok": true
+   },
+   {
+    "p": "da",
+    "ini": 10680,
+    "fim": 11320,
+    "ok": true
+   },
+   {
+    "p": "pedra.",
+    "ini": 11320,
+    "fim": 11920,
+    "ok": true
+   }
+  ]
+ },
+ "e": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "E o pescador, que começou querendo um sapato, fica com a caderneta na mão.",
+  "dur_ms": 5266,
+  "arquivo": "voz/e-aparada.wav",
+  "palavras": [
+   {
+    "p": "E",
+    "ini": 0,
+    "fim": 120,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 120,
+    "fim": 200,
+    "ok": true
+   },
+   {
+    "p": "pescador,",
+    "ini": 200,
+    "fim": 700,
+    "ok": true
+   },
+   {
+    "p": "que",
+    "ini": 700,
+    "fim": 1000,
+    "ok": true
+   },
+   {
+    "p": "começou",
+    "ini": 1000,
+    "fim": 1760,
+    "ok": true
+   },
+   {
+    "p": "querendo",
+    "ini": 1760,
+    "fim": 2100,
+    "ok": true
+   },
+   {
+    "p": "um",
+    "ini": 2100,
+    "fim": 2240,
+    "ok": true
+   },
+   {
+    "p": "sapato,",
+    "ini": 2240,
+    "fim": 3280,
+    "ok": true
+   },
+   {
+    "p": "fica",
+    "ini": 3280,
+    "fim": 3720,
+    "ok": true
+   },
+   {
+    "p": "com",
+    "ini": 3720,
+    "fim": 3980,
+    "ok": true
+   },
+   {
+    "p": "a",
+    "ini": 3980,
+    "fim": 4100,
+    "ok": true
+   },
+   {
+    "p": "caderneta",
+    "ini": 4100,
+    "fim": 4680,
+    "ok": true
+   },
+   {
+    "p": "na",
+    "ini": 4680,
+    "fim": 4840,
+    "ok": true
+   },
+   {
+    "p": "mão.",
+    "ini": 4840,
+    "fim": 5240,
+    "ok": true
+   }
+  ]
+ },
+ "f": {
+  "quem": "DONO DO COFRE",
+  "voz": "pt-BR-JulioNeural",
+  "texto": "Funcionava enquanto ninguém vinha junto. Quer ver como tudo começou? Segue o Cena e Economia.",
+  "dur_ms": 7385,
+  "arquivo": "voz/f-aparada.wav",
+  "palavras": [
+   {
+    "p": "Funcionava",
+    "ini": 0,
+    "fim": 580,
+    "ok": true
+   },
+   {
+    "p": "enquanto",
+    "ini": 580,
+    "fim": 900,
+    "ok": true
+   },
+   {
+    "p": "ninguém",
+    "ini": 900,
+    "fim": 1300,
+    "ok": true
+   },
+   {
+    "p": "vinha",
+    "ini": 1300,
+    "fim": 1680,
+    "ok": true
+   },
+   {
+    "p": "junto.",
+    "ini": 1680,
+    "fim": 2900,
+    "ok": true
+   },
+   {
+    "p": "Quer",
+    "ini": 3100,
+    "fim": 3220,
+    "ok": true
+   },
+   {
+    "p": "ver",
+    "ini": 3220,
+    "fim": 3500,
+    "ok": true
+   },
+   {
+    "p": "como",
+    "ini": 3500,
+    "fim": 3780,
+    "ok": true
+   },
+   {
+    "p": "tudo",
+    "ini": 3780,
+    "fim": 4060,
+    "ok": true
+   },
+   {
+    "p": "começou?",
+    "ini": 4060,
+    "fim": 5520,
+    "ok": true
+   },
+   {
+    "p": "Segue",
+    "ini": 5800,
+    "fim": 5980,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 5980,
+    "fim": 6140,
+    "ok": true
+   },
+   {
+    "p": "Cena",
+    "ini": 6140,
+    "fim": 6500,
+    "ok": false
+   },
+   {
+    "p": "e",
+    "ini": 6500,
+    "fim": 6620,
+    "ok": true
+   },
+   {
+    "p": "Economia.",
+    "ini": 6620,
+    "fim": 7360,
+    "ok": true
+   }
+  ]
+ }
+}

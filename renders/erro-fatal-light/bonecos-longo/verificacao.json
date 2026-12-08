@@ -1,0 +1,183 @@
+{
+  "deixas": {
+    "voz": "caio-1.0 (ffprobe + Whisper)",
+    "estimadas": false
+  },
+  "stills": [
+    {
+      "still": "01-abertura-tv-balao",
+      "frame": 112,
+      "seconds": 3.73,
+      "scene": "S01",
+      "moment": "abertura",
+      "previewSeconds": 3.32,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "02-abertura-light-raiva-rabisco",
+      "frame": 315,
+      "seconds": 10.5,
+      "scene": "S02",
+      "moment": "abertura",
+      "previewSeconds": 7.93,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "03-abertura-l-aponta-kanto",
+      "frame": 531,
+      "seconds": 17.7,
+      "scene": "S03",
+      "moment": "abertura",
+      "previewSeconds": 13.95,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "04-abertura-choque-pior",
+      "frame": 723,
+      "seconds": 24.1,
+      "scene": "S04",
+      "moment": "abertura",
+      "previewSeconds": 19.95,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "05-abertura-s05-comeca-a-cavar",
+      "frame": 855,
+      "seconds": 28.5,
+      "scene": "S05",
+      "moment": "abertura",
+      "previewSeconds": 22.92,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "06-canto-s11-computador",
+      "frame": 2508,
+      "seconds": 83.6,
+      "scene": "S11",
+      "moment": "canto",
+      "previewSeconds": 62.58,
+      "alphaBox": {
+        "x0": 1460,
+        "x1": 1886,
+        "y0": 55,
+        "y1": 270
+      },
+      "insideCornerBox": true
+    },
+    {
+      "still": "07-canto-s14-onibus",
+      "frame": 3427,
+      "seconds": 114.23,
+      "scene": "S14",
+      "moment": "canto",
+      "previewSeconds": 82.32,
+      "alphaBox": {
+        "x0": 1460,
+        "x1": 1886,
+        "y0": 91,
+        "y1": 270
+      },
+      "insideCornerBox": true
+    },
+    {
+      "still": "08-canto-s16-ja-fundo",
+      "frame": 4007,
+      "seconds": 133.57,
+      "scene": "S16",
+      "moment": "canto",
+      "previewSeconds": 96.58,
+      "alphaBox": {
+        "x0": 1460,
+        "x1": 1886,
+        "y0": 142,
+        "y1": 270
+      },
+      "insideCornerBox": true
+    },
+    {
+      "still": "09-retomada-cavando",
+      "frame": 4249,
+      "seconds": 141.63,
+      "scene": "S17",
+      "moment": "retomada",
+      "previewSeconds": 102.56,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "10-retomada-pa-no-ar-olha-para-cima",
+      "frame": 4275,
+      "seconds": 142.5,
+      "scene": "S17",
+      "moment": "retomada",
+      "previewSeconds": 103.25,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "11-virada-s43-pa-caindo",
+      "frame": 13211,
+      "seconds": 440.37,
+      "scene": "S43",
+      "moment": "larga",
+      "previewSeconds": 312.93,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "12-virada-s43-pa-no-fundo",
+      "frame": 13242,
+      "seconds": 441.4,
+      "scene": "S43",
+      "moment": "larga",
+      "previewSeconds": 314.02,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "13-virada-s48-giz-ate-aqui",
+      "frame": 14653,
+      "seconds": 488.43,
+      "scene": "S48",
+      "moment": "giz",
+      "previewSeconds": 344.96,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "14-virada-s48-escada",
+      "frame": 14983,
+      "seconds": 499.43,
+      "scene": "S48",
+      "moment": "giz",
+      "previewSeconds": 350.3,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "15-fecho-s58-pergunta",
+      "frame": 16547,
+      "seconds": 551.57,
+      "scene": "S58",
+      "moment": "pergunta",
+      "previewSeconds": 389.43,
+      "alphaBox": null,
+      "insideCornerBox": true
+    },
+    {
+      "still": "16-fecho-s59-l-na-beira",
+      "frame": 17166,
+      "seconds": 572.2,
+      "scene": "S59",
+      "moment": "lupa",
+      "previewSeconds": 406.17,
+      "alphaBox": null,
+      "insideCornerBox": true
+    }
+  ]
+}

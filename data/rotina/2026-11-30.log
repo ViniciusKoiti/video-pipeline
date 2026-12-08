@@ -1,0 +1,28 @@
+2026-11-30T06:00:32-03:00 cpu_probe 0.062
+2026-11-30T06:01:32-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.43390120000000004 | turnos 12 | modelos ['claude-sonnet-5-5'] | duracao_s 52
+**A rotina de 30/11 parou no passo 5 e nenhum vídeo foi produzido.** É a nona execução parada nesse ponto. Registrei em `data/rotina/2026-11-30.md`.
+
+- **Máquina:** a sonda de CPU deu 0,062, dentro do limite de 0,3.
+- **Pauta:** segue o Garbage Collector em Java, ainda sem voz nem render.
+- **Bloqueio:** o comando do kit falha com o mesmo erro de ontem (`ERR_UNKNOWN_FILE_EXTENSION: .ts`, Node 22.22.1). Os arquivos de permissão não mudaram, e o servidor `motion-kit` não conectou.
+- **Diagnóstico:** as permissões barraram a consulta ao suporte a TypeScript do Node e a conferência do kit alternativo. Não contornei.
+- **Não repeti:** as conferências de medição, tradução e texto, porque as pastas do GC não mudaram.
+- **Não houve:** chamada ao Modal, aprovação, agendamento, envio ao Postiz, download ou commit.
+
+**Como destravar a rotina?**
+
+1. **Liberar duas regras (recomendo)** em `permissions.allow` do `.claude/settings.local.json`:
+   ```json
+   "Bash(/home/viniciusk/.nvm/versions/node/v22.22.3/bin/node /home/viniciusk/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs *)",
+   "Bash(.venv/bin/python renders/*/palavras.py *)"
+   ```
+   A primeira ainda não foi testada nessa forma. Se falhar, a rotina registra o erro.
+2. **Fazer o passo 5 numa sessão interativa**, como no HashMap e no Cache.
+3. **Parar a rotina até decidir:** `systemctl --user disable --now short-diario.timer`.
+
+**Datas:**
+- O piloto da série "lousa" (Bloom filter) está proposto para quarta, 02/12, daqui a 2 dias, e ainda sem aprovação.
+- O Garbage Collector perdeu a data de 25/11; falta decidir se sai no formato atual ou na série "lousa" (14/12).
+- O plano de novembro marca para hoje o fechamento do mês e a decisão de dezembro. Não conferi se as leituras de 28 dias foram feitas.
+2026-11-30T06:01:32-03:00 fim

@@ -1,0 +1,10 @@
+[
+ {
+  "id": "e6-v2",
+  "prompt": "Create one illustration for a picture book, vertical 9:16. The first attached image is the character sheet: draw the capybara exactly like it (same face, small solid dark oval eyes with no white around them, thick dark eyebrows, mustard-yellow t-shirt, blue shorts, bare feet, brown tool belt). The second attached image is only a reference for the painting style and for how the wooden platform on posts looks; do not draw the hut or the ladder.\n\nScene: a close view, seen from slightly above, of a wooden deck being built over muddy flood water. Wooden posts stand in the water in two parallel rows, forming a rectangle, all with the same height. Two long planks already lie flat ON TOP of the posts, side by side, covering the back half of the rectangle like the beginning of a floor; no post sticks out above them. The front half is still open: you can see the round tops of the posts and the water below. The capybara stands in the water at the side of the deck and holds a third plank flat with both hands, just above the open post tops, about to lay it next to the other two. Exactly one wooden mallet on the belt. Focused, content look.\n\nStyle: characters in flat solid colors with a thick dark navy outline; background hand-painted in gouache with soft brush strokes and muted colors, rainy grey light. No text or logos. Keep the main subject in the center and leave the bottom of the picture simple.",
+  "refs": [
+   "imagens/ficha.png",
+   "imagens/e7.png"
+  ]
+ }
+]

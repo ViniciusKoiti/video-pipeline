@@ -1,0 +1,12 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "situacao", "text": "As requisições chegam num serviço Java, e o programa inteiro pode ficar 24 milissegundos parado para limpar a memória.", "delivery": "hook"},
+    {"scene": "alcance", "text": "O coletor parte do que as threads ainda alcançam, e o que ninguém alcança é lixo.", "delivery": "neutral"},
+    {"scene": "copia", "text": "No G1, que é o padrão, a aplicação fica parada enquanto os objetos vivos são copiados, e o espaço antigo fica livre.", "delivery": "neutral"},
+    {"scene": "medido", "text": "A requisição típica levou 0,2 milissegundo, mas 1 em cada 1000 levou 17 milissegundos ou mais.", "delivery": "neutral"},
+    {"scene": "zgc", "text": "O ZGC trabalha com a aplicação rodando e baixou esses 17 para meio milissegundo, em troca de um pouco de vazão.", "delivery": "neutral"},
+    {"scene": "decisao", "text": "Então quem escolhe o coletor é o tempo que a sua API promete nas respostas mais lentas.", "delivery": "neutral"},
+    {"scene": "fecho", "text": "Qual coletor a sua API usa hoje em produção?", "delivery": "invite"}
+  ]
+}

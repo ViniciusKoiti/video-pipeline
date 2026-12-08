@@ -1,0 +1,52 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T12:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmv0aqe3y0001l98g6judbt6l"
+   },
+   "value": [
+    {
+     "content": "Eu não preciso de um dono! Eu não preciso de um rei!\n\nTrecho de \"Minha Vinha é Herança\" — clipe completo no canal.\nMúsica gerada com IA (Suno); cenas geradas com IA (Google Flow).\n#shorts #Nabote #MinhaVinhaÉHerança #RapDeProtesto #CordelBrasil",
+     "image": [
+      {
+       "id": "1aad2037-2531-43da-9944-f99930b7bf87",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/02/79f9ad255a35656f9b1a1107b10fa7a2e3.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "youtube",
+    "title": "EU NÃO PRECISO DE UM DONO! EU NÃO PRECISO DE UM REI!",
+    "type": "public",
+    "selfDeclaredMadeForKids": "no",
+    "tags": [
+     {
+      "value": "Nabote",
+      "label": "Nabote"
+     },
+     {
+      "value": "rap de protesto",
+      "label": "rap de protesto"
+     },
+     {
+      "value": "Minha Vinha é Herança",
+      "label": "Minha Vinha é Herança"
+     },
+     {
+      "value": "cordel",
+      "label": "cordel"
+     },
+     {
+      "value": "música gerada com IA",
+      "label": "música gerada com IA"
+     }
+    ]
+   }
+  }
+ ]
+}

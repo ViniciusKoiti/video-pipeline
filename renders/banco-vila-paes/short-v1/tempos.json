@@ -1,0 +1,707 @@
+{
+ "cenas": [
+  {
+   "n": 1,
+   "dur_ms": 2443,
+   "ouvido": "Esse dinheiro não existia um segundo atrás.",
+   "palavras": [
+    {
+     "text": "Esse",
+     "start_ms": 0,
+     "end_ms": 180,
+     "matched": true
+    },
+    {
+     "text": "dinheiro",
+     "start_ms": 180,
+     "end_ms": 480,
+     "matched": true
+    },
+    {
+     "text": "não",
+     "start_ms": 480,
+     "end_ms": 680,
+     "matched": true
+    },
+    {
+     "text": "existia",
+     "start_ms": 680,
+     "end_ms": 1220,
+     "matched": true
+    },
+    {
+     "text": "um",
+     "start_ms": 1220,
+     "end_ms": 1360,
+     "matched": true
+    },
+    {
+     "text": "segundo",
+     "start_ms": 1360,
+     "end_ms": 1720,
+     "matched": true
+    },
+    {
+     "text": "atrás.",
+     "start_ms": 1720,
+     "end_ms": 2420,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "dur_ms": 8257,
+   "ouvido": "Volta um pouco. A vila tem dez moedas e assa dez pães. Cada pão custa uma moeda.",
+   "palavras": [
+    {
+     "text": "Volta",
+     "start_ms": 0,
+     "end_ms": 360,
+     "matched": true
+    },
+    {
+     "text": "um",
+     "start_ms": 360,
+     "end_ms": 480,
+     "matched": true
+    },
+    {
+     "text": "pouco.",
+     "start_ms": 480,
+     "end_ms": 2000,
+     "matched": true
+    },
+    {
+     "text": "A",
+     "start_ms": 2160,
+     "end_ms": 2220,
+     "matched": true
+    },
+    {
+     "text": "vila",
+     "start_ms": 2220,
+     "end_ms": 2460,
+     "matched": true
+    },
+    {
+     "text": "tem",
+     "start_ms": 2460,
+     "end_ms": 2800,
+     "matched": true
+    },
+    {
+     "text": "dez",
+     "start_ms": 2800,
+     "end_ms": 3240,
+     "matched": true
+    },
+    {
+     "text": "moedas",
+     "start_ms": 3240,
+     "end_ms": 3880,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 3880,
+     "end_ms": 4380,
+     "matched": true
+    },
+    {
+     "text": "assa",
+     "start_ms": 4380,
+     "end_ms": 4660,
+     "matched": true
+    },
+    {
+     "text": "dez",
+     "start_ms": 4660,
+     "end_ms": 4960,
+     "matched": true
+    },
+    {
+     "text": "pães.",
+     "start_ms": 4960,
+     "end_ms": 6140,
+     "matched": true
+    },
+    {
+     "text": "Cada",
+     "start_ms": 6280,
+     "end_ms": 6440,
+     "matched": true
+    },
+    {
+     "text": "pão",
+     "start_ms": 6440,
+     "end_ms": 6720,
+     "matched": true
+    },
+    {
+     "text": "custa",
+     "start_ms": 6720,
+     "end_ms": 7200,
+     "matched": true
+    },
+    {
+     "text": "uma",
+     "start_ms": 7200,
+     "end_ms": 7540,
+     "matched": true
+    },
+    {
+     "text": "moeda.",
+     "start_ms": 7540,
+     "end_ms": 8240,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "dur_ms": 11891,
+   "ouvido": "Você é o padeiro e pede dez moedas emprestadas. O banco não tira da conta de ninguém, ele anota o valor na sua. Agora a vila tem vinte.",
+   "palavras": [
+    {
+     "text": "Você",
+     "start_ms": 0,
+     "end_ms": 360,
+     "matched": true
+    },
+    {
+     "text": "é",
+     "start_ms": 360,
+     "end_ms": 580,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 580,
+     "end_ms": 680,
+     "matched": true
+    },
+    {
+     "text": "padeiro",
+     "start_ms": 680,
+     "end_ms": 1240,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 1240,
+     "end_ms": 1520,
+     "matched": true
+    },
+    {
+     "text": "pede",
+     "start_ms": 1520,
+     "end_ms": 1840,
+     "matched": true
+    },
+    {
+     "text": "dez",
+     "start_ms": 1840,
+     "end_ms": 2300,
+     "matched": true
+    },
+    {
+     "text": "moedas",
+     "start_ms": 2300,
+     "end_ms": 2860,
+     "matched": true
+    },
+    {
+     "text": "emprestadas.",
+     "start_ms": 2860,
+     "end_ms": 4680,
+     "matched": true
+    },
+    {
+     "text": "O",
+     "start_ms": 4880,
+     "end_ms": 4980,
+     "matched": true
+    },
+    {
+     "text": "banco",
+     "start_ms": 4980,
+     "end_ms": 5220,
+     "matched": true
+    },
+    {
+     "text": "não",
+     "start_ms": 5220,
+     "end_ms": 5440,
+     "matched": true
+    },
+    {
+     "text": "tira",
+     "start_ms": 5440,
+     "end_ms": 5860,
+     "matched": true
+    },
+    {
+     "text": "da",
+     "start_ms": 5860,
+     "end_ms": 6060,
+     "matched": true
+    },
+    {
+     "text": "conta",
+     "start_ms": 6060,
+     "end_ms": 6380,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 6380,
+     "end_ms": 6560,
+     "matched": true
+    },
+    {
+     "text": "ninguém:",
+     "start_ms": 6560,
+     "end_ms": 7180,
+     "matched": true
+    },
+    {
+     "text": "ele",
+     "start_ms": 7180,
+     "end_ms": 7380,
+     "matched": true
+    },
+    {
+     "text": "anota",
+     "start_ms": 7380,
+     "end_ms": 7880,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 7880,
+     "end_ms": 8120,
+     "matched": true
+    },
+    {
+     "text": "valor",
+     "start_ms": 8120,
+     "end_ms": 8440,
+     "matched": true
+    },
+    {
+     "text": "na",
+     "start_ms": 8440,
+     "end_ms": 8720,
+     "matched": true
+    },
+    {
+     "text": "sua.",
+     "start_ms": 8720,
+     "end_ms": 10320,
+     "matched": true
+    },
+    {
+     "text": "Agora",
+     "start_ms": 10580,
+     "end_ms": 10800,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 10800,
+     "end_ms": 11020,
+     "matched": true
+    },
+    {
+     "text": "vila",
+     "start_ms": 11020,
+     "end_ms": 11120,
+     "matched": true
+    },
+    {
+     "text": "tem",
+     "start_ms": 11120,
+     "end_ms": 11320,
+     "matched": true
+    },
+    {
+     "text": "vinte.",
+     "start_ms": 11320,
+     "end_ms": 11880,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "dur_ms": 9091,
+   "ouvido": "Se você gasta tudo em festa, são 20 moedas atrás dos mesmos 10 pães. O pão pode ir a duas.",
+   "palavras": [
+    {
+     "text": "Se",
+     "start_ms": 0,
+     "end_ms": 160,
+     "matched": true
+    },
+    {
+     "text": "você",
+     "start_ms": 160,
+     "end_ms": 340,
+     "matched": true
+    },
+    {
+     "text": "gasta",
+     "start_ms": 340,
+     "end_ms": 600,
+     "matched": true
+    },
+    {
+     "text": "tudo",
+     "start_ms": 600,
+     "end_ms": 960,
+     "matched": true
+    },
+    {
+     "text": "em",
+     "start_ms": 960,
+     "end_ms": 1180,
+     "matched": true
+    },
+    {
+     "text": "festa,",
+     "start_ms": 1180,
+     "end_ms": 2020,
+     "matched": true
+    },
+    {
+     "text": "são",
+     "start_ms": 2020,
+     "end_ms": 2700,
+     "matched": true
+    },
+    {
+     "text": "vinte",
+     "start_ms": 2700,
+     "end_ms": 3980,
+     "matched": false
+    },
+    {
+     "text": "moedas",
+     "start_ms": 3980,
+     "end_ms": 4480,
+     "matched": true
+    },
+    {
+     "text": "atrás",
+     "start_ms": 4480,
+     "end_ms": 4820,
+     "matched": true
+    },
+    {
+     "text": "dos",
+     "start_ms": 4820,
+     "end_ms": 5140,
+     "matched": true
+    },
+    {
+     "text": "mesmos",
+     "start_ms": 5140,
+     "end_ms": 5560,
+     "matched": true
+    },
+    {
+     "text": "dez",
+     "start_ms": 5560,
+     "end_ms": 5820,
+     "matched": false
+    },
+    {
+     "text": "pães.",
+     "start_ms": 5820,
+     "end_ms": 7100,
+     "matched": true
+    },
+    {
+     "text": "O",
+     "start_ms": 7280,
+     "end_ms": 7380,
+     "matched": true
+    },
+    {
+     "text": "pão",
+     "start_ms": 7380,
+     "end_ms": 7620,
+     "matched": true
+    },
+    {
+     "text": "pode",
+     "start_ms": 7620,
+     "end_ms": 8180,
+     "matched": true
+    },
+    {
+     "text": "ir",
+     "start_ms": 8180,
+     "end_ms": 8380,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 8380,
+     "end_ms": 8500,
+     "matched": true
+    },
+    {
+     "text": "duas.",
+     "start_ms": 8500,
+     "end_ms": 9080,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "dur_ms": 9010,
+   "ouvido": "Volta. Se você constrói um forno, a vila assa 20 pães, mais dinheiro, mais pão e o preço se segura.",
+   "palavras": [
+    {
+     "text": "Volta.",
+     "start_ms": 0,
+     "end_ms": 780,
+     "matched": true
+    },
+    {
+     "text": "Se",
+     "start_ms": 780,
+     "end_ms": 940,
+     "matched": true
+    },
+    {
+     "text": "você",
+     "start_ms": 940,
+     "end_ms": 1200,
+     "matched": true
+    },
+    {
+     "text": "constrói",
+     "start_ms": 1200,
+     "end_ms": 1800,
+     "matched": true
+    },
+    {
+     "text": "um",
+     "start_ms": 1800,
+     "end_ms": 1880,
+     "matched": true
+    },
+    {
+     "text": "forno,",
+     "start_ms": 1880,
+     "end_ms": 2520,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 2520,
+     "end_ms": 2620,
+     "matched": true
+    },
+    {
+     "text": "vila",
+     "start_ms": 2620,
+     "end_ms": 2880,
+     "matched": true
+    },
+    {
+     "text": "assa",
+     "start_ms": 2880,
+     "end_ms": 3240,
+     "matched": true
+    },
+    {
+     "text": "vinte",
+     "start_ms": 3240,
+     "end_ms": 3500,
+     "matched": false
+    },
+    {
+     "text": "pães.",
+     "start_ms": 3500,
+     "end_ms": 4800,
+     "matched": true
+    },
+    {
+     "text": "Mais",
+     "start_ms": 4800,
+     "end_ms": 5320,
+     "matched": true
+    },
+    {
+     "text": "dinheiro,",
+     "start_ms": 5320,
+     "end_ms": 6200,
+     "matched": true
+    },
+    {
+     "text": "mais",
+     "start_ms": 6200,
+     "end_ms": 6440,
+     "matched": true
+    },
+    {
+     "text": "pão,",
+     "start_ms": 6440,
+     "end_ms": 6800,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 6800,
+     "end_ms": 7540,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 7540,
+     "end_ms": 7660,
+     "matched": true
+    },
+    {
+     "text": "preço",
+     "start_ms": 7660,
+     "end_ms": 7940,
+     "matched": true
+    },
+    {
+     "text": "se",
+     "start_ms": 8160,
+     "end_ms": 8300,
+     "matched": true
+    },
+    {
+     "text": "segura.",
+     "start_ms": 8300,
+     "end_ms": 9000,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "dur_ms": 5241,
+   "ouvido": "Na vida real é mais bagunçado, mas vale perguntar, veio produção junto?",
+   "palavras": [
+    {
+     "text": "Na",
+     "start_ms": 0,
+     "end_ms": 140,
+     "matched": true
+    },
+    {
+     "text": "vida",
+     "start_ms": 140,
+     "end_ms": 300,
+     "matched": true
+    },
+    {
+     "text": "real",
+     "start_ms": 300,
+     "end_ms": 620,
+     "matched": true
+    },
+    {
+     "text": "é",
+     "start_ms": 620,
+     "end_ms": 720,
+     "matched": true
+    },
+    {
+     "text": "mais",
+     "start_ms": 720,
+     "end_ms": 920,
+     "matched": true
+    },
+    {
+     "text": "bagunçado.",
+     "start_ms": 920,
+     "end_ms": 2160,
+     "matched": true
+    },
+    {
+     "text": "Mas",
+     "start_ms": 2160,
+     "end_ms": 2520,
+     "matched": true
+    },
+    {
+     "text": "vale",
+     "start_ms": 2520,
+     "end_ms": 2740,
+     "matched": true
+    },
+    {
+     "text": "perguntar:",
+     "start_ms": 2740,
+     "end_ms": 3760,
+     "matched": true
+    },
+    {
+     "text": "veio",
+     "start_ms": 3760,
+     "end_ms": 4060,
+     "matched": true
+    },
+    {
+     "text": "produção",
+     "start_ms": 4060,
+     "end_ms": 4540,
+     "matched": true
+    },
+    {
+     "text": "junto?",
+     "start_ms": 4540,
+     "end_ms": 5220,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "dur_ms": 2547,
+   "ouvido": "Seu empréstimo. Festa ou Forno?",
+   "palavras": [
+    {
+     "text": "Seu",
+     "start_ms": 0,
+     "end_ms": 180,
+     "matched": true
+    },
+    {
+     "text": "empréstimo:",
+     "start_ms": 180,
+     "end_ms": 1260,
+     "matched": true
+    },
+    {
+     "text": "festa",
+     "start_ms": 1260,
+     "end_ms": 1620,
+     "matched": true
+    },
+    {
+     "text": "ou",
+     "start_ms": 1620,
+     "end_ms": 1920,
+     "matched": true
+    },
+    {
+     "text": "forno?",
+     "start_ms": 1920,
+     "end_ms": 2520,
+     "matched": true
+    }
+   ]
+  }
+ ]
+}

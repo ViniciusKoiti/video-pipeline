@@ -1,0 +1,19 @@
+Teste de elenco no Google Flow (padeiro, vendedor, cliente), pedido do dono em 2026-12-01.
+Teste: não é episódio aprovado nem material para publicar.
+
+Projeto no Flow: https://flow.google.com/project/25c96ff1-f143-4bd5-b770-846e5fada8c9 (conta PRO do dono)
+
+clipe-v1.mp4 — 2026-12-01, Omni 1.2 Flash, 9:16, 10 s, 360x640, 24 fps (download "360p Tamanho original"),
+  1 tentativa, sem imagem nem vídeo de referência. Pedido enviado: pedido-v1.txt (prompt em prompt-v1.md).
+  Créditos: 10 (confirmação do agente). Marca-d'água visível desligada.
+
+Conferido nos quadros (folha-v1.jpg):
+- Cortes detectados em 3,00 s e 6,08 s; o prompt pedia 3 s e 6 s.
+- Os três mantêm roupa e chapéu/lenço; o padeiro põe as mãos no balcão, o vendedor bate o indicador, a cliente
+  entra pela direita. Nenhum texto na tela.
+- Falhas: a cliente não pousa a cesta no balcão; mão solta na borda esquerda perto de 6,75 s; o balcão vira uma
+  mesa pequena e o forno some no plano aberto; visual mais limpo que o de um jogo de PS2.
+
+Não conferido por transcrição: falas, sotaque e pronúncia (sonda de CPU de 0,5 a 0,8 s, limite 0,3 s; o Whisper
+local não rodou).
+Escuta do dono (2026-12-01): as três vozes se distinguem e o visual é adequado. Sotaque e pronúncia não comentados.

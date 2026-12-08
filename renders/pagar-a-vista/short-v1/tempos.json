@@ -1,0 +1,642 @@
+{
+ "cenas": [
+  {
+   "n": 1,
+   "dur_ms": 2431,
+   "ouvido": "Pagar a vista pode te fazer perder dinheiro.",
+   "palavras": [
+    {
+     "text": "Pagar",
+     "start_ms": 0,
+     "end_ms": 260,
+     "matched": true
+    },
+    {
+     "text": "à",
+     "start_ms": 260,
+     "end_ms": 440,
+     "matched": true
+    },
+    {
+     "text": "vista",
+     "start_ms": 440,
+     "end_ms": 740,
+     "matched": true
+    },
+    {
+     "text": "pode",
+     "start_ms": 740,
+     "end_ms": 1080,
+     "matched": true
+    },
+    {
+     "text": "te",
+     "start_ms": 1080,
+     "end_ms": 1320,
+     "matched": true
+    },
+    {
+     "text": "fazer",
+     "start_ms": 1320,
+     "end_ms": 1560,
+     "matched": true
+    },
+    {
+     "text": "perder",
+     "start_ms": 1560,
+     "end_ms": 1900,
+     "matched": true
+    },
+    {
+     "text": "dinheiro.",
+     "start_ms": 1900,
+     "end_ms": 2420,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "dur_ms": 7202,
+   "ouvido": "O forno custa mil e duzentos, de um lado tudo hoje, do outro, doze de cem sem juros.",
+   "palavras": [
+    {
+     "text": "O",
+     "start_ms": 0,
+     "end_ms": 120,
+     "matched": true
+    },
+    {
+     "text": "forno",
+     "start_ms": 120,
+     "end_ms": 520,
+     "matched": true
+    },
+    {
+     "text": "custa",
+     "start_ms": 520,
+     "end_ms": 960,
+     "matched": true
+    },
+    {
+     "text": "mil",
+     "start_ms": 960,
+     "end_ms": 1180,
+     "matched": true
+    },
+    {
+     "text": "e",
+     "start_ms": 1180,
+     "end_ms": 1320,
+     "matched": true
+    },
+    {
+     "text": "duzentos.",
+     "start_ms": 1320,
+     "end_ms": 2400,
+     "matched": true
+    },
+    {
+     "text": "De",
+     "start_ms": 2400,
+     "end_ms": 2680,
+     "matched": true
+    },
+    {
+     "text": "um",
+     "start_ms": 2680,
+     "end_ms": 2780,
+     "matched": true
+    },
+    {
+     "text": "lado,",
+     "start_ms": 2780,
+     "end_ms": 3060,
+     "matched": true
+    },
+    {
+     "text": "tudo",
+     "start_ms": 3060,
+     "end_ms": 3380,
+     "matched": true
+    },
+    {
+     "text": "hoje.",
+     "start_ms": 3380,
+     "end_ms": 4280,
+     "matched": true
+    },
+    {
+     "text": "Do",
+     "start_ms": 4280,
+     "end_ms": 4500,
+     "matched": true
+    },
+    {
+     "text": "outro,",
+     "start_ms": 4500,
+     "end_ms": 5320,
+     "matched": true
+    },
+    {
+     "text": "doze",
+     "start_ms": 5320,
+     "end_ms": 5820,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 5820,
+     "end_ms": 5980,
+     "matched": true
+    },
+    {
+     "text": "cem",
+     "start_ms": 5980,
+     "end_ms": 6300,
+     "matched": true
+    },
+    {
+     "text": "sem",
+     "start_ms": 6300,
+     "end_ms": 6540,
+     "matched": true
+    },
+    {
+     "text": "juros.",
+     "start_ms": 6540,
+     "end_ms": 7180,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "dur_ms": 5105,
+   "ouvido": "Parcelando, o dinheiro fica rendendo no pote, que paga 100 por mês.",
+   "palavras": [
+    {
+     "text": "Parcelando,",
+     "start_ms": 0,
+     "end_ms": 1140,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 1140,
+     "end_ms": 1260,
+     "matched": true
+    },
+    {
+     "text": "dinheiro",
+     "start_ms": 1260,
+     "end_ms": 1520,
+     "matched": true
+    },
+    {
+     "text": "fica",
+     "start_ms": 1520,
+     "end_ms": 1820,
+     "matched": true
+    },
+    {
+     "text": "rendendo",
+     "start_ms": 1820,
+     "end_ms": 2440,
+     "matched": true
+    },
+    {
+     "text": "no",
+     "start_ms": 2440,
+     "end_ms": 2780,
+     "matched": true
+    },
+    {
+     "text": "pote,",
+     "start_ms": 2780,
+     "end_ms": 3480,
+     "matched": true
+    },
+    {
+     "text": "que",
+     "start_ms": 3480,
+     "end_ms": 3680,
+     "matched": true
+    },
+    {
+     "text": "paga",
+     "start_ms": 3680,
+     "end_ms": 4000,
+     "matched": true
+    },
+    {
+     "text": "cem",
+     "start_ms": 4000,
+     "end_ms": 4360,
+     "matched": false
+    },
+    {
+     "text": "por",
+     "start_ms": 4360,
+     "end_ms": 4580,
+     "matched": true
+    },
+    {
+     "text": "mês.",
+     "start_ms": 4580,
+     "end_ms": 5080,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "dur_ms": 4319,
+   "ouvido": "Rendendo 0 ,8 % ao mês, sobram R $ 66.",
+   "palavras": [
+    {
+     "text": "Rendendo",
+     "start_ms": 0,
+     "end_ms": 320,
+     "matched": true
+    },
+    {
+     "text": "zero",
+     "start_ms": 320,
+     "end_ms": 516,
+     "matched": false
+    },
+    {
+     "text": "vírgula",
+     "start_ms": 516,
+     "end_ms": 830,
+     "matched": false
+    },
+    {
+     "text": "oito",
+     "start_ms": 830,
+     "end_ms": 1027,
+     "matched": false
+    },
+    {
+     "text": "por",
+     "start_ms": 1027,
+     "end_ms": 1184,
+     "matched": false
+    },
+    {
+     "text": "cento",
+     "start_ms": 1184,
+     "end_ms": 1420,
+     "matched": false
+    },
+    {
+     "text": "ao",
+     "start_ms": 1420,
+     "end_ms": 1740,
+     "matched": true
+    },
+    {
+     "text": "mês,",
+     "start_ms": 1740,
+     "end_ms": 2220,
+     "matched": true
+    },
+    {
+     "text": "sobram",
+     "start_ms": 2220,
+     "end_ms": 2500,
+     "matched": true
+    },
+    {
+     "text": "sessenta",
+     "start_ms": 2500,
+     "end_ms": 3211,
+     "matched": false
+    },
+    {
+     "text": "e",
+     "start_ms": 3211,
+     "end_ms": 3369,
+     "matched": false
+    },
+    {
+     "text": "seis",
+     "start_ms": 3369,
+     "end_ms": 3765,
+     "matched": false
+    },
+    {
+     "text": "reais.",
+     "start_ms": 3765,
+     "end_ms": 4319,
+     "matched": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "dur_ms": 5307,
+   "ouvido": "volta com 10 % desconto você economiza 120, aí a vista ganha.",
+   "palavras": [
+    {
+     "text": "Volta.",
+     "start_ms": 0,
+     "end_ms": 340,
+     "matched": true
+    },
+    {
+     "text": "Com",
+     "start_ms": 340,
+     "end_ms": 900,
+     "matched": true
+    },
+    {
+     "text": "dez",
+     "start_ms": 900,
+     "end_ms": 1027,
+     "matched": false
+    },
+    {
+     "text": "por",
+     "start_ms": 1027,
+     "end_ms": 1154,
+     "matched": false
+    },
+    {
+     "text": "cento",
+     "start_ms": 1154,
+     "end_ms": 1344,
+     "matched": false
+    },
+    {
+     "text": "de",
+     "start_ms": 1344,
+     "end_ms": 1440,
+     "matched": false
+    },
+    {
+     "text": "desconto,",
+     "start_ms": 1440,
+     "end_ms": 1880,
+     "matched": true
+    },
+    {
+     "text": "você",
+     "start_ms": 1880,
+     "end_ms": 2140,
+     "matched": true
+    },
+    {
+     "text": "economiza",
+     "start_ms": 2140,
+     "end_ms": 2780,
+     "matched": true
+    },
+    {
+     "text": "cento",
+     "start_ms": 2780,
+     "end_ms": 3340,
+     "matched": false
+    },
+    {
+     "text": "e",
+     "start_ms": 3340,
+     "end_ms": 3526,
+     "matched": false
+    },
+    {
+     "text": "vinte.",
+     "start_ms": 3526,
+     "end_ms": 4180,
+     "matched": false
+    },
+    {
+     "text": "Aí,",
+     "start_ms": 4180,
+     "end_ms": 4480,
+     "matched": true
+    },
+    {
+     "text": "à",
+     "start_ms": 4480,
+     "end_ms": 4600,
+     "matched": true
+    },
+    {
+     "text": "vista",
+     "start_ms": 4600,
+     "end_ms": 4760,
+     "matched": true
+    },
+    {
+     "text": "ganha.",
+     "start_ms": 4760,
+     "end_ms": 5280,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "dur_ms": 6298,
+   "ouvido": "Nesse exemplo, perto de 5 % empata, abaixo, parcelar, ganha.",
+   "palavras": [
+    {
+     "text": "Nesse",
+     "start_ms": 0,
+     "end_ms": 280,
+     "matched": true
+    },
+    {
+     "text": "exemplo,",
+     "start_ms": 280,
+     "end_ms": 1160,
+     "matched": true
+    },
+    {
+     "text": "perto",
+     "start_ms": 1160,
+     "end_ms": 1520,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 1520,
+     "end_ms": 1780,
+     "matched": true
+    },
+    {
+     "text": "cinco",
+     "start_ms": 1780,
+     "end_ms": 1997,
+     "matched": false
+    },
+    {
+     "text": "por",
+     "start_ms": 1997,
+     "end_ms": 2142,
+     "matched": false
+    },
+    {
+     "text": "cento",
+     "start_ms": 2142,
+     "end_ms": 2360,
+     "matched": false
+    },
+    {
+     "text": "empata.",
+     "start_ms": 2360,
+     "end_ms": 3560,
+     "matched": true
+    },
+    {
+     "text": "Abaixo,",
+     "start_ms": 3560,
+     "end_ms": 4660,
+     "matched": true
+    },
+    {
+     "text": "parcelar",
+     "start_ms": 4660,
+     "end_ms": 5560,
+     "matched": true
+    },
+    {
+     "text": "ganha.",
+     "start_ms": 5560,
+     "end_ms": 6280,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "dur_ms": 4234,
+   "ouvido": "Mas se gastar o pote ou atrasar, a vantagem pode sumir.",
+   "palavras": [
+    {
+     "text": "Mas",
+     "start_ms": 0,
+     "end_ms": 320,
+     "matched": true
+    },
+    {
+     "text": "se",
+     "start_ms": 320,
+     "end_ms": 600,
+     "matched": true
+    },
+    {
+     "text": "gastar",
+     "start_ms": 600,
+     "end_ms": 940,
+     "matched": true
+    },
+    {
+     "text": "o",
+     "start_ms": 940,
+     "end_ms": 1100,
+     "matched": true
+    },
+    {
+     "text": "pote",
+     "start_ms": 1100,
+     "end_ms": 1420,
+     "matched": true
+    },
+    {
+     "text": "ou",
+     "start_ms": 1420,
+     "end_ms": 1700,
+     "matched": true
+    },
+    {
+     "text": "atrasar,",
+     "start_ms": 1700,
+     "end_ms": 2840,
+     "matched": true
+    },
+    {
+     "text": "a",
+     "start_ms": 2840,
+     "end_ms": 3020,
+     "matched": true
+    },
+    {
+     "text": "vantagem",
+     "start_ms": 3020,
+     "end_ms": 3540,
+     "matched": true
+    },
+    {
+     "text": "pode",
+     "start_ms": 3540,
+     "end_ms": 3760,
+     "matched": true
+    },
+    {
+     "text": "sumir.",
+     "start_ms": 3760,
+     "end_ms": 4220,
+     "matched": true
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "dur_ms": 3629,
+   "ouvido": "Antes de pagar, pergunte. Quanto sai à vista?",
+   "palavras": [
+    {
+     "text": "Antes",
+     "start_ms": 0,
+     "end_ms": 300,
+     "matched": true
+    },
+    {
+     "text": "de",
+     "start_ms": 300,
+     "end_ms": 500,
+     "matched": true
+    },
+    {
+     "text": "pagar,",
+     "start_ms": 500,
+     "end_ms": 1000,
+     "matched": true
+    },
+    {
+     "text": "pergunte:",
+     "start_ms": 1000,
+     "end_ms": 2280,
+     "matched": true
+    },
+    {
+     "text": "quanto",
+     "start_ms": 2360,
+     "end_ms": 2580,
+     "matched": true
+    },
+    {
+     "text": "sai",
+     "start_ms": 2580,
+     "end_ms": 2900,
+     "matched": true
+    },
+    {
+     "text": "à",
+     "start_ms": 2900,
+     "end_ms": 3080,
+     "matched": true
+    },
+    {
+     "text": "vista?",
+     "start_ms": 3080,
+     "end_ms": 3600,
+     "matched": true
+    }
+   ]
+  }
+ ]
+}

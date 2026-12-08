@@ -1,0 +1,546 @@
+{
+ "total_ms": 38096,
+ "cenas": [
+  {
+   "n": 1,
+   "inicio": 450,
+   "fim": 2666,
+   "palavras": [
+    {
+     "text": "Pagar",
+     "start_ms": 450,
+     "end_ms": 686
+    },
+    {
+     "text": "à",
+     "start_ms": 686,
+     "end_ms": 849
+    },
+    {
+     "text": "vista",
+     "start_ms": 849,
+     "end_ms": 1122
+    },
+    {
+     "text": "pode",
+     "start_ms": 1122,
+     "end_ms": 1431
+    },
+    {
+     "text": "te",
+     "start_ms": 1431,
+     "end_ms": 1650
+    },
+    {
+     "text": "fazer",
+     "start_ms": 1650,
+     "end_ms": 1868
+    },
+    {
+     "text": "perder",
+     "start_ms": 1868,
+     "end_ms": 2177
+    },
+    {
+     "text": "dinheiro.",
+     "start_ms": 2177,
+     "end_ms": 2650
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "inicio": 2916,
+   "fim": 8873,
+   "palavras": [
+    {
+     "text": "O",
+     "start_ms": 2916,
+     "end_ms": 3025
+    },
+    {
+     "text": "forno",
+     "start_ms": 3025,
+     "end_ms": 3388
+    },
+    {
+     "text": "custa",
+     "start_ms": 3388,
+     "end_ms": 3788
+    },
+    {
+     "text": "mil",
+     "start_ms": 3788,
+     "end_ms": 3988
+    },
+    {
+     "text": "e",
+     "start_ms": 3988,
+     "end_ms": 4116
+    },
+    {
+     "text": "duzentos.",
+     "start_ms": 4116,
+     "end_ms": 4919
+    },
+    {
+     "text": "De",
+     "start_ms": 5041,
+     "end_ms": 5174
+    },
+    {
+     "text": "um",
+     "start_ms": 5174,
+     "end_ms": 5265
+    },
+    {
+     "text": "lado,",
+     "start_ms": 5265,
+     "end_ms": 5519
+    },
+    {
+     "text": "tudo",
+     "start_ms": 5519,
+     "end_ms": 5810
+    },
+    {
+     "text": "hoje.",
+     "start_ms": 5810,
+     "end_ms": 6506
+    },
+    {
+     "text": "Do",
+     "start_ms": 6566,
+     "end_ms": 6706
+    },
+    {
+     "text": "outro,",
+     "start_ms": 6706,
+     "end_ms": 7200
+    },
+    {
+     "text": "doze",
+     "start_ms": 7318,
+     "end_ms": 7607
+    },
+    {
+     "text": "de",
+     "start_ms": 7607,
+     "end_ms": 7753
+    },
+    {
+     "text": "cem",
+     "start_ms": 7753,
+     "end_ms": 8044
+    },
+    {
+     "text": "sem",
+     "start_ms": 8044,
+     "end_ms": 8262
+    },
+    {
+     "text": "juros.",
+     "start_ms": 8262,
+     "end_ms": 8844
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "inicio": 9093,
+   "fim": 13452,
+   "palavras": [
+    {
+     "text": "Parcelando,",
+     "start_ms": 9093,
+     "end_ms": 9918
+    },
+    {
+     "text": "o",
+     "start_ms": 9952,
+     "end_ms": 10027
+    },
+    {
+     "text": "dinheiro",
+     "start_ms": 10027,
+     "end_ms": 10263
+    },
+    {
+     "text": "fica",
+     "start_ms": 10263,
+     "end_ms": 10536
+    },
+    {
+     "text": "rendendo",
+     "start_ms": 10536,
+     "end_ms": 11100
+    },
+    {
+     "text": "no",
+     "start_ms": 11100,
+     "end_ms": 11409
+    },
+    {
+     "text": "pote,",
+     "start_ms": 11409,
+     "end_ms": 11979
+    },
+    {
+     "text": "que",
+     "start_ms": 12056,
+     "end_ms": 12143
+    },
+    {
+     "text": "paga",
+     "start_ms": 12143,
+     "end_ms": 12434
+    },
+    {
+     "text": "cem",
+     "start_ms": 12434,
+     "end_ms": 12762
+    },
+    {
+     "text": "por",
+     "start_ms": 12762,
+     "end_ms": 12962
+    },
+    {
+     "text": "mês.",
+     "start_ms": 12962,
+     "end_ms": 13416
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "inicio": 13602,
+   "fim": 17536,
+   "palavras": [
+    {
+     "text": "Rendendo",
+     "start_ms": 13602,
+     "end_ms": 13892
+    },
+    {
+     "text": "zero",
+     "start_ms": 13892,
+     "end_ms": 14071
+    },
+    {
+     "text": "vírgula",
+     "start_ms": 14071,
+     "end_ms": 14356
+    },
+    {
+     "text": "oito",
+     "start_ms": 14356,
+     "end_ms": 14535
+    },
+    {
+     "text": "por",
+     "start_ms": 14535,
+     "end_ms": 14678
+    },
+    {
+     "text": "cento",
+     "start_ms": 14678,
+     "end_ms": 14892
+    },
+    {
+     "text": "ao",
+     "start_ms": 14892,
+     "end_ms": 15183
+    },
+    {
+     "text": "mês,",
+     "start_ms": 15183,
+     "end_ms": 15620
+    },
+    {
+     "text": "sobram",
+     "start_ms": 15620,
+     "end_ms": 15874
+    },
+    {
+     "text": "sessenta",
+     "start_ms": 15874,
+     "end_ms": 16521
+    },
+    {
+     "text": "e",
+     "start_ms": 16521,
+     "end_ms": 16664
+    },
+    {
+     "text": "seis",
+     "start_ms": 16664,
+     "end_ms": 17024
+    },
+    {
+     "text": "reais.",
+     "start_ms": 17024,
+     "end_ms": 17528
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "inicio": 18086,
+   "fim": 23402,
+   "palavras": [
+    {
+     "text": "Volta.",
+     "start_ms": 18086,
+     "end_ms": 18395
+    },
+    {
+     "text": "Com",
+     "start_ms": 19352,
+     "end_ms": 19438
+    },
+    {
+     "text": "dez",
+     "start_ms": 19438,
+     "end_ms": 19554
+    },
+    {
+     "text": "por",
+     "start_ms": 19554,
+     "end_ms": 19669
+    },
+    {
+     "text": "cento",
+     "start_ms": 19669,
+     "end_ms": 19842
+    },
+    {
+     "text": "de",
+     "start_ms": 19842,
+     "end_ms": 19929
+    },
+    {
+     "text": "desconto,",
+     "start_ms": 19929,
+     "end_ms": 20329
+    },
+    {
+     "text": "você",
+     "start_ms": 20329,
+     "end_ms": 20566
+    },
+    {
+     "text": "economiza",
+     "start_ms": 20566,
+     "end_ms": 21147
+    },
+    {
+     "text": "cento",
+     "start_ms": 21147,
+     "end_ms": 21656
+    },
+    {
+     "text": "e",
+     "start_ms": 21656,
+     "end_ms": 21825
+    },
+    {
+     "text": "vinte.",
+     "start_ms": 21825,
+     "end_ms": 22374
+    },
+    {
+     "text": "Aí,",
+     "start_ms": 22374,
+     "end_ms": 22646
+    },
+    {
+     "text": "à",
+     "start_ms": 22646,
+     "end_ms": 22756
+    },
+    {
+     "text": "vista",
+     "start_ms": 22756,
+     "end_ms": 22901
+    },
+    {
+     "text": "ganha.",
+     "start_ms": 22901,
+     "end_ms": 23374
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "inicio": 23682,
+   "fim": 28864,
+   "palavras": [
+    {
+     "text": "Nesse",
+     "start_ms": 23682,
+     "end_ms": 23936
+    },
+    {
+     "text": "exemplo,",
+     "start_ms": 23936,
+     "end_ms": 24588
+    },
+    {
+     "text": "perto",
+     "start_ms": 24665,
+     "end_ms": 24839
+    },
+    {
+     "text": "de",
+     "start_ms": 24839,
+     "end_ms": 25075
+    },
+    {
+     "text": "cinco",
+     "start_ms": 25075,
+     "end_ms": 25272
+    },
+    {
+     "text": "por",
+     "start_ms": 25272,
+     "end_ms": 25404
+    },
+    {
+     "text": "cento",
+     "start_ms": 25404,
+     "end_ms": 25602
+    },
+    {
+     "text": "empata.",
+     "start_ms": 25602,
+     "end_ms": 26771
+    },
+    {
+     "text": "Abaixo,",
+     "start_ms": 26771,
+     "end_ms": 27501
+    },
+    {
+     "text": "parcelar",
+     "start_ms": 27596,
+     "end_ms": 28288
+    },
+    {
+     "text": "ganha.",
+     "start_ms": 28342,
+     "end_ms": 28838
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "inicio": 29084,
+   "fim": 33328,
+   "palavras": [
+    {
+     "text": "Mas",
+     "start_ms": 29084,
+     "end_ms": 29374
+    },
+    {
+     "text": "se",
+     "start_ms": 29374,
+     "end_ms": 29629
+    },
+    {
+     "text": "gastar",
+     "start_ms": 29629,
+     "end_ms": 29938
+    },
+    {
+     "text": "o",
+     "start_ms": 29938,
+     "end_ms": 30083
+    },
+    {
+     "text": "pote",
+     "start_ms": 30083,
+     "end_ms": 30374
+    },
+    {
+     "text": "ou",
+     "start_ms": 30374,
+     "end_ms": 30629
+    },
+    {
+     "text": "atrasar,",
+     "start_ms": 30629,
+     "end_ms": 32062
+    },
+    {
+     "text": "a",
+     "start_ms": 32062,
+     "end_ms": 32225
+    },
+    {
+     "text": "vantagem",
+     "start_ms": 32225,
+     "end_ms": 32698
+    },
+    {
+     "text": "pode",
+     "start_ms": 32698,
+     "end_ms": 32898
+    },
+    {
+     "text": "sumir.",
+     "start_ms": 32898,
+     "end_ms": 33316
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "inicio": 33578,
+   "fim": 36496,
+   "palavras": [
+    {
+     "text": "Antes",
+     "start_ms": 33578,
+     "end_ms": 33850
+    },
+    {
+     "text": "de",
+     "start_ms": 33850,
+     "end_ms": 34032
+    },
+    {
+     "text": "pagar,",
+     "start_ms": 34032,
+     "end_ms": 34487
+    },
+    {
+     "text": "pergunte:",
+     "start_ms": 34487,
+     "end_ms": 35268
+    },
+    {
+     "text": "quanto",
+     "start_ms": 35341,
+     "end_ms": 35541
+    },
+    {
+     "text": "sai",
+     "start_ms": 35541,
+     "end_ms": 35832
+    },
+    {
+     "text": "à",
+     "start_ms": 35832,
+     "end_ms": 35996
+    },
+    {
+     "text": "vista?",
+     "start_ms": 35996,
+     "end_ms": 36468
+    }
+   ]
+  }
+ ]
+}

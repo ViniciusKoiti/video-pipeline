@@ -1,0 +1,7 @@
+{
+ "modelo": "black-forest-labs/SDXL base 1.0 (CreativeML Open RAIL++-M, uso comercial permitido)",
+ "prompts": {
+  "peao": "a friendly young Brazilian countryside farmer man around 30 years old, warm brown skin, short dark stubble, wide-brim straw hat, worn cotton shirt with rolled sleeves, suspenders, patched trousers, leather boots, arms slightly away from body, stylized 3D animated feature film character, soft clay-like materials, appealing proportions, full body visible head to toe, standing in a neutral relaxed pose, centered, plain flat light grey background, soft even studio lighting, no shadows on background, single subject",
+  "onca": "a South American jaguar (Panthera onca), stocky powerful body, very broad heavy skull, short thick legs, large paws, orange-golden coat covered in black rosettes (open rings with a dot in the center), white belly, short thick tail, amber eyes, standing on all four legs, three-quarter view, head turned toward the camera, gentle expression, stylized 3D animated feature film character, soft clay-like materials, appealing proportions, full body visible head to toe, standing in a neutral relaxed pose, centered, plain flat light grey background, soft even studio lighting, no shadows on background, single subject"
+ }
+}

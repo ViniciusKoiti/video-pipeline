@@ -1,0 +1,5 @@
+{
+ "nota": "Intro cortada pela metade (40,6 s -> ~20,5 s): sai o miolo de pad (2,0 a 12,0 s) e a primeira pergunta a Deus (20,8 a 30,9 s). Pontos em trechos quase mudos, medidos pelo volume (50 ms), nao ouvidos. 'fade' e o crossfade em s.",
+ "cortes": [{"a": 2.0, "b": 12.0, "fade": 0.5}, {"a": 20.8, "b": 30.9, "fade": 0.2}],
+ "palavras": [{"linha": 0, "palavra": 0, "ini": 12.2}]
+}

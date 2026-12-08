@@ -1,0 +1,3370 @@
+{
+ "duracao": 271.02,
+ "linhas": [
+  {
+   "secao": "intro",
+   "vez": 1,
+   "texto": "Quando eu olhei a minha vinha",
+   "ini": 2.2,
+   "fim": 5.72,
+   "palavras": [
+    {
+     "t": "Quando",
+     "ini": 2.2,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 2.74,
+     "ok": true
+    },
+    {
+     "t": "olhei",
+     "ini": 3.12,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 3.6,
+     "ok": true
+    },
+    {
+     "t": "minha",
+     "ini": 4.04,
+     "ok": true
+    },
+    {
+     "t": "vinha",
+     "ini": 4.46,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "intro",
+   "vez": 1,
+   "texto": "E a sombra fria do palácio no sertão",
+   "ini": 5.98,
+   "fim": 10.48,
+   "palavras": [
+    {
+     "t": "E",
+     "ini": 5.98,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 6.26,
+     "ok": true
+    },
+    {
+     "t": "sombra",
+     "ini": 6.5,
+     "ok": true
+    },
+    {
+     "t": "fria",
+     "ini": 7.1,
+     "ok": true
+    },
+    {
+     "t": "do",
+     "ini": 7.68,
+     "ok": true
+    },
+    {
+     "t": "palácio",
+     "ini": 8.16,
+     "ok": true
+    },
+    {
+     "t": "no",
+     "ini": 9.02,
+     "ok": true
+    },
+    {
+     "t": "sertão",
+     "ini": 9.58,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "intro",
+   "vez": 1,
+   "texto": "Eu perguntei pra Deus do céu",
+   "ini": 11.54,
+   "fim": 15.44,
+   "palavras": [
+    {
+     "t": "Eu",
+     "ini": 11.54,
+     "ok": true
+    },
+    {
+     "t": "perguntei",
+     "ini": 12.0,
+     "ok": true
+    },
+    {
+     "t": "pra",
+     "ini": 13.18,
+     "ok": true
+    },
+    {
+     "t": "Deus",
+     "ini": 14.18,
+     "ok": true
+    },
+    {
+     "t": "do",
+     "ini": 14.42,
+     "ok": true
+    },
+    {
+     "t": "céu",
+     "ini": 14.94,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "intro",
+   "vez": 1,
+   "texto": "Se eu devo dobrar o joelho ao ladrão",
+   "ini": 15.9,
+   "fim": 20.5,
+   "palavras": [
+    {
+     "t": "Se",
+     "ini": 15.9,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 16.08,
+     "ok": true
+    },
+    {
+     "t": "devo",
+     "ini": 16.56,
+     "ok": true
+    },
+    {
+     "t": "dobrar",
+     "ini": 17.12,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 18.06,
+     "ok": true
+    },
+    {
+     "t": "joelho",
+     "ini": 18.22,
+     "ok": true
+    },
+    {
+     "t": "ao",
+     "ini": 19.34,
+     "ok": true
+    },
+    {
+     "t": "ladrão",
+     "ini": 19.7,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 1,
+   "texto": "Terra dura, sol rachando, cada cacho tem suor",
+   "voz": "Nabote",
+   "ini": 40.1,
+   "fim": 42.15,
+   "palavras": [
+    {
+     "t": "Terra",
+     "ini": 40.1,
+     "ok": true
+    },
+    {
+     "t": "dura,",
+     "ini": 40.32,
+     "ok": true
+    },
+    {
+     "t": "sol",
+     "ini": 40.51,
+     "ok": true
+    },
+    {
+     "t": "rachando,",
+     "ini": 40.67,
+     "ok": true
+    },
+    {
+     "t": "cada",
+     "ini": 40.99,
+     "ok": true
+    },
+    {
+     "t": "cacho",
+     "ini": 41.18,
+     "ok": true
+    },
+    {
+     "t": "tem",
+     "ini": 41.4,
+     "ok": true
+    },
+    {
+     "t": "suor",
+     "ini": 41.56,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 1,
+   "texto": "Não pedi favor de trono, nunca quis ser o maior",
+   "voz": "Nabote",
+   "ini": 42.3,
+   "fim": 44.89,
+   "palavras": [
+    {
+     "t": "Não",
+     "ini": 42.3,
+     "ok": true
+    },
+    {
+     "t": "pedi",
+     "ini": 42.49,
+     "ok": true
+    },
+    {
+     "t": "favor",
+     "ini": 42.72,
+     "ok": true
+    },
+    {
+     "t": "de",
+     "ini": 42.99,
+     "ok": true
+    },
+    {
+     "t": "trono,",
+     "ini": 43.15,
+     "ok": true
+    },
+    {
+     "t": "nunca",
+     "ini": 43.41,
+     "ok": true
+    },
+    {
+     "t": "quis",
+     "ini": 43.68,
+     "ok": true
+    },
+    {
+     "t": "ser",
+     "ini": 43.91,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 44.11,
+     "ok": true
+    },
+    {
+     "t": "maior",
+     "ini": 44.22,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 1,
+   "texto": "O que eu tenho foi herança, veio antes de eu nascer",
+   "voz": "Nabote",
+   "ini": 45.04,
+   "fim": 47.91,
+   "palavras": [
+    {
+     "t": "O",
+     "ini": 45.04,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 45.16,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 45.36,
+     "ok": true
+    },
+    {
+     "t": "tenho",
+     "ini": 45.52,
+     "ok": true
+    },
+    {
+     "t": "foi",
+     "ini": 45.8,
+     "ok": true
+    },
+    {
+     "t": "herança,",
+     "ini": 46.0,
+     "ok": true
+    },
+    {
+     "t": "veio",
+     "ini": 46.35,
+     "ok": true
+    },
+    {
+     "t": "antes",
+     "ini": 46.59,
+     "ok": true
+    },
+    {
+     "t": "de",
+     "ini": 46.87,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 47.03,
+     "ok": true
+    },
+    {
+     "t": "nascer",
+     "ini": 47.19,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 1,
+   "texto": "Cada galho nessa cerca tem história pra dizer",
+   "voz": "Nabote",
+   "ini": 48.06,
+   "fim": 50.1,
+   "palavras": [
+    {
+     "t": "Cada",
+     "ini": 48.06,
+     "ok": true
+    },
+    {
+     "t": "galho",
+     "ini": 48.24,
+     "ok": true
+    },
+    {
+     "t": "nessa",
+     "ini": 48.45,
+     "ok": true
+    },
+    {
+     "t": "cerca",
+     "ini": 48.67,
+     "ok": true
+    },
+    {
+     "t": "tem",
+     "ini": 48.88,
+     "ok": true
+    },
+    {
+     "t": "história",
+     "ini": 49.03,
+     "ok": true
+    },
+    {
+     "t": "pra",
+     "ini": 49.34,
+     "ok": true
+    },
+    {
+     "t": "dizer",
+     "ini": 49.49,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 1,
+   "texto": "Mas do alto da muralha o palácio sempre olha",
+   "voz": "Nabote",
+   "ini": 50.25,
+   "fim": 52.57,
+   "palavras": [
+    {
+     "t": "Mas",
+     "ini": 50.25,
+     "ok": true
+    },
+    {
+     "t": "do",
+     "ini": 50.43,
+     "ok": true
+    },
+    {
+     "t": "alto",
+     "ini": 50.57,
+     "ok": true
+    },
+    {
+     "t": "da",
+     "ini": 50.78,
+     "ok": true
+    },
+    {
+     "t": "muralha",
+     "ini": 50.93,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 51.25,
+     "ok": true
+    },
+    {
+     "t": "palácio",
+     "ini": 51.35,
+     "ok": true
+    },
+    {
+     "t": "sempre",
+     "ini": 51.67,
+     "ok": true
+    },
+    {
+     "t": "olha",
+     "ini": 51.96,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 1,
+   "texto": "Cobiçando o que eu cultivo como se fosse esmola",
+   "voz": "Nabote",
+   "ini": 52.72,
+   "fim": 55.04,
+   "palavras": [
+    {
+     "t": "Cobiçando",
+     "ini": 52.72,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 53.09,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 53.19,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 53.36,
+     "ok": true
+    },
+    {
+     "t": "cultivo",
+     "ini": 53.49,
+     "ok": true
+    },
+    {
+     "t": "como",
+     "ini": 53.8,
+     "ok": true
+    },
+    {
+     "t": "se",
+     "ini": 54.0,
+     "ok": true
+    },
+    {
+     "t": "fosse",
+     "ini": 54.13,
+     "ok": true
+    },
+    {
+     "t": "esmola",
+     "ini": 54.37,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 1,
+   "texto": "Eles chamam de progresso o que é só usurpação",
+   "voz": "Nabote",
+   "ini": 55.19,
+   "fim": 57.51,
+   "palavras": [
+    {
+     "t": "Eles",
+     "ini": 55.19,
+     "ok": true
+    },
+    {
+     "t": "chamam",
+     "ini": 55.4,
+     "ok": true
+    },
+    {
+     "t": "de",
+     "ini": 55.68,
+     "ok": true
+    },
+    {
+     "t": "progresso",
+     "ini": 55.82,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 56.2,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 56.31,
+     "ok": true
+    },
+    {
+     "t": "é",
+     "ini": 56.48,
+     "ok": true
+    },
+    {
+     "t": "só",
+     "ini": 56.59,
+     "ok": true
+    },
+    {
+     "t": "usurpação",
+     "ini": 56.73,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 1,
+   "texto": "Querem transformar a vinha numa horta de prisão",
+   "voz": "Nabote",
+   "ini": 57.66,
+   "fim": 60.18,
+   "palavras": [
+    {
+     "t": "Querem",
+     "ini": 57.66,
+     "ok": true
+    },
+    {
+     "t": "transformar",
+     "ini": 58.12,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 58.5,
+     "ok": true
+    },
+    {
+     "t": "vinha",
+     "ini": 58.6,
+     "ok": true
+    },
+    {
+     "t": "numa",
+     "ini": 59.0,
+     "ok": true
+    },
+    {
+     "t": "horta",
+     "ini": 59.24,
+     "ok": true
+    },
+    {
+     "t": "de",
+     "ini": 59.54,
+     "ok": true
+    },
+    {
+     "t": "prisão",
+     "ini": 59.82,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "pre",
+   "vez": 1,
+   "texto": "Vem com ouro, vem com troca, vem fingindo compaixão",
+   "ini": 60.18,
+   "fim": 62.76,
+   "palavras": [
+    {
+     "t": "Vem",
+     "ini": 60.18,
+     "ok": true
+    },
+    {
+     "t": "com",
+     "ini": 60.34,
+     "ok": true
+    },
+    {
+     "t": "ouro,",
+     "ini": 60.58,
+     "ok": true
+    },
+    {
+     "t": "vem",
+     "ini": 60.82,
+     "ok": true
+    },
+    {
+     "t": "com",
+     "ini": 60.96,
+     "ok": true
+    },
+    {
+     "t": "troca,",
+     "ini": 61.14,
+     "ok": true
+    },
+    {
+     "t": "vem",
+     "ini": 61.46,
+     "ok": true
+    },
+    {
+     "t": "fingindo",
+     "ini": 61.72,
+     "ok": true
+    },
+    {
+     "t": "compaixão",
+     "ini": 62.14,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "pre",
+   "vez": 1,
+   "texto": "Mas eu sei o que se esconde por trás dessa proteção!",
+   "ini": 62.76,
+   "fim": 65.3,
+   "palavras": [
+    {
+     "t": "Mas",
+     "ini": 62.76,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 62.9,
+     "ok": true
+    },
+    {
+     "t": "sei",
+     "ini": 63.1,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 63.24,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 63.32,
+     "ok": true
+    },
+    {
+     "t": "se",
+     "ini": 63.48,
+     "ok": true
+    },
+    {
+     "t": "esconde",
+     "ini": 63.62,
+     "ok": true
+    },
+    {
+     "t": "por",
+     "ini": 63.98,
+     "ok": true
+    },
+    {
+     "t": "trás",
+     "ini": 64.18,
+     "ok": true
+    },
+    {
+     "t": "dessa",
+     "ini": 64.42,
+     "ok": true
+    },
+    {
+     "t": "proteção!",
+     "ini": 64.72,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "pre",
+   "vez": 1,
+   "texto": "Nem por prata, nem por medo, eu não largo o que é meu",
+   "ini": 65.3,
+   "fim": 67.68,
+   "palavras": [
+    {
+     "t": "Nem",
+     "ini": 65.3,
+     "ok": true
+    },
+    {
+     "t": "por",
+     "ini": 65.44,
+     "ok": true
+    },
+    {
+     "t": "prata,",
+     "ini": 65.66,
+     "ok": true
+    },
+    {
+     "t": "nem",
+     "ini": 65.86,
+     "ok": true
+    },
+    {
+     "t": "por",
+     "ini": 66.04,
+     "ok": true
+    },
+    {
+     "t": "medo,",
+     "ini": 66.28,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 66.52,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 66.68,
+     "ok": true
+    },
+    {
+     "t": "largo",
+     "ini": 66.92,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 67.06,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 67.14,
+     "ok": true
+    },
+    {
+     "t": "é",
+     "ini": 67.32,
+     "ok": true
+    },
+    {
+     "t": "meu",
+     "ini": 67.5,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "pre",
+   "vez": 1,
+   "texto": "A minha vinha não tá à venda — quem me deu não foi o rei!",
+   "ini": 67.68,
+   "fim": 71.0,
+   "palavras": [
+    {
+     "t": "A",
+     "ini": 67.68,
+     "ok": true
+    },
+    {
+     "t": "minha",
+     "ini": 67.88,
+     "ok": true
+    },
+    {
+     "t": "vinha",
+     "ini": 68.08,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 68.4,
+     "ok": true
+    },
+    {
+     "t": "tá",
+     "ini": 68.54,
+     "ok": true
+    },
+    {
+     "t": "à",
+     "ini": 68.78,
+     "ok": false
+    },
+    {
+     "t": "venda",
+     "ini": 68.78,
+     "ok": false
+    },
+    {
+     "t": "quem",
+     "ini": 69.12,
+     "ok": true
+    },
+    {
+     "t": "me",
+     "ini": 69.26,
+     "ok": true
+    },
+    {
+     "t": "deu",
+     "ini": 69.34,
+     "ok": false
+    },
+    {
+     "t": "não",
+     "ini": 69.52,
+     "ok": true
+    },
+    {
+     "t": "foi",
+     "ini": 69.76,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 69.88,
+     "ok": true
+    },
+    {
+     "t": "rei!",
+     "ini": 70.1,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "fala",
+   "vez": 1,
+   "texto": "Você não sabe se cuidar, o mundo é grande demais",
+   "voz": "The State",
+   "ini": 71.48,
+   "fim": 75.76,
+   "palavras": [
+    {
+     "t": "Você",
+     "ini": 71.48,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 71.66,
+     "ok": true
+    },
+    {
+     "t": "sabe",
+     "ini": 72.02,
+     "ok": true
+    },
+    {
+     "t": "se",
+     "ini": 72.18,
+     "ok": true
+    },
+    {
+     "t": "cuidar,",
+     "ini": 72.48,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 73.92,
+     "ok": true
+    },
+    {
+     "t": "mundo",
+     "ini": 74.12,
+     "ok": true
+    },
+    {
+     "t": "é",
+     "ini": 74.26,
+     "ok": true
+    },
+    {
+     "t": "grande",
+     "ini": 74.64,
+     "ok": true
+    },
+    {
+     "t": "demais",
+     "ini": 75.26,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "fala",
+   "vez": 1,
+   "texto": "Entrega a chave da tua terra que eu te trago a paz",
+   "voz": "The State",
+   "ini": 76.56,
+   "fim": 81.08,
+   "palavras": [
+    {
+     "t": "Entrega",
+     "ini": 76.56,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 76.96,
+     "ok": true
+    },
+    {
+     "t": "chave",
+     "ini": 77.04,
+     "ok": true
+    },
+    {
+     "t": "da",
+     "ini": 77.44,
+     "ok": true
+    },
+    {
+     "t": "tua",
+     "ini": 77.62,
+     "ok": true
+    },
+    {
+     "t": "terra",
+     "ini": 78.18,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 78.52,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 78.86,
+     "ok": true
+    },
+    {
+     "t": "te",
+     "ini": 79.16,
+     "ok": true
+    },
+    {
+     "t": "trago",
+     "ini": 79.52,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 79.9,
+     "ok": true
+    },
+    {
+     "t": "paz",
+     "ini": 80.58,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "fala",
+   "vez": 1,
+   "texto": "Sem o meu braço, sem a rédea, você vai se perder",
+   "voz": "The State",
+   "ini": 81.56,
+   "fim": 85.54,
+   "palavras": [
+    {
+     "t": "Sem",
+     "ini": 81.56,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 81.68,
+     "ok": true
+    },
+    {
+     "t": "meu",
+     "ini": 81.84,
+     "ok": true
+    },
+    {
+     "t": "braço,",
+     "ini": 82.08,
+     "ok": true
+    },
+    {
+     "t": "sem",
+     "ini": 82.52,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 82.74,
+     "ok": true
+    },
+    {
+     "t": "rédea,",
+     "ini": 82.9,
+     "ok": true
+    },
+    {
+     "t": "você",
+     "ini": 84.1,
+     "ok": true
+    },
+    {
+     "t": "vai",
+     "ini": 84.34,
+     "ok": true
+    },
+    {
+     "t": "se",
+     "ini": 84.54,
+     "ok": true
+    },
+    {
+     "t": "perder",
+     "ini": 85.04,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "fala",
+   "vez": 1,
+   "texto": "Você não é capaz sozinho — eu preciso governar você",
+   "voz": "The State",
+   "ini": 86.08,
+   "fim": 90.24,
+   "palavras": [
+    {
+     "t": "Você",
+     "ini": 86.08,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 86.3,
+     "ok": true
+    },
+    {
+     "t": "é",
+     "ini": 86.44,
+     "ok": true
+    },
+    {
+     "t": "capaz",
+     "ini": 86.8,
+     "ok": true
+    },
+    {
+     "t": "sozinho",
+     "ini": 87.04,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 88.02,
+     "ok": true
+    },
+    {
+     "t": "preciso",
+     "ini": 88.62,
+     "ok": true
+    },
+    {
+     "t": "governar",
+     "ini": 89.02,
+     "ok": true
+    },
+    {
+     "t": "você",
+     "ini": 89.74,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "fala",
+   "vez": 1,
+   "texto": "Eu não pedi tua tutela!",
+   "voz": "Nabote",
+   "ini": 90.42,
+   "fim": 92.34,
+   "palavras": [
+    {
+     "t": "Eu",
+     "ini": 90.42,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 90.54,
+     "ok": true
+    },
+    {
+     "t": "pedi",
+     "ini": 90.84,
+     "ok": true
+    },
+    {
+     "t": "tua",
+     "ini": 91.24,
+     "ok": true
+    },
+    {
+     "t": "tutela!",
+     "ini": 91.64,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "fala",
+   "vez": 1,
+   "texto": "É pro teu próprio bem... assina o acordo e fica quieto",
+   "voz": "The State",
+   "ini": 92.34,
+   "fim": 95.56,
+   "palavras": [
+    {
+     "t": "É",
+     "ini": 92.34,
+     "ok": true
+    },
+    {
+     "t": "pro",
+     "ini": 92.48,
+     "ok": true
+    },
+    {
+     "t": "teu",
+     "ini": 92.6,
+     "ok": true
+    },
+    {
+     "t": "próprio",
+     "ini": 92.88,
+     "ok": true
+    },
+    {
+     "t": "bem...",
+     "ini": 93.12,
+     "ok": true
+    },
+    {
+     "t": "assina",
+     "ini": 93.38,
+     "ok": false
+    },
+    {
+     "t": "o",
+     "ini": 93.68,
+     "ok": true
+    },
+    {
+     "t": "acordo",
+     "ini": 94.08,
+     "ok": true
+    },
+    {
+     "t": "e",
+     "ini": 94.2,
+     "ok": true
+    },
+    {
+     "t": "fica",
+     "ini": 94.48,
+     "ok": true
+    },
+    {
+     "t": "quieto",
+     "ini": 94.8,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "fala",
+   "vez": 1,
+   "texto": "Pode guardar tua promessa, eu não me vendo por teto!",
+   "voz": "Nabote",
+   "ini": 95.56,
+   "fim": 100.8,
+   "palavras": [
+    {
+     "t": "Pode",
+     "ini": 95.56,
+     "ok": true
+    },
+    {
+     "t": "guardar",
+     "ini": 95.8,
+     "ok": true
+    },
+    {
+     "t": "tua",
+     "ini": 96.28,
+     "ok": true
+    },
+    {
+     "t": "promessa,",
+     "ini": 96.82,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 97.64,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 98.26,
+     "ok": true
+    },
+    {
+     "t": "me",
+     "ini": 98.86,
+     "ok": true
+    },
+    {
+     "t": "vendo",
+     "ini": 99.3,
+     "ok": true
+    },
+    {
+     "t": "por",
+     "ini": 99.7,
+     "ok": true
+    },
+    {
+     "t": "teto!",
+     "ini": 99.82,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Enquanto a raiz tocar o chão",
+   "ini": 100.92,
+   "fim": 103.21,
+   "palavras": [
+    {
+     "t": "Enquanto",
+     "ini": 100.92,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 101.46,
+     "ok": true
+    },
+    {
+     "t": "raiz",
+     "ini": 101.62,
+     "ok": true
+    },
+    {
+     "t": "tocar",
+     "ini": 101.95,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 102.32,
+     "ok": true
+    },
+    {
+     "t": "chão",
+     "ini": 102.49,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Enquanto o fruto florescer",
+   "ini": 103.36,
+   "fim": 106.11,
+   "palavras": [
+    {
+     "t": "Enquanto",
+     "ini": 103.36,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 104.12,
+     "ok": true
+    },
+    {
+     "t": "fruto",
+     "ini": 104.35,
+     "ok": true
+    },
+    {
+     "t": "florescer",
+     "ini": 104.88,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Contra todo poder",
+   "ini": 106.26,
+   "fim": 107.79,
+   "palavras": [
+    {
+     "t": "Contra",
+     "ini": 106.26,
+     "ok": true
+    },
+    {
+     "t": "todo",
+     "ini": 106.69,
+     "ok": true
+    },
+    {
+     "t": "poder",
+     "ini": 107.01,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Que promete salvar você!",
+   "ini": 107.94,
+   "fim": 110.67,
+   "palavras": [
+    {
+     "t": "Que",
+     "ini": 107.94,
+     "ok": true
+    },
+    {
+     "t": "promete",
+     "ini": 108.36,
+     "ok": true
+    },
+    {
+     "t": "salvar",
+     "ini": 109.1,
+     "ok": true
+    },
+    {
+     "t": "você!",
+     "ini": 109.77,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Pode vir com coroa e lei",
+   "ini": 110.82,
+   "fim": 113.15,
+   "palavras": [
+    {
+     "t": "Pode",
+     "ini": 110.82,
+     "ok": true
+    },
+    {
+     "t": "vir",
+     "ini": 111.19,
+     "ok": true
+    },
+    {
+     "t": "com",
+     "ini": 111.5,
+     "ok": true
+    },
+    {
+     "t": "coroa",
+     "ini": 111.82,
+     "ok": true
+    },
+    {
+     "t": "e",
+     "ini": 112.25,
+     "ok": true
+    },
+    {
+     "t": "lei",
+     "ini": 112.44,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Pode vir com promessa vã",
+   "ini": 113.3,
+   "fim": 115.51,
+   "palavras": [
+    {
+     "t": "Pode",
+     "ini": 113.3,
+     "ok": true
+    },
+    {
+     "t": "vir",
+     "ini": 113.66,
+     "ok": true
+    },
+    {
+     "t": "com",
+     "ini": 113.96,
+     "ok": true
+    },
+    {
+     "t": "promessa",
+     "ini": 114.27,
+     "ok": true
+    },
+    {
+     "t": "vã",
+     "ini": 114.87,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "A minha vinha é herança",
+   "ini": 115.66,
+   "fim": 117.93,
+   "palavras": [
+    {
+     "t": "A",
+     "ini": 115.66,
+     "ok": true
+    },
+    {
+     "t": "minha",
+     "ini": 115.85,
+     "ok": true
+    },
+    {
+     "t": "vinha",
+     "ini": 116.3,
+     "ok": true
+    },
+    {
+     "t": "é",
+     "ini": 116.76,
+     "ok": true
+    },
+    {
+     "t": "herança",
+     "ini": 116.95,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Não se entrega ao leviatã!",
+   "ini": 118.08,
+   "fim": 120.81,
+   "palavras": [
+    {
+     "t": "Não",
+     "ini": 118.08,
+     "ok": true
+    },
+    {
+     "t": "se",
+     "ini": 118.46,
+     "ok": true
+    },
+    {
+     "t": "entrega",
+     "ini": 118.76,
+     "ok": true
+    },
+    {
+     "t": "ao",
+     "ini": 119.43,
+     "ok": true
+    },
+    {
+     "t": "leviatã!",
+     "ini": 119.73,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Enquanto a raiz tocar o chão",
+   "ini": 120.96,
+   "fim": 123.39,
+   "palavras": [
+    {
+     "t": "Enquanto",
+     "ini": 120.96,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 121.54,
+     "ok": true
+    },
+    {
+     "t": "raiz",
+     "ini": 121.71,
+     "ok": true
+    },
+    {
+     "t": "tocar",
+     "ini": 122.06,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 122.47,
+     "ok": true
+    },
+    {
+     "t": "chão",
+     "ini": 122.64,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Enquanto o fruto florescer",
+   "ini": 123.54,
+   "fim": 126.37,
+   "palavras": [
+    {
+     "t": "Enquanto",
+     "ini": 123.54,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 124.32,
+     "ok": true
+    },
+    {
+     "t": "fruto",
+     "ini": 124.56,
+     "ok": true
+    },
+    {
+     "t": "florescer",
+     "ini": 125.11,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Contra todo poder",
+   "ini": 126.52,
+   "fim": 128.07,
+   "palavras": [
+    {
+     "t": "Contra",
+     "ini": 126.52,
+     "ok": true
+    },
+    {
+     "t": "todo",
+     "ini": 126.96,
+     "ok": true
+    },
+    {
+     "t": "poder",
+     "ini": 127.29,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 1,
+   "texto": "Que promete salvar você!",
+   "ini": 128.22,
+   "fim": 131.42,
+   "palavras": [
+    {
+     "t": "Que",
+     "ini": 128.22,
+     "ok": true
+    },
+    {
+     "t": "promete",
+     "ini": 128.72,
+     "ok": true
+    },
+    {
+     "t": "salvar",
+     "ini": 129.62,
+     "ok": true
+    },
+    {
+     "t": "você!",
+     "ini": 130.42,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "Olha o caos lá fora, garoto, quem vai te proteger?",
+   "voz": "The State",
+   "ini": 132.52,
+   "fim": 134.58,
+   "palavras": [
+    {
+     "t": "Olha",
+     "ini": 132.52,
+     "ok": false
+    },
+    {
+     "t": "o",
+     "ini": 132.59,
+     "ok": false
+    },
+    {
+     "t": "caos",
+     "ini": 132.65,
+     "ok": false
+    },
+    {
+     "t": "lá",
+     "ini": 132.72,
+     "ok": false
+    },
+    {
+     "t": "fora,",
+     "ini": 132.78,
+     "ok": true
+    },
+    {
+     "t": "garoto,",
+     "ini": 133.06,
+     "ok": true
+    },
+    {
+     "t": "quem",
+     "ini": 133.46,
+     "ok": true
+    },
+    {
+     "t": "vai",
+     "ini": 133.62,
+     "ok": true
+    },
+    {
+     "t": "te",
+     "ini": 133.76,
+     "ok": true
+    },
+    {
+     "t": "proteger?",
+     "ini": 133.98,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "Sem o meu imposto e o meu decreto, como vai sobreviver?",
+   "voz": "The State",
+   "ini": 134.58,
+   "fim": 137.3,
+   "palavras": [
+    {
+     "t": "Sem",
+     "ini": 134.58,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 134.78,
+     "ok": true
+    },
+    {
+     "t": "meu",
+     "ini": 134.9,
+     "ok": true
+    },
+    {
+     "t": "imposto",
+     "ini": 135.14,
+     "ok": true
+    },
+    {
+     "t": "e",
+     "ini": 135.44,
+     "ok": false
+    },
+    {
+     "t": "o",
+     "ini": 135.44,
+     "ok": true
+    },
+    {
+     "t": "meu",
+     "ini": 135.52,
+     "ok": true
+    },
+    {
+     "t": "decreto,",
+     "ini": 135.8,
+     "ok": true
+    },
+    {
+     "t": "como",
+     "ini": 136.24,
+     "ok": true
+    },
+    {
+     "t": "vai",
+     "ini": 136.46,
+     "ok": true
+    },
+    {
+     "t": "sobreviver?",
+     "ini": 136.7,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "O povo é fraco, se engana, não sabe o que escolher",
+   "voz": "The State",
+   "ini": 137.3,
+   "fim": 139.48,
+   "palavras": [
+    {
+     "t": "O",
+     "ini": 137.3,
+     "ok": true
+    },
+    {
+     "t": "povo",
+     "ini": 137.46,
+     "ok": true
+    },
+    {
+     "t": "é",
+     "ini": 137.56,
+     "ok": true
+    },
+    {
+     "t": "fraco,",
+     "ini": 137.7,
+     "ok": true
+    },
+    {
+     "t": "se",
+     "ini": 138.0,
+     "ok": true
+    },
+    {
+     "t": "engana,",
+     "ini": 138.12,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 138.5,
+     "ok": true
+    },
+    {
+     "t": "sabe",
+     "ini": 138.74,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 138.84,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 138.94,
+     "ok": true
+    },
+    {
+     "t": "escolher",
+     "ini": 139.12,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "Por isso eu tomo a tua vinha — é pra cuidar de você!",
+   "voz": "The State",
+   "ini": 139.48,
+   "fim": 142.42,
+   "palavras": [
+    {
+     "t": "Por",
+     "ini": 139.48,
+     "ok": true
+    },
+    {
+     "t": "isso",
+     "ini": 139.68,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 139.82,
+     "ok": true
+    },
+    {
+     "t": "tomo",
+     "ini": 139.98,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 140.16,
+     "ok": true
+    },
+    {
+     "t": "tua",
+     "ini": 140.3,
+     "ok": true
+    },
+    {
+     "t": "vinha",
+     "ini": 140.56,
+     "ok": true
+    },
+    {
+     "t": "é",
+     "ini": 141.0,
+     "ok": true
+    },
+    {
+     "t": "pra",
+     "ini": 141.18,
+     "ok": true
+    },
+    {
+     "t": "cuidar",
+     "ini": 141.5,
+     "ok": true
+    },
+    {
+     "t": "de",
+     "ini": 141.82,
+     "ok": true
+    },
+    {
+     "t": "você!",
+     "ini": 142.16,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "Você diz que eu sou incapaz só pra tomar o meu lugar",
+   "voz": "Nabote",
+   "ini": 142.42,
+   "fim": 144.84,
+   "palavras": [
+    {
+     "t": "Você",
+     "ini": 142.42,
+     "ok": true
+    },
+    {
+     "t": "diz",
+     "ini": 142.64,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 142.76,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 142.84,
+     "ok": true
+    },
+    {
+     "t": "sou",
+     "ini": 142.92,
+     "ok": true
+    },
+    {
+     "t": "incapaz",
+     "ini": 143.2,
+     "ok": true
+    },
+    {
+     "t": "só",
+     "ini": 143.56,
+     "ok": true
+    },
+    {
+     "t": "pra",
+     "ini": 143.72,
+     "ok": true
+    },
+    {
+     "t": "tomar",
+     "ini": 144.04,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 144.24,
+     "ok": true
+    },
+    {
+     "t": "meu",
+     "ini": 144.38,
+     "ok": true
+    },
+    {
+     "t": "lugar",
+     "ini": 144.68,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "Cria a doença no palácio pra vender o que curar!",
+   "voz": "Nabote",
+   "ini": 144.84,
+   "fim": 147.38,
+   "palavras": [
+    {
+     "t": "Cria",
+     "ini": 144.84,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 145.24,
+     "ok": false
+    },
+    {
+     "t": "doença",
+     "ini": 145.24,
+     "ok": true
+    },
+    {
+     "t": "no",
+     "ini": 145.64,
+     "ok": true
+    },
+    {
+     "t": "palácio",
+     "ini": 145.88,
+     "ok": true
+    },
+    {
+     "t": "pra",
+     "ini": 146.24,
+     "ok": true
+    },
+    {
+     "t": "vender",
+     "ini": 146.54,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 146.74,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 146.88,
+     "ok": true
+    },
+    {
+     "t": "curar!",
+     "ini": 147.14,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "Se eu recusar a tua oferta, você forja a acusação",
+   "voz": "Nabote",
+   "ini": 147.38,
+   "fim": 150.14,
+   "palavras": [
+    {
+     "t": "Se",
+     "ini": 147.38,
+     "ok": true
+    },
+    {
+     "t": "eu",
+     "ini": 147.4,
+     "ok": true
+    },
+    {
+     "t": "recusar",
+     "ini": 147.62,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 148.08,
+     "ok": true
+    },
+    {
+     "t": "tua",
+     "ini": 148.16,
+     "ok": true
+    },
+    {
+     "t": "oferta,",
+     "ini": 148.44,
+     "ok": true
+    },
+    {
+     "t": "você",
+     "ini": 148.94,
+     "ok": true
+    },
+    {
+     "t": "forja",
+     "ini": 149.12,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 149.4,
+     "ok": false
+    },
+    {
+     "t": "acusação",
+     "ini": 149.4,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "Usa a lei como chicote e chama roubo de gestão!",
+   "voz": "Nabote",
+   "ini": 150.14,
+   "fim": 152.5,
+   "palavras": [
+    {
+     "t": "Usa",
+     "ini": 150.14,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 150.38,
+     "ok": false
+    },
+    {
+     "t": "lei",
+     "ini": 150.38,
+     "ok": true
+    },
+    {
+     "t": "como",
+     "ini": 150.64,
+     "ok": true
+    },
+    {
+     "t": "chicote",
+     "ini": 150.86,
+     "ok": true
+    },
+    {
+     "t": "e",
+     "ini": 151.42,
+     "ok": false
+    },
+    {
+     "t": "chama",
+     "ini": 151.42,
+     "ok": true
+    },
+    {
+     "t": "roubo",
+     "ini": 151.64,
+     "ok": true
+    },
+    {
+     "t": "de",
+     "ini": 151.94,
+     "ok": true
+    },
+    {
+     "t": "gestão!",
+     "ini": 152.18,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "Quem desafia o soberano paga o preço da lição!",
+   "voz": "The State",
+   "ini": 152.5,
+   "fim": 155.1,
+   "palavras": [
+    {
+     "t": "Quem",
+     "ini": 152.5,
+     "ok": true
+    },
+    {
+     "t": "desafia",
+     "ini": 152.76,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 153.1,
+     "ok": true
+    },
+    {
+     "t": "soberano",
+     "ini": 153.34,
+     "ok": true
+    },
+    {
+     "t": "paga",
+     "ini": 153.84,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 154.04,
+     "ok": true
+    },
+    {
+     "t": "preço",
+     "ini": 154.26,
+     "ok": true
+    },
+    {
+     "t": "da",
+     "ini": 154.48,
+     "ok": true
+    },
+    {
+     "t": "lição!",
+     "ini": 154.64,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "Pode mandar falsa testemunha, pode armar teu tribunal",
+   "voz": "Nabote",
+   "ini": 155.1,
+   "fim": 157.68,
+   "palavras": [
+    {
+     "t": "Pode",
+     "ini": 155.1,
+     "ok": true
+    },
+    {
+     "t": "mandar",
+     "ini": 155.36,
+     "ok": true
+    },
+    {
+     "t": "falsa",
+     "ini": 155.64,
+     "ok": true
+    },
+    {
+     "t": "testemunha,",
+     "ini": 155.98,
+     "ok": true
+    },
+    {
+     "t": "pode",
+     "ini": 156.54,
+     "ok": true
+    },
+    {
+     "t": "armar",
+     "ini": 156.7,
+     "ok": false
+    },
+    {
+     "t": "teu",
+     "ini": 156.88,
+     "ok": true
+    },
+    {
+     "t": "tribunal",
+     "ini": 157.1,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "verso",
+   "vez": 2,
+   "texto": "O que é justo não se dobra pro decreto do mal!",
+   "voz": "Nabote",
+   "ini": 157.68,
+   "fim": 161.18,
+   "palavras": [
+    {
+     "t": "O",
+     "ini": 157.68,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 157.8,
+     "ok": true
+    },
+    {
+     "t": "é",
+     "ini": 157.9,
+     "ok": true
+    },
+    {
+     "t": "justo",
+     "ini": 158.08,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 158.28,
+     "ok": true
+    },
+    {
+     "t": "se",
+     "ini": 158.44,
+     "ok": true
+    },
+    {
+     "t": "dobra",
+     "ini": 158.6,
+     "ok": true
+    },
+    {
+     "t": "pro",
+     "ini": 158.92,
+     "ok": true
+    },
+    {
+     "t": "decreto",
+     "ini": 159.22,
+     "ok": true
+    },
+    {
+     "t": "do",
+     "ini": 160.0,
+     "ok": true
+    },
+    {
+     "t": "mal!",
+     "ini": 160.68,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "ponte",
+   "vez": 1,
+   "texto": "Eles vestem a tirania com discurso de bondade!",
+   "ini": 162.88,
+   "fim": 165.12,
+   "palavras": [
+    {
+     "t": "Eles",
+     "ini": 162.88,
+     "ok": true
+    },
+    {
+     "t": "vestem",
+     "ini": 163.08,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 163.26,
+     "ok": true
+    },
+    {
+     "t": "tirania",
+     "ini": 163.42,
+     "ok": true
+    },
+    {
+     "t": "com",
+     "ini": 163.98,
+     "ok": true
+    },
+    {
+     "t": "discurso",
+     "ini": 164.24,
+     "ok": true
+    },
+    {
+     "t": "de",
+     "ini": 164.62,
+     "ok": true
+    },
+    {
+     "t": "bondade!",
+     "ini": 164.84,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "ponte",
+   "vez": 1,
+   "texto": "Dizem que tiram tua vinha pra salvar a sociedade!",
+   "ini": 165.12,
+   "fim": 167.68,
+   "palavras": [
+    {
+     "t": "Dizem",
+     "ini": 165.12,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 165.4,
+     "ok": true
+    },
+    {
+     "t": "tiram",
+     "ini": 165.62,
+     "ok": true
+    },
+    {
+     "t": "tua",
+     "ini": 165.98,
+     "ok": true
+    },
+    {
+     "t": "vinha",
+     "ini": 166.18,
+     "ok": true
+    },
+    {
+     "t": "pra",
+     "ini": 166.5,
+     "ok": true
+    },
+    {
+     "t": "salvar",
+     "ini": 166.8,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 167.28,
+     "ok": false
+    },
+    {
+     "t": "sociedade!",
+     "ini": 167.28,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "ponte",
+   "vez": 1,
+   "texto": "Eu não preciso de um dono! Eu não preciso de um rei!",
+   "ini": 167.68,
+   "fim": 170.18,
+   "palavras": [
+    {
+     "t": "Eu",
+     "ini": 167.68,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 167.76,
+     "ok": true
+    },
+    {
+     "t": "preciso",
+     "ini": 168.2,
+     "ok": true
+    },
+    {
+     "t": "de",
+     "ini": 168.44,
+     "ok": true
+    },
+    {
+     "t": "um",
+     "ini": 168.6,
+     "ok": true
+    },
+    {
+     "t": "dono!",
+     "ini": 168.74,
+     "ok": false
+    },
+    {
+     "t": "Eu",
+     "ini": 168.96,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 169.06,
+     "ok": true
+    },
+    {
+     "t": "preciso",
+     "ini": 169.48,
+     "ok": true
+    },
+    {
+     "t": "de",
+     "ini": 169.68,
+     "ok": true
+    },
+    {
+     "t": "um",
+     "ini": 169.86,
+     "ok": true
+    },
+    {
+     "t": "rei!",
+     "ini": 170.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "ponte",
+   "vez": 1,
+   "texto": "Não vou trocar minha liberdade pela jaula da tua lei!",
+   "ini": 170.18,
+   "fim": 172.74,
+   "palavras": [
+    {
+     "t": "Não",
+     "ini": 170.18,
+     "ok": true
+    },
+    {
+     "t": "vou",
+     "ini": 170.32,
+     "ok": true
+    },
+    {
+     "t": "trocar",
+     "ini": 170.48,
+     "ok": true
+    },
+    {
+     "t": "minha",
+     "ini": 170.8,
+     "ok": true
+    },
+    {
+     "t": "liberdade",
+     "ini": 171.06,
+     "ok": true
+    },
+    {
+     "t": "pela",
+     "ini": 171.68,
+     "ok": true
+    },
+    {
+     "t": "jaula",
+     "ini": 171.9,
+     "ok": true
+    },
+    {
+     "t": "da",
+     "ini": 172.2,
+     "ok": true
+    },
+    {
+     "t": "tua",
+     "ini": 172.38,
+     "ok": true
+    },
+    {
+     "t": "lei!",
+     "ini": 172.58,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "ponte",
+   "vez": 1,
+   "texto": "Que venha o peso da coroa, que venha a fúria do poder",
+   "ini": 172.74,
+   "fim": 176.96,
+   "palavras": [
+    {
+     "t": "Que",
+     "ini": 172.74,
+     "ok": true
+    },
+    {
+     "t": "venha",
+     "ini": 172.9,
+     "ok": false
+    },
+    {
+     "t": "o",
+     "ini": 173.02,
+     "ok": true
+    },
+    {
+     "t": "peso",
+     "ini": 173.3,
+     "ok": true
+    },
+    {
+     "t": "da",
+     "ini": 173.5,
+     "ok": true
+    },
+    {
+     "t": "coroa,",
+     "ini": 173.76,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 175.22,
+     "ok": true
+    },
+    {
+     "t": "venha",
+     "ini": 175.4,
+     "ok": false
+    },
+    {
+     "t": "a",
+     "ini": 175.58,
+     "ok": true
+    },
+    {
+     "t": "fúria",
+     "ini": 175.7,
+     "ok": true
+    },
+    {
+     "t": "do",
+     "ini": 176.0,
+     "ok": true
+    },
+    {
+     "t": "poder",
+     "ini": 176.46,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "ponte",
+   "vez": 1,
+   "texto": "Nenhuma terra livre se curva pra quem só quer te prender!",
+   "ini": 177.46,
+   "fim": 184.32,
+   "palavras": [
+    {
+     "t": "Nenhuma",
+     "ini": 177.46,
+     "ok": true
+    },
+    {
+     "t": "terra",
+     "ini": 177.98,
+     "ok": true
+    },
+    {
+     "t": "livre",
+     "ini": 178.54,
+     "ok": true
+    },
+    {
+     "t": "se",
+     "ini": 178.92,
+     "ok": true
+    },
+    {
+     "t": "curva",
+     "ini": 179.32,
+     "ok": true
+    },
+    {
+     "t": "pra",
+     "ini": 180.14,
+     "ok": true
+    },
+    {
+     "t": "quem",
+     "ini": 180.56,
+     "ok": true
+    },
+    {
+     "t": "só",
+     "ini": 180.96,
+     "ok": true
+    },
+    {
+     "t": "quer",
+     "ini": 181.64,
+     "ok": true
+    },
+    {
+     "t": "te",
+     "ini": 182.34,
+     "ok": false
+    },
+    {
+     "t": "prender!",
+     "ini": 183.0,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Enquanto a raiz tocar o chão",
+   "ini": 202.3,
+   "fim": 204.74,
+   "palavras": [
+    {
+     "t": "Enquanto",
+     "ini": 202.3,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 202.7,
+     "ok": true
+    },
+    {
+     "t": "raiz",
+     "ini": 202.92,
+     "ok": true
+    },
+    {
+     "t": "tocar",
+     "ini": 203.58,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 203.98,
+     "ok": true
+    },
+    {
+     "t": "chão",
+     "ini": 204.18,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Enquanto o fruto florescer",
+   "ini": 204.74,
+   "fim": 207.58,
+   "palavras": [
+    {
+     "t": "Enquanto",
+     "ini": 204.74,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 205.34,
+     "ok": true
+    },
+    {
+     "t": "fruto",
+     "ini": 205.48,
+     "ok": true
+    },
+    {
+     "t": "florescer",
+     "ini": 206.12,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Contra todo poder",
+   "ini": 207.64,
+   "fim": 209.14,
+   "palavras": [
+    {
+     "t": "Contra",
+     "ini": 207.64,
+     "ok": true
+    },
+    {
+     "t": "todo",
+     "ini": 208.08,
+     "ok": true
+    },
+    {
+     "t": "poder",
+     "ini": 208.64,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Que promete salvar você!",
+   "ini": 209.32,
+   "fim": 211.68,
+   "palavras": [
+    {
+     "t": "Que",
+     "ini": 209.32,
+     "ok": true
+    },
+    {
+     "t": "promete",
+     "ini": 209.86,
+     "ok": true
+    },
+    {
+     "t": "salvar",
+     "ini": 210.5,
+     "ok": true
+    },
+    {
+     "t": "você!",
+     "ini": 211.18,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Pode vir com coroa e lei",
+   "ini": 212.2,
+   "fim": 214.68,
+   "palavras": [
+    {
+     "t": "Pode",
+     "ini": 212.2,
+     "ok": true
+    },
+    {
+     "t": "vir",
+     "ini": 212.46,
+     "ok": true
+    },
+    {
+     "t": "com",
+     "ini": 212.74,
+     "ok": true
+    },
+    {
+     "t": "coroa",
+     "ini": 213.02,
+     "ok": true
+    },
+    {
+     "t": "e",
+     "ini": 213.56,
+     "ok": true
+    },
+    {
+     "t": "lei",
+     "ini": 214.08,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Pode vir com promessa vã",
+   "ini": 214.68,
+   "fim": 216.76,
+   "palavras": [
+    {
+     "t": "Pode",
+     "ini": 214.68,
+     "ok": true
+    },
+    {
+     "t": "vir",
+     "ini": 215.0,
+     "ok": true
+    },
+    {
+     "t": "com",
+     "ini": 215.26,
+     "ok": true
+    },
+    {
+     "t": "promessa",
+     "ini": 215.54,
+     "ok": true
+    },
+    {
+     "t": "vã",
+     "ini": 216.36,
+     "ok": false
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "A minha vinha é herança",
+   "ini": 217.04,
+   "fim": 219.46,
+   "palavras": [
+    {
+     "t": "A",
+     "ini": 217.04,
+     "ok": true
+    },
+    {
+     "t": "minha",
+     "ini": 217.3,
+     "ok": true
+    },
+    {
+     "t": "vinha",
+     "ini": 217.54,
+     "ok": true
+    },
+    {
+     "t": "é",
+     "ini": 218.04,
+     "ok": true
+    },
+    {
+     "t": "herança",
+     "ini": 218.4,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Não se entrega ao leviatã!",
+   "ini": 219.46,
+   "fim": 221.06,
+   "palavras": [
+    {
+     "t": "Não",
+     "ini": 219.46,
+     "ok": true
+    },
+    {
+     "t": "se",
+     "ini": 219.72,
+     "ok": true
+    },
+    {
+     "t": "entrega",
+     "ini": 220.06,
+     "ok": true
+    },
+    {
+     "t": "ao",
+     "ini": 220.42,
+     "ok": true
+    },
+    {
+     "t": "leviatã!",
+     "ini": 220.66,
+     "ok": false
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Enquanto a raiz tocar o chão",
+   "ini": 222.34,
+   "fim": 224.92,
+   "palavras": [
+    {
+     "t": "Enquanto",
+     "ini": 222.34,
+     "ok": true
+    },
+    {
+     "t": "a",
+     "ini": 222.8,
+     "ok": true
+    },
+    {
+     "t": "raiz",
+     "ini": 223.12,
+     "ok": true
+    },
+    {
+     "t": "tocar",
+     "ini": 223.78,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 224.26,
+     "ok": true
+    },
+    {
+     "t": "chão",
+     "ini": 224.48,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Enquanto o fruto florescer",
+   "ini": 224.92,
+   "fim": 227.9,
+   "palavras": [
+    {
+     "t": "Enquanto",
+     "ini": 224.92,
+     "ok": true
+    },
+    {
+     "t": "o",
+     "ini": 225.64,
+     "ok": true
+    },
+    {
+     "t": "fruto",
+     "ini": 225.76,
+     "ok": true
+    },
+    {
+     "t": "florescer",
+     "ini": 226.4,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Contra todo poder",
+   "ini": 227.9,
+   "fim": 229.44,
+   "palavras": [
+    {
+     "t": "Contra",
+     "ini": 227.9,
+     "ok": true
+    },
+    {
+     "t": "todo",
+     "ini": 228.34,
+     "ok": true
+    },
+    {
+     "t": "poder",
+     "ini": 228.94,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "refrao",
+   "vez": 2,
+   "texto": "Que promete salvar você!",
+   "ini": 229.6,
+   "fim": 233.22,
+   "palavras": [
+    {
+     "t": "Que",
+     "ini": 229.6,
+     "ok": true
+    },
+    {
+     "t": "promete",
+     "ini": 230.14,
+     "ok": true
+    },
+    {
+     "t": "salvar",
+     "ini": 231.4,
+     "ok": true
+    },
+    {
+     "t": "você!",
+     "ini": 232.72,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "outro",
+   "vez": 1,
+   "texto": "Cabra que vem de palácio",
+   "ini": 234.5,
+   "fim": 237.22,
+   "palavras": [
+    {
+     "t": "Cabra",
+     "ini": 234.5,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 234.96,
+     "ok": true
+    },
+    {
+     "t": "vem",
+     "ini": 235.34,
+     "ok": true
+    },
+    {
+     "t": "de",
+     "ini": 235.6,
+     "ok": true
+    },
+    {
+     "t": "palácio",
+     "ini": 236.14,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "outro",
+   "vez": 1,
+   "texto": "Com decreto na mão (com decreto na mão)",
+   "ini": 237.22,
+   "fim": 241.94,
+   "palavras": [
+    {
+     "t": "Com",
+     "ini": 237.22,
+     "ok": true
+    },
+    {
+     "t": "decreto",
+     "ini": 237.7,
+     "ok": true
+    },
+    {
+     "t": "na",
+     "ini": 238.46,
+     "ok": true
+    },
+    {
+     "t": "mão",
+     "ini": 239.16,
+     "ok": true
+    },
+    {
+     "t": "(com",
+     "ini": 239.74,
+     "ok": true
+    },
+    {
+     "t": "decreto",
+     "ini": 240.26,
+     "ok": true
+    },
+    {
+     "t": "na",
+     "ini": 241.0,
+     "ok": true
+    },
+    {
+     "t": "mão)",
+     "ini": 241.44,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "outro",
+   "vez": 1,
+   "texto": "Dizendo que vai salvar",
+   "ini": 241.94,
+   "fim": 244.3,
+   "palavras": [
+    {
+     "t": "Dizendo",
+     "ini": 241.94,
+     "ok": true
+    },
+    {
+     "t": "que",
+     "ini": 242.86,
+     "ok": true
+    },
+    {
+     "t": "vai",
+     "ini": 243.26,
+     "ok": true
+    },
+    {
+     "t": "salvar",
+     "ini": 243.8,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "outro",
+   "vez": 1,
+   "texto": "Quem já sabe caminhar",
+   "ini": 244.52,
+   "fim": 247.0,
+   "palavras": [
+    {
+     "t": "Quem",
+     "ini": 244.52,
+     "ok": true
+    },
+    {
+     "t": "já",
+     "ini": 244.78,
+     "ok": true
+    },
+    {
+     "t": "sabe",
+     "ini": 245.38,
+     "ok": true
+    },
+    {
+     "t": "caminhar",
+     "ini": 245.94,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "outro",
+   "vez": 1,
+   "texto": "Na minha vinha não manda não, não!",
+   "ini": 247.04,
+   "fim": 251.06,
+   "palavras": [
+    {
+     "t": "Na",
+     "ini": 247.04,
+     "ok": true
+    },
+    {
+     "t": "minha",
+     "ini": 247.56,
+     "ok": true
+    },
+    {
+     "t": "vinha",
+     "ini": 247.92,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 248.68,
+     "ok": true
+    },
+    {
+     "t": "manda",
+     "ini": 249.04,
+     "ok": true
+    },
+    {
+     "t": "não,",
+     "ini": 249.9,
+     "ok": true
+    },
+    {
+     "t": "não!",
+     "ini": 250.56,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "outro",
+   "vez": 1,
+   "texto": "Não manda não, não!",
+   "ini": 251.22,
+   "fim": 254.58,
+   "palavras": [
+    {
+     "t": "Não",
+     "ini": 251.22,
+     "ok": true
+    },
+    {
+     "t": "manda",
+     "ini": 252.6,
+     "ok": true
+    },
+    {
+     "t": "não,",
+     "ini": 253.36,
+     "ok": true
+    },
+    {
+     "t": "não!",
+     "ini": 254.08,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "secao": "outro",
+   "vez": 1,
+   "texto": "Falso rei aqui não tem vez não!",
+   "ini": 256.2,
+   "fim": 264.98,
+   "palavras": [
+    {
+     "t": "Falso",
+     "ini": 256.2,
+     "ok": false
+    },
+    {
+     "t": "rei",
+     "ini": 261.38,
+     "ok": true
+    },
+    {
+     "t": "aqui",
+     "ini": 261.96,
+     "ok": true
+    },
+    {
+     "t": "não",
+     "ini": 262.84,
+     "ok": true
+    },
+    {
+     "t": "tem",
+     "ini": 263.34,
+     "ok": true
+    },
+    {
+     "t": "vez",
+     "ini": 263.92,
+     "ok": false
+    },
+    {
+     "t": "não!",
+     "ini": 264.48,
+     "ok": true
+    }
+   ]
+  }
+ ]
+}

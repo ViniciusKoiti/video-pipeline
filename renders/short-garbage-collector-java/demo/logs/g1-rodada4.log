@@ -1,0 +1,55 @@
+[0.014s] Using G1
+[1.483s] GC(0)   Pre Evacuate Collection Set: 0.73ms
+[1.483s] GC(0)   Merge Heap Roots: 0.29ms
+[1.483s] GC(0)   Evacuate Collection Set: 17.54ms
+[1.483s] GC(0)   Post Evacuate Collection Set: 1.43ms
+[1.483s] GC(0)   Other: 0.26ms
+[1.483s] GC(0) Pause Young (Normal) (G1 Evacuation Pause) 105M->72M(2048M) 20.531ms
+[2.175s] GC(1)   Pre Evacuate Collection Set: 0.74ms
+[2.175s] GC(1)   Merge Heap Roots: 0.34ms
+[2.175s] GC(1)   Evacuate Collection Set: 55.39ms
+[2.175s] GC(1)   Post Evacuate Collection Set: 1.64ms
+[2.175s] GC(1)   Other: 0.35ms
+[2.175s] GC(1) Pause Young (Normal) (G1 Evacuation Pause) 484M->307M(2048M) 58.602ms
+[3.356s] GC(2)   Pre Evacuate Collection Set: 1.03ms
+[3.357s] GC(2)   Merge Heap Roots: 0.55ms
+[3.357s] GC(2)   Evacuate Collection Set: 17.39ms
+[3.357s] GC(2)   Post Evacuate Collection Set: 1.57ms
+[3.357s] GC(2)   Other: 0.64ms
+[3.357s] GC(2) Pause Young (Normal) (G1 Evacuation Pause) 803M->320M(2048M) 21.500ms
+[5.010s] GC(3)   Pre Evacuate Collection Set: 0.82ms
+[5.010s] GC(3)   Merge Heap Roots: 0.28ms
+[5.010s] GC(3)   Evacuate Collection Set: 5.40ms
+[5.010s] GC(3)   Post Evacuate Collection Set: 0.97ms
+[5.010s] GC(3)   Other: 0.28ms
+[5.010s] GC(3) Pause Young (Normal) (G1 Evacuation Pause) 998M->331M(2048M) 7.919ms
+[7.970s] GC(4)   Pre Evacuate Collection Set: 0.63ms
+[7.970s] GC(4)   Merge Heap Roots: 0.42ms
+[7.970s] GC(4)   Evacuate Collection Set: 9.44ms
+[7.970s] GC(4)   Post Evacuate Collection Set: 1.10ms
+[7.970s] GC(4)   Other: 0.30ms
+[7.970s] GC(4) Pause Young (Normal) (G1 Evacuation Pause) 1535M->353M(2048M) 12.018ms
+[10.879s] GC(5)   Pre Evacuate Collection Set: 0.57ms
+[10.879s] GC(5)   Merge Heap Roots: 0.27ms
+[10.879s] GC(5)   Evacuate Collection Set: 14.26ms
+[10.879s] GC(5)   Post Evacuate Collection Set: 1.26ms
+[10.879s] GC(5)   Other: 0.20ms
+[10.879s] GC(5) Pause Young (Normal) (G1 Evacuation Pause) 1535M->371M(2048M) 16.717ms
+[13.742s] GC(6)   Pre Evacuate Collection Set: 0.69ms
+[13.742s] GC(6)   Merge Heap Roots: 0.26ms
+[13.742s] GC(6)   Evacuate Collection Set: 16.92ms
+[13.742s] GC(6)   Post Evacuate Collection Set: 1.23ms
+[13.742s] GC(6)   Other: 0.18ms
+[13.742s] GC(6) Pause Young (Normal) (G1 Evacuation Pause) 1535M->389M(2048M) 19.422ms
+[16.566s] GC(7)   Pre Evacuate Collection Set: 0.90ms
+[16.566s] GC(7)   Merge Heap Roots: 0.66ms
+[16.566s] GC(7)   Evacuate Collection Set: 23.35ms
+[16.566s] GC(7)   Post Evacuate Collection Set: 1.25ms
+[16.566s] GC(7)   Other: 0.22ms
+[16.566s] GC(7) Pause Young (Normal) (G1 Evacuation Pause) 1535M->404M(2048M) 26.516ms
+[19.359s] GC(8)   Pre Evacuate Collection Set: 0.87ms
+[19.359s] GC(8)   Merge Heap Roots: 0.37ms
+[19.359s] GC(8)   Evacuate Collection Set: 23.89ms
+[19.359s] GC(8)   Post Evacuate Collection Set: 1.06ms
+[19.359s] GC(8)   Other: 0.22ms
+[19.359s] GC(8) Pause Young (Normal) (G1 Evacuation Pause) 1541M->422M(2048M) 26.566ms

@@ -1,0 +1,10 @@
+{
+  "source": "/home/viniciusk/projetos/auto-play/renders/imposto-janelas/short-v1/voz/F6.wav",
+  "source_sha256": "bd1c864363a9421ce3d2b30dd92cd4bfcb795e02e1e8d2008e542dd3067256df",
+  "wav_sha256": "3637fbabe6b0030e5f7d955c7cb3603b3d67644b8179c98c03a971ab9a26ac3c",
+  "policy": "loudnorm-v1:-16.0:-1.5:11:48000",
+  "target_lufs": -16.0,
+  "input_lufs": -19.14,
+  "output_lufs": -16.39,
+  "true_peak_dbtp": -1.49
+}

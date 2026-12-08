@@ -1,0 +1,28 @@
+{
+ "type": "schedule",
+ "date": "2026-12-04T12:30:00-03:00",
+ "shortLink": false,
+ "tags": [],
+ "posts": [
+  {
+   "integration": {
+    "id": "cmv9rspfe000dl2864bagp1hs"
+   },
+   "value": [
+    {
+     "content": "Ponte de \"Minha Vinha é Herança\" — Nabote.\nEu não preciso de um dono! Eu não preciso de um rei!\nMúsica e cenas geradas com IA (Suno e Google Flow).\n#Nabote #MinhaVinhaÉHerança #RapDeProtesto #CordelBrasil",
+     "image": [
+      {
+       "id": "1aad2037-2531-43da-9944-f99930b7bf87",
+       "path": "https://postizis.duckdns.org/uploads/2026/12/02/79f9ad255a35656f9b1a1107b10fa7a2e3.mp4"
+      }
+     ]
+    }
+   ],
+   "settings": {
+    "__type": "instagram-standalone",
+    "post_type": "post"
+   }
+  }
+ ]
+}

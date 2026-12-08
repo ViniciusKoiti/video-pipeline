@@ -1,0 +1,77 @@
+# Canais de referência: envios dos últimos ~180 dias (coleta.py canal, 2026-11-22)
+# 'mediana madura' = views dos longos públicos (>=5 min) com 14 a 180 dias; vídeos de membros (sem views) fora. 'mediana de 20/11' = banco-de-ideias.md (canal inteiro).
+# Idade aproximada pelo texto do YouTube ('há 3 meses' = 90 d). 'Nx' = vezes a mediana madura. Ritmo exato de envio: rss-datas.txt.
+
+=== @filosofatosx | inscritos 481000 | longos públicos lidos (até ~180 d): 84 (+11 sem views, de membros) | mediana madura (14-180 d): 151000 | mediana de 20/11: 121000 | razão 1.25
+   duração 180d: mediana 22.1 min (min 12.5, max 148.1) | RSS: 15 envios em 37 dias; último 2026-11-20
+     708,000 (4.7x)  20min há~180d  A verdade sobre A Psicologia do LOUCO (pra ouvir enquanto faz outras coisas)
+     627,000 (4.2x)  35min há~ 90d  conselhos sobre relacionamentos que mudarão sua vida (pra ouvir enquanto faz outra coisa)
+     610,000 (4.0x)  18min há~180d  A pergunta desconfortável que você deveria fazer em todo primeiro encontro
+     581,000 (3.8x)  21min há~ 90d  A bizarra e ASSUSTADORA Teoria da INTERNET MORTA
+     558,000 (3.7x)  24min há~ 90d  A psicologia de quem se odeia (mas é gentil com os outros)
+     507,000 (3.4x)  20min há~ 30d  A psicologia das pessoas que não postam fotos nas redes sociais (pra ouvir enquanto faz outra c
+     487,000 (3.2x)  24min há~150d  frases de filmes "da infância" que a gente só entende depois que cresce
+   piores: 36,000 Por que a gente fica CHATO (amargo) à medida que e | 38,000 Rezar pedindo coisa é narcisismo? A ideia mais des | 38,000 Por que você não consegue ficar entediado?
+
+=== @infernodedante | inscritos 208000 | longos públicos lidos (até ~180 d): 58 (+4 sem views, de membros) | mediana madura (14-180 d): 49500.0 | mediana de 20/11: 44000 | razão 1.12
+   duração 180d: mediana 23.1 min (min 13.4, max 80.1) | RSS: 15 envios em 46 dias; último 2026-11-20
+     137,000 (2.8x)  22min há~ 90d  QUANDO O VILÃO TE FAZ PENSAR...
+     120,000 (2.4x)  20min há~ 60d  COMO CRIAR UM RETORNO?
+     116,000 (2.3x)  36min há~ 60d  TOP 10 MELHORES E PIORES FINAIS DOS ANIMES/MANGÁS!!! (no caso, o meu)
+     101,000 (2.0x)  18min há~ 60d  A LUTA MAIS IMPORTANTE DE NARUTO QUE TODO MUNDO ESQUECEU...
+      99,000 (2.0x)  18min há~ 30d  FALANDO SOBRE PODERES INCRÍVEIS/HORRÍVEIS E USUÁRIOS HORRÍVEIS/INCRÍVEIS.
+      98,000 (2.0x)  26min há~120d  COMO CRIAR UM DEUS?
+      94,000 (1.9x)  23min há~ 14d  QUANDO O FRACO SUPERA O FORTE.
+   piores: 15,000 A NETFLIX ODEIA JOJO?! - #DANTERESPONDE25 | 19,000 A CAÓTICA VOLTA DE HUNTER X HUNTER! - #DANTERESPON | 20,000 A VISÃO DE BROOK! O HOMEM DA CICATRIZ DE QUEIMADUR
+
+=== @ludoviajante | inscritos 1750000 | longos públicos lidos (até ~180 d): 1 (+0 sem views, de membros) | mediana madura (14-180 d): 1100000 | mediana de 20/11: 574000 | razão 1.92
+   duração 180d: mediana 25.5 min (min 25.5, max 25.5) | RSS: 15 envios em 1711 dias; último 2026-11-03
+   1,100,000 (1.0x)  25min há~ 14d  A razão pela qual você ainda pensa “naquela pessoa”
+   piores: 1,100,000 A razão pela qual você ainda pensa “naquela pessoa
+
+=== @A_Psique | inscritos 417000 | longos públicos lidos (até ~180 d): 28 (+0 sem views, de membros) | mediana madura (14-180 d): 16000 | mediana de 20/11: 43000 | razão 0.37
+   duração 180d: mediana 19.6 min (min 7.0, max 34.8) | RSS: 15 envios em 104 dias; último 2026-11-18
+     289,000 (18.1x)  22min há~150d  Os 12 ARQUÉTIPOS de Jung que CONTROLAM a Sua Vida | Jung e o Inconsciente Coletivo
+     141,000 (8.8x)  19min há~150d  SINCRONICIDADE: A Teoria Proibida de Carl Jung que vai mudar a forma com você enxerga a Vida
+      75,000 (4.7x)  21min há~ 60d  Por Que Estamos Aqui? A resposta Incômoda dos Maiores Pensadores ( Filosofia Existencial )
+      60,000 (3.8x)  23min há~ 30d  Schopenhauer: O Homem que Desvendou a Origem do Sofrimento Humano
+      51,000 (3.2x)  19min há~ 60d  O Que o Inconsciente Tenta Dizer Enquanto Você Dorme? - A Mensagens Secreta dos Sonhos
+      39,000 (2.4x)  13min há~ 30d  Desencanto: O Momento em Que Você Percebe Como o Mundo Realmente É
+      34,000 (2.1x)  30min há~ 30d  Por Que pessoas Profundas sentem que Não Pertecem a Sociedade?
+   piores: 9,000 Por Que toda Civilização entra em Colapso? | Tudo  | 10,000 Por Que Você Começa Tudo e Não Termina Nada? A Psi | 10,000 Dostoiévski Previu a Nossa Maior Angústia? | A Ger
+
+=== @PsicologiadosAnimes | inscritos 437000 | longos públicos lidos (até ~180 d): 19 (+19 sem views, de membros) | mediana madura (14-180 d): 51000 | mediana de 20/11: 75000 | razão 0.68
+   duração 180d: mediana 14.8 min (min 11.3, max 26.0) | RSS: 15 envios em 94 dias; último 2026-11-20
+     179,000 (3.5x)  14min há~ 30d  O Dia Que Rick Foi à Psicóloga
+     169,000 (3.3x)  15min há~ 60d  O Que BoJack Revela Sobre Pessoas Que Se Odeiam
+     149,000 (2.9x)  14min há~ 60d  Algumas pessoas precisam sair da sua vida | BoJack e Diane
+     100,000 (2.0x)  15min há~ 21d  A Arte de Saber Perder Algo 
+      95,000 (1.9x)  21min há~150d  AIZEN e a VANTAGEM dos que NÃO SE IMPORTAM
+      90,000 (1.8x)  15min há~ 30d  A Relação mais desigual das séries
+      65,000 (1.3x)  14min há~ 30d  Por Que Summer é Tão Parecida com Rick?
+   piores: 27,000 A Tragédia Mais Humana de Demon Slayer | 27,000 O Personagem Com Mais Personalidades nos Animes (  | 35,000 TODD, o personagem mais ESTÁVEL de Bojack Horseman
+
+=== @MinutosdeSanidade | inscritos 154000 | longos públicos lidos (até ~180 d): 27 (+0 sem views, de membros) | mediana madura (14-180 d): 4000 | mediana de 20/11: 8900 | razão 0.45
+   duração 180d: mediana 8.5 min (min 5.0, max 13.1) | RSS: 15 envios em 105 dias; último 2026-11-16
+     182,000 (45.5x)  12min há~ 60d  O adulto que parece adulto, mas não amadureceu
+      48,000 (12.0x)   9min há~ 60d  O CONVITE: por que uma vida boa pode não ser suficiente? | análise psicológica
+      18,000 (4.5x)   8min há~150d  Por que amamos quem nos destrói? | A psicologia de 'Pela Metade' (Half Man)
+      15,000 (3.8x)   8min há~ 14d  Como uma geração LGBT se enxergava em filmes que não falavam sobre ela
+       8,600 (2.1x)   9min há~ 30d  5 formas de AUTOSSABOTAGEM masculina explicadas por personagens
+       8,000 (2.0x)   8min há~ 60d  Você provavelmente entendeu só metade do plot twist de 'O Sexto Sentido'
+       7,000 (1.8x)   8min há~ 30d  O livro que dá nome ao que você já sentiu, mas nunca soube explicar
+   piores: 872 Por que a gente nunca esquece uma Copa do Mundo | 987 O PARADOXO da PROCRASTINAÇÃO | 1,100 A Última Casa: por que temos tanto medo dos outros
+
+=== @NeuroVox | inscritos 3720000 | longos públicos lidos (até ~180 d): 13 (+0 sem views, de membros) | mediana madura (14-180 d): 289500.0 | mediana de 20/11: 717000 | razão 0.4
+   duração 180d: mediana 47.6 min (min 40.7, max 64.3) | RSS: 15 envios em 94 dias; último 2026-11-18
+   1,800,000 (6.2x)  48min há~ 60d  8 coisas que PAREI DE FAZER depois de entender NEUROCIÊNCIA
+     578,000 (2.0x)  53min há~150d  É por ISSO que NADA MUDA na sua vida (neurociência)
+     525,000 (1.8x)  53min há~ 21d  Quando você PARA de ficar DISPONÍVEL, tudo começa a MUDAR
+     456,000 (1.6x)  41min há~180d  Pensamentos INTRUSIVOS e EXCESSIVOS: como PARAR
+     350,000 (1.2x)  51min há~120d  40 DURAS VERDADES (que eu queria ter aprendido quando tinha 20 anos de idade)
+     292,000 (1.0x)  60min há~ 30d  Como RECUPERAR o seu FOCO (antes que seja TARDE DEMAIS)
+     287,000 (1.0x)  64min há~ 30d  A internet está CADA VEZ PIOR — e o seu CÉREBRO está pagando o preço
+   piores: 87,000 Para você que SENTE FALTA DE ALGUÉM | 111,000 É ISSO que o CELULAR faz com SEU CÉREBRO (neurociê | 137,000 Seu cérebro NÃO PERMITE que sua vida mude — até IS
+
+=== @Cronicas.Medievais | inscritos 9840 | longos públicos lidos (até ~180 d): 0 (+0 sem views, de membros) | mediana madura (14-180 d): None | mediana de 20/11: None | razão 
+   piores: 

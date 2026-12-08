@@ -1,0 +1,75 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="description" content="This guide describes the garbage collection methods included in the Java HotSpot Virtual Machine (Java HotSpot VM) and helps you determine which one is the best for your needs.">
+      <title>Java Platform, Standard Edition HotSpot Virtual Machine Garbage Collection Tuning Guide, Release 25</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="HotSpot Virtual Machine Garbage Collection Tuning Guide">
+      <meta property="og:description" content="This guide describes the garbage collection methods included in the Java HotSpot Virtual Machine (Java HotSpot VM) and helps you determine which one is the best for your needs.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="HotSpot Virtual Machine Garbage Collection Tuning Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="hotspot-virtual-machine-garbage-collection-tuning-guide.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-07-14T09:00:07-07:00">
+      <meta name="dcterms.title" content="HotSpot Virtual Machine Garbage Collection Tuning Guide">
+      <meta name="dcterms.dateCopyrighted" content="2015, 2026">
+      <meta name="dcterms.category" content="java">
+      <meta name="dcterms.identifier" content="G33936-03">
+      
+      <meta name="dcterms.product" content="en/java/javase/25">
+      <meta name="dcterms.release" content="25">
+      <link rel="next" href="preface.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"java","element_name":"Java","display_in_url":true},"suite":{"short_name":"not-applicable","element_name":"Not Applicable","display_in_url":false},"product_group":{"short_name":"not-applicable","element_name":"Not Applicable","display_in_url":false},"product":{"short_name":"javase","element_name":"Java SE","display_in_url":true},"release":{"short_name":"25","element_name":"25","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="JSGCT">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Java Platform, Standard Edition HotSpot Virtual Machine Garbage Collection Tuning Guide, Release 25","description":"This guide describes the garbage collection methods included in the Java HotSpot Virtual Machine (Java HotSpot VM) and helps you determine which one is the best for your needs.","datePublished":"2026-07-21 CST","dateModified":"2026-07-21 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="#" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="preface.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         
+         <h2 class="docinfo">Java Platform, Standard Edition</h2>
+         <p class="booktitle">HotSpot Virtual Machine Garbage Collection Tuning Guide</p>
+         <p class="revnumber"><span><span>Release 25</span></span> 
+         </p>
+         <p class="invpartnumber">G33936-03</p>
+         <p class="date">July 2026</p>
+         <div>
+            <p>This guide describes the garbage collection methods included in the Java HotSpot Virtual Machine (Java HotSpot VM) and helps you determine which one is the best for your needs.</p>
+         </div><a id="sthref1" name="sthref1"></a><hr>
+         <div class="notices">
+            <div><a href="#copyright-information" role="button" data-toggle="collapse" aria-expanded="false" class="collapsed" aria-controls="copyright-information" id="copyright-information-btn">Title and Copyright Information</a></div>
+            <div class="collapse" id="copyright-information" aria-expanded="false">
+               <p>Java Platform, Standard Edition HotSpot Virtual Machine Garbage Collection Tuning Guide, Release 25 </p>
+               <p>G33936-03</p>
+               <div class="legal" style="display:inline"><a href="/pls/topic/lookup?ctx=en/legal&id=cpyr" target="_blank">Copyright ©</a>2015,2026, </div><div class="legal" style="display:inline">Oracle and/or its affiliates.</div>
+               <div class="customnotice"></div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

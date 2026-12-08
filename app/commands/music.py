@@ -27,7 +27,7 @@ from app.pipeline.models.audio_probe import AudioProbe
 from app.pipeline.models.track_draft import TrackDraft
 from app.pipeline.ports import Context
 from app.pipeline.sound.music import load_music_catalog
-from app.pipeline.sound.music_library import add_track, install_track
+from app.pipeline.sound.music_library import add_track, install_track, slug
 
 
 def add_arguments(parser: argparse.ArgumentParser) -> None:
@@ -43,6 +43,7 @@ def add_arguments(parser: argparse.ArgumentParser) -> None:
     licenses = sorted({SchemasConstants.AUDIO_LIBRARY_LICENSE} | SchemasConstants.ATTRIBUTION_LICENSES)
     add.add_argument("--licenca", choices=licenses, default=SchemasConstants.AUDIO_LIBRARY_LICENSE)
     add.add_argument("--atribuicao", help="texto de crédito, para faixa CC")
+    add.add_argument("--pasta", help='pasta em data/music/ (padrão: o primeiro clima; "" é a raiz)')
     use = commands.add_parser("usar", help="copia a faixa para assets/ do episódio (gate 3)")
     use.add_argument("episode_id", metavar="id")
     use.add_argument("asset_id")
@@ -59,15 +60,17 @@ def run(args: argparse.Namespace, context: Context) -> int:
 
 
 def _add(args: argparse.Namespace, music_dir: Path) -> int:
+    moods = tuple(m.strip() for m in args.clima.split(",") if m.strip())
     draft = TrackDraft(
         title=args.titulo,
-        moods=tuple(m.strip() for m in args.clima.split(",") if m.strip()),
+        moods=moods,
         vocals=args.voz_cantada == "sim",
         license_id=args.licenca,
         artist=args.artista,
         attribution=args.atribuicao or "",
         bpm=args.bpm,
         loops=args.loop,
+        folder=args.pasta if args.pasta is not None else (slug(moods[0]) if moods else None),
     )
     probe = AudioProbe(duration_ms=duration_ms, lufs=integrated_lufs, intensity=intensity)
     track, lufs = add_track(music_dir, Path(args.arquivo), draft, probe, datetime.now(UTC))

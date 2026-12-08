@@ -1,0 +1,63 @@
+História "pagar à vista" em clipes do Google Flow (teste, não é episódio aprovado nem material para publicar).
+Projeto no Flow: o mesmo do clipe 1 (https://flow.google.com/project/25c96ff1-f143-4bd5-b770-846e5fada8c9, conta PRO do dono).
+
+clipe-2.mp4 — 2026-12-01, Omni 1.2 Flash, 9:16, 10 s, 360x640, 24 fps (download "360p Tamanho original"), 1 tentativa,
+  só texto, sem referência. Pedido: pedido-clipe2.txt (prompt em prompt-clipe2.md). Créditos: 10 (confirmação do agente).
+  Autorizado pelo dono em 2026-12-01 ("Sim por favor"). Clipes 3 e 4 NÃO gerados (prompts prontos, esperam decisão).
+
+Conferido:
+- Cortes em 2,96 s e 5,92 s (pedido: 3 s e 6 s).
+- Transcrição cega (Whisper local, sonda de CPU 0,085 s): "A vista é o mesmo preço. Então, parcelo. O dinheiro rende no
+  pote. Sobram R$ 66." Falas iguais ao roteiro; o "R$ 66" é a leitura de "sessenta e seis reais" pelo modelo.
+- Clipe 1, mesma transcrição (feita só agora): "O forno custa mil e duzentos. Leva em doze de cem, cem juros. E a
+  vista, quanto sai?" ("cem juros" = "sem juros", mesma pronúncia).
+- Cenário igual ao pedido: forno à esquerda, pote de moedas no balcão, janela à direita.
+Quadros (folha-2.jpg) contra o clipe 1 (../folha-v1.jpg):
+- Mantidos: chapéu e bigode do vendedor, casaco bordô, lenço amarelo e vestido azul da cliente, chapéu e avental do padeiro.
+- Mudaram: o estilo (menos low-poly, mais liso e "de animação"), a camisa do padeiro (bege, antes marrom) e os rostos.
+- A cliente aponta para o pote em vez de bater nele.
+Não conferido por mim: se o timbre de cada voz é o mesmo do clipe 1 (precisa da escuta do dono).
+
+clipe-3.mp4 e clipe-4.mp4 — 2026-12-01, mesmas configurações do clipe 2 (Omni 1.2 Flash, 9:16, 10 s, 360x640, 24 fps,
+  só texto, 1 tentativa cada, 10 créditos cada). Autorizados pelo dono ("Gostei, pode continuar", lido assim de uma
+  mensagem ditada). Pedidos: pedido-clipe3.txt e pedido-clipe4.txt. Total do teste da história: 30 créditos.
+  Download do clipe 3 no mesmo projeto; o do clipe 4 também.
+
+Clipe 3 — conferido:
+- Cortes em 2,96 s e 6,08 s (pedido: 3 s e 6 s).
+- Transcrição cega (Whisper, sonda 0,12 s): "E com 10% de desconto, economiza 120, a vista ganha. Perto de 5% empata."
+  Falas iguais ao roteiro (números lidos por extenso na fala, escritos em algarismo pelo Whisper).
+- Quadros: o vendedor bate o dedo no balcão, a cliente conta nos dedos, o plano aberto mostra os três com o pote;
+  o padeiro estende a mão. O vendedor não "ri" no fim com clareza.
+Clipe 4 — conferido:
+- Cortes em 2,92 s e 4,92 s (pedido: 3 s e 5 s).
+- Transcrição cega (sonda 0,066 s): "E se eu gastar o pote ou atrasar, a vantagem pode sumir. Antes de pagar,
+  pergunte. Quanto sai à vista?" Falas iguais ao roteiro.
+- DEFEITO: os primeiros 3 s (plano do padeiro) saem com barras pretas em cima e embaixo (imagem mais larga que 9:16);
+  os outros planos ocupam o quadro todo.
+- O vendedor ganhou barba grisalha; a cliente segue com cesta, lenço e vestido, e olha quase para a câmera.
+Entre clipes (folha-2/3/4.jpg contra ../folha-v1.jpg): lenço, vestido, chapéus e bigode se repetem; mudam o estilo
+(mais liso que o clipe 1), a camisa do padeiro (bege, antes marrom), os rostos e o balcão (o balcão do clipe 1 virou mesa).
+Não conferido por mim: timbre de cada voz entre os clipes (só a escuta do dono diz).
+Montagem (filtro PS2, contador, legenda, rodapé) NÃO feita: render só com pedido do dono.
+
+Montagem — 2026-12-01, pedido do dono ("Ok faça isso por favor com calma"), script montar.py (tempos, ass, render).
+Saídas em saida/: v1.mp4 (crf 18, 118 MB, master), v1-leve.mp4 (crf 25, 38 MB, para assistir), legenda.ass, tempos.json,
+  ganhos.json, amostra.mp4 (22 s de teste). Nenhum crédito do Flow gasto; ffmpeg em CPU, ~2,5 min cada render
+  (sonda de CPU 0,075 a 0,083 s antes de cada um).
+- 1080x1920, 24 fps, 40,1 s: clipe 1 + 2 + 3 + 4 em corte seco, clipes inteiros, sem acelerar a fala.
+- Filtro PS2: 270x480 (área) → 4 bits por canal → grão temporal → saturação/contraste leves → 1080x1920 (vizinho).
+- Clipe 4: os 70 primeiros quadros (barras pretas) foram cortados no centro (240x426) e ampliados 1,5x: ficam mais
+  moles que o resto.
+- Legenda: palavra a palavra, texto do roteiro, tempo do Whisper local por clipe. Palavras que o Whisper escreveu de
+  outro jeito (números) tiveram o tempo dividido entre as vizinhas: "sem" (clipe 1), "sessenta e seis reais" (2),
+  "dez por cento", "cento e vinte", "cinco por cento" (3).
+- Contador POTE · PARCELAS · DESCONTO no topo (R$ 1.200 · 0/12 · ? → parcelas contam 1 a 12 → R$ 66 → 10% / R$ 120 →
+  5% → R$ 0 e X em "gastar o pote ou atrasar", some no fim) e rodapé "EXEMPLO: 0,8% AO MÊS, LÍQUIDO · 1ª PARCELA EM
+  30 DIAS" do clipe 2 até 34,98 s. Mesmo vocabulário do Short 3D.
+- Áudio: cada clipe nivelado a −18 LUFS e o conjunto a −16,1 LUFS (alvo −16; limitador a −1,5 dBFS), fade de 30 ms
+  nas emendas.
+Conferido por mim: duração, dimensão, loudness e 14 quadros (folha de contato). NÃO ouvi o vídeo montado, então o
+  sincronismo da legenda com a voz e o timbre entre clipes dependem da sua escuta.
+Antes de publicar (nada foi publicado nem agendado): rótulo de conteúdo sintético (vídeo e voz gerados por IA) na
+  descrição e no Studio; licença `Generated`; Copom de 8 e 9/12 pode mudar a Selic; gates do projeto.

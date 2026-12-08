@@ -1,0 +1,31 @@
+{
+  "type": "schedule",
+  "date": "2026-11-24T23:20:00-03:00",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": {
+        "id": "cmvx0nn9g0003l26yf4npmb66"
+      },
+      "value": [
+        {
+          "content": "A bad hashCode made my HashMap lookups 332 times slower.\n\nIn this example, an in-memory session cache holds 20,000 ChaveSessao(usuario, dispositivo) keys (user and device) in a Java HashMap. The key versions share the same equals; only the hashCode changes (and, in the last one, compareTo). The hashCode picks the bucket: with Objects.hash(usuario, dispositivo), each lookup checks a single key. With a constant hashCode (42), all 20,000 keys land in the same bucket and each lookup compares about 10,000.\n\nLocal measurement: OpenJDK 25.0.5, Ryzen 7 5700U on WSL2, 15 runs per mode, each in a fresh process with warm-up. Memory only: no network, database or concurrency. Not a production benchmark, and absolute times depend on the machine.\n\nMedian per lookup over the 15 runs: 287 ns with a hashCode of the whole state; 1,201 ns (4.2 times) with only part of the key (usuario % 100); 95,431 ns (332 times) with the constant hashCode. With a Comparable key and the same constant hashCode, the HashMap breaks ties and a lookup takes 596 ns (2.1 times). The constant hashCode still meets the Java contract (unequal objects don't need distinct hashCodes), so nothing warns you: the decision is to write the hashCode from the key's whole state.\n\nMechanism sources:\nhttps://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashMap.html\nhttps://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html (hashCode contract)\nhttps://openjdk.org/jeps/180 (a crowded bucket becomes a tree with Comparable keys)\n\nThe voice is mine, cloned with AI. The animations were made for this video; no on-screen presenter.\n\n#Shorts #Java #HashMap #SystemDesign",
+          "image": [
+            {
+              "id": "b6bb213f-7f30-41c1-b583-21aec26041ae",
+              "path": "https://postizis.duckdns.org/uploads/2026/11/25/e101a710f3e27672b365f5e6b8a2b9c1a9.mp4"
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "BAD HASHCODE: MY HASHMAP GOT 332 TIMES SLOWER",
+        "type": "private",
+        "selfDeclaredMadeForKids": "no",
+        "tags": []
+      }
+    }
+  ]
+}

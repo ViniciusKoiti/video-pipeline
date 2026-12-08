@@ -80,12 +80,10 @@ def load(folder: Path, sample: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     return videos, windows
 
 
-def terciles(videos: pd.DataFrame) -> pd.DataFrame:
-    def label(group: pd.DataFrame) -> pd.Series:
-        ranks = group["log_views"].rank(method="first", pct=True)
-        return pd.cut(ranks, [0, 1 / 3, 2 / 3, 1], labels=["baixo", "meio", "alto"])
-
-    return videos.groupby("grupo", group_keys=False).apply(label)
+def terciles(videos: pd.DataFrame) -> pd.Series:
+    # rank por grupo direto: o groupby.apply devolvia DataFrame quando a amostra tinha um grupo só
+    ranks = videos.groupby("grupo")["log_views"].rank(method="first", pct=True)
+    return pd.cut(ranks, [0, 1 / 3, 2 / 3, 1], labels=["baixo", "meio", "alto"])
 
 
 def correlations(videos: pd.DataFrame) -> pd.DataFrame:

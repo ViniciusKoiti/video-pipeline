@@ -1,0 +1,11 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "situacao", "text": "Num serviço de sessões em memória, troquei só o hashCode da chave, e a busca no HashMap ficou 332 vezes mais lenta.", "delivery": "hook"},
+    {"scene": "balde", "text": "O hashCode escolhe o balde, e com um que espalha as chaves a busca confere uma só.", "delivery": "neutral"},
+    {"scene": "pilha", "text": "Com o mesmo hashCode para todas, as 20 mil chaves ficam num balde só e cada busca compara cerca de 10 mil.", "delivery": "neutral"},
+    {"scene": "medido", "text": "Na medição, a busca foi de 287 nanossegundos para 95 mil, e um hashCode com só parte da chave já custou 4 vezes mais.", "delivery": "neutral"},
+    {"scene": "decisao", "text": "Com chave Comparable o HashMap desempata e fica só 2 vezes mais lento, mas o hashCode constante cumpre o contrato, então use o estado todo da chave.", "delivery": "neutral"},
+    {"scene": "fecho", "text": "Como você escreve o hashCode das suas chaves?", "delivery": "invite"}
+  ]
+}

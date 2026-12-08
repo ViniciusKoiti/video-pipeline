@@ -1,0 +1,31 @@
+{
+  "type": "schedule",
+  "date": "2026-11-24T23:15:00-03:00",
+  "shortLink": false,
+  "tags": [],
+  "posts": [
+    {
+      "integration": {
+        "id": "cmvx0omyy0005l26yggavdqpu"
+      },
+      "value": [
+        {
+          "content": "Um hashCode ruim deixou a busca do meu HashMap 332 vezes mais lenta.\n\nNeste exemplo, um cache de sessões em memória guarda 20 mil chaves ChaveSessao(usuario, dispositivo) num HashMap do Java. As versões da chave têm o mesmo equals; só o hashCode muda (e, na última, o compareTo). O hashCode escolhe o balde: com Objects.hash(usuario, dispositivo), cada busca confere uma chave só. Com o hashCode constante (42), as 20 mil chaves caem no mesmo balde e cada busca compara cerca de 10 mil.\n\nMedição local: OpenJDK 25.0.5, Ryzen 7 5700U no WSL2, 15 rodadas por modo, cada uma num processo novo com aquecimento. Só memória: sem rede, banco nem concorrência. Não é benchmark de produção, e o tempo absoluto depende da máquina.\n\nMedianas por busca nas 15 rodadas: 287 ns com o hashCode do estado todo; 1201 ns (4,2 vezes) com só parte da chave (usuario % 100); 95431 ns (332 vezes) com o hashCode constante. Com a chave Comparable e o mesmo hashCode constante, o HashMap desempata e a busca fica em 596 ns (2,1 vezes). O hashCode constante cumpre o contrato do Java (objetos diferentes não precisam ter hashCodes diferentes), então nenhum erro avisa: a decisão é escrever o hashCode com o estado todo da chave.\n\nFontes do mecanismo:\nhttps://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashMap.html\nhttps://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html (contrato do hashCode)\nhttps://openjdk.org/jeps/180 (balde cheio vira árvore com chave Comparable)\n\nVoz do autor clonada com IA. Animações criadas para este vídeo; sem apresentador em imagem.\n\n#Shorts #Java #HashMap #SystemDesign",
+          "image": [
+            {
+              "id": "9a2e56e4-91b0-40fa-a887-363615273be3",
+              "path": "https://postizis.duckdns.org/uploads/2026/11/25/adf4494120616090353c168d6b4d423a.mp4"
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "__type": "youtube",
+        "title": "HASHCODE RUIM: MEU HASHMAP FICOU 332 VEZES MAIS LENTO",
+        "type": "private",
+        "selfDeclaredMadeForKids": "no",
+        "tags": []
+      }
+    }
+  ]
+}

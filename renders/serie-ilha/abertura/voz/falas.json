@@ -1,0 +1,278 @@
+{
+ "a": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Cinco moradores, um cofre vazio e uma caderneta cheia de promessas. Como uma ilha inteira conseguiu quebrar o próprio banco?",
+  "dur_ms": 11514,
+  "arquivo": "voz/a-aparada.wav",
+  "palavras": [
+   {
+    "p": "Cinco",
+    "ini": 0,
+    "fim": 280,
+    "ok": true
+   },
+   {
+    "p": "moradores,",
+    "ini": 280,
+    "fim": 1380,
+    "ok": true
+   },
+   {
+    "p": "um",
+    "ini": 1380,
+    "fim": 1540,
+    "ok": true
+   },
+   {
+    "p": "cofre",
+    "ini": 1540,
+    "fim": 2000,
+    "ok": true
+   },
+   {
+    "p": "vazio",
+    "ini": 2000,
+    "fim": 2600,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 2600,
+    "fim": 2860,
+    "ok": true
+   },
+   {
+    "p": "uma",
+    "ini": 2860,
+    "fim": 3000,
+    "ok": true
+   },
+   {
+    "p": "caderneta",
+    "ini": 3000,
+    "fim": 3700,
+    "ok": true
+   },
+   {
+    "p": "cheia",
+    "ini": 3700,
+    "fim": 4060,
+    "ok": true
+   },
+   {
+    "p": "de",
+    "ini": 4060,
+    "fim": 4180,
+    "ok": true
+   },
+   {
+    "p": "promessas.",
+    "ini": 4180,
+    "fim": 5440,
+    "ok": true
+   },
+   {
+    "p": "Como",
+    "ini": 5440,
+    "fim": 6260,
+    "ok": true
+   },
+   {
+    "p": "uma",
+    "ini": 6260,
+    "fim": 7420,
+    "ok": true
+   },
+   {
+    "p": "ilha",
+    "ini": 7420,
+    "fim": 7860,
+    "ok": true
+   },
+   {
+    "p": "inteira",
+    "ini": 7860,
+    "fim": 8940,
+    "ok": true
+   },
+   {
+    "p": "conseguiu",
+    "ini": 9300,
+    "fim": 9880,
+    "ok": true
+   },
+   {
+    "p": "quebrar",
+    "ini": 9880,
+    "fim": 10380,
+    "ok": true
+   },
+   {
+    "p": "o",
+    "ini": 10380,
+    "fim": 10560,
+    "ok": true
+   },
+   {
+    "p": "próprio",
+    "ini": 10560,
+    "fim": 10900,
+    "ok": true
+   },
+   {
+    "p": "banco?",
+    "ini": 10900,
+    "fim": 11500,
+    "ok": true
+   }
+  ]
+ },
+ "b": {
+  "quem": "",
+  "voz": "Caio",
+  "texto": "Imagine uma ilha pequena, com um pescador, um sapateiro, um lenhador, uma cozinheira e um construtor. Tudo começou com um par de sapatos.",
+  "dur_ms": 13021,
+  "arquivo": "voz/b-aparada.wav",
+  "palavras": [
+   {
+    "p": "Imagine",
+    "ini": 0,
+    "fim": 340,
+    "ok": true
+   },
+   {
+    "p": "uma",
+    "ini": 340,
+    "fim": 580,
+    "ok": true
+   },
+   {
+    "p": "ilha",
+    "ini": 580,
+    "fim": 780,
+    "ok": true
+   },
+   {
+    "p": "pequena,",
+    "ini": 780,
+    "fim": 1540,
+    "ok": true
+   },
+   {
+    "p": "com",
+    "ini": 1540,
+    "fim": 2540,
+    "ok": true
+   },
+   {
+    "p": "um",
+    "ini": 2540,
+    "fim": 2680,
+    "ok": true
+   },
+   {
+    "p": "pescador,",
+    "ini": 2680,
+    "fim": 3760,
+    "ok": true
+   },
+   {
+    "p": "um",
+    "ini": 3760,
+    "fim": 3820,
+    "ok": true
+   },
+   {
+    "p": "sapateiro,",
+    "ini": 3820,
+    "fim": 5180,
+    "ok": true
+   },
+   {
+    "p": "um",
+    "ini": 5180,
+    "fim": 5380,
+    "ok": true
+   },
+   {
+    "p": "lenhador,",
+    "ini": 5380,
+    "fim": 6800,
+    "ok": true
+   },
+   {
+    "p": "uma",
+    "ini": 6800,
+    "fim": 7180,
+    "ok": true
+   },
+   {
+    "p": "cozinheira",
+    "ini": 7180,
+    "fim": 8280,
+    "ok": true
+   },
+   {
+    "p": "e",
+    "ini": 8500,
+    "fim": 8820,
+    "ok": true
+   },
+   {
+    "p": "um",
+    "ini": 8820,
+    "fim": 8960,
+    "ok": true
+   },
+   {
+    "p": "construtor.",
+    "ini": 8960,
+    "fim": 10300,
+    "ok": true
+   },
+   {
+    "p": "Tudo",
+    "ini": 10400,
+    "fim": 10520,
+    "ok": true
+   },
+   {
+    "p": "começou",
+    "ini": 10520,
+    "fim": 11000,
+    "ok": true
+   },
+   {
+    "p": "com",
+    "ini": 11000,
+    "fim": 11700,
+    "ok": true
+   },
+   {
+    "p": "um",
+    "ini": 11700,
+    "fim": 11820,
+    "ok": true
+   },
+   {
+    "p": "par",
+    "ini": 11820,
+    "fim": 11920,
+    "ok": true
+   },
+   {
+    "p": "de",
+    "ini": 11920,
+    "fim": 12120,
+    "ok": true
+   },
+   {
+    "p": "sapatos.",
+    "ini": 12120,
+    "fim": 13000,
+    "ok": true
+   }
+  ]
+ }
+}

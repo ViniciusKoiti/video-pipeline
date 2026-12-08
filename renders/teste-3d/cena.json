@@ -1,0 +1,327 @@
+{
+  "_sobre": "Teste lado a lado (2026-11-26): a mesma cena por camadas lida pelo three.js (local, CPU) e pelo Blender (Modal, GPU). Coordenadas do glTF/three: Y para cima, metros; rotacao em graus em torno de Y. Tempos em segundos.",
+  "video": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "duracao": 10
+  },
+  "ceu": "#a9d8f5",
+  "chao": {
+    "cor": "#86b25c",
+    "tamanho": 40,
+    "manchas": [
+      {
+        "cor": "#b38b5d",
+        "centro": [
+          -0.4,
+          1.9
+        ],
+        "raio": 1.7
+      }
+    ]
+  },
+  "luz": {
+    "sol": {
+      "direcao": [
+        5,
+        8,
+        4
+      ],
+      "cor": "#fff1d6",
+      "intensidade": 2.6
+    },
+    "ambiente": {
+      "ceu": "#cfe9ff",
+      "chao": "#6b8f4e",
+      "intensidade": 1.1
+    }
+  },
+  "props": [
+    {
+      "modelo": "town/wall-wood.glb",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rot": 180
+    },
+    {
+      "modelo": "town/wall-wood.glb",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rot": 90
+    },
+    {
+      "modelo": "town/wall-wood-door.glb",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rot": 270
+    },
+    {
+      "modelo": "town/wall-wood.glb",
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "rot": 0
+    },
+    {
+      "modelo": "town/wall-wood.glb",
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "rot": 90
+    },
+    {
+      "modelo": "town/wall-wood-window-shutters.glb",
+      "pos": [
+        1,
+        0,
+        0
+      ],
+      "rot": 270
+    },
+    {
+      "modelo": "town/roof-gable-end.glb",
+      "pos": [
+        0,
+        1,
+        0
+      ],
+      "rot": 0,
+      "tinta": {
+        "cor": "#c9a557",
+        "ref": 0.18
+      }
+    },
+    {
+      "modelo": "town/roof-gable-end.glb",
+      "pos": [
+        1,
+        1,
+        0
+      ],
+      "rot": 180,
+      "tinta": {
+        "cor": "#c9a557",
+        "ref": 0.18
+      }
+    },
+    {
+      "modelo": "town/tree.glb",
+      "pos": [
+        -2.2,
+        0,
+        -1.2
+      ],
+      "rot": 0,
+      "escala": 1.2
+    },
+    {
+      "modelo": "town/tree-high-round.glb",
+      "pos": [
+        2.9,
+        0,
+        -1.6
+      ],
+      "rot": 40
+    },
+    {
+      "modelo": "town/tree.glb",
+      "pos": [
+        3.1,
+        0,
+        1.9
+      ],
+      "rot": 120,
+      "escala": 0.9
+    },
+    {
+      "modelo": "town/fence.glb",
+      "pos": [
+        2,
+        0,
+        2
+      ],
+      "rot": 270
+    },
+    {
+      "modelo": "town/fence.glb",
+      "pos": [
+        3,
+        0,
+        2
+      ],
+      "rot": 270
+    },
+    {
+      "modelo": "town/cart.glb",
+      "pos": [
+        2.0,
+        0,
+        0.9
+      ],
+      "rot": 30
+    },
+    {
+      "modelo": "town/rock-small.glb",
+      "pos": [
+        -1.5,
+        0,
+        1.6
+      ],
+      "rot": 10
+    }
+  ],
+  "personagens": [
+    {
+      "id": "voce",
+      "modelo": "chars/character-male-d.glb",
+      "acoes": [
+        {
+          "anim": "walk",
+          "de": 0.0,
+          "ate": 4.0,
+          "caminho": [
+            [
+              -1.3,
+              0,
+              2.7
+            ],
+            [
+              0.0,
+              0,
+              1.05
+            ]
+          ]
+        },
+        {
+          "anim": "idle",
+          "de": 4.0,
+          "ate": 6.2,
+          "pos": [
+            0.0,
+            0,
+            1.05
+          ],
+          "olhar": 180
+        },
+        {
+          "anim": "pick-up",
+          "de": 6.2,
+          "ate": 7.4,
+          "pos": [
+            0.0,
+            0,
+            1.05
+          ],
+          "olhar": 180
+        },
+        {
+          "anim": "idle",
+          "de": 7.4,
+          "ate": 10.0,
+          "pos": [
+            0.0,
+            0,
+            1.05
+          ],
+          "olhar": 160
+        }
+      ],
+      "roupa": {
+        "tunica": "#7a5232",
+        "calca": "#5b4a3a",
+        "sapato": "#2f2219",
+        "gola": "#e6dcc3",
+        "cabelo": "#c8693a",
+        "cinto": "#c2a26a",
+        "y_calca": 0.09,
+        "y_sapato": 0.04,
+        "y_cinto": 0.195
+      },
+      "proporcao": {
+        "pernas": 1.7,
+        "tronco": 1.3,
+        "cabeca": 0.85
+      }
+    }
+  ],
+  "efeitos": [
+    {
+      "tipo": "fogo",
+      "de": 6.0,
+      "centro": [
+        0.5,
+        1.42,
+        0.0
+      ],
+      "espalhar": [
+        0.45,
+        0.15
+      ],
+      "particulas": 36,
+      "vida": 0.9,
+      "subida": 0.7,
+      "tamanho": [
+        0.13,
+        0.02
+      ],
+      "cores": [
+        "#ffd34d",
+        "#ff8a1f",
+        "#e8461d"
+      ],
+      "luz": {
+        "cor": "#ff8a3d",
+        "intensidade": 3.0
+      }
+    }
+  ],
+  "camera": {
+    "alvo": [
+      0.5,
+      0.7,
+      0.6
+    ],
+    "raio": 5.4,
+    "altura": 2.4,
+    "azimute": [
+      25,
+      -5
+    ],
+    "fov": 50
+  },
+  "acabamento": {
+    "bloom": {
+      "forca": 0.35,
+      "raio": 0.3,
+      "limiar": 1.0
+    },
+    "sombra_suave": {
+      "raio": 6,
+      "amostras": 16
+    },
+    "fogo_hdr": 1.6,
+    "luz_fogo_mult": 2.5,
+    "tom": "neutro",
+    "ao_meia_resolucao": true,
+    "ao_desligado": {
+      "raio": 0.6,
+      "intensidade": 1.0,
+      "amostras": 16
+    },
+    "exposicao": 1.15
+  }
+}

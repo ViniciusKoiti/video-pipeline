@@ -63,3 +63,30 @@ renders/**/out/
 renders/*/demo/classes/
 renders/short-concorrencia/demo/contador
 **/.lock
+# saídas dos Shorts 3D, Flow e LTX (vídeo, quadros de teste, eventos) e camadas ProRes: refeitas pelos scripts
+renders/**/saida/
+*.mov
+# quadros de conceito, prova e teste (cerca de 108 MB em 2026-12-05) e logs de render: ficam só no disco
+renders/causo-onca-teste/cordel-v1/*.png
+renders/causo-onca-teste/modelos3d/conceitos-v*/*.png
+renders/causo-onca-teste/modelos3d/conceitos-v*/*.jpg
+!renders/causo-onca-teste/modelos3d/conceitos-v3/peao-s1002.png
+renders/erro-fatal-light/bonecos-longo/**/*.png
+renders/erro-fatal-light/bonecos-longo/**/*.jpg
+renders/erro-fatal-light-short/**/*.png
+renders/erro-fatal-light-short/**/*.jpg
+renders/light-vies-confirmacao/*.png
+renders/light-vies-confirmacao/*.jpg
+renders/inferior-aos-outros/prova-abertura*/
+renders/serie-e-se/maquete-colagem/*.jpg
+renders/teste-3d/mascote/*.png
+renders/teste-3d/mascote/*.jpg
+renders/teste-elenco-flow/**/*.jpg
+renders/teste-ltx/enchente/imagens/*.png
+renders/teste-ltx/enchente/imagens/*.jpg
+renders/teste-ltx/enchente/quadros/*.png
+renders/teste-muse/**/*.png
+renders/teste-muse/**/*.jpg
+renders/sono-conta/*.png
+renders/sono-conta/*.jpg
+renders/clipe/heranca/**/*.log

@@ -10,7 +10,7 @@
 O dono achou a narração "sem sentimento". A voz clonada (Chatterbox, ADR 016 e 024) tira a emoção quase só da
 gravação de referência, e a maior parte das cenas usa a entrega `neutral` (ADR 022). Em 2026-11-18:
 
-- A pesquisa de mercado (`reports/Mercado de vozes para narração.md`) mostrou que o Chatterbox foi aposentado pela
+- A pesquisa de mercado (`docs/pesquisa/reports/Mercado de vozes para narração.md`) mostrou que o Chatterbox foi aposentado pela
   Resemble em agosto de 2026 e que nenhum placar mede pt-BR.
 - O teste em `data/benchmarks/voz-azure-mai-2026-11-18/` comparou a voz atual com as vozes MAI-Voice-2.1 do Azure,
   com estilo por trecho (`mstts:express-as`). O dono achou o **Caio** "muito legal", mas com nomes errados.
