@@ -83,6 +83,9 @@ def desenhar(modo: str, alvo: str, destino: Path, mudo: Path) -> None:
            "s_por_quadro": round(gasto / len(quadros), 3)})
 
 
+FUNDO = os.environ.get("FUNDO") == "1"
+
+
 def mixar(mudo: Path, final: Path) -> None:
     """Voz (já a -16 LUFS) mais os efeitos nos tempos da imagem; normaliza em duas passadas para -14 LUFS."""
     eventos = json.loads((SAIDA / "eventos.json").read_text())
@@ -105,6 +108,10 @@ def mixar(mudo: Path, final: Path) -> None:
             f"{corte}volume={db}dB,adelay={ms}|{ms}[e{i}]"
         )
         nomes.append(f"[e{i}]")
+    if FUNDO:  # trilha baixa e mar da série, já no nível certo em relação à voz (fundo.py)
+        entradas += ["-i", str(AQUI / "fundo.wav")]
+        filtros.append(f"[{len(eventos) + 2}:a]aresample=48000,aformat=channel_layouts=stereo[fundo]")
+        nomes.append("[fundo]")
     soma = f"{''.join(nomes)}amix=inputs={len(nomes)}:normalize=0:duration=first"
     base = ["ffmpeg", "-hide_banner", "-i", str(mudo), *entradas, "-filter_complex"]
     medida = subprocess.run(

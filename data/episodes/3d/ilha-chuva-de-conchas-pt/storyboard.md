@@ -71,3 +71,21 @@ O dono pediu "pode postar". `short-v1/saida/v1b.mp4` (o v1 com o pico em −1,7 
 **privado** no Cena e Economia para 15h30 de 08/12; post `cmxezoc6i005gn16ttejmx4sz`; dúvida cega "segue"
 (`short-v1/parecer.json`). Texto em `post.md`. Falta no Studio: conferir que saiu, marcar conteúdo sintético, ouvir a
 primeira fala, decidir se vira público. Sem trilha.
+
+## v2 (2026-12-08, pedido do dono: itens 1 a 4)
+
+`short-v1/saida/v2.mp4`: 43,2 s, −14,2 LUFS, pico −1,8 dBFS, 38 efeitos, render de 50 min. A cena do v1 ficou em
+`short-v1/saida/bloco-v1.js`.
+
+- **Som:** trilha "Happy Tails" (a dos outros Shorts da ilha; Biblioteca de Áudio do YouTube, só vale no YouTube,
+  ficha com `review_status: pending`) 19 dB abaixo da voz, mais o mar da série (`short-v1/fundo.py`, `FUNDO=1` no mix).
+  O dono não escolheu a faixa: usei a da série; trocar pede só o áudio (`render.py audio v2 v2b`).
+- **Areia:** o "10" fica inteiro e recebe um risco fino; entra a etiqueta "NÃO VALE MAIS NADA".
+- **Banca do peixe:** dois baldes cheios na mesa, um de cada lado dos dez peixes; câmera mais baixa.
+- **Planos de grupo:** três fileiras vistas de cima, os cinco rostos aparecem; a legenda encosta nos pés do Pescador.
+
+O post privado das 15h30 no Postiz foi feito com o v1b. Falta o dono assistir e ouvir a v2.
+
+**Agendamento da v2 (2026-12-08, 16h05):** `v2.mp4` agendado como **privado** no Cena e Economia para 16h45; post
+`cmxf2kbzd005hn16tq9qv3mbh`; dúvida cega "segue" (`short-v1/parecer-v2.json`, `post-v2.json`). A descrição ganhou o
+crédito da música. O v1b das 15h30 continua no canal como privado: o dono apaga um dos dois no Studio.

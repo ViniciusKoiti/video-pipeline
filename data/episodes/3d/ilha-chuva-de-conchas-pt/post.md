@@ -17,7 +17,7 @@ Este Short é um modelo simplificado, numa ilha imaginária: mais dinheiro na m�
 
 E você: se o governo dobrasse o salário de todo mundo amanhã, você ficaria mais rico, ou tudo só ficaria mais caro? Comenta aí.
 
-Voz sintética. Imagens 3D feitas para o canal, com personagens e cenário do Kenney (CC0). Efeitos sonoros: SFX Kit (CC0).
+Voz sintética. Imagens 3D feitas para o canal, com personagens e cenário do Kenney (CC0). Efeitos sonoros: SFX Kit (CC0). Música: "Happy Tails", Blue Deer Studio (Biblioteca de Áudio do YouTube; só na v2).
 
 #inflacao #economia #dinheiro #shorts
 

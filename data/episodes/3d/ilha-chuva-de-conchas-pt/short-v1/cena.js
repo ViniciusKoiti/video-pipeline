@@ -628,7 +628,7 @@ function levar(q, lado, t, s = 1) { // o balde pendurado na mão
 }
 function noChao(q, x, z, s = 1, cheio = 1) { const b = BALDES[q]; b.visible = true; b.scale.setScalar(s); b.position.set(x, 0, z); b.userData.monte.visible = cheio > 0.03; b.userData.monte.scale.set(1, Math.max(0.05, cheio), 1); b.userData.monte.position.y = -0.3 * (1 - cheio); }
 
-const FORM = { P: [3.7, 3.0], S: [2.3, 1.6], C: [5.1, 1.6], L: [1.2, -0.2], K: [6.2, -0.2] };
+const FORM = { P: [3.7, 4.0], S: [1.8, 2.3], C: [5.6, 2.3], L: [2.75, -0.2], K: [4.65, -0.2] };
 const PLACAS = [{ x: 1.1, cx: 1.75, titulo: "SAPATO", para: 500, em: M.quinhentas }, { x: -3.6, cx: -3.4, titulo: "LENHA", para: 800, em: M.oitocentas }, { x: 6.2, cx: 6.2, titulo: "PEIXE", para: 1000, em: M.mil4 }];
 
 function pose(t) {
@@ -713,14 +713,14 @@ function cenaPlaca(t, n) { // a placa do preço dispara
 function cenaFimDoDia(t) { // todos com um balde cheio, cabisbaixos
   ORDEM.forEach((q) => {
     const [x, z] = FORM[q], a = lugar(q, x, z, 0); anima(q, [[0, "idle"]], t); a.g.updateMatrixWorld(true);
-    a.osso.head.rotation.x += 0.26; levar(q, q === "S" || q === "L" ? "arm-left" : "arm-right", t, 1.05);
+    a.osso.head.rotation.x += 0.08; levar(q, q === "S" || q === "L" ? "arm-left" : "arm-right", t, 1.05);
   });
   ELENCO.P.face({ triste: 1, fecha: piscar(t, 0.4) }); ELENCO.L.face({ triste: 0.9, fecha: piscar(t, 2) }); ELENCO.C.face({}); ELENCO.K.face({});
 }
 function cenaPeixes(t) { // os mesmos dez peixes, cercados de conchas
   mesa.visible = true; mesa.position.set(6.2, 0, 1.0); cesto.visible = true; cesto.position.set(6.2, 0.92, 1.0); cesto.scale.setScalar(0.9); encherCesto(() => -9, t, null);
-  for (let i = 0; i < 70; i++) { const v = alvoPilha[i % 35], lado = i < 35 ? -1 : 1; colocar(pilha, i, V(6.2 + lado * 1.0 + v.p.x * 0.85, v.p.y, 1.0 + v.p.z), v.rx, v.ry + lado, v.rz, 1); }
-  noChao("P", 4.95, 2.2, 1.2); noChao("C", 7.5, 2.3, 1.2);
+  for (let i = 0; i < 100; i++) { const v = alvoPilha[i % 50], lado = i < 50 ? -1 : 1; colocar(pilha, i, V(6.2 + lado * 0.8 + v.p.x * 1.15, 0.06 + (v.p.y - 0.93) * 2.2, 2.5 + v.p.z * 1.2), v.rx, v.ry + lado, v.rz, 1.5); }
+  noChao("P", 5.0, 1.0, 1.1); noChao("C", 7.4, 1.0, 1.1); BALDES.P.position.y = BALDES.C.position.y = 0.92;
 }
 function cenaPergunta(t) { // a pergunta: o Pescador entre a concha e o balde
   const P = lugar("P", 0.4, 1.6, 0.1); anima("P", [[0, "idle"]], t); P.g.updateMatrixWorld(true);
@@ -733,15 +733,15 @@ function cenaPergunta(t) { // a pergunta: o Pescador entre a concha e o balde
 
 function enquadrar(t) {
   const q = (a, b) => suave((t - a) / (b - a)), vai = (a, b, k) => mist(a, b, k);
-  if (t < C1) camera(vai([3.7, 5.6, 17.5], [3.7, 4.6, 14.5], q(0, C1)), [3.7, 2.7, 1.2], 40);
+  if (t < C1) camera(vai([3.7, 12.0, 17.6], [3.7, 11.0, 15.8], q(0, C1)), [3.7, 1.6, 2.7], 40);
   else if (t < S2) camera(vai([1.0, 2.2, 10.8], [0.9, 2.05, 9.6], q(C1, S2)), [0.4, 1.2, 1.6]);
   else if (t < C2) camera(vai([-3.2, 2.5, 10.8], [-3.3, 2.2, 9.8], q(S2, C2)), [-3.35, 1.0, 1.7]);
   else if (t < S3) { const k = suave((t - C2) / (CHEGA - C2)), px = lerp(-3.9, 0.45, 1 - (1 - lim((t - C2) / (CHEGA - C2))) ** 2), cx = lerp(px + 0.7, 1.75, k); camera([cx, 2.5, lerp(11.5, 15.4, k)], [cx, 1.3, 0.6]); }
   else if (t < C3) { const k = q(M.tambem - 0.2, M.tambem + 0.25); camera(vai([2.6, 2.3, 10.6], [2.62, 2.05, 8.6], k), [2.62, 1.15, 0.6]); }
   else if (t < S4) camera(vai([-1.5, 3.6, 6.6], [-1.5, 3.0, 6.0], q(C3, S4)), [-1.5, 0, 3.2], 38);
   else if (t < S5) { const n = t < C4b ? 0 : t < C4c ? 1 : 2, x = PLACAS[n].cx, a = [S4, C4b, C4c][n], b = [C4b, C4c, S5][n]; camera(vai([x, 2.6, 11.2], [x, 2.5, 10.2], q(a, b)), [x, 2.0, 0]); }
-  else if (t < C5) camera(vai([3.7, 4.2, 16.2], [3.7, 3.8, 15.0], q(S5, C5)), [3.7, 1.5, 1.4], 40);
-  else if (t < S6) camera(vai([6.2, 3.2, 10.6], [6.2, 2.6, 8.4], q(C5, S6)), [6.2, 1.25, 1.0]);
+  else if (t < C5) camera(vai([3.7, 11.4, 16.6], [3.7, 10.8, 15.6], q(S5, C5)), [3.7, 1.2, 2.7], 40);
+  else if (t < S6) camera(vai([6.2, 2.9, 10.8], [6.2, 2.3, 9.0], q(C5, S6)), [6.2, 0.95, 1.4]);
   else camera(vai([1.0, 2.2, 10.8], [0.85, 2.1, 9.8], q(S6, T.dur)), [0.4, 1.2, 1.6]);
 }
 
@@ -749,7 +749,7 @@ function enfeites(t) {
   if (t < C1) {
     const n = Math.round(caidas(t, C1 - 0.95) / NCH * 100) * 100;
     pilulas([["", "+" + mi(n), "concha", "", pulso(t, M.mil)]]);
-    textoGrande("TODO MUNDO RICO?", SX, 400, 54, -0.04, k1(t, M.todo, 0.35));
+    textoGrande("TODO MUNDO RICO?", SX, 350, 54, -0.04, k1(t, M.todo, 0.35));
     return;
   }
   if (t < S2) { etiqueta([SX, 345], "NA MANHÃ SEGUINTE", k1(t, C1 + 0.05), "#ffd23f"); return; }
@@ -758,7 +758,11 @@ function enfeites(t) {
   if (t < C3) { textoGrande("POR 10 CONCHAS?", SX, 400, 56, -0.04, k1(t, M.dez3 - 0.25, 0.35)); return; }
   if (t < S4) {
     ctx.save(); ctx.translate(SX, 440); ctx.scale(2.3, 2.3); badgeLargo([0, 0], 10, k1(t, C3, 0.25)); ctx.restore();
-    xis([SX, 440], k1(t, M.areia - 0.25), 62);
+    { // risco fino sobre o 10, que continua legível
+      const k = lim((t - (M.areia - 0.25)) / 0.22);
+      if (k > 0) { ctx.save(); ctx.lineCap = "round"; for (const [cor, w] of [["#fff", 15], ["#d9261c", 8]]) { ctx.strokeStyle = cor; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(SX - 128, 478); ctx.lineTo(SX - 128 + 256 * k, 478 - 76 * k); ctx.stroke(); } ctx.restore(); }
+      etiqueta([SX, 560], "NÃO VALE MAIS NADA", k1(t, M.areia + 0.05), "#ffd23f");
+    }
     return;
   }
   if (t < S5) { const p = PLACAS[t < C4b ? 0 : t < C4c ? 1 : 2]; if (t >= p.em) textoGrande("×" + p.para / 10, 540, 515, 60, 0.06, k1(t, p.em + 0.1, 0.3)); return; }
