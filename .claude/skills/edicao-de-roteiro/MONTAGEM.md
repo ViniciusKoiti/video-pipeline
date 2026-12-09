@@ -21,8 +21,20 @@ primeiros 30 s, atribuições, fronteiras e segunda passada vale igual; aqui mud
    `SKILL.md`: cada teste com `passa` ou `falha` e o trecho, e toda falha com a abertura proposta inteira.
 3. **Espinha.** Para cada bloco do outline, responda: que parte da resposta ele acrescenta, que pergunta ele
    deixa aberta para o próximo, e que ficha é o seu ponto mais forte. Bloco sem uma das três respostas vira
-   nota, de qualquer tipo da tabela do `SKILL.md`. Pronto quando todo bloco tem as três respostas ou
-   uma nota.
+   nota, de qualquer tipo da tabela do `SKILL.md`. Marque ainda (aprovado pelo dono, 2026-12-09):
+   - **Ligação** de cada bloco com o anterior e entre as batidas dele: `só que` (um obstáculo, com o id da
+     ficha), `por isso` (consequência que a ficha sustenta) ou `e` (soma). Bloco só de `e` é lista e vira nota:
+     `PONTE` na passagem entre blocos, `TENSÃO` dentro do bloco, com a ficha que traria o "só que", ou `CORTE`.
+     Obstáculo sem ficha não entra em proposta. Não exija posição nem cadência para o atrito.
+   - **Fecha a resposta:** o bloco em que cada metade da `objective.question` é respondida. Bloco depois da
+     última resposta com "Deixa aberto" vazio vira nota `TENSÃO` (o que segue em pé até ali) ou `CORTE`. Ficam de
+     fora a pausa de aviso, o funil e o fecho que recolhe as peças em uma ou duas batidas. Resposta que fecha
+     cedo não é falha quando a outra metade da pergunta ou um gancho plantado segue aberto; não proponha levar
+     a resposta para o fim só por isso.
+   - **Para quem:** bloco que não serve à pessoa e à situação da linha "Para quem" do outline vira nota `CORTE`.
+     Se o outline não traz a linha, peça ao roteirista em "Para o dono e o roteirista".
+
+   Pronto quando todo bloco tem as três respostas e a ligação, ou uma nota, e a resposta está localizada.
 4. **Fichas fora.** Liste as fichas aprovadas que o outline não usa e que serviriam à promessa, com o bloco
    onde entrariam; e as usadas que não servem a ela. Pronto quando toda ficha de `facts.json` está no
    outline, nesta lista ou marcada como dispensada.
@@ -46,9 +58,11 @@ As três fichas com que você abriria, a pergunta que levantam e as reservas bar
 (a tabela dos quatro testes e a abertura proposta, como no SKILL.md)
 
 ### Espinha
-| Bloco | Acrescenta à resposta | Deixa aberto | Ficha mais forte |
-|---|---|---|---|
-| 1. Origem | de onde veio o primeiro dinheiro | por que só eles tinham acesso | F04 |
+| Bloco | Ligação | Acrescenta à resposta | Deixa aberto | Ficha mais forte |
+|---|---|---|---|---|
+| 1. Origem | `só que` (F07) | de onde veio o primeiro dinheiro | por que só eles tinham acesso | F04 |
+
+**Fecha a resposta:** bloco 4; numa pergunta em duas metades, um bloco por metade.
 
 **Ordem proposta:** gancho (F11) → 2 → 1 → 3 → fecho (F02). Motivo em uma frase.
 

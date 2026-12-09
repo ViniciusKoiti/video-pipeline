@@ -36,6 +36,11 @@ próxima. Cada minuto entrega conteúdo de verdade (um fato, uma ideia, uma vira
 - **Público** (decisão do dono, 2026-11-14): jovens de 20 a 30 anos com um desânimo profundo. Fale como quem está do
   lado: acolhedor e firme. Nada de energia de coach, promessa de cura ou bronca. Se o tema tocar em depressão, não
   diagnostique e, quando couber, cite o CVV (188).
+- **Para quem, neste episódio** (aprovado pelo dono, 2026-12-09): no `outline.md`, logo depois do objetivo, uma linha
+  "Para quem" com uma pessoa e uma situação concreta, tiradas da pauta ou da cena de abertura ("alguém na véspera do
+  prazo, com o arquivo aberto"). É critério de corte, não fato: cena que não serve a essa pessoa nessa situação sai. A
+  linha não libera afirmar nada sobre quem assiste ("você" segue preso às fichas e às formas do ensaio). Você propõe; o
+  dono confirma no gate 2.
 - **O que a curva de retenção mostra** (Idade Média e Montaigne, com cerca de 57 e 86 pessoas): no mesmo relógio, as
   duas curvas são quase iguais, embora formato, abertura e duração sejam diferentes:
   - cerca de 40% saem nos primeiros 30 s;
@@ -70,6 +75,12 @@ próxima. Cada minuto entrega conteúdo de verdade (um fato, uma ideia, uma vira
   testar um deles, se for a mudança declarada. A promessa até 0:30 é regra do dono, mesmo sem prova nas curvas.
   Também não são regra: abrir com cena concreta de ~15 s, cortar recap e contexto, tirar definição antes de 2:00 e
   mexer no ritmo de corte. O editor pode sugerir os três primeiros por episódio.
+  - **Candidata a mudança declarada: o obstáculo dito cedo** (2026-12-09). A promessa diz o resultado e também o que
+    atrapalha: um limite ou uma contradição que uma ficha traz ("…inclusive da meta dos dois minutos, que pode
+    atrapalhar o sono"), até 0:30 ou, no mais tardar, até ~1:15. Prazo só quando o tema tem prazo (a resposta "Tempo"
+    de `promessa-e-titulo.md`, na skill `pauta`), nunca como promessa sobre o próprio vídeo. Uma hipótese nova por
+    vídeo: se esta for a mudança declarada, não declare outra. A leitura do D7 compara a retenção aos 30 s e a perda
+    entre 30 e 75 s com as medianas de `docs/pesquisa/retencao-vidiq-2026-12-02.md`.
 - **A primeira cena entrega o que o título e a capa prometem.** O clique pesa mais que tudo isso: com a mesma
   retenção, o vídeo de CTR 4,2% teve 2,6 vezes mais cliques por impressão.
 
@@ -142,6 +153,12 @@ primeiros 30 s é a que o dono mede no Studio (CLAUDE.md §4).
 3. **Espinha de viradas.** Três a cinco `turning_point` em ordem. Entre elas, ligue por causa: "mas"
    (um obstáculo) ou "por isso" / "então" (uma consequência). Se só couber "e depois", falta um fato de
    causa ou a cena sobra. Só escreva causa que a ficha sustenta.
+   **"Só que" não é "por isso"** (aprovado pelo dono, 2026-12-09). No `outline.md`, a tabela das pontes diz o tipo de
+   cada ligação entre blocos: `só que` (um obstáculo, com o id da ficha que o traz: o limite de um estudo, duas fontes
+   que se contradizem, uma objeção documentada, um resultado contrário), `por isso` (consequência que a ficha
+   sustenta) ou `e` (soma). Bloco cujas cenas só se somam ("E…", "E…", "Anos depois…") é uma lista: procure nas fichas
+   o "só que" que cabe ali, ou corte. Sem ficha não há obstáculo; oposição que as fontes não trazem não passa na
+   checagem. O atrito não tem posição nem cadência obrigatória: o relógio continua sendo só o da ADR 061.
 4. **Mecanismo.** Onde o público perguntaria "como?", use uma ficha `mechanism`. Contexto só o mínimo.
 5. **Fecho com fato.** Responda à pergunta central com um fato, sem moral nem frase de efeito.
 6. **Cenas.** Uma cena = um bloco de narração de 1 a 3 frases (5 a 12 s, cerca de 65 a 160 caracteres;
@@ -280,8 +297,9 @@ primeiros 30 s é a que o dono mede no Studio (CLAUDE.md §4).
 O `editor-de-roteiro` entra duas vezes: na montagem, antes das cenas, e na edição, depois delas (Fechamento).
 Na montagem:
 
-1. Escreva só o `outline.md`: objetivo, pergunta central, gancho, a espinha com os ids das fichas e **a
-   abertura (primeiros 30 s) já em texto de narração**. Pare aí e entregue; ainda sem `scenes.json`.
+1. Escreva só o `outline.md`: objetivo, a linha "Para quem", pergunta central, gancho, a espinha com os ids das
+   fichas, o tipo de cada ligação e o bloco em que a pergunta fecha, e **a abertura (primeiros 30 s) já em texto de
+   narração**. Pare aí e entregue; ainda sem `scenes.json`.
 2. A sessão principal chama o editor e retoma este roteirista com a seção "Montagem" do `edicao.md`. Responda
    a cada nota no arquivo (`aceita`, `adaptada`, `recusada` com motivo) e ajuste o outline.
 3. Escreva o `scenes.json` a partir do outline ajustado.
@@ -367,6 +385,11 @@ depois de assistir. Toda cena serve à promessa; cena que não serve sai.
 - **Tipos combinados.** Num vídeo que noticia e depois opina, a parte de notícia termina antes de a opinião
   começar, e o `outline.md` diz em que cena a opinião entra. Não misture as duas na mesma frase.
 - **No `outline.md`**, logo no começo: os tipos, a promessa e, para cada cena, a que parte ela pertence.
+- **Onde a pergunta fecha** (aprovado pelo dono, 2026-12-09). Em `explicar`, o outline diz o bloco e, com as cenas
+  escritas, a cena em que cada metade da `question` é respondida ("resposta: S31"). Fechar cedo não é erro: a primeira
+  cena entrega o que o título promete, e a primeira metade de uma pergunta dupla pode fechar no meio do vídeo, desde
+  que a outra metade ou um gancho plantado siga em pé. Depois da última resposta cabem a pausa de aviso, o fecho que
+  recolhe as peças e o funil; bloco a mais ali, sem nada aberto, o editor marca na montagem.
 - Se as fichas não sustentam a promessa, pare e devolva ao dono: trocar a promessa é decisão dele.
 
 ## Estágio do funil (ADR 026)

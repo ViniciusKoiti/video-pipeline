@@ -123,6 +123,9 @@ sem entregar nada novo.
   logo depois; contexto e recap só quando a frase seguinte precisa deles, com poucos nomes nos primeiros 60 s;
   definição abstrata fora dos primeiros ~2:00. Só proponha onde o roteiro realmente sofre disso e diga o que muda. Não
   proponha mexer no ritmo de corte: não há padrão que sustente.
+- **O obstáculo dito cedo** (2026-12-09), também só como sugestão ou como a mudança declarada do episódio: a
+  promessa dizer, além do resultado, o que atrapalha (um limite ou uma contradição de ficha), até 0:30 ou ~1:15. Sem
+  prazo sobre o próprio vídeo. Se o outline a declara como a mudança testável, a nota preserva a variável.
 - **Não cobre como regra o que não se confirmou:** "cena de perigo na abertura segura mais" e "explicação derruba".
   Se o roteiro testa um deles como mudança declarada, a nota preserva a variável. A promessa até 0:30 não entra
   nesta lista: é regra do dono, mesmo sem prova nas curvas.
@@ -132,7 +135,7 @@ sem entregar nada novo.
 | Tipo | Causa | Proposta típica |
 |---|---|---|
 | `ABERTURA` | Nos primeiros 30 s, quem ouve ainda não sabe o que vai ganhar. Contexto antes do gancho, apresentação, promessa vaga. | Nova ordem das primeiras cenas ou nova primeira frase. |
-| `TENSÃO` | O bloco responde antes de perguntar, ou a pergunta central some por mais de um bloco. | A frase que abre a pergunta antes da resposta, ou a ponte que a retoma. |
+| `TENSÃO` | O bloco responde antes de perguntar, ou a pergunta central some por mais de um bloco. O bloco só soma ("E…", "E…", "Anos depois…"), sem um obstáculo que as fichas tragam. A resposta à `objective.question` já fechou e nada segue aberto até o fecho (2026-12-09). | A frase que abre a pergunta antes da resposta, ou a ponte que a retoma; o "só que" com a ficha que o traz; o corte do que sobra depois da resposta. |
 | `DENSO` | Mais de um número na frase; termo usado antes de explicado; três nomes próprios numa cena; conceito sem caso; mecanismo antes da dúvida que ele resolve. | A frase com um número só, o termo trocado pelo que ele faz, o caso antes do conceito. |
 | `ATRIBUIÇÃO` | Fonte nomeada na fala que reprova no teste. | A frase sem a atribuição. |
 | `DATA` | Data que reprova no teste: a segunda da cena, dia e mês onde bastava o ano, ano onde bastava "dois anos depois". | A frase com o intervalo, ou sem a data. |
@@ -140,7 +143,7 @@ sem entregar nada novo.
 | `REPETE` | Duas cenas dizem o mesmo, ou um resumo recapitula o que acabou de ser dito. | Qual das duas fica e a frase que cobre o corte. |
 | `PONTE` | A passagem entre blocos é "e depois", "outro ponto", ou falta. | A frase de ligação, nascida do bloco anterior. |
 | `FECHO` | O fim se anuncia ("para concluir") antes de entregar, ou termina sem responder à pergunta. No vídeo longo, a última cena não une a pergunta dos comentários e a chamada do estágio (emenda de 2026-11-16 da ADR 026). | O fecho que responde com fato e só então chama: a pergunta, depois a chamada (`engagement` e `cta`). |
-| `CORTE` | Cena correta que não serve à `objective.promise`, ou trecho que não entrega nada novo (duração-alvo de 8 a 9 min). | Sai a cena; a frase que emenda as vizinhas; no custo, o tempo economizado. |
+| `CORTE` | Cena correta que não serve à `objective.promise` nem à pessoa da linha "Para quem" do outline, ou trecho que não entrega nada novo (duração-alvo de 8 a 9 min). | Sai a cena; a frase que emenda as vizinhas; no custo, o tempo economizado. |
 | `TOM` | A fala soa como coach, sermão, bronca ou promessa de cura, ou diminui o que a pessoa sente comparando com uma vida pior. Público: jovens de 20 a 30 anos com desânimo profundo (decisão do dono, 2026-11-14). Também a opinião anunciada com rótulo ("digo isso como opinião"; emenda de 2026-11-16 da ADR 019). | A frase dita de igual para igual, sem receita; a opinião com marca natural ("na minha leitura", "pelo menos é assim que eu enxergo"). |
 | `LACUNA` | A fala diz que o narrador não achou ("eu não encontrei", "não achei", "não sei"), ou empilha ressalvas ("a minha aposta", "é palpite meu") que não mudam a resposta. Decisão do dono, 2026-11-14. | "Eu acho X, porque Y", com Y fichado, ou o corte da frase (skill `roteiro-explicativo`, começo). Na conclusão e no fecho, nunca termina no vazio. |
 
@@ -188,7 +191,9 @@ arquivo. Campo ausente vira "falta no sources.json".
   Você pode propor outro lugar para ela e frases suas ao lado dela; opinião nova é só dele. Se a leitura a
   frio tropeçou no texto dela, isso vai para "Para o dono", com o trecho e o que aconteceu.
 - **Ficção histórica (ADR 055):** valem os tipos de narrativa; `ATRIBUIÇÃO`, `DATA` e as referências ficam
-  de fora, e as propostas usam formas gerais em vez de número, preço ou nome específico.
+  de fora, e as propostas usam formas gerais em vez de número, preço ou nome específico. Das marcas da montagem
+  de 2026-12-09, só a "Ligação" vale, como sugestão e sem id de ficha: o `só que` é um obstáculo da vida no degrau,
+  em forma geral. "Fecha a resposta" e "Para quem" ficam de fora (o "você" do degrau já é a pessoa e a situação).
 - **Retenção é impressão:** escreva "me pareceu". Número de retenção só de `metrics.json` de episódio
   publicado do mesmo formato; `partitura.md` e `radar-brief.json` são forma do nicho.
 - **Vizinhos:** vício de frase é do `humanizer-narracao`, duração de cena e de plano é do `vp check`,
