@@ -74,8 +74,9 @@ async function iniciar() {
     [tBebida - 0.32, P(-8, 10, 2.45, [0.09, 1.03, -0.28]), P(-3, 10, 2.32, [0.09, 1.03, -0.28])],
     [tSobremesa - 0.32, P(8, 12, 2.45, [-0.09, 1.02, -0.28]), P(3, 12, 2.32, [-0.09, 1.02, -0.28])],
     [tFecham - 0.1, P(0, 8, 2.80, [0, 1.05, -0.30]), P(0, 8, 2.58, [0, 1.06, -0.30])],
-    [IN(6), P(-6, 3, 4.0, [0.25, 1.385, -0.35]), P(-2, 3, 3.85, [0.25, 1.375, -0.35])],
-    [tApetite - 0.1, P(6, 3, 3.95, [0.25, 1.375, -0.35]), P(4, 3, 3.82, [0.25, 1.36, -0.35])],
+    [IN(6), P(-6, 3, 4.0, [0.31, 1.385, -0.35]), P(-2, 3, 3.85, [0.31, 1.375, -0.35])],
+    // abre espaço à direita para o espeto em pé e só volta ao quadro do fim do v1 quando ele desce
+    [tApetite - 0.1, (k) => { const p = mix(P(6, 3, 3.95, [0.31, 1.375, -0.35]), P(4, 3, 3.82, [0.31, 1.36, -0.35]), k); p.alvo[0] -= 0.06 * k ** 6; return p; }],
   ];
   const pose = (t) => {
     let i = 0; while (i + 1 < PLANOS.length && t >= PLANOS[i + 1][0]) i++;
@@ -197,11 +198,41 @@ async function iniciar() {
     if (new URLSearchParams(location.search).get("hud") !== "0") { vinheta(0.22); hud(t); }
     return tela.toDataURL("image/jpeg", 0.95);
   };
-  // medidas para a conferência, sem desenhar: pontos do corpo e do espeto por quadro
-  window.medir = (f) => {
+  // medidas para a conferência, sem desenhar: pontos do corpo e do espeto, rotação da cabeça e do olhar e folga entre a
+  // carne (ou a ponta do espeto) e os rostos. A folga sai dos vértices já deformados, no espaço (m) e na tela (px).
+  const pecasCarne = []; palco.espetos.nobre.traverse((n) => { if (n.isMesh && n.geometry.attributes.position.count > 1000) pecasCarne.push(n); });
+  const carasDe = new Map([garcom, cliente].map((a) => {
+    const m = a.malhas.find((n) => /cabeca/.test(n.name)), p = m.geometry.attributes.position; let topo = -9; for (let i = 0; i < p.count; i++) topo = Math.max(topo, p.getY(i));
+    const ids = []; for (let i = 0; i < p.count; i += 3) if (p.getY(i) > topo - 0.24) ids.push(i); // do queixo para cima, sem o pescoço
+    return [a, { m, ids }];
+  }));
+  const pontosRosto = (a) => { const { m, ids } = carasDe.get(a); m.skeleton.update(); return ids.map((i) => m.getVertexPosition(i, new THREE.Vector3()).applyMatrix4(m.matrixWorld)); };
+  const naTela = (p) => { const q = p.clone().project(camera); return [(q.x * 0.5 + 0.5) * L, (-q.y * 0.5 + 0.5) * A]; };
+  const folga = (xs, ys) => {
+    const a = xs.map(naTela), b = ys.map(naTela); let d3 = 1e9, d2 = 1e9;
+    for (let i = 0; i < xs.length; i++) for (let j = 0; j < ys.length; j++) { const q = xs[i].distanceToSquared(ys[j]), x = a[i][0] - b[j][0], y = a[i][1] - b[j][1], w = x * x + y * y; if (q < d3) d3 = q; if (w < d2) d2 = w; }
+    return [+Math.sqrt(d3).toFixed(4), Math.round(Math.sqrt(d2))];
+  };
+  const graus = (x) => +((x * 180) / Math.PI).toFixed(2);
+  window.medir = (f, completo = false) => {
     encenar(f / FPS); const v = (o) => o.toArray().map((x) => +x.toFixed(4)), r = { camera: v(camera.position) };
-    for (const [n, a] of [["garcom", garcom], ["cliente", cliente]]) if (a.obj.visible) for (const o of ["LeftHandIndex3", "LeftHandMiddle3", "LeftHandPinky3", "LeftHandThumb3", "RightHandIndex3", "RightHandMiddle3", "RightHandPinky3", "RightHandThumb3", "Head", "LeftHand", "RightHand", "LeftForeArm", "RightForeArm", "LeftFoot", "RightFoot", "Hips"]) r[`${n}.${o}`] = v(a.ponto(o));
-    const e = palco.espetos.nobre; if (e.visible) { r.cabo = v(e.position); r.ponta = v(e.localToWorld(new THREE.Vector3(0, 0.70, 0))); r.carne = v(e.localToWorld(new THREE.Vector3(0, 0.41, 0))); }
+    for (const [n, a] of [["garcom", garcom], ["cliente", cliente]]) if (a.obj.visible) {
+      for (const o of ["LeftHandIndex3", "LeftHandMiddle3", "LeftHandPinky3", "LeftHandThumb3", "RightHandIndex3", "RightHandMiddle3", "RightHandPinky3", "RightHandThumb3", "Head", "LeftHand", "RightHand", "LeftForeArm", "RightForeArm", "LeftFoot", "RightFoot", "Hips"]) r[`${n}.${o}`] = v(a.ponto(o));
+      // cabeça: [giro, sobe/desce, tomba] no mundo; olhar: o mesmo, somando o que os olhos levam (32° e 26° por peso 1)
+      const q = a.ossos.Head.getWorldQuaternion(new THREE.Quaternion()), fr = a.frenteCab.clone().applyQuaternion(q), ci = a.cimaCab.clone().applyQuaternion(q);
+      const lado = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), fr).normalize(), giro = Math.atan2(fr.x, fr.z), sobe = Math.asin(fr.y), tomba = Math.asin(Math.max(-1, Math.min(1, ci.dot(lado))));
+      const m = carasDe.get(a).m, w = (k) => m.morphTargetInfluences[m.morphTargetDictionary[k]] || 0;
+      r[`${n}.cabeca`] = [graus(giro), graus(sobe), graus(tomba)];
+      r[`${n}.olhar`] = [graus(giro) + +(32 * (w("eyeLookOutLeft") - w("eyeLookInLeft"))).toFixed(2), graus(sobe) + +(26 * (w("eyeLookUpLeft") - w("eyeLookDownLeft"))).toFixed(2)];
+    }
+    const e = palco.espetos.nobre;
+    if (e.visible) {
+      r.cabo = v(e.position); const ponta = e.localToWorld(new THREE.Vector3(0, 0.72, 0)); r.ponta = v(ponta); r.carne = v(e.localToWorld(new THREE.Vector3(0, 0.41, 0)));
+      if (completo) {
+        const carne = []; for (const m of pecasCarne) { m.updateMatrixWorld(true); const p = m.geometry.attributes.position; for (let i = 0; i < p.count; i += 5) carne.push(new THREE.Vector3().fromBufferAttribute(p, i).applyMatrix4(m.matrixWorld)); }
+        for (const [n, a] of [["garcom", garcom], ["cliente", cliente]]) if (a.obj.visible) { const cara = pontosRosto(a); r[`folga.${n}.carne`] = folga(carne, cara); r[`folga.${n}.ponta`] = folga([ponta], cara); }
+      }
+    }
     return r;
   };
 

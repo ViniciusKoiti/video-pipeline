@@ -29,13 +29,13 @@ espeto; BEBIDA e SOBREMESA ficam 110 px mais para dentro, para não cortar a pal
 | f3 | 0:07,6–0:09,9 | "Por isso existe a engenharia de cardápio:" | — | prato vazio, procura o garçom, bate os talheres |
 | f3 | 0:09,9–0:12 | "primeiro passam os cortes mais baratos" | cruza o salão com o espeto de linguiça e frango | numa das quatro mesas |
 | f3 | 0:12–0:13,6 | "pra encher o seu prato" | — | mastiga sorrindo e vai pesando até o CHEIO! |
-| f4 | 0:13,6–0:14,6 | "Quando a picanha finalmente" | chega andando com o espeto | bochecha cheia, olha para cima querendo |
-| f4 | 0:14,6–0:16,5 | "chega, você já tá quase" | serve uma fatia só e sai | vê a fatia cair no monte e sofre |
+| f4 | 0:13,6–0:14,6 | "Quando a picanha finalmente" | chega andando com o espeto em pé e para de lado, com a carne à frente do corpo | bochecha cheia, olha para cima querendo |
+| f4 | 0:14,6–0:16,5 | "chega, você já tá quase" | fora do quadro; só o espeto entra, e uma fatia escorrega dele para o prato | vê a fatia cair no monte e sofre |
 | f4 | 0:16,5–0:18,9 | "sem espaço e come muito menos" | — | close: não com a cabeça e com a mão aberta, depois o suspiro |
 | f5 | 0:18,9–0:21,1 | "E o golpe final vem fora do preço fixo:" | — | recostado, estufado, desconfiado |
 | f5 | 0:21,1–0:22,9 | "bebida e sobremesa" | — | dois sustos: boca aberta, mãos para cima, corpo para trás |
 | f5 | 0:22,9–0:24,6 | "fecham a conta com folga" | — | olha um, olha o outro, dá de ombros |
-| f6 | 0:24,6–0:28,6 | "No rodízio o preço é fixo mas o seu apetite não, é por isso" | volta com a picanha e sorri para a câmera; no fim olha para o cliente | cheio, resiste, e termina com a cara e a pose do quadro 0 |
+| f6 | 0:24,6–0:28,6 | "No rodízio o preço é fixo mas o seu apetite não, é por isso" | volta com a picanha em pé ao lado do rosto e fala com a câmera; no "isso" vira para o cliente e desce o espeto até a pose do quadro 0 | cheio, resiste, e termina com a cara e a pose do quadro 0 |
 
 Narração em off em todos os planos. O garçom falando para a câmera na f6 foi testado em dez quadros parados e ficou de
 fora; o motivo está no `RESULTADO.md`.
@@ -48,5 +48,6 @@ fora; o motivo está no `RESULTADO.md`.
 - `ator.js`: pose por t, coluna, cabeça e olhar com limite, braço e perna com IK, dedos por pose e rosto.
 - `atuacao.js`: a atuação acima, presa às palavras. `palco.js` e `objetos.js`: mesa, comida e quedas. `luz.js`: o salão
   desfocado e a luz. `cena.js`: marcos, 16 planos, HUD e som.
-- `render.py`: continua de onde parou. `conferir_movimento.py`: mede os 859 quadros sem desenhar e acusa tranco, mão no
-  peito, mão abaixo do tampo e espeto fora da mão. `estudio.js` e `fotos-*.js`: fotos paradas para conferir de perto.
+- `render.py`: continua de onde parou. `remendar.py`: junta os planos refeitos com o vídeo do v1. `conferir_movimento.py`:
+  mede os 859 quadros sem desenhar e acusa tranco (posição, cabeça e olhar), carne ou ponta do espeto perto de um rosto,
+  mão no peito, mão abaixo do tampo e espeto fora da mão. `estudio.js` e `fotos-*.js`: fotos paradas para conferir de perto.

@@ -7,6 +7,7 @@ worktree:
   EXTRA="pagina=estudio" $PY $R fotos 0-5 pasta      # estúdio: números de foto, não segundos
   ESCALA=0.35 PASSO=2 $PY $R previa p1               # vídeo inteiro pequeno, com som
   $PY $R video v1                                    # saida/v1.mp4; interrompido, o mesmo comando continua
+  $PY $R trechos 0-39,408-495 v2                     # só estes quadros; quem junta com o v1 é o remendar.py
   $PY $R audio v1 v1-champion                        # refaz só o som (MUSICA=arquivo:início:ganho)
 
 Os quadros ficam em data/cache/tmp-rodizio/quadros/<nome>/ e o render continua de onde parou. Para
@@ -66,6 +67,9 @@ def lista(modo: str, alvo: str, total: int) -> list[int]:
     if modo == "fotos":
         a, _, b = alvo.partition("-")
         return [int(x) for x in alvo.split(",")] if "," in alvo or not b else list(range(int(a), int(b) + 1))
+    if modo == "trechos":
+        pares = [tuple(map(int, x.split("-"))) for x in alvo.split(",")]
+        return [f for a, b in pares for f in range(a, b + 1, PASSO)]
     if modo == "quadros":
         return [min(total - 1, round(float(x) * FPS)) for x in alvo.split(",")]
     return list(range(0, total, PASSO))
@@ -114,7 +118,7 @@ def desenhar(modo: str, alvo: str, pasta: Path) -> dict:
             parcial.write_bytes(base64.b64decode(url.split(",", 1)[1]))
             parcial.rename(pasta / f"{f:05d}.jpg")
             tempos.append(round(time.time() - t1, 3))
-            if modo in ("video", "previa") and n % 50 == 0:
+            if modo in ("video", "previa", "trechos") and n % 50 == 0:
                 print(f"quadro {f}/{total} ({time.time() - inicio:.0f} s)", flush=True)
         gasto = time.time() - inicio
         nav.close()
@@ -255,6 +259,12 @@ def mixar(mudo: Path, final: Path) -> None:
     print(final, "| efeitos:", len(eventos))
 
 
+def registrar(nome: str, medida: dict) -> None:
+    registro = SAIDA / f"{nome}.medida.json"
+    antes = json.loads(registro.read_text()) if registro.exists() else []
+    registro.write_text(json.dumps([*antes, medida]))
+
+
 def main() -> None:
     modo, alvo = sys.argv[1], sys.argv[2]
     SAIDA.mkdir(exist_ok=True)
@@ -267,6 +277,11 @@ def main() -> None:
         sonda()
         (destino / "medida.json").write_text(json.dumps(desenhar(modo, alvo, destino)))
         return
+    if modo == "trechos":
+        valor, quadros = sonda(), TMP / "quadros" / sys.argv[3]
+        quadros.mkdir(parents=True, exist_ok=True)
+        registrar(sys.argv[3], {**desenhar(modo, alvo, quadros), "trechos": alvo, "sonda": valor})
+        return
     mudo = SAIDA / f"{alvo}-mudo.mp4"
     final = SAIDA / f"{sys.argv[3] if modo == 'audio' else alvo}.mp4"
     if final.exists():
@@ -276,9 +291,7 @@ def main() -> None:
         quadros = TMP / "quadros" / alvo
         quadros.mkdir(parents=True, exist_ok=True)
         medida = desenhar(modo, alvo, quadros)
-        registro = SAIDA / f"{alvo}.medida.json"
-        antes = json.loads(registro.read_text()) if registro.exists() else []
-        registro.write_text(json.dumps([*antes, {**medida, "sonda": valor}]))
+        registrar(alvo, {**medida, "sonda": valor})
         codificar(
             quadros, mudo
         )  # os quadros ficam: para corrigir um trecho, apague só os dele, mude o nome e rode de novo

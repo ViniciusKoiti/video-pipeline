@@ -62,10 +62,15 @@ export async function montarPalco(scene, M) {
     if (t >= M.IN2 - 0.05 && t < M.IN3) for (let i = 0; i < 13; i++) por(nobres, i, t, M.tLiberasse + ((i + 1) * (M.tMinutos + 0.3 - M.tLiberasse)) / 13);
     if (t >= M.w1) for (let i = 0; i < 16; i++) por(baratos, i, t, M.w1 + ((i + 1) * (M.tPrato + 0.25 - M.w1)) / 17);
     // f4: uma fatia só de picanha sai do espeto e pousa em cima do monte
-    const t0 = M.tChega - 0.15, t1 = M.tChega + 0.4; solta.visible = t >= t0 && t < M.fim;
+    const t0 = M.tChega - 0.2, t1 = M.tChega + 0.4; solta.visible = t >= t0 && t < M.fim;
     if (t >= t0) {
-      const k = entre(t, t0, t1), de = espetos.nobre.localToWorld(new THREE.Vector3(0.0, 0.34, 0.05)), ate = new THREE.Vector3(0.012, TOPO + 0.088, PRATO.z + 0.02);
-      if (t < t1) { solta.position.lerpVectors(de, ate, k * k); solta.rotation.set(lerp(1.2, 0.12, k), lerp(0.4, 2.7, k), lerp(0.8, 0.05, k)); } else { solta.position.copy(ate); solta.rotation.set(0.12, 2.7, 0.05); }
+      // começa deitada em cima da carne, desde o corte; faz um arco curto acima da legenda e cai: dá para ver a fatia antes de ela sumir atrás do texto
+      const solto = t1 - 0.28, k = entre(t, solto, t1), de = espetos.nobre.localToWorld(new THREE.Vector3(0.02, 0.52, -0.065)), ate = new THREE.Vector3(0.012, TOPO + 0.088, PRATO.z + 0.02);
+      if (t < t1) {
+        const s = k * (t1 - solto), vy = (ate.y - de.y) / (t1 - solto) + 4.9 * (t1 - solto);
+        solta.position.lerpVectors(de, ate, k); solta.position.y = de.y + vy * s - 4.9 * s * s;
+        solta.rotation.set(lerp(1.2, 0.12, k), lerp(0.4, 2.7, k), lerp(0.8, 0.05, k));
+      } else { solta.position.copy(ate); solta.rotation.set(0.12, 2.7, 0.05); }
     }
     queda(garrafa, M.tBebida, t); queda(pudim, M.tSobremesa, t); taca.visible = false;
     lugares.forEach((l, i) => { l.comida.visible = t >= M.SERVE[i]; l.comida.scale.setScalar(Math.max(0.001, voltar(entre(t, M.SERVE[i], M.SERVE[i] + 0.3)))); });

@@ -188,6 +188,8 @@ export class Ator {
   }
 
   rosto(pesos) {
+    const aberta = suave(entre(pesos.jawOpen || 0, 0.29, 0.35)); // daqui para cima aparece o fundo da boca
+    for (const m of this.malhas) if (m.material.userData.aberta) m.material.userData.aberta.value = aberta;
     for (const m of this.formas) {
       m.morphTargetInfluences.fill(0);
       // os dentes de baixo descem mais que o lábio: sem isso a boca aberta mostra só a arcada de baixo; com a boca

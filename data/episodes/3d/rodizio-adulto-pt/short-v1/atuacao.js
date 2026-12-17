@@ -65,7 +65,7 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
   const POSTO = { x: 0.60, z: -0.50, yaw: rad(-30) };
   const sai = rota([[0.60, -0.50], [1.15, -0.16], [2.30, 0.60]], M.tNunca + 0.24, M.IN2, 0.28, 0);
   const cruza = rota([[-2.1, 0.02], [2.1, 0.02]], M.w0 - 0.12, M.w1 + 0.1);
-  const chega = rota([[1.42, -0.18], [1.02, -0.36], [0.60, -0.50]], M.IN4 - 0.10, M.tChega - 0.22, 0, 0.55);
+  const chega = rota([[1.42, -0.18], [1.09, -0.36], [0.74, -0.47]], M.IN4 - 0.10, M.tChega - 0.22, 0, 0.55);
 
   function moverGarcom(t) {
     const g = garcom;
@@ -73,7 +73,8 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
     let onde = { ...POSTO, dist: 0 }, andar = 0;
     if (t >= M.tNunca + 0.24 && t < M.IN2) { onde = sai(t); andar = suave(entre(t, M.tNunca + 0.24, M.tNunca + 0.6)); onde.yaw = lerp(POSTO.yaw, onde.yaw, suave(entre(t, M.tNunca + 0.24, M.tPicanha1 - 0.1))); }
     else if (planoTopo) { onde = cruza(t); andar = 1; }
-    else if (t >= M.IN4 - 0.05 && t < M.IN5) { onde = chega(t); andar = 1 - suave(entre(t, M.tChega - 0.62, M.tChega - 0.28)); onde.yaw = lerp(onde.yaw, POSTO.yaw, 1 - andar); }
+    else if (t >= M.IN4 - 0.05 && t < M.tChega - 0.2) { onde = chega(t); andar = 1 - suave(entre(t, M.tChega - 0.62, M.tChega - 0.28)); onde.yaw = lerp(onde.yaw, rad(-70), 1 - andar); } // fica de lado para a câmera: de frente, o espeto passava rente ao rosto dele
+    else if (t >= M.tChega - 0.2 && t < M.IN5) onde = { x: 0.92, z: -0.42, yaw: POSTO.yaw, dist: 0 }; // plano do prato: ele fica fora do quadro e só o espeto entra
     g.obj.position.set(onde.x, 0, onde.z); g.obj.rotation.y = onde.yaw;
     g.base({ Walk_Formal_Loop: [andar, (onde.dist / PASSADA) * CICLO + 0.1], Idle_Loop: [1 - andar, t] });
     return { onde, andar };
@@ -87,7 +88,7 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
     const olhoCliente = cliente.ponto("Head", 0, 0.08, 0.06), cam = camera.position.clone();
     const respira = ruido(t, 3);
     const { frente, esq } = g.eixos();
-    let baixa = 0, alvo, expr, tr = { inclina: 3 + respira * 0.8, torce: 0, pende: 0 }, opc = { parte: 0.8 };
+    let baixa = 0, vira = 0, alvo, expr, tr = { inclina: 3 + respira * 0.8, torce: 0, pende: 0 }, opc = { parte: 0.8 };
     // mão esquerda = espeto. Pose de servir: cabo alto, ponta para o prato; pose de levar: espeto em pé
     const SERVE_POS = V(0.47, 1.08, t >= M.IN2 && t < M.IN3 ? 0.05 : -0.115), SERVE_EIXO = V(-0.90, -0.36, 0.04);
     let pos, eixo;
@@ -118,15 +119,18 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
     } else if (t < M.IN5) { // f4: volta com a picanha quando já é tarde
       const desce = entre(t, M.tChega - 0.95, M.tChega - 0.24), vai = suave(entre(t, M.tChega + 0.45, M.tChega + 0.95));
       if (t < M.tChega - 0.2) { // chega com o espeto em pé e o inclina para o cliente; o corte seguinte já mostra servindo
-        pos = levar().addScaledVector(frente, 0.10).add(V(-0.20 * suave(desce), 0, 0.06 * suave(desce))); eixo = V(0.04, 0.97, 0.16).lerp(V(-0.34, 0.90, 0.22), suave(desce)); tr = { inclina: lerp(3, 10, suave(desce)), torce: 5 * desce, pende: -4 * desce };
-      } else { pos = SERVE_POS.clone().add(V(0.15, 0.09, 0.06)).lerp(V(1.00, 1.20, -0.02), vai); eixo = SERVE_EIXO.clone().lerp(V(-0.92, -0.22, 0.22), vai); // sai de lado: erguido, passava rente ao rosto
+        pos = levar().addScaledVector(frente, 0.10).add(V(-0.20 * suave(desce), 0, 0.10 * suave(desce))); eixo = V(0.04, 0.97, 0.16).lerp(V(-0.16, 0.95, 0.24), suave(desce)); tr = { inclina: lerp(3, 10, suave(desce)), torce: 5 * desce, pende: -4 * desce };
+      } else { pos = SERVE_POS.clone().add(V(0.17, 0.14, 0.06)).lerp(V(1.05, 1.24, -0.02), vai); eixo = SERVE_EIXO.clone().lerp(V(-0.92, -0.22, 0.22), vai); // sai de lado: erguido, passava rente ao rosto
         tr = { inclina: lerp(20, 6, vai), torce: 5, pende: -5 }; baixa = 0.085 * (1 - vai); }
       alvo = olhoCliente; expr = espia(t, [[M.IN4, "alegre"], [M.tChega, "alegre"], [M.tChega + 0.4, "esperto"]]);
     } else { // f6: de volta com a picanha, na pose do quadro 0
-      pos = SERVE_POS.clone().add(V(0, 0.008 * Math.sin((t - DUR) * 5), 0)); eixo = SERVE_EIXO.clone();
+      // durante a fala o espeto fica em pé do lado de fora, acima da legenda; no "isso" desce pelo caminho da f1 ao
+      // contrário e termina na pose do quadro 0
+      const antes = t < M.tApetite - 0.1, bal = 0.006 * Math.sin((t - DUR) * 5); // cada plano tem a sua folga entre o rosto e a borda
+      pos = deLista(chave(t, [[DUR - 0.80, antes ? [0.65, 1.12, -0.02] : [0.72, 1.11, -0.04]], [DUR - 0.34, [0.77, 1.13, 0.05]], [DUR - 0.03, SERVE_POS.toArray()]])).add(V(0, bal, 0));
+      eixo = deLista(chave(t, [[DUR - 0.80, antes ? [0.02, 0.70, 0.70] : [0.08, 0.68, 0.72]], [DUR - 0.52, [-0.10, 0.40, 0.90]], [DUR - 0.30, [-0.65, 0.06, 0.75]], [DUR - 0.03, SERVE_EIXO.toArray()]]));
       tr = { inclina: 21, torce: 6, pende: -6 }; baixa = 0.085;
-      const k = suave(entre(t, M.tApetite - 0.25, M.tApetite + 0.1)) * (1 - suave(entre(t, DUR - 0.75, DUR - 0.25)));
-      alvo = olhoCliente.clone().lerp(cam, t < M.tApetite - 0.25 ? 1 : k);
+      alvo = cam; vira = suave(entre(t, DUR - 1.05, DUR - 0.15)); // fala para a câmera e vira para o cliente de uma vez só
       expr = espia(t, [[M.IN6, "esperto"], [DUR - 0.7, "esperto"], [DUR - 0.1, "alegre"]]);
       if (FALA) { for (const k2 of Object.keys(expr)) if (/mouth|jaw/.test(k2)) expr[k2] *= 0.35; expr = soma(expr, bocaFala(t)); alvo = cam; }
     }
@@ -135,9 +139,16 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
       g.pisar("Left", pes[0]); g.pisar("Right", pes[1]);
     }
     g.tronco(tr);
+    if (vira > 0) { // com os dois alvos à mesma distância da cabeça já inclinada, a virada tem passo parelho
+      const cab = g.ponto("Head", 0, 0.07, 0), longe = olhoCliente.distanceTo(cab);
+      alvo = cam.clone().sub(cab).setLength(longe).add(cab).lerp(olhoCliente, vira);
+    }
     const olhos = g.olhar(alvo, { ...opc, desvio: sacG(t) });
     eixo.normalize();
-    const antebraco = frente.clone().addScaledVector(Yz, 0.12);
+    let antebraco = frente.clone().addScaledVector(Yz, 0.12);
+    // na descida do fim o espeto passa quase alinhado com o antebraço, e o punho daria meia-volta em 3 quadros; o braço
+    // abre para fora nesse trecho
+    if (t >= DUR - 0.80) antebraco = deLista(chave(t, [[DUR - 0.80, antebraco.toArray()], [DUR - 0.52, [0.05, -0.7, 0.7]], [DUR - 0.30, [0.45, -0.2, 0.8]], [DUR - 0.03, antebraco.toArray()]]));
     const centro = segurar(g, "Left", pos, eixo, antebraco, esq.clone().multiplyScalar(0.8).addScaledVector(Yz, -0.75));
     const esp = barato.visible ? barato : nobre;
     // a direção final sai da mão (o eixo do punho), para o cabo nunca sair dela
@@ -179,7 +190,7 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
     talherNaMesa();
     if (t < M.IN2) { // f1: olhos na picanha; ela vai embora e ele murcha
       const k = suave(entre(t, M.tNunca + 0.1, M.tPicanha1 + 0.1));
-      alvo = picanha.clone().add(V(0, 0.13 * (1 - k), 0.12 * (1 - k))); expr = espia(t, [[0, "encantado"], [M.tNunca - 0.05, "encantado"], [M.tNunca + 0.35, "surpresa"], [M.tPicanha1 + 0.1, "murcho"], [M.IN2, "murcho"]]);
+      alvo = picanha.clone().add(V(0, 0.13 * (1 - k), 0.12 * (1 - k))); expr = espia(t, [[0, "encantado"], [M.tNunca - 0.05, "encantado"], [M.tNunca + 0.35, "susto"], [M.tPicanha1 + 0.1, "murcho"], [M.IN2, "murcho"]]);
       tr = { inclina: lerp(9, 2, k) + r, torce: lerp(5, 12, k), pende: lerp(2, 5, k), ombros: lerp(2, -7, suave(entre(t, M.tPicanha1 - 0.1, M.tPicanha1 + 0.5))) }; opc = { parte: 0.8, tomba: 8 * k };
     } else if (t < M.tLucro2 - 0.1) { // f2: encantado com o prato enchendo
       alvo = deLista(chave(t, [[M.IN2, picanha.toArray()], [M.IN2 + 0.45, picanha.toArray()], [M.IN2 + 0.75, prato.toArray()], [M.tNobre2, prato.toArray()], [M.tNobre2 + 0.25, olhoG.toArray()], [M.tNobre2 + 0.8, olhoG.toArray()], [M.tNobre2 + 1.0, prato.toArray()]]));
@@ -216,11 +227,12 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
       expr = espia(t, [[M.IN5, "sofrido"], [M.tFora - 0.15, "suspiro"], [M.tFora + 0.25, { ...EXP.preocupado, cheekPuff: 0.8 }], [M.tBebida, { ...EXP.preocupado, cheekPuff: 0.8 }]]);
       tr = { inclina: -5 + 2 * r, torce: 0, pende: 2, ombros: -3 }; opc = { parte: 0.75 };
     } else if (t < M.tFecham - 0.1) { // bebida e sobremesa caem: dois sustos
-      const s1 = t < M.tSobremesa - 0.32, t0 = s1 ? M.tBebida : M.tSobremesa, alvoQ = s1 ? V(BEBIDA.x, 0, BEBIDA.z) : V(DOCE.x, 0, DOCE.z), obj = s1 ? palco.garrafa : palco.pudim;
+      const s1 = t < M.tSobremesa - 0.32, t0 = s1 ? M.tBebida : M.tSobremesa, alvoQ = s1 ? V(BEBIDA.x, 0, BEBIDA.z) : V(DOCE.x, 0, DOCE.z);
       const susto = suave(entre(t, t0 - 0.06, t0 + 0.10)), calma = suave(entre(t, t0 + 0.45, t0 + 0.95));
-      alvo = alvoQ.setY(t < t0 - 0.25 ? 1.5 : Math.min(1.6, obj.position.y + (s1 ? 0.17 : 0.05)));
-      expr = espia(t, [[t0 - 0.32, s1 ? "preocupado" : "surpresa"], [t0 - 0.05, "desejo"], [t0 + 0.08, "surpresa"], [t0 + 0.5, "surpresa"], [t0 + 0.95, "encantado"]]);
-      tr = { inclina: -6 * susto + 5 * calma + r, torce: (s1 ? 8 : -8) * susto, pende: (s1 ? -4 : 4) * susto, ombros: 12 * susto * (1 - calma) }; opc = { parte: 0.8, k: susto * (1 - 0.7 * calma) }; maos = "susto";
+      const segue = suave(entre(t, t0 - 0.28, t0 + 0.16)); // a cabeça vai atrás do objeto em 0,4 s; colada nele, ela dava um tranco
+      alvo = alvoQ.setY(lerp(1.5, TOPO + (s1 ? 0.17 : 0.05), segue));
+      expr = espia(t, [[t0 - 0.32, s1 ? "preocupado" : "susto"], [t0 - 0.05, "desejo"], [t0 + 0.08, "susto"], [t0 + 0.5, "susto"], [t0 + 0.95, "encantado"]]);
+      tr = { inclina: -6 * susto + 5 * calma + r, torce: (s1 ? 8 : -8) * susto, pende: (s1 ? -4 : 4) * susto, ombros: 12 * susto * (1 - calma) }; opc = { parte: 0.8, k: susto * (1 - 0.7 * calma), baixo: lerp(1, 0.42, segue) }; maos = "susto";
     } else if (t < M.IN6) { // olha um, olha o outro, e já sabe quem paga
       alvo = deLista(chave(t, [[M.tFecham - 0.1, [DOCE.x, 0.82, DOCE.z]], [M.tFecham + 0.25, [DOCE.x, 0.82, DOCE.z]], [M.tFecham + 0.5, [BEBIDA.x, 0.92, BEBIDA.z]], [M.tFolga - 0.1, [BEBIDA.x, 0.92, BEBIDA.z]], [M.tFolga + 0.15, cam.toArray()]]));
       expr = espia(t, [[M.tFecham - 0.1, "desejo"], [M.tFolga - 0.1, "desejo"], [M.tFolga + 0.2, "resignado"], [M.IN6, "resignado"]]);
@@ -228,11 +240,11 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
     } else { // f6: cheio, mas a picanha voltou: termina com a cara e a pose do quadro 0
       const k = suave(entre(t, M.tApetite + 0.45, DUR - 0.25));
       alvo = t < M.tVolta ? cam : deLista(chave(t, [[M.IN6, cam.toArray()], [M.tFixo6, cam.toArray()], [M.tFixo6 + 0.3, picanha.toArray()], [M.tApetite, picanha.toArray()], [M.tApetite + 0.25, cam.toArray()], [M.tApetite + 0.65, cam.toArray()], [M.tApetite + 0.95, picanha.toArray()], [DUR, picanha.clone().add(V(0, 0.13, 0.12)).toArray()]]));
-      expr = espia(t, [[M.IN6, "cheio"], [M.tFixo6 + 0.1, "cheio"], [M.tFixo6 + 0.4, { ...EXP.desejo, cheekPuff: 1.2 }], [M.tApetite + 0.1, "sofrido"], [M.tApetite + 0.65, "sofrido"], [DUR - 0.35, "encantado"], [DUR, "encantado"]]);
+      expr = espia(t, [[M.IN6, "cheio"], [M.tFixo6 + 0.1, "cheio"], [M.tFixo6 + 0.4, { ...EXP.desejo, cheekPuff: 0.65 }], [M.tApetite + 0.02, { ...EXP.desejo, cheekPuff: 0.65 }], [M.tApetite + 0.3, "sofrido"], [M.tApetite + 0.65, "sofrido"], [DUR - 0.35, "encantado"], [DUR, "encantado"]]);
       tr = { inclina: lerp(0, 9, k) + r, torce: lerp(0, 5, k), pende: lerp(0, 2, k), ombros: lerp(5, 2, k) }; opc = { parte: 0.8, nega: 9 * pulso(t, M.tApetite + 0.05, 0.7) * Math.sin((t - M.tApetite) * 14) };
     }
     a.tronco(tr);
-    const baixoDemais = alvo.y < 0.98 ? 0.42 : 1; // olhando o prato, quem desce é o olho: o rosto continua visível
+    const baixoDemais = opc.baixo ?? (alvo.y < 0.98 ? 0.42 : 1); // olhando o prato, quem desce é o olho: o rosto continua visível
     const olhos = a.olhar(alvo, { parte: 0.75, ...opc, parteP: (opc.parte ?? 0.75) * baixoDemais, desvio: sacC(t) });
     if (maos === "talheres") talheres(t, 0.15, opc.bate || 0);
     else if (maos === "recusa") {

@@ -12,6 +12,9 @@ async function mapa(url, cor = false, repete = 1) {
   return t;
 }
 
+// cor do fundo da boca: vermelho escuro, nunca preto chapado. FUNDO_BOCA com ela bem aberta; FUNDO_RASO no sorriso
+const FUNDO_BOCA = "#define FUNDO_BOCA vec3(0.050, 0.0065, 0.0055)\n#define FUNDO_RASO vec3(0.095, 0.004, 0.002)\n";
+
 let linho; // trama de linho do Poly Haven (CC0) para o avental não parecer plástico
 const trama = async () => { if (!linho) { linho = await texturas.loadAsync("./pacotes/polyhaven/texturas/rough_linen/nor_gl.jpg"); linho.wrapS = linho.wrapT = THREE.RepeatWrapping; linho.repeat.set(5, 5); linho.anisotropy = 4; } return linho; };
 
@@ -47,10 +50,20 @@ export async function carregar(nome, estilo0 = {}, envOlho = null) {
     } else if (/teeth/.test(nm)) {
       n.material = new THREE.MeshStandardMaterial({ map: m0.map, roughness: 0.5, envMapIntensity: 0.35, color: "#fffaf0", emissive: "#9c8d7a", emissiveIntensity: 0.38, emissiveMap: m0.map }); n.castShadow = false;
       const zs = n.geometry.attributes.position; let frente = -9; for (let i = 0; i < zs.count; i++) frente = Math.max(frente, zs.getZ(i));
+      // arcada de cima = o que o morph de abrir a boca não move; com a boca aberta ela desce 4,5 mm (senão o lábio a cobre
+      // quando ele olha para baixo) e a de baixo some no vermelho escuro, em vez de deixar um dente solto no canto
+      const abre = n.geometry.morphAttributes.position[n.morphTargetDictionary.jawOpen], cima = new Float32Array(zs.count);
+      for (let i = 0; i < zs.count; i++) cima[i] = Math.hypot(abre.getX(i), abre.getY(i), abre.getZ(i)) < 0.002 ? 1 : 0;
+      n.geometry.setAttribute("cima", new THREE.BufferAttribute(cima, 1));
       n.material.onBeforeCompile = (sh) => { // os dentes do fundo somem no escuro da boca; só os da frente pegam luz
-        sh.vertexShader = "varying float vFundo;\n" + sh.vertexShader.replace("#include <begin_vertex>", `#include <begin_vertex>\nvFundo = smoothstep(${(frente - 0.026).toFixed(4)}, ${(frente - 0.009).toFixed(4)}, position.z);`);
-        sh.fragmentShader = "varying float vFundo;\n" + sh.fragmentShader.replace("#include <opaque_fragment>", "outgoingLight *= mix(vec3(0.05, 0.015, 0.012), vec3(1.0), vFundo);\n#include <opaque_fragment>");
+        sh.vertexShader = "attribute float cima; uniform float uAberta; varying float vFundo, vLado, vCima;\n" + sh.vertexShader.replace("#include <begin_vertex>", `#include <begin_vertex>\ntransformed.y -= 0.0045 * cima * uAberta; vCima = cima; vLado = position.x; vFundo = smoothstep(${(frente - 0.026).toFixed(4)}, ${(frente - 0.009).toFixed(4)}, position.z);`);
+        sh.fragmentShader = `varying float vFundo, vLado, vCima; uniform float uAberta;\n${FUNDO_BOCA}` + sh.fragmentShader.replace("#include <opaque_fragment>", `outgoingLight = mix(FUNDO_RASO + outgoingLight * vec3(0.05, 0.015, 0.012), outgoingLight, vFundo);
+          { float frontal = vCima * vFundo * (1.0 - smoothstep(0.013, 0.021, abs(vLado))); // boca aberta: só os dentes de cima da frente, e o resto no vermelho escuro
+            outgoingLight = mix(outgoingLight, mix(FUNDO_BOCA, outgoingLight, frontal), uAberta); }
+          #include <opaque_fragment>`);
+        sh.uniforms.uAberta = n.material.userData.aberta;
       };
+      n.material.userData.aberta = { value: 0 };
       n.material.customProgramCacheKey = () => `dente-${frente.toFixed(4)}`;
     } else if (/tongue/.test(nm)) {
       n.material = new THREE.MeshStandardMaterial({ map: m0.map, roughness: 0.4, color: "#6e302c" }); n.castShadow = false; n.visible = estilo.lingua === true; // sem fala, a língua só atrapalha
@@ -85,8 +98,10 @@ function cornea(malha, olho, env) {
 
 // pele: meia-luz avermelhada na borda da sombra, no lugar do espalhamento de verdade, que a CPU não paga
 function pele(m) {
+  m.userData.aberta = { value: 0 };
   m.onBeforeCompile = (sh) => {
-    sh.fragmentShader = sh.fragmentShader.replace("#include <lights_physical_pars_fragment>", `#include <lights_physical_pars_fragment>
+    sh.uniforms.uAberta = m.userData.aberta;
+    sh.fragmentShader = "uniform float uAberta;\n" + FUNDO_BOCA + sh.fragmentShader.replace("#include <lights_physical_pars_fragment>", `#include <lights_physical_pars_fragment>
       #undef RE_Direct
       void RE_Direct_Pele(const in IncidentLight directLight, const in vec3 geometryPosition, const in vec3 geometryNormal, const in vec3 geometryViewDir, const in vec3 geometryClearcoatNormal, const in PhysicalMaterial material, inout ReflectedLight reflectedLight) {
         RE_Direct_Physical(directLight, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight);
@@ -95,7 +110,7 @@ function pele(m) {
         reflectedLight.directDiffuse += max(volta, vec3(0.0)) * directLight.color * BRDF_Lambert(material.diffuseColor) * 0.75;
       }
       #define RE_Direct RE_Direct_Pele`).replace("#include <opaque_fragment>", `
-      if (diffuseColor.r < 0.12 && diffuseColor.r > diffuseColor.g * 2.6) outgoingLight *= 0.22; // dentro da boca: sem brilho
+      if (diffuseColor.r < 0.12 && diffuseColor.r > diffuseColor.g * 2.6) outgoingLight = mix(FUNDO_RASO + outgoingLight * 0.10, FUNDO_BOCA + outgoingLight * 0.10, uAberta); // dentro da boca: sem brilho
       #include <opaque_fragment>`);
   };
   m.customProgramCacheKey = () => "pele";

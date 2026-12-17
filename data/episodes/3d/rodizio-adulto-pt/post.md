@@ -4,8 +4,8 @@ Mesmo texto do `rodizio-loop-pt/post.md`; só os créditos mudam. Precisa de dec
 no YouTube (13/12) e no Instagram (15/12) com esta mesma narração, então publicar este é repetir o vídeo com outra
 imagem.
 
-Vídeo: `short-v1/saida/v1-champion.mp4` (YouTube, com a trilha da Biblioteca de Áudio) ou `short-v1/saida/v1.mp4`
-(Instagram e outros, só voz e efeitos).
+Vídeo: `short-v1/saida/v2-champion.mp4` (YouTube, com a trilha da Biblioteca de Áudio) ou `short-v1/saida/v2.mp4`
+(Instagram e outros, só voz e efeitos). O v1 é a versão anterior, com os cinco erros corrigidos no v2: não usar.
 
 ## Título
 
@@ -29,4 +29,4 @@ Você enche o prato no começo ou espera a picanha?
 ## Lista do Studio
 
 - Marcar a divulgação de conteúdo sintético ou alterado: voz sintética e, agora, pessoas em 3D com aparência semirrealista.
-- No Instagram, tirar a linha da música e usar o `v1.mp4`.
+- No Instagram, tirar a linha da música e usar o `v2.mp4`.

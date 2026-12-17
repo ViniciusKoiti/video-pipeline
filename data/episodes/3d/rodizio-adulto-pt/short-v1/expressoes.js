@@ -14,5 +14,7 @@ export const EXP = {
   sofrido: { cheekPuff: 1.45, browInnerUp: 2.0, ...dois("browDown", 0.3), ...dois("eyeSquint", 0.7), ...dois("eyeBlink", 0.30), ...dois("mouthPress", 0.5), ...dois("mouthFrown", 0.6) },
   suspiro: { browInnerUp: 1.9, ...dois("eyeBlink", 0.75), mouthFunnel: 0.45, mouthPucker: 0.5, jawOpen: 0.10, cheekPuff: 0.25, ...dois("mouthLowerDown", -0.35) },
   surpresa: { browInnerUp: 2.8, ...dois("browOuterUp", 1.0), ...dois("eyeWide", 1.0), jawOpen: 0.46, mouthFunnel: 0.25, ...dois("mouthUpperUp", 0.12), ...dois("mouthLowerDown", -0.55) },
+  // boca aberta de quem leva susto: arcada de cima à mostra, menos aberta que a "surpresa"
+  susto: { browInnerUp: 2.8, ...dois("browOuterUp", 1.0), ...dois("eyeWide", 1.0), jawOpen: 0.40, mouthFunnel: 0.08, ...dois("mouthUpperUp", 0.55), ...dois("mouthLowerDown", -0.30), ...dois("mouthStretch", 0.12) },
   resignado: { browInnerUp: 1.6, ...dois("mouthSmile", 0.2), ...dois("mouthPress", 0.5), ...dois("eyeBlink", 0.2), mouthShrugLower: 0.35 },
 };
