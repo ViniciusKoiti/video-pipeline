@@ -3,6 +3,7 @@
 Uso, na pasta do episódio:
   <python com pillow> short-v1/folhas.py <v2.mp4 antigo> <v1.mp4 novo>
   <python com pillow> short-v1/folhas.py antes-depois short-v1/saida/v1.mp4 short-v1/saida/v2.mp4
+  <python com pillow> short-v1/folhas.py folha short-v1/saida/v3.mp4 folha-v3.jpg
 """
 
 import subprocess
@@ -105,9 +106,17 @@ def antes_depois(antigo: str, novo: str) -> None:
     print(folha.size)
 
 
+def folha(video: str, nome: str) -> None:
+    segundos = [(f"{t} s", quadro(video, float(t), 270)) for t in range(29)]
+    montar([("", segundos[i : i + 10]) for i in range(0, 29, 10)], AQUI / "saida" / nome)
+
+
 def main() -> None:
     if sys.argv[1] == "antes-depois":
         antes_depois(*sys.argv[2:4])
+        return
+    if sys.argv[1] == "folha":
+        folha(*sys.argv[2:4])
         return
     antigo, novo = sys.argv[1:3]
     montar(
@@ -117,8 +126,7 @@ def main() -> None:
         ],
         AQUI / "saida" / "comparacao.jpg",
     )
-    segundos = [(f"{t} s", quadro(novo, float(t), 270)) for t in range(29)]
-    montar([("", segundos[i : i + 10]) for i in range(0, 29, 10)], AQUI / "saida" / "folha.jpg")
+    folha(novo, "folha.jpg")
 
 
 main()

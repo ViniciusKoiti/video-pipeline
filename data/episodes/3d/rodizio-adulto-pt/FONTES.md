@@ -2,7 +2,7 @@
 
 Tudo aqui é CC0, licença própria do canal (voz, efeitos, música já usados no `rodizio-loop-pt`) ou feito por código.
 Nada CC-BY, nada com conta, nada pago. Os arquivos baixados e gerados ficam em `data/cache/` (fora do Git; o repositório
-é público). sha256 em `SHA256SUMS`. Licenças lidas em 2026-12-17, na página ou no arquivo do próprio autor. O v2 não trouxe ativo novo.
+é público). sha256 em `SHA256SUMS`. Licenças lidas em 2026-12-17, na página ou no arquivo do próprio autor. O v2 e o v3 não trouxeram ativo novo.
 
 ## Personagens
 
@@ -41,5 +41,5 @@ Baixados e não usados (ficam só no cache): `warm_restaurant`, `wine_bottles_01
 | :--- | :--- |
 | Voz do Caio (`narracao-final.wav`) e tempos (`tempos-final.json`) | cópia do `rodizio-loop-pt/short-v1/`; nenhuma voz nova |
 | 48 efeitos | SFX Kit (CC0), os mesmos arquivos, tempos e ganhos do v2 |
-| "Champion" (Telecasted), só no `v2-champion.mp4` (e no `v1-champion.mp4`) | Biblioteca de Áudio do YouTube: **só vale no YouTube** |
+| "Champion" (Telecasted), só nos arquivos `-champion.mp4` | Biblioteca de Áudio do YouTube: **só vale no YouTube** |
 | Letras: Inter Variable 4.001 (`fonte.woff2`, a mesma do `rodizio-loop-pt`) | Rasmus Andersson, https://github.com/rsms/inter; **SIL Open Font License 1.1**, uso comercial liberado; nome e versão lidos no próprio arquivo |

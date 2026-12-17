@@ -102,7 +102,7 @@ export class Ator {
   }
 
   // cabeça e olhos rumo a um ponto do mundo; parte = quanto a cabeça leva (o resto vai para os olhos)
-  olhar(alvo, { parte = 0.75, parteP = parte, aceno = 0, nega = 0, tomba = 0, maxY = 62, maxP = 34, desvio = [0, 0] } = {}) {
+  olhar(alvo, { parte = 0.75, parteP = parte, aceno = 0, nega = 0, tomba = 0, maxY = 62, maxP = 34, desvio = [0, 0], olho = null } = {}) { // olho: quando os olhos chegam antes da cabeça
     const cab = this.ossos.Head, pesc = this.ossos.Neck;
     const c = cab.getWorldPosition(V()); c.y += 0.07;
     const local = alvo.clone().sub(c);
@@ -120,7 +120,7 @@ export class Ator {
     }
     if (tomba) this.girar(cab, Q().setFromAxisAngle(dir(cab), rad(-tomba)));
     // o que falta vai para os olhos
-    const v = local.normalize().applyQuaternion(cab.getWorldQuaternion(Q()).invert());
+    const v = (olho ? olho.clone().sub(c) : local).normalize().applyQuaternion(cab.getWorldQuaternion(Q()).invert());
     const lado = V().crossVectors(this.cimaCab, this.frenteCab);
     const yaw = Math.atan2(v.dot(lado), v.dot(this.frenteCab)), pitch = Math.asin(lim(v.dot(this.cimaCab), -1, 1));
     const gx = lim(yaw / rad(32), -1, 1) + desvio[0], gy = lim(pitch / rad(26), -1, 1) + desvio[1];

@@ -1,12 +1,13 @@
-# Resultado do rodizio-adulto-pt (v2, 2026-12-17)
+# Resultado do rodizio-adulto-pt (v3, 2026-12-17)
 
-O Short do rodízio inteiro (28,6 s) com garçom e cliente adultos, que reagem com rosto e corpo. O v2 corrige só os cinco
-erros claros que a conferência independente achou no v1, como o dono pediu. Saídas em `short-v1/saida/` (fora do Git):
+O Short do rodízio inteiro (28,6 s) com garçom e cliente adultos, que reagem com rosto e corpo. O v2 corrigiu os cinco
+erros claros que a conferência independente achou no v1; o v3 tira os dois trancos de cabeça que sobravam. Saídas em
+`short-v1/saida/` (fora do Git):
 
-- `v2.mp4`: voz e efeitos, sem música;
-- `v2-champion.mp4`: o mesmo com a "Champion" (Telecasted), entrada em 17,89 s e −17,5 dB; só vale no YouTube;
-- `antes-depois.jpg`: os cinco pontos, v1 à esquerda e v2 à direita;
-- `v1.mp4`, `v1-champion.mp4`, `comparacao.jpg` e `folha.jpg`: a versão anterior, sem mudança.
+- **`v3.mp4`**: voz e efeitos, sem música;
+- **`v3-champion.mp4`**: o mesmo com a "Champion" (Telecasted), entrada em 17,89 s e −17,5 dB; só vale no YouTube;
+- `folha-v3.jpg`: um quadro por segundo do v3; `antes-depois.jpg`: os cinco pontos, v1 à esquerda e v2 à direita;
+- `v1*.mp4`, `v2*.mp4`, `comparacao.jpg` e `folha.jpg`: versões anteriores, sem mudança.
 
 ## O que mudou no v2
 
@@ -22,36 +23,51 @@ Para abrir lugar ao espeto, a câmera dos dois últimos planos foi 6 cm para o l
 último quadro. A cabeça do cliente também dava dois trancos dentro dos sustos (21,4 e 22,1 s, até 22°); saíram junto com
 o ponto 4.
 
+## O que mudou no v3
+
+Só os dois trancos que a medida nova do v2 achou e que eram do mesmo tipo:
+
+| Tempo | Causa | Como ficou |
+| :--- | :--- | :--- |
+| 1,50 s, cabeça do garçom | o alvo ia do cliente, quase às costas dele, até a câmera em linha reta, e a cabeça girava tudo em dois quadros | entra no plano já virando e termina em 1,57 s, em oito quadros e até 8,5° por quadro (eram 30°); os olhos chegam à câmera primeiro. Quando o selo PICANHA abre, ele já encara a câmera com o meio sorriso |
+| 10,40, 10,83, 11,27 e 11,73 s, vista de cima | o lado do olhar trocava de sinal de um quadro para o outro | balanço suave para as mesas de um lado e do outro, no mesmo ritmo, com uns 35° para cada lado (eram saltos de 120°) |
+
+Medido nos 859 quadros, nenhum outro plano mudou em relação ao v2.
+
 ## O que foi refeito e como foi juntado
 
-Refiz sete planos inteiros, de corte a corte (303 quadros): 0 a 1,3 s; 13,6 a 16,5 s (dois planos); 21,1 a 22,9 s (dois)
-e 24,7 a 28,6 s (dois). Os outros 556 quadros vieram do `v1-mudo.mp4` (`short-v1/remendar.py`):
+O v3 tem 413 quadros novos e 446 do v1 (`short-v1/remendar.py`), e nenhum passou duas vezes pela recodificação:
 
-- 382 quadros (2,9 a 13,6 s e 19,0 a 21,0 s) copiados sem recodificar: bits iguais aos do v1, conferidos quadro a quadro;
-- 174 quadros (1,3 a 2,9 s, 16,5 a 19,0 s, dois quadros em 21,0 s e 22,9 a 24,7 s) não começam num quadro-chave, então
-  foram decodificados e recodificados uma vez com perda mínima: SSIM de 0,998 ou mais e PSNR de 52,9 dB ou mais.
+- 303 quadros são os do v2, tirados dos JPEG do render, não do vídeo: 0 a 1,3 s; 13,6 a 16,5 s (dois planos); 21,1 a
+  22,9 s (dois) e 24,7 a 28,6 s (dois). De 13,6 s em diante o v3 decodificado é idêntico ao v2;
+- 110 quadros são do v3, dois planos inteiros de corte a corte: 1,3 a 2,9 s e 9,9 a 12,0 s;
+- 270 quadros (2,9 a 9,8 s e 19,0 a 21,0 s) foram copiados do `v1-mudo.mp4` sem recodificar: bits iguais, conferidos
+  quadro a quadro;
+- 176 quadros (dois em 9,9 s, 12,0 a 13,6 s, 16,5 a 19,0 s, dois em 21,0 s e 22,9 a 24,7 s) não começam num
+  quadro-chave, então foram decodificados do v1 e recodificados uma vez com perda mínima: SSIM de 0,998 e PSNR de 51 dB
+  no pior quadro.
 
-Todas as emendas caem em corte ou dentro de trecho velho contínuo. Como esses planos não mudaram, qualquer defeito deles
-é o mesmo do v1. Os quadros novos estão em `data/cache/tmp-rodizio/quadros/v2/`, guardados até a conferência.
+Todas as emendas caem em corte ou dentro de trecho velho contínuo. Os quadros novos estão em
+`data/cache/tmp-rodizio/quadros/v3/`.
 
 ## Medidas
 
 | O que | Valor |
 | :--- | :--- |
 | Formato | 1080x1920, 30 fps, 859 quadros, 28,63 s, yuv420p, faixa limitada, bt709 (matriz, primárias e curva) |
-| Som | a trilha de áudio do `v2.mp4` é a do `v1.mp4`, e a do `v2-champion.mp4` é a do `v1-champion.mp4`: mesmo md5. −14,0 LUFS e pico −1,4 dBFS |
+| Som | o áudio do `v3.mp4` é o do `v1.mp4`, e o do `v3-champion.mp4` é o do `v1-champion.mp4`: mesmo md5. −14,0 LUFS e pico −1,4 dBFS |
 | Tempos | os 859 carimbos de tempo do vídeo são iguais aos do v1; cortes, legenda, selos, medidor e efeitos não mudaram |
-| Render do v2 | 16,2 min para 352 quadros (2,8 s por quadro); 49 foram refeitos depois que olhei os primeiros (a fatia e a bochecha do cliente) |
-| Render do v1, vídeo inteiro | 2,54 s por quadro (36,4 min) |
+| Render do v3 | 4,6 min para 110 quadros (2,5 s por quadro) |
+| Render do v2 | 16,2 min para 352 quadros (2,8 s por quadro); 49 foram refeitos depois que olhei os primeiros |
+| Render do v1, vídeo inteiro | 36,4 min (2,54 s por quadro) |
 
 A máquina estava ocupada por outras sessões (carga média de 13 a 30).
 
 ## Conferência
 
-- `conferir_movimento.py` nos 859 quadros, agora com a rotação da cabeça e do olhar por quadro e a folga da carne e da
-  ponta do espeto até os rostos. Ele mede a cena do código atual; nos planos copiados do v1 a atuação é a mesma.
-- Olhei os 303 quadros refeitos: rostos, mãos, carne e fatia em recortes no tamanho real. O quadro inteiro,
-  reduzido, de três em três.
+- `conferir_movimento.py` nos 859 quadros, com a rotação da cabeça e do olhar por quadro e a folga da carne e da ponta do
+  espeto até os rostos. Ele mede a cena do código atual; nos planos copiados do v1 a atuação é a mesma.
+- Olhei todos os quadros refeitos, no v2 (303) e no v3 (110): rostos, mãos e carne em recortes.
 
 ## O que ficou bom
 
@@ -79,12 +95,10 @@ A máquina estava ocupada por outras sessões (carga média de 13 a 30).
 | Gente real entre brinquedos | mesa, cadeira, prato, talher, carne, espeto, garrafa e pudim novos |
 | Cor do vídeo | corrigida (tabela acima) |
 
-## Trancos fora dos cinco pontos (medidos, não corrigidos)
+## Viradas rápidas que ficaram (medidas; leem como reação)
 
 | Tempo | O que acontece |
 | :--- | :--- |
-| **1,50 s** | a cabeça do garçom passa de perfil para quase de frente: 30° em um quadro e 13° no seguinte. É o mais visível, porque ele está grande no meio do quadro |
-| 10,40, 10,83, 11,27 e 11,73 s | na vista de cima, a cabeça do garçom vira uns 120° de um quadro para o outro, para uma mesa e para a outra; ele é pequeno ali |
 | 5,03 a 5,13 s e 4,27 a 4,33 s | o cliente vira rápido entre o garçom e o prato, até 20° por quadro |
 | 5,13 a 5,20 s e 4,13 a 4,20 s | o garçom vira rápido para o medidor e de volta, até 16° por quadro |
 | 12,20 s e 19,87 s | salto menor do olhar (28°) e da cabeça (10°) do cliente |
@@ -118,9 +132,9 @@ continua no quadro 0 com "que o garçom NUNCA…", em que ele está de perfil e 
 
 ## Opinião honesta
 
-Os cinco erros apontados saíram, com a sobra de 0,33 s no ponto 5. Retirei o "dá para publicar" do v1, porque a decisão é
-do dono e ainda há um tranco visível: o de 1,50 s, logo no gancho. Antes de publicar eu corrigiria esse (um plano de 47
-quadros, uns 2 a 3 minutos de render). Os outros defeitos da lista pedem pausa para achar ou mais trabalho de modelo.
+Os cinco erros da conferência e os dois trancos saíram, com a sobra de 0,33 s no ponto 5. Não conheço mais nenhum salto de
+animação; o que sobrou na lista acima pede pausa para achar ou mais trabalho de modelo. Se publica ou não, é decisão do
+dono.
 
 Duas ressalvas continuam:
 

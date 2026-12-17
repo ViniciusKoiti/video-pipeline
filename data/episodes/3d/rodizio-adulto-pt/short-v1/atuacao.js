@@ -103,7 +103,7 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
         eixo = deLista(chave(t, [[M.tNunca - 0.06, SERVE_EIXO.toArray()], [M.tNunca + 0.16, [-0.88, -0.28, 0.30]], [M.tNunca + 0.38, [-0.72, 0.48, 0.42]], [M.tNunca + 0.62, [0.05, 0.97, 0.2]]]));
         tr = { inclina: lerp(21, 2, k), torce: lerp(6, 4, k), pende: lerp(-6, 0, k) }; baixa = 0.085 * (1 - k);
       } else { pos = levar(); eixo = V(0.06, 0.97, 0.0).addScaledVector(frente, 0.10); tr = { inclina: 2, torce: -6, pende: 0 }; }
-      alvo = t < M.tNunca + 0.1 ? olhoCliente : olhoCliente.clone().lerp(cam, suave(entre(t, M.tPicanha1 - 0.1, M.tPicanha1 + 0.35)));
+      alvo = olhoCliente; // a partir do corte ele vira para a câmera (abaixo, depois de inclinar o tronco)
       expr = espia(t, [[0, "alegre"], [M.tNunca - 0.1, "alegre"], [M.tNunca + 0.25, "esperto"], [M.IN2, "esperto"]]);
       opc = { parte: 0.85, maxY: 70, tomba: 4 * k };
     } else if (t < M.IN3) { // f2: serve sem parar e se preocupa, olhando o medidor e o prato
@@ -115,7 +115,9 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
       expr = espia(t, [[M.IN2, "neutro"], [M.tNobre2 - 0.3, "neutro"], [M.tNobre2 + 0.1, "preocupado"], [M.IN3, "preocupado"]]);
     } else if (t < M.w1) { // f3: cruza o salão com o espeto barato
       pos = g.obj.position.clone().addScaledVector(esq, 0.30).addScaledVector(frente, 0.32).setY(1.14); eixo = V(0, 0.30, 0).addScaledVector(frente, 0.75).addScaledVector(esq, 0.55);
-      const i = t < M.SERVE[1] + 0.2 ? 0 : 1, lado = Math.sin((t - M.w0) * 7) > 0 ? 1 : -1; alvo = V([-0.72, 0.72][i], TOPO, 0.8 * lado); expr = EXP.alegre;
+      // olha para as mesas de um lado e do outro, no ritmo em que serve; 44° é quanto o alvo sai da frente dele
+      const giro = Math.atan2(frente.x, frente.z) - rad(44) * Math.sin((t - M.w0) * 7), cab = g.ponto("Head"); expr = EXP.alegre;
+      alvo = V(cab.x + 1.25 * Math.sin(giro), TOPO, cab.z + 1.25 * Math.cos(giro));
     } else if (t < M.IN5) { // f4: volta com a picanha quando já é tarde
       const desce = entre(t, M.tChega - 0.95, M.tChega - 0.24), vai = suave(entre(t, M.tChega + 0.45, M.tChega + 0.95));
       if (t < M.tChega - 0.2) { // chega com o espeto em pé e o inclina para o cliente; o corte seguinte já mostra servindo
@@ -142,6 +144,12 @@ export function criarAtuacao({ cliente, garcom, palco, M, DUR }) {
     if (vira > 0) { // com os dois alvos à mesma distância da cabeça já inclinada, a virada tem passo parelho
       const cab = g.ponto("Head", 0, 0.07, 0), longe = olhoCliente.distanceTo(cab);
       alvo = cam.clone().sub(cab).setLength(longe).add(cab).lerp(olhoCliente, vira);
+    }
+    if (t >= M.tPicanha1 - 0.08 && t < M.IN2) { // entra no plano já virando; em ângulo, porque o cliente ficou quase às costas dele
+      const cab = g.ponto("Head", 0, 0.07, 0), giro = Math.atan2(frente.x, frente.z), w = suave(entre(t, M.tPicanha1 - 0.21, M.tPicanha1 + 0.15));
+      const ang = (p) => { const v = p.clone().sub(cab), y = Math.atan2(v.x, v.z) - giro; return [Math.atan2(Math.sin(y), Math.cos(y)), Math.atan2(v.y, Math.hypot(v.x, v.z))]; };
+      const [yc, pc] = ang(olhoCliente), [yk, pk] = ang(cam), y = giro + lerp(lim(yc, -rad(82), rad(82)), yk, w), p = lerp(pc, pk, w);
+      alvo = cab.clone().add(V(Math.sin(y) * Math.cos(p), Math.sin(p), Math.cos(y) * Math.cos(p)).multiplyScalar(1.5)); opc.olho = cam;
     }
     const olhos = g.olhar(alvo, { ...opc, desvio: sacG(t) });
     eixo.normalize();

@@ -1,13 +1,16 @@
-"""Junta os planos refeitos do v2 com o vídeo mudo do v1. Uso, na raiz do worktree:
+"""Junta os planos refeitos (v2 e v3) com o vídeo mudo do v1. Uso, na raiz do worktree:
 
-  ~/projetos/auto-play/.venv/bin/python data/episodes/3d/rodizio-adulto-pt/short-v1/remendar.py v1 v2
+  ~/projetos/auto-play/.venv/bin/python data/episodes/3d/rodizio-adulto-pt/short-v1/remendar.py v1 v3
+
+Os quadros novos vêm de data/cache/tmp-rodizio/quadros/<novo>/ (no v3, os do v2 mais os dois planos do v3), e
+os velhos sempre do v1: nada passa duas vezes pela recodificação.
 
 O que dá para copiar sem recodificar (trecho que começa num quadro-chave do v1 e termina onde nenhum quadro
 de fora faz falta) entra com os mesmos bits. O resto dos planos velhos é decodificado do v1 e recodificado uma
 vez, com quantizador baixo, no mesmo arquivo dos planos novos. Sai saida/<novo>-mudo.mp4, com os 859 quadros e
 os mesmos tempos. O som entra depois, copiado do v1:
 
-  ffmpeg -i v2-mudo.mp4 -i v1.mp4 -map 0:v -map 1:a -c copy v2.mp4
+  ffmpeg -i v3-mudo.mp4 -i v1.mp4 -map 0:v -map 1:a -c copy v3.mp4
 """
 
 from __future__ import annotations
@@ -20,8 +23,9 @@ from render import FPS, SAIDA, TMP
 # (primeiro quadro, fim, origem), com o fim de fora. "copia" = bits do v1; "novo" = quadros do render;
 # "velho" = v1 decodificado
 PARTES = [
-    [(0, 40, "novo"), (40, 87, "velho")],
-    [(87, 408, "copia")],
+    [(0, 87, "novo")],
+    [(87, 296, "copia")],
+    [(296, 298, "velho"), (298, 361, "novo"), (361, 408, "velho")],
     [(408, 496, "novo"), (496, 569, "velho")],
     [(569, 630, "copia")],
     [(630, 632, "velho"), (632, 688, "novo"), (688, 740, "velho"), (740, 859, "novo")],
