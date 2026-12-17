@@ -1,5 +1,6 @@
 // Piloto (sem ADR): a onça com um felino já animado de biblioteca, no lugar do rig procedural do onca-na-choca.
-// Modelo: "Black Panther" by Google Data Arts Team, CC-BY 3.0 (https://poly.pizza/m/JcAlAQynld). Ele só traz um ciclo
+// NÃO PUBLICAR: o modelo "Black Panther" (Google Data Arts Team, "3 Dreams of Black") é CC BY-NC-SA 3.0, não comercial
+// (github.com/dataarts/3-dreams-of-black, deploy/files/models/LICENSE.txt). O "CC-BY 3.0" do Poly Pizza está errado. Ele só traz um ciclo
 // de corrida de 0,46 s feito com 12 formas (sem esqueleto); não existe clipe de andar. A pelagem de onça é pintada no
 // shader (dourado, ventre claro e rosetas por ruído celular no espaço do modelo). A passada segue a distância: a pata
 // no chão recua ~290 unidades/s no modelo (medido nos vértices), ou seja, 2,9 m/s na escala de 2 m de corpo.
@@ -92,7 +93,7 @@ async function iniciar() {
 
   window.total = Math.round(DUR * FPS);
   window.eventos = [];
-  window.info = { modelo: "Black Panther (Google Data Arts Team, CC-BY 3.0)", v_ms: V, ciclo_s: CICLO, passada_m: +(V * CICLO).toFixed(3) };
+  window.info = { modelo: "Black Panther (Google Data Arts Team, CC BY-NC-SA 3.0, não comercial)", v_ms: V, ciclo_s: CICLO, passada_m: +(V * CICLO).toFixed(3) };
   window.renderFrame = (f) => {
     const t = f / FPS;
     const [x, z] = pos(t);

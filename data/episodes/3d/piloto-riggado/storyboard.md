@@ -24,5 +24,5 @@ na mesma escala de altura, mesma marca e mesma câmera: é a base da comparaçã
 ## Plano 2: `onca-v1/` (2,5 s, 9:16, sem som)
 
 A onça corre da esquerda para a direita numa clareira (capim seco, árvores e pedras Kenney), câmera baixa ao lado,
-acompanhando e aproximando. Modelo "Black Panther" (Google Data Arts Team, CC-BY 3.0), pintado de onça no shader.
+acompanhando e aproximando. Modelo "Black Panther" (Google Data Arts Team, CC BY-NC-SA 3.0: só teste interno, não pode ir para o canal), pintado de onça no shader.
 O modelo só tem corrida: não há plano de andar.

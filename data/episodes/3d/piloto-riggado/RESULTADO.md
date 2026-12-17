@@ -26,7 +26,9 @@ Referências: teste-3d 1,05 s (cena simples), vila dos pães 0,79 s, pagar à vi
 
 ## O que funcionou
 
-- **Licenças:** `mpfb.glb` CC0 (README do TalkingHead), UAL Standard CC0 (zip, itch e site), pantera CC-BY 3.0.
+- **Licenças:** `mpfb.glb` CC0 (README do TalkingHead), UAL Standard CC0 (zip, itch e site), e a pantera **não**: o Poly Pizza
+  a rotula como CC-BY 3.0, mas a licença do autor é CC BY-NC-SA 3.0 (github.com/dataarts/3-dreams-of-black,
+  `deploy/files/models/LICENSE.txt`). O vídeo da onça é só teste interno e não pode ir para o canal (correção de 2026-12-17).
   Tudo baixado sem login (o itch dá o zip grátis com um POST anônimo). Registro em `FONTES.md`.
 - **O que o mpfb traz:** esqueleto com nomes Mixamo sem prefixo (67 ossos, inclusive mandíbula, olhos e rabo de
   cavalo), 52 formas ARKit e 14 visemas Oculus (`viseme_PP`…`viseme_U`; não há `viseme_sil`, que é o neutro). As formas
