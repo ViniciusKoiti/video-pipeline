@@ -218,7 +218,9 @@ Use `vp --help` e `vp <comando> --help` para flags completas. Fluxo principal:
 
 - **Preparação e checagem:** `vp sources`, `vp excerpts`, `vp briefs`, `vp check`, `vp checagem`, `vp numeros`,
   `vp status`, `vp bench`.
-- **Ativos e mídia:** `vp assets`, `vp music`, `vp voice`, `vp render`, `vp audio`, `vp short`.
+- **Ativos e mídia:** `vp assets`, `vp music`, `vp voice`, `vp render`, `vp audio`, `vp short`, `vp kit` (o clipe
+  do kit como B-roll de um longo, ADR 070: a direção de arte vai em `kit/direcao.py` e o `vp kit montar` faz o
+  resto; não copie script de outro episódio).
 - **Governança e publicação:** `vp approve`, `vp reject`, `vp reopen`, `vp export` (hoje só `livros`), `vp metricas`,
   `vp traducao`, `vp medicao`, `vp postiz`, `vp usage`.
 - `new`, `script`, `scenes`, `gallery` e `subs` ainda respondem "não implementado".

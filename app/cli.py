@@ -22,6 +22,7 @@ from app.commands import (
     conferences,
     decisions,
     export,
+    kit,
     metricas,
     music,
     numeros,
@@ -124,6 +125,7 @@ HANDLERS: dict[str, Handler] = {
     "audio": audio.run,
     "briefs": briefs.run,
     "export": export.run,
+    "kit": kit.run,
     "metricas": metricas.run,
     "music": music.run,
     "postiz": postiz.run,
@@ -156,6 +158,7 @@ def build_parser() -> argparse.ArgumentParser:
     audio.add_arguments(subparsers.add_parser("audio", help="conferência de áudio com o earshot (ADR 035)"))
     briefs.add_arguments(subparsers.add_parser("briefs", help="resumo do radar e perfil do nicho (ADR 047)"))
     export.add_arguments(subparsers.add_parser("export", help="o que sai do episódio para publicar (#18)"))
+    kit.add_arguments(subparsers.add_parser("kit", help="clipe do kit como B-roll de um longo (ADR 070)"))
     metricas.add_arguments(subparsers.add_parser("metricas", help="métricas aos 7 e 28 dias (§12)"))
     music.add_arguments(subparsers.add_parser("music", help="catálogo de música de fundo (ADR 030)"))
     short.add_arguments(subparsers.add_parser("short", help="Short de tecnologia por JSON do kit (RF7)"))

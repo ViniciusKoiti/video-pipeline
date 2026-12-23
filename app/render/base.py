@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Protocol
+from typing import Any, Protocol, runtime_checkable
 
 from app.pipeline.schemas import EpisodeManifest, VideoSpec
 from app.providers.base import ProviderInfo
@@ -27,3 +27,12 @@ class RenderEngine(Protocol):
     def render(
         self, episode: EpisodeManifest, episode_dir: Path, out: Path, *, preview: bool = False
     ) -> RenderResult: ...
+
+
+@runtime_checkable
+class ScenePropsEngine(Protocol):
+    """Motor que monta por quadros e sabe dizer, sem renderizar, o que cada cena leva (ADR 070)."""
+
+    def scene_props(
+        self, episode: EpisodeManifest, episode_dir: Path, *, preview: bool
+    ) -> list[dict[str, Any]]: ...
