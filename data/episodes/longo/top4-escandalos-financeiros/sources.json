@@ -1,0 +1,203 @@
+{
+  "episode_id": "top4-escandalos-financeiros",
+  "sources": [
+    {
+      "id": "source-01",
+      "title": "CNN Brasil, Americanas acha rombo de R$ 20 bilhões e presidente da empresa renuncia (11/01/2023)",
+      "url": "https://www.cnnbrasil.com.br/economia/macroeconomia/fato-relevante-americanas-11-jan-23/",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:16:14-03:00",
+      "local_path": "sources/source-01.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-02",
+      "title": "InfoMoney, Americanas: Rial e novo CFO renunciam após inconsistências contábeis de R$ 20 bilhões (11/01/2023)",
+      "url": "https://www.infomoney.com.br/mercados/americanas-amer3-rial-e-novo-cfo-renunciam-apos-inconsistencias-contabeis-de-r-20-bilhoes/",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:16:17-03:00",
+      "local_path": "sources/source-02.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-03",
+      "title": "Mercado & Consumo, Americanas detecta inconsistências contábeis estimadas em R$ 20 bilhões (11/01/2023)",
+      "url": "https://mercadoeconsumo.com.br/11/01/2023/noticias-varejo/americanas-detecta-inconsistencias-contaveis-estimadas-em-r-20-bilhoes/",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:16:21-03:00",
+      "local_path": "sources/source-03.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-04",
+      "title": "Polícia Federal (gov.br), PF deflagra operação para elucidar fraudes contábeis da empresa Americanas (06/2024)",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2024/06/pf-deflagra-operacao-para-elucidar-fraudes-contabeis-da-empresa-americanas",
+      "kind": "primary",
+      "retrieved_at": "2026-12-22T00:16:34-03:00",
+      "local_path": "sources/source-04.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-05",
+      "title": "Bora Investir (B3), Americanas: lista de credores tem quase 8 mil nomes e dívida de R$ 41,235 bilhões (25/01/2023)",
+      "url": "https://borainvestir.b3.com.br/noticias/empresas/americanas-lista-de-credores-tem-quase-8-mil-nomes-e-divida-de-r-41235-bilhoes/",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:16:42-03:00",
+      "local_path": "sources/source-05.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-06",
+      "title": "Forbes Brasil, Americanas tem dívida de R$ 41,2 bilhões com 7.720 credores (01/2023)",
+      "url": "https://forbes.com.br/forbes-money/2023/01/americanas-tem-divida-de-r-412-bilhoes-em-dividas-com-7-720-credores/",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:16:44-03:00",
+      "local_path": "sources/source-06.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-07",
+      "title": "FGC, release de 17/01/2026: início do pagamento da garantia aos credores do Master, Master de Investimentos e Letsbank",
+      "url": "https://fgc.org.br/documents/55449/55491/17_01_2026+FGC+d%C3%A1+in%C3%ADcio+ao+pagamento+da+garantia+aos+credores+dos+Bancos+Master,+Master+de+Investimentos+e+Letsbank.pdf/1bd4ea2e-95e8-4f4f-265d-22d6e87adb03",
+      "kind": "primary",
+      "retrieved_at": "2026-12-22T00:16:49-03:00",
+      "local_path": "sources/source-07.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-08",
+      "title": "FGC, release de 05/03/2026: antecipação de contribuições (Will Bank)",
+      "url": "https://www.fgc.org.br/documents/55449/55491/05_03_2026+FGC+Release+Antecipa%C3%A7%C3%A3o+de+contribui%C3%A7%C3%B5es.pdf/a9efa391-3aff-0de6-9d9a-7d8aa6f363af",
+      "kind": "primary",
+      "retrieved_at": "2026-12-22T00:16:53-03:00",
+      "local_path": "sources/source-08.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-09",
+      "title": "CNN Brasil, Banco Master tinha R$ 4 milhões em caixa antes da liquidação, diz BC",
+      "url": "https://www.cnnbrasil.com.br/politica/banco-master-tinha-r-4-milhoes-em-caixa-antes-da-liquidacao-diz-bc/",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:17:40-03:00",
+      "local_path": "sources/source-09.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-10",
+      "title": "Jornal do Brasil, Rombo no Banco PanAmericano chega a R$ 4,3 bilhões (16/02/2011)",
+      "url": "https://www.jb.com.br/economia/noticias/2011/02/16/rombo-no-banco-panamericano-chega-a-r-43-bilhoes.html",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:17:44-03:00",
+      "local_path": "sources/source-10.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-11",
+      "title": "Migalhas, Ex-diretores do banco Panamericano são condenados na Lei do Colarinho Branco (2018)",
+      "url": "https://www.migalhas.com.br/quentes/274180/ex-diretores-do-banco-panamericano-sao-condenados-na-lei-do-colarinho-branco",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:17:46-03:00",
+      "local_path": "sources/source-11.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-12",
+      "title": "Gazeta do Povo, Aporte entrou para evitar intervenção no Panamericano, diz FGC (2010)",
+      "url": "https://www.gazetadopovo.com.br/economia/aporte-entrou-para-evitar-intervencao-no-panamericano-diz-fgc-09lukuyxhjlpyy6ioxvtj5y6m",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:17:50-03:00",
+      "local_path": "sources/source-12.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-13",
+      "title": "Gazeta do Povo, Ajuda ao Panamericano ameaça império de Silvio Santos (2010)",
+      "url": "https://www.gazetadopovo.com.br/economia/ajuda-ao-panamericano-ameaca-imperio-de-silvio-santos-0d2acjnxahb0cipifgjqfezpq/",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:17:54-03:00",
+      "local_path": "sources/source-13.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-14",
+      "title": "Band, Silvio Santos quase faliu após fraude bilionária no Banco PanAmericano (19/08/2024)",
+      "url": "https://www.band.com.br/noticias/silvio-santos-quase-faliu-apos-fraude-bilionaria-no-banco-panamericano-relembre-202408191641",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:17:57-03:00",
+      "local_path": "sources/source-14.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-15",
+      "title": "Mercado & Consumo, 123milhas entra com pedido de recuperação judicial (29/08/2023)",
+      "url": "https://mercadoeconsumo.com.br/29/08/2023/noticias/123milhas-entra-com-pedido-de-recuperacao-judicial-apos-problemas-em-pacotes-de-viagem/",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:18:01-03:00",
+      "local_path": "sources/source-15.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-16",
+      "title": "InfoMoney, 123milhas: Justiça identifica ao menos 700 mil credores (2023)",
+      "url": "https://www.infomoney.com.br/?p=2231248",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:18:05-03:00",
+      "local_path": "sources/source-16.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-17",
+      "title": "TJMG, Justiça define próximas etapas da recuperação judicial do grupo 123 Milhas",
+      "url": "https://www.tjmg.jus.br/portal-tjmg/noticias/justica-define-proximas-etapas-da-recuperacao-judicial-do-grupo-123-milhas-8ACC80D099739DD0019977948BA078BE-00.htm",
+      "kind": "primary",
+      "retrieved_at": "2026-12-22T00:18:08-03:00",
+      "local_path": "sources/source-17.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    },
+    {
+      "id": "source-18",
+      "title": "Suno, 123milhas: dívida de cerca de R$ 2,3 bilhões (2023)",
+      "url": "https://www.suno.com.br/noticias/?p=448847",
+      "kind": "newspaper",
+      "retrieved_at": "2026-12-22T00:18:13-03:00",
+      "local_path": "sources/source-18.txt",
+      "notes": "",
+      "interested": false,
+      "authors": []
+    }
+  ]
+}
