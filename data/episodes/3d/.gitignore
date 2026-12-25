@@ -19,3 +19,6 @@ vendor/
 out/
 node_modules/
 .venv/
+# cópias de versões antigas: ficam só no disco
+pipoca-isca-pt/short-v1/v1-fonte/
+reduflacao-pt/teste-v1/

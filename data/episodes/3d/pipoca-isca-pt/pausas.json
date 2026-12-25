@@ -1,0 +1,50 @@
+{
+  "velocidade": 1.15,
+  "pausa_ms": 130,
+  "abertura_ms": 120,
+  "depois_ms": {
+    "1": 420,
+    "2": 180,
+    "3": 200,
+    "4": 240,
+    "5": 180,
+    "6": 60
+  },
+  "comecos": [
+    {
+      "fala": 1,
+      "palavra": "vinte",
+      "ms": 1540
+    },
+    {
+      "fala": 1,
+      "palavra": "Gigante,",
+      "ms": 3440
+    },
+    {
+      "fala": 1,
+      "palavra": "trinta",
+      "ms": 4560
+    },
+    {
+      "fala": 1,
+      "palavra": "oito.",
+      "ms": 5200
+    },
+    {
+      "fala": 1,
+      "palavra": "Qual",
+      "ms": 6060
+    },
+    {
+      "fala": 1,
+      "palavra": "você",
+      "ms": 6330
+    },
+    {
+      "fala": 1,
+      "palavra": "leva?",
+      "ms": 6600
+    }
+  ]
+}
