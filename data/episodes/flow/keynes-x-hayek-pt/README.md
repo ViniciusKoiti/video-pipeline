@@ -51,19 +51,38 @@ cp prod/$n.mp4 $O/keynes-hayek-musical-cheio.mp4; cp ../textos-publicacao.md $O/
 | `brainstorming-versus-economistas.md` | ideias da série, com o que a conferência cortou; há trechos marcados "de memória" |
 | `roteiro-v2.md` | roteiro aprovado |
 | `prod/plano.md` | plano de imagem na grade da música |
-| `prod/motor_v3.py`, `prod/cenas_v3.py` | motor de montagem e as 19 cenas |
+| `prod/motor.py`, `prod/cenas.py` | motor de montagem e as 19 cenas: **geraram o vídeo entregue** |
+| `prod/motor_v3.py`, `prod/cenas_v3.py` | cópia da terceira montagem de **teste**, anterior ao vídeo entregue |
 | `prod/textos-youtube.md` | título, descrição e fontes |
 
-`motor_v3.py` e `cenas_v3.py` são a cópia da terceira montagem de teste. O vídeo entregue saiu de uma revisão posterior
-dos dois, que não está aqui.
+O par do vídeo entregue é `cenas.py` + `motor.py`, com `clipes.json`. O par `_v3` foi só teste e lê `clipes_v3.json`.
 
 Rodar dentro de `primeira-versao/`, com os desenhos em `prod/img/`, `prod/cheio/` ou `flow/` e os quadros dos clipes em
-`prod/clip/<letra>/`: `python prod/cenas_v3.py folha saida.jpg 1 5 10` ou `python prod/cenas_v3.py bloco saida.mp4 0 840`
-(só imagem). `S`, `PRE` e `CRF` vêm do ambiente.
+`prod/clip/<letra>/`: `python prod/cenas.py folha saida.jpg 1 5 10` ou `python prod/cenas.py bloco saida.mp4 0 840`
+(só imagem; o som foi juntado depois, no ffmpeg). O vídeo entregue usou `S=1.5 PRE=medium CRF=16`. `S`, `PRE` e `CRF` vêm do ambiente.
 
-As cenas leem três arquivos que o `.gitignore` da pasta deixa de fora; recriar com este conteúdo.
+As cenas leem arquivos JSON que o `.gitignore` da pasta deixa de fora; recriar com este conteúdo.
 
-`prod/clipes_v3.json` (cena: pasta do clipe, segundo do clipe, segundo do vídeo, velocidade):
+`prod/clipes.json`, do vídeo entregue (cena: pasta do clipe, segundo do clipe, segundo do vídeo, velocidade):
+
+```json
+{
+  "moeda": ["P", 0.1, 2.5, 1.08],
+  "chute": ["B", 1.085, 4.76, 1.0],
+  "torneira": ["D", 0.0, 8.75, 0.95],
+  "estouro": ["E", 0.1, 12.5, 1.15],
+  "cacos": ["S", 0.0, 13.75, 1.15],
+  "regador": ["G", 0.72, 20.0, 1.15],
+  "tronco": ["H", 0.36, 22.5, 1.5],
+  "cipo": ["T", 1.15, 23.75, 0.88],
+  "gelo": ["J", 0.9, 18.75, 1.5],
+  "largo": ["Q", 1.3, 0.0, 1.0],
+  "final_k": ["R", 0.2, 25.0, 1.08],
+  "final_h": ["M", 0.2, 25.0, 1.08]
+}
+```
+
+`prod/clipes_v3.json`, do teste (mesmo formato):
 
 ```json
 {
@@ -82,7 +101,7 @@ As cenas leem três arquivos que o `.gitignore` da pasta deixa de fora; recriar 
 }
 ```
 
-`prod/nomes.json` (cena: desenho; é o da revisão posterior):
+`prod/nomes.json` (cena: desenho; é o do vídeo entregue, o do teste não foi guardado):
 
 ```json
 {
@@ -128,7 +147,7 @@ As cenas leem três arquivos que o `.gitignore` da pasta deixa de fora; recriar 
 }
 ```
 
-`prod/pontos.json` (pontos da imagem, de 0 a 1):
+`prod/pontos.json` (pontos da imagem, de 0 a 1; os dois pares leem):
 
 ```json
 {
