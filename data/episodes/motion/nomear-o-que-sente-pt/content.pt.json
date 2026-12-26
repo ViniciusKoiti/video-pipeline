@@ -1,0 +1,1913 @@
+{
+  "version": 2,
+  "format": "vertical",
+  "fps": 30,
+  "style": "flat-2d",
+  "safeArea": "vertical",
+  "assets": {},
+  "scenes": [
+    {
+      "id": "gancho",
+      "type": "cast",
+      "durationSec": 6.13,
+      "floorY": 0.86,
+      "camera": {
+        "horizon": 0.5
+      },
+      "floor": {
+        "fill": "#b98c66",
+        "guides": 0
+      },
+      "props": [
+        {
+          "id": "parede",
+          "kind": "bedroom-wall",
+          "x": 0.5,
+          "z": 1.4,
+          "height": 2.0
+        },
+        {
+          "id": "luz",
+          "kind": "bedroom-light",
+          "x": 0.3,
+          "z": 1.395,
+          "height": 1.6
+        },
+        {
+          "id": "janela",
+          "kind": "bedroom-window",
+          "x": 0.74,
+          "z": 1.39,
+          "height": 1.6
+        },
+        {
+          "id": "luminaria",
+          "kind": "bedroom-lamp",
+          "x": 0.26,
+          "z": 1.38,
+          "height": 1.9
+        },
+        {
+          "id": "planta",
+          "kind": "bedroom-plant",
+          "x": 0.93,
+          "z": 1.36,
+          "height": 0.5
+        },
+        {
+          "id": "cama",
+          "kind": "bedroom-bed",
+          "x": 0.42,
+          "z": 1.3,
+          "height": 0.455
+        },
+        {
+          "id": "tapete",
+          "kind": "bedroom-rug",
+          "x": 0.5,
+          "z": 1.12,
+          "height": 0.166
+        },
+        {
+          "id": "sombra-cama",
+          "kind": "soft-shadow",
+          "x": 0.42,
+          "z": 1.301,
+          "height": 0.229
+        },
+        {
+          "id": "sombra-planta",
+          "kind": "soft-shadow",
+          "x": 0.93,
+          "z": 1.361,
+          "height": 0.063
+        },
+        {
+          "id": "sombra-pes",
+          "kind": "soft-shadow",
+          "x": 0.5,
+          "z": 1.3,
+          "height": 0.041
+        },
+        {
+          "id": "nevoa-longe",
+          "kind": "fog-far",
+          "x": 0.36,
+          "z": 1.37,
+          "height": 0.807,
+          "sway": {
+            "x": 0.02,
+            "y": 0,
+            "periodSec": 14,
+            "phase": 0.0
+          }
+        },
+        {
+          "id": "sombra-nevoa-parede",
+          "kind": "soft-shadow",
+          "x": 0.41,
+          "z": 1.393,
+          "height": 0.098,
+          "lift": 0.434,
+          "sway": {
+            "x": 0.25,
+            "y": 0,
+            "periodSec": 9,
+            "phase": 0.2
+          }
+        },
+        {
+          "id": "sombra-nevoa-tapete",
+          "kind": "soft-shadow",
+          "x": 0.47,
+          "z": 1.119,
+          "height": 0.087,
+          "lift": 0.075
+        },
+        {
+          "id": "nevoa",
+          "kind": "fog",
+          "x": 0.5,
+          "z": 1.31,
+          "height": 0.657,
+          "sway": {
+            "x": 0.035,
+            "y": 0.012,
+            "periodSec": 9,
+            "phase": 0.2
+          }
+        },
+        {
+          "id": "nevoa-ombro",
+          "kind": "fog-small",
+          "x": 0.415,
+          "z": 1.28,
+          "height": 0.42,
+          "layer": 2,
+          "sway": {
+            "x": 0.05,
+            "y": 0.012,
+            "periodSec": 7,
+            "phase": 0.6
+          }
+        },
+        {
+          "id": "nevoa-fio",
+          "kind": "fog-wisp",
+          "x": 0.5,
+          "z": 1.27,
+          "height": 0.376,
+          "layer": 2,
+          "sway": {
+            "x": 0.09,
+            "y": 0.012,
+            "periodSec": 6,
+            "phase": 0.4
+          }
+        },
+        {
+          "id": "nevoa-veu",
+          "kind": "fog-veil",
+          "x": 0.5,
+          "z": 1.27,
+          "height": 0.595,
+          "layer": 2,
+          "sway": {
+            "x": 0.6,
+            "y": 0.01,
+            "periodSec": 39.9,
+            "phase": 0.25
+          }
+        },
+        {
+          "id": "nevoa-sombra",
+          "kind": "fog-shade",
+          "x": 0.5,
+          "z": 1.27,
+          "height": 0.414,
+          "lift": 0.153,
+          "layer": 2,
+          "sway": {
+            "x": 0.86,
+            "periodSec": 39.9,
+            "phase": 0.25
+          }
+        },
+        {
+          "id": "nevoa-perto-esq",
+          "kind": "fog-near",
+          "x": -0.02,
+          "z": 1.1,
+          "height": 0.509,
+          "lift": 0.019,
+          "layer": 2,
+          "sway": {
+            "x": 0.08,
+            "y": 0.02,
+            "periodSec": 5,
+            "phase": 0.0
+          }
+        },
+        {
+          "id": "nevoa-perto-dir",
+          "kind": "fog-near",
+          "x": 1.1,
+          "z": 1.05,
+          "height": 0.506,
+          "lift": 0.031,
+          "layer": 2,
+          "sway": {
+            "x": 0.07,
+            "y": 0.02,
+            "periodSec": 5.5,
+            "phase": 0.5
+          }
+        }
+      ],
+      "actions": [
+        {
+          "actor": "ana",
+          "type": "sit",
+          "target": "cama",
+          "atSec": 0,
+          "durationSec": 0
+        }
+      ],
+      "light": {
+        "tint": "#f0b26a",
+        "strength": 0.26,
+        "dim": 0.0,
+        "shadow": 0.45,
+        "direction": 0.6,
+        "form": 0.42,
+        "cues": [
+          {
+            "atSec": 3.9,
+            "durationSec": 1.2,
+            "tint": "#8aa2c6",
+            "strength": 0.45,
+            "dim": 0.2
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "ana",
+          "character": "ana",
+          "x": 0.5,
+          "z": 1.3,
+          "size": 0.68,
+          "extras": [],
+          "line": "soft",
+          "gestures": [
+            {
+              "atSec": 0.27,
+              "gesture": "phone"
+            },
+            {
+              "atSec": 0.77,
+              "gesture": "phoneBuzz"
+            },
+            {
+              "atSec": 1.7,
+              "gesture": "phone"
+            },
+            {
+              "atSec": 4.55,
+              "gesture": "rest"
+            }
+          ],
+          "expressions": [
+            {
+              "atSec": 0.0,
+              "expression": "neutral"
+            },
+            {
+              "atSec": 3.9,
+              "expression": "sad"
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "travelSec": 0,
+          "z": 0.0,
+          "x": 0.0
+        },
+        {
+          "atSec": 6.08,
+          "travelSec": 6.08,
+          "z": 0.3,
+          "x": 0.0
+        }
+      ],
+      "framings": [
+        {
+          "atSec": 0,
+          "x": 0.5,
+          "y": 0.6,
+          "width": 0.86
+        },
+        {
+          "atSec": 2.09,
+          "on": "ana",
+          "part": 0.42,
+          "width": 0.56
+        },
+        {
+          "atSec": 4.17,
+          "on": "ana",
+          "part": 0.37,
+          "width": 0.4
+        }
+      ]
+    },
+    {
+      "id": "interocepcao",
+      "type": "cast",
+      "durationSec": 8.33,
+      "floorY": 0.86,
+      "camera": {
+        "horizon": 0.5
+      },
+      "floor": {
+        "fill": "#b98c66",
+        "guides": 0
+      },
+      "props": [
+        {
+          "id": "parede",
+          "kind": "bedroom-wall",
+          "x": 0.5,
+          "z": 1.4,
+          "height": 2.0
+        },
+        {
+          "id": "luz",
+          "kind": "bedroom-light",
+          "x": 0.3,
+          "z": 1.395,
+          "height": 1.6
+        },
+        {
+          "id": "janela",
+          "kind": "bedroom-window",
+          "x": 0.74,
+          "z": 1.39,
+          "height": 1.6
+        },
+        {
+          "id": "luminaria",
+          "kind": "bedroom-lamp",
+          "x": 0.26,
+          "z": 1.38,
+          "height": 1.9
+        },
+        {
+          "id": "planta",
+          "kind": "bedroom-plant",
+          "x": 0.93,
+          "z": 1.36,
+          "height": 0.5
+        },
+        {
+          "id": "cama",
+          "kind": "bedroom-bed",
+          "x": 0.42,
+          "z": 1.3,
+          "height": 0.455
+        },
+        {
+          "id": "tapete",
+          "kind": "bedroom-rug",
+          "x": 0.5,
+          "z": 1.12,
+          "height": 0.166
+        },
+        {
+          "id": "sombra-cama",
+          "kind": "soft-shadow",
+          "x": 0.42,
+          "z": 1.301,
+          "height": 0.229
+        },
+        {
+          "id": "sombra-planta",
+          "kind": "soft-shadow",
+          "x": 0.93,
+          "z": 1.361,
+          "height": 0.063
+        },
+        {
+          "id": "sombra-pes",
+          "kind": "soft-shadow",
+          "x": 0.5,
+          "z": 1.3,
+          "height": 0.041
+        },
+        {
+          "id": "nevoa-longe",
+          "kind": "fog-far",
+          "x": 0.36,
+          "z": 1.37,
+          "height": 0.71,
+          "lift": 0.067,
+          "sway": {
+            "x": 0.02,
+            "y": 0,
+            "periodSec": 14,
+            "phase": 0.0
+          }
+        },
+        {
+          "id": "aperto",
+          "kind": "fog",
+          "x": 0.5,
+          "z": 1.28,
+          "height": 0.356,
+          "lift": 0.012,
+          "layer": 2,
+          "sway": {
+            "x": 0.03,
+            "y": 0.03,
+            "periodSec": 3.2,
+            "phase": 0.0
+          }
+        },
+        {
+          "id": "peso-esq",
+          "kind": "fog-small",
+          "x": 0.452,
+          "z": 1.275,
+          "height": 0.272,
+          "lift": 0.159,
+          "layer": 2,
+          "sway": {
+            "x": 0.04,
+            "y": 0.012,
+            "periodSec": 5,
+            "phase": 0.3
+          }
+        },
+        {
+          "id": "peso-dir",
+          "kind": "fog-small",
+          "x": 0.548,
+          "z": 1.275,
+          "height": 0.272,
+          "lift": 0.159,
+          "layer": 2,
+          "sway": {
+            "x": 0.04,
+            "y": 0.012,
+            "periodSec": 5,
+            "phase": 0.8
+          }
+        }
+      ],
+      "actions": [
+        {
+          "actor": "ana",
+          "type": "sit",
+          "target": "cama",
+          "atSec": 0,
+          "durationSec": 0
+        }
+      ],
+      "transition": {
+        "type": "dissolve"
+      },
+      "light": {
+        "tint": "#8aa2c6",
+        "strength": 0.411,
+        "dim": 0.165,
+        "shadow": 0.45,
+        "direction": 0.6,
+        "form": 0.42,
+        "cues": [
+          {
+            "atSec": 6.59,
+            "durationSec": 1.6,
+            "tint": "#8aa2c6",
+            "strength": 0.359,
+            "dim": 0.118
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "ana",
+          "character": "ana",
+          "x": 0.5,
+          "z": 1.3,
+          "size": 0.68,
+          "extras": [],
+          "line": "soft",
+          "gestures": [
+            {
+              "atSec": 1.96,
+              "gesture": "cross"
+            }
+          ],
+          "expressions": [
+            {
+              "atSec": 0.0,
+              "expression": "sad"
+            },
+            {
+              "atSec": 1.96,
+              "expression": "worried"
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "travelSec": 0,
+          "z": 0.26,
+          "x": 0.0
+        },
+        {
+          "atSec": 8.28,
+          "travelSec": 8.28,
+          "z": 0.34,
+          "x": 0.0
+        }
+      ],
+      "framings": [
+        {
+          "atSec": 0,
+          "on": "ana",
+          "part": 0.42,
+          "width": 0.58
+        },
+        {
+          "atSec": 4.17,
+          "on": "ana",
+          "part": 0.4,
+          "width": 0.44,
+          "travelSec": 3.5
+        }
+      ]
+    },
+    {
+      "id": "rotulacao",
+      "type": "cast",
+      "durationSec": 5.8,
+      "floorY": 0.86,
+      "camera": {
+        "horizon": 0.5
+      },
+      "floor": {
+        "fill": "#b98c66",
+        "guides": 0
+      },
+      "props": [
+        {
+          "id": "parede",
+          "kind": "bedroom-wall",
+          "x": 0.5,
+          "z": 1.4,
+          "height": 2.0
+        },
+        {
+          "id": "luz",
+          "kind": "bedroom-light",
+          "x": 0.3,
+          "z": 1.395,
+          "height": 1.6
+        },
+        {
+          "id": "janela",
+          "kind": "bedroom-window",
+          "x": 0.74,
+          "z": 1.39,
+          "height": 1.6
+        },
+        {
+          "id": "luminaria",
+          "kind": "bedroom-lamp",
+          "x": 0.26,
+          "z": 1.38,
+          "height": 1.9
+        },
+        {
+          "id": "planta",
+          "kind": "bedroom-plant",
+          "x": 0.93,
+          "z": 1.36,
+          "height": 0.5
+        },
+        {
+          "id": "cama",
+          "kind": "bedroom-bed",
+          "x": 0.42,
+          "z": 1.3,
+          "height": 0.455
+        },
+        {
+          "id": "tapete",
+          "kind": "bedroom-rug",
+          "x": 0.5,
+          "z": 1.12,
+          "height": 0.166
+        },
+        {
+          "id": "sombra-cama",
+          "kind": "soft-shadow",
+          "x": 0.42,
+          "z": 1.301,
+          "height": 0.229
+        },
+        {
+          "id": "sombra-planta",
+          "kind": "soft-shadow",
+          "x": 0.93,
+          "z": 1.361,
+          "height": 0.063
+        },
+        {
+          "id": "sombra-pes",
+          "kind": "soft-shadow",
+          "x": 0.5,
+          "z": 1.3,
+          "height": 0.041
+        },
+        {
+          "id": "nevoa-longe",
+          "kind": "fog-far",
+          "x": 0.36,
+          "z": 1.37,
+          "height": 0.581,
+          "lift": 0.157,
+          "sway": {
+            "x": 0.02,
+            "y": 0,
+            "periodSec": 14,
+            "phase": 0.0
+          }
+        },
+        {
+          "id": "aperto",
+          "kind": "fog",
+          "x": 0.34,
+          "z": 1.28,
+          "height": 0.356,
+          "lift": 0.186,
+          "layer": 2,
+          "sway": {
+            "x": 0.03,
+            "y": 0.012,
+            "periodSec": 6,
+            "phase": 0.1
+          }
+        },
+        {
+          "id": "nevoa-fio",
+          "kind": "fog-wisp",
+          "x": 0.5,
+          "z": 1.27,
+          "height": 0.353,
+          "lift": 0.004,
+          "layer": 2,
+          "sway": {
+            "x": 0.08,
+            "y": 0.012,
+            "periodSec": 6,
+            "phase": 0.4
+          }
+        }
+      ],
+      "actions": [
+        {
+          "actor": "ana",
+          "type": "sit",
+          "target": "cama",
+          "atSec": 0,
+          "durationSec": 0
+        }
+      ],
+      "transition": {
+        "type": "dissolve"
+      },
+      "light": {
+        "tint": "#8aa2c6",
+        "strength": 0.359,
+        "dim": 0.118,
+        "shadow": 0.45,
+        "direction": 0.6,
+        "form": 0.42,
+        "cues": [
+          {
+            "atSec": 4.2,
+            "durationSec": 1.6,
+            "tint": "#8aa2c6",
+            "strength": 0.308,
+            "dim": 0.071
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "ana",
+          "character": "ana",
+          "x": 0.5,
+          "z": 1.3,
+          "size": 0.68,
+          "extras": [],
+          "line": "soft",
+          "gestures": [
+            {
+              "atSec": 2.17,
+              "gesture": "open"
+            },
+            {
+              "atSec": 3.83,
+              "gesture": "rest"
+            }
+          ],
+          "expressions": [
+            {
+              "atSec": 0.0,
+              "expression": "furrow"
+            },
+            {
+              "atSec": 3.04,
+              "expression": "sad"
+            }
+          ],
+          "looks": [
+            {
+              "atSec": 0.46,
+              "look": "left"
+            },
+            {
+              "atSec": 1.82,
+              "look": "front"
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "travelSec": 0,
+          "z": 0.3,
+          "x": 0.0
+        },
+        {
+          "atSec": 5.75,
+          "travelSec": 5.75,
+          "z": 0.26,
+          "x": -0.04
+        }
+      ],
+      "framings": [
+        {
+          "atSec": 0,
+          "on": "ana",
+          "part": 0.44,
+          "width": 0.62
+        },
+        {
+          "atSec": 2.35,
+          "on": "ana",
+          "part": 0.34,
+          "width": 0.48,
+          "travelSec": 0.5
+        }
+      ]
+    },
+    {
+      "id": "granularidade",
+      "type": "cast",
+      "durationSec": 9.47,
+      "floorY": 0.86,
+      "camera": {
+        "horizon": 0.5
+      },
+      "floor": {
+        "fill": "#b98c66",
+        "guides": 0
+      },
+      "props": [
+        {
+          "id": "parede",
+          "kind": "bedroom-wall",
+          "x": 0.5,
+          "z": 1.4,
+          "height": 2.0
+        },
+        {
+          "id": "luz",
+          "kind": "bedroom-light",
+          "x": 0.3,
+          "z": 1.395,
+          "height": 1.6
+        },
+        {
+          "id": "janela",
+          "kind": "bedroom-window",
+          "x": 0.74,
+          "z": 1.39,
+          "height": 1.6
+        },
+        {
+          "id": "luminaria",
+          "kind": "bedroom-lamp",
+          "x": 0.26,
+          "z": 1.38,
+          "height": 1.9
+        },
+        {
+          "id": "planta",
+          "kind": "bedroom-plant",
+          "x": 0.93,
+          "z": 1.36,
+          "height": 0.5
+        },
+        {
+          "id": "cama",
+          "kind": "bedroom-bed",
+          "x": 0.42,
+          "z": 1.3,
+          "height": 0.455
+        },
+        {
+          "id": "tapete",
+          "kind": "bedroom-rug",
+          "x": 0.5,
+          "z": 1.12,
+          "height": 0.166
+        },
+        {
+          "id": "sombra-cama",
+          "kind": "soft-shadow",
+          "x": 0.42,
+          "z": 1.301,
+          "height": 0.229
+        },
+        {
+          "id": "sombra-planta",
+          "kind": "soft-shadow",
+          "x": 0.93,
+          "z": 1.361,
+          "height": 0.063
+        },
+        {
+          "id": "sombra-pes",
+          "kind": "soft-shadow",
+          "x": 0.5,
+          "z": 1.3,
+          "height": 0.041
+        },
+        {
+          "id": "nevoa-longe",
+          "kind": "fog-far",
+          "x": 0.36,
+          "z": 1.37,
+          "height": 0.452,
+          "lift": 0.248,
+          "sway": {
+            "x": 0.02,
+            "y": 0,
+            "periodSec": 14,
+            "phase": 0.0
+          }
+        },
+        {
+          "id": "cansaco",
+          "kind": "fog-small",
+          "x": 0.19,
+          "z": 1.29,
+          "height": 0.454,
+          "lift": 0.029,
+          "sway": {
+            "x": 0.04,
+            "y": 0.012,
+            "periodSec": 6,
+            "phase": 0.0
+          }
+        },
+        {
+          "id": "decepcao",
+          "kind": "fog-small",
+          "x": 0.81,
+          "z": 1.29,
+          "height": 0.454,
+          "lift": 0.059,
+          "layer": 2,
+          "sway": {
+            "x": 0.04,
+            "y": 0.012,
+            "periodSec": 6.5,
+            "phase": 0.4
+          }
+        },
+        {
+          "id": "solidao",
+          "kind": "fog-small",
+          "x": 0.68,
+          "z": 1.2,
+          "height": 0.378,
+          "lift": 0.023,
+          "layer": 2,
+          "sway": {
+            "x": 0.05,
+            "y": 0.012,
+            "periodSec": 7,
+            "phase": 0.7
+          }
+        }
+      ],
+      "actions": [
+        {
+          "actor": "ana",
+          "type": "sit",
+          "target": "cama",
+          "atSec": 0,
+          "durationSec": 0
+        }
+      ],
+      "transition": {
+        "type": "dissolve"
+      },
+      "light": {
+        "tint": "#8aa2c6",
+        "strength": 0.308,
+        "dim": 0.071,
+        "shadow": 0.45,
+        "direction": 0.6,
+        "form": 0.42,
+        "cues": [
+          {
+            "atSec": 7.58,
+            "durationSec": 1.6,
+            "tint": "#8aa2c6",
+            "strength": 0.264,
+            "dim": 0.031
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "ana",
+          "character": "ana",
+          "x": 0.5,
+          "z": 1.3,
+          "size": 0.68,
+          "extras": [],
+          "line": "soft",
+          "gestures": [
+            {
+              "atSec": 2.74,
+              "gesture": "shrug"
+            },
+            {
+              "atSec": 3.57,
+              "gesture": "rest"
+            },
+            {
+              "atSec": 5.27,
+              "gesture": "cross"
+            },
+            {
+              "atSec": 7.58,
+              "gesture": "think"
+            }
+          ],
+          "expressions": [
+            {
+              "atSec": 0.0,
+              "expression": "sad"
+            },
+            {
+              "atSec": 3.57,
+              "expression": "tired"
+            },
+            {
+              "atSec": 4.29,
+              "expression": "disappointed"
+            },
+            {
+              "atSec": 5.27,
+              "expression": "lonely"
+            },
+            {
+              "atSec": 7.58,
+              "expression": "raised"
+            }
+          ],
+          "looks": [
+            {
+              "atSec": 3.57,
+              "look": "left"
+            },
+            {
+              "atSec": 4.29,
+              "look": "right"
+            },
+            {
+              "atSec": 5.27,
+              "look": "front"
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "travelSec": 0,
+          "z": 0.22,
+          "x": 0.0
+        },
+        {
+          "atSec": 9.42,
+          "travelSec": 9.42,
+          "z": 0.16,
+          "x": 0.0
+        }
+      ],
+      "framings": [
+        {
+          "atSec": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.8
+        },
+        {
+          "atSec": 3.07,
+          "on": "ana",
+          "part": 0.34,
+          "width": 0.46,
+          "travelSec": 0.4
+        },
+        {
+          "atSec": 7.38,
+          "x": 0.5,
+          "y": 0.5,
+          "width": 0.8,
+          "travelSec": 0.5
+        }
+      ]
+    },
+    {
+      "id": "reavaliacao",
+      "type": "cast",
+      "durationSec": 7.13,
+      "floorY": 0.86,
+      "camera": {
+        "horizon": 0.5
+      },
+      "floor": {
+        "fill": "#b98c66",
+        "guides": 0
+      },
+      "props": [
+        {
+          "id": "parede",
+          "kind": "bedroom-wall",
+          "x": 0.5,
+          "z": 1.4,
+          "height": 2.0
+        },
+        {
+          "id": "luz",
+          "kind": "bedroom-light",
+          "x": 0.3,
+          "z": 1.395,
+          "height": 1.6
+        },
+        {
+          "id": "janela",
+          "kind": "bedroom-window",
+          "x": 0.74,
+          "z": 1.39,
+          "height": 1.6
+        },
+        {
+          "id": "luminaria",
+          "kind": "bedroom-lamp",
+          "x": 0.26,
+          "z": 1.38,
+          "height": 1.9
+        },
+        {
+          "id": "planta",
+          "kind": "bedroom-plant",
+          "x": 0.93,
+          "z": 1.36,
+          "height": 0.5
+        },
+        {
+          "id": "cama",
+          "kind": "bedroom-bed",
+          "x": 0.42,
+          "z": 1.3,
+          "height": 0.455
+        },
+        {
+          "id": "tapete",
+          "kind": "bedroom-rug",
+          "x": 0.5,
+          "z": 1.12,
+          "height": 0.166
+        },
+        {
+          "id": "sombra-cama",
+          "kind": "soft-shadow",
+          "x": 0.42,
+          "z": 1.301,
+          "height": 0.229
+        },
+        {
+          "id": "sombra-planta",
+          "kind": "soft-shadow",
+          "x": 0.93,
+          "z": 1.361,
+          "height": 0.063
+        },
+        {
+          "id": "sombra-pes",
+          "kind": "soft-shadow",
+          "x": 0.5,
+          "z": 1.3,
+          "height": 0.041
+        },
+        {
+          "id": "nevoa-longe",
+          "kind": "fog-far",
+          "x": 0.36,
+          "z": 1.37,
+          "height": 0.343,
+          "lift": 0.324,
+          "sway": {
+            "x": 0.02,
+            "y": 0,
+            "periodSec": 14,
+            "phase": 0.0
+          }
+        },
+        {
+          "id": "resto",
+          "kind": "fog-small",
+          "x": 0.7,
+          "z": 1.32,
+          "height": 0.318,
+          "lift": 0.197,
+          "sway": {
+            "x": 0.05,
+            "y": 0.012,
+            "periodSec": 7,
+            "phase": 0.2
+          }
+        }
+      ],
+      "actions": [
+        {
+          "actor": "ana",
+          "type": "sit",
+          "target": "cama",
+          "atSec": 0,
+          "durationSec": 0
+        }
+      ],
+      "transition": {
+        "type": "dissolve"
+      },
+      "light": {
+        "tint": "#8aa2c6",
+        "strength": 0.264,
+        "dim": 0.031,
+        "shadow": 0.45,
+        "direction": 0.6,
+        "form": 0.42,
+        "cues": [
+          {
+            "atSec": 2.64,
+            "durationSec": 1.6,
+            "tint": "#f0b26a",
+            "strength": 0.26,
+            "dim": 0.0
+          }
+        ]
+      },
+      "actors": [
+        {
+          "id": "ana",
+          "character": "ana",
+          "x": 0.5,
+          "z": 1.3,
+          "size": 0.68,
+          "extras": [],
+          "line": "soft",
+          "gestures": [
+            {
+              "atSec": 3.16,
+              "gesture": "think"
+            },
+            {
+              "atSec": 5.16,
+              "gesture": "rest"
+            }
+          ],
+          "expressions": [
+            {
+              "atSec": 0.0,
+              "expression": "sad"
+            },
+            {
+              "atSec": 2.64,
+              "expression": "neutral"
+            },
+            {
+              "atSec": 5.5,
+              "expression": "raised"
+            }
+          ],
+          "looks": [
+            {
+              "atSec": 4.1,
+              "look": "right"
+            },
+            {
+              "atSec": 5.16,
+              "look": "front"
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "travelSec": 0,
+          "z": 0.24,
+          "x": -0.05
+        },
+        {
+          "atSec": 7.08,
+          "travelSec": 7.08,
+          "z": 0.3,
+          "x": 0.05
+        }
+      ],
+      "framings": [
+        {
+          "atSec": 0,
+          "x": 0.5,
+          "y": 0.6,
+          "width": 0.62
+        }
+      ]
+    },
+    {
+      "id": "conta",
+      "type": "cast",
+      "durationSec": 4.73,
+      "floorY": 0.86,
+      "camera": {
+        "horizon": 0.5
+      },
+      "floor": {
+        "fill": "#b98c66",
+        "guides": 0
+      },
+      "props": [
+        {
+          "id": "parede",
+          "kind": "bedroom-wall",
+          "x": 0.5,
+          "z": 1.4,
+          "height": 2.0
+        },
+        {
+          "id": "luz",
+          "kind": "bedroom-light",
+          "x": 0.3,
+          "z": 1.395,
+          "height": 1.6
+        },
+        {
+          "id": "janela",
+          "kind": "bedroom-window",
+          "x": 0.74,
+          "z": 1.39,
+          "height": 1.6
+        },
+        {
+          "id": "luminaria",
+          "kind": "bedroom-lamp",
+          "x": 0.26,
+          "z": 1.38,
+          "height": 1.9
+        },
+        {
+          "id": "planta",
+          "kind": "bedroom-plant",
+          "x": 0.93,
+          "z": 1.36,
+          "height": 0.5
+        },
+        {
+          "id": "cama",
+          "kind": "bedroom-bed",
+          "x": 0.42,
+          "z": 1.3,
+          "height": 0.455
+        },
+        {
+          "id": "tapete",
+          "kind": "bedroom-rug",
+          "x": 0.5,
+          "z": 1.12,
+          "height": 0.166
+        },
+        {
+          "id": "sombra-cama",
+          "kind": "soft-shadow",
+          "x": 0.42,
+          "z": 1.301,
+          "height": 0.229
+        },
+        {
+          "id": "sombra-planta",
+          "kind": "soft-shadow",
+          "x": 0.93,
+          "z": 1.361,
+          "height": 0.063
+        },
+        {
+          "id": "sombra-pes",
+          "kind": "soft-shadow",
+          "x": 0.5,
+          "z": 1.3,
+          "height": 0.041
+        },
+        {
+          "id": "nevoa-longe",
+          "kind": "fog-far",
+          "x": 0.36,
+          "z": 1.37,
+          "height": 0.238,
+          "lift": 0.397,
+          "sway": {
+            "x": 0.02,
+            "y": 0,
+            "periodSec": 14,
+            "phase": 0.0
+          }
+        },
+        {
+          "id": "resto",
+          "kind": "fog-small",
+          "x": 0.72,
+          "z": 1.33,
+          "height": 0.185,
+          "lift": 0.324,
+          "sway": {
+            "x": 0.05,
+            "y": 0.012,
+            "periodSec": 7,
+            "phase": 0.2
+          }
+        }
+      ],
+      "actions": [
+        {
+          "actor": "ana",
+          "type": "sit",
+          "target": "cama",
+          "atSec": 0,
+          "durationSec": 0
+        }
+      ],
+      "transition": {
+        "type": "dissolve"
+      },
+      "light": {
+        "tint": "#f0b26a",
+        "strength": 0.26,
+        "dim": 0.0,
+        "shadow": 0.45,
+        "direction": 0.6,
+        "form": 0.42
+      },
+      "actors": [
+        {
+          "id": "ana",
+          "character": "ana",
+          "x": 0.5,
+          "z": 1.3,
+          "size": 0.68,
+          "extras": [],
+          "line": "soft",
+          "expressions": [
+            {
+              "atSec": 0.0,
+              "expression": "neutral"
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "travelSec": 0,
+          "z": 0.1,
+          "x": 0.0
+        },
+        {
+          "atSec": 4.68,
+          "travelSec": 4.68,
+          "z": 0.0,
+          "x": 0.0
+        }
+      ],
+      "framings": [
+        {
+          "atSec": 0,
+          "x": 0.5,
+          "y": 0.6,
+          "width": 0.86
+        }
+      ]
+    },
+    {
+      "id": "licao",
+      "type": "cast",
+      "durationSec": 4.63,
+      "floorY": 0.86,
+      "camera": {
+        "horizon": 0.5
+      },
+      "floor": {
+        "fill": "#b98c66",
+        "guides": 0
+      },
+      "props": [
+        {
+          "id": "parede",
+          "kind": "bedroom-wall",
+          "x": 0.5,
+          "z": 1.4,
+          "height": 2.0
+        },
+        {
+          "id": "luz",
+          "kind": "bedroom-light",
+          "x": 0.3,
+          "z": 1.395,
+          "height": 1.6
+        },
+        {
+          "id": "janela",
+          "kind": "bedroom-window",
+          "x": 0.74,
+          "z": 1.39,
+          "height": 1.6
+        },
+        {
+          "id": "luminaria",
+          "kind": "bedroom-lamp",
+          "x": 0.26,
+          "z": 1.38,
+          "height": 1.9
+        },
+        {
+          "id": "planta",
+          "kind": "bedroom-plant",
+          "x": 0.93,
+          "z": 1.36,
+          "height": 0.5
+        },
+        {
+          "id": "cama",
+          "kind": "bedroom-bed",
+          "x": 0.42,
+          "z": 1.3,
+          "height": 0.455
+        },
+        {
+          "id": "tapete",
+          "kind": "bedroom-rug",
+          "x": 0.5,
+          "z": 1.12,
+          "height": 0.166
+        },
+        {
+          "id": "sombra-cama",
+          "kind": "soft-shadow",
+          "x": 0.42,
+          "z": 1.301,
+          "height": 0.229
+        },
+        {
+          "id": "sombra-planta",
+          "kind": "soft-shadow",
+          "x": 0.93,
+          "z": 1.361,
+          "height": 0.063
+        },
+        {
+          "id": "sombra-pes",
+          "kind": "soft-shadow",
+          "x": 0.5,
+          "z": 1.3,
+          "height": 0.041
+        }
+      ],
+      "actions": [
+        {
+          "actor": "ana",
+          "type": "sit",
+          "target": "cama",
+          "atSec": 0,
+          "durationSec": 0
+        }
+      ],
+      "transition": {
+        "type": "dissolve"
+      },
+      "light": {
+        "tint": "#f0b26a",
+        "strength": 0.26,
+        "dim": 0.0,
+        "shadow": 0.45,
+        "direction": 0.6,
+        "form": 0.42
+      },
+      "actors": [
+        {
+          "id": "ana",
+          "character": "ana",
+          "x": 0.5,
+          "z": 1.3,
+          "size": 0.68,
+          "extras": [],
+          "line": "soft",
+          "expressions": [
+            {
+              "atSec": 0.0,
+              "expression": "neutral"
+            }
+          ],
+          "gestures": [
+            {
+              "atSec": 2.53,
+              "gesture": "open"
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "travelSec": 0,
+          "z": 0.2,
+          "x": 0.0
+        },
+        {
+          "atSec": 4.58,
+          "travelSec": 4.58,
+          "z": 0.26,
+          "x": 0.0
+        }
+      ],
+      "framings": [
+        {
+          "atSec": 0,
+          "on": "ana",
+          "part": 0.36,
+          "width": 0.5
+        }
+      ]
+    },
+    {
+      "id": "pergunta",
+      "type": "cast",
+      "durationSec": 5.23,
+      "floorY": 0.86,
+      "camera": {
+        "horizon": 0.5
+      },
+      "floor": {
+        "fill": "#b98c66",
+        "guides": 0
+      },
+      "props": [
+        {
+          "id": "parede",
+          "kind": "bedroom-wall",
+          "x": 0.5,
+          "z": 1.4,
+          "height": 2.0
+        },
+        {
+          "id": "luz",
+          "kind": "bedroom-light",
+          "x": 0.3,
+          "z": 1.395,
+          "height": 1.6
+        },
+        {
+          "id": "janela",
+          "kind": "bedroom-window",
+          "x": 0.74,
+          "z": 1.39,
+          "height": 1.6
+        },
+        {
+          "id": "luminaria",
+          "kind": "bedroom-lamp",
+          "x": 0.26,
+          "z": 1.38,
+          "height": 1.9
+        },
+        {
+          "id": "planta",
+          "kind": "bedroom-plant",
+          "x": 0.93,
+          "z": 1.36,
+          "height": 0.5
+        },
+        {
+          "id": "cama",
+          "kind": "bedroom-bed",
+          "x": 0.42,
+          "z": 1.3,
+          "height": 0.455
+        },
+        {
+          "id": "tapete",
+          "kind": "bedroom-rug",
+          "x": 0.5,
+          "z": 1.12,
+          "height": 0.166
+        },
+        {
+          "id": "sombra-cama",
+          "kind": "soft-shadow",
+          "x": 0.42,
+          "z": 1.301,
+          "height": 0.229
+        },
+        {
+          "id": "sombra-planta",
+          "kind": "soft-shadow",
+          "x": 0.93,
+          "z": 1.361,
+          "height": 0.063
+        },
+        {
+          "id": "sombra-pes",
+          "kind": "soft-shadow",
+          "x": 0.5,
+          "z": 1.3,
+          "height": 0.041
+        }
+      ],
+      "actions": [
+        {
+          "actor": "ana",
+          "type": "sit",
+          "target": "cama",
+          "atSec": 0,
+          "durationSec": 0
+        }
+      ],
+      "transition": {
+        "type": "dissolve"
+      },
+      "light": {
+        "tint": "#f0b26a",
+        "strength": 0.26,
+        "dim": 0.0,
+        "shadow": 0.45,
+        "direction": 0.6,
+        "form": 0.42
+      },
+      "actors": [
+        {
+          "id": "ana",
+          "character": "ana",
+          "x": 0.5,
+          "z": 1.3,
+          "size": 0.68,
+          "extras": [],
+          "line": "soft",
+          "expressions": [
+            {
+              "atSec": 0.0,
+              "expression": "raised"
+            }
+          ],
+          "looks": [
+            {
+              "atSec": 0.0,
+              "look": "front"
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "travelSec": 0,
+          "z": 0.26,
+          "x": 0.0
+        },
+        {
+          "atSec": 5.18,
+          "travelSec": 5.18,
+          "z": 0.32,
+          "x": 0.0
+        }
+      ],
+      "framings": [
+        {
+          "atSec": 0,
+          "on": "ana",
+          "part": 0.39,
+          "width": 0.44
+        }
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "id": "termo-1",
+      "type": "title",
+      "place": "top",
+      "lines": [
+        "1 · INTEROCEPÇÃO"
+      ],
+      "show": {
+        "from": {
+          "scene": "interocepcao",
+          "atSec": 6.59
+        },
+        "to": {
+          "scene": "rotulacao",
+          "atSec": 0.46
+        }
+      }
+    },
+    {
+      "id": "nome-triste",
+      "type": "title",
+      "place": [
+        {
+          "at": 0,
+          "slot": "center-left",
+          "scale": 0.82
+        }
+      ],
+      "lines": [
+        "TRISTE"
+      ],
+      "show": {
+        "from": {
+          "scene": "rotulacao",
+          "atSec": 3.04
+        },
+        "to": {
+          "scene": "rotulacao",
+          "atSec": 5.7
+        }
+      }
+    },
+    {
+      "id": "termo-2",
+      "type": "title",
+      "place": "top",
+      "lines": [
+        "2 · ROTULAÇÃO",
+        "DE EMOÇÕES"
+      ],
+      "show": {
+        "from": {
+          "scene": "rotulacao",
+          "atSec": 4.2
+        },
+        "to": {
+          "scene": "granularidade",
+          "atSec": 2.4
+        }
+      }
+    },
+    {
+      "id": "nome-cansaco",
+      "type": "title",
+      "place": "top-left",
+      "lines": [
+        "CANSAÇO"
+      ],
+      "show": {
+        "from": {
+          "scene": "granularidade",
+          "atSec": 3.57
+        },
+        "to": {
+          "scene": "granularidade",
+          "atSec": 7.43
+        }
+      }
+    },
+    {
+      "id": "nome-decepcao",
+      "type": "title",
+      "place": "top-right",
+      "lines": [
+        "DECEPÇÃO"
+      ],
+      "show": {
+        "from": {
+          "scene": "granularidade",
+          "atSec": 4.29
+        },
+        "to": {
+          "scene": "granularidade",
+          "atSec": 7.43
+        }
+      }
+    },
+    {
+      "id": "nome-solidao",
+      "type": "title",
+      "place": "top-right",
+      "lines": [
+        "SOLIDÃO"
+      ],
+      "show": {
+        "from": {
+          "scene": "granularidade",
+          "atSec": 5.27
+        },
+        "to": {
+          "scene": "granularidade",
+          "atSec": 7.43
+        }
+      }
+    },
+    {
+      "id": "termo-3",
+      "type": "title",
+      "place": "top",
+      "lines": [
+        "3 · GRANULARIDADE",
+        "EMOCIONAL"
+      ],
+      "show": {
+        "from": {
+          "scene": "granularidade",
+          "atSec": 7.58
+        },
+        "to": {
+          "scene": "reavaliacao",
+          "atSec": 2.64
+        }
+      }
+    },
+    {
+      "id": "termo-4",
+      "type": "title",
+      "place": "top",
+      "lines": [
+        "4 · REAVALIAÇÃO",
+        "COGNITIVA"
+      ],
+      "show": {
+        "from": {
+          "scene": "reavaliacao",
+          "atSec": 5.5
+        },
+        "to": {
+          "scene": "conta",
+          "atSec": 2.37
+        }
+      }
+    },
+    {
+      "id": "licao",
+      "type": "title",
+      "place": "top",
+      "lines": [
+        "“Tô mal” cabe em qualquer dia.",
+        "“Tô cansado” fala de hoje."
+      ],
+      "show": {
+        "from": {
+          "scene": "licao",
+          "atSec": 0.2
+        },
+        "to": {
+          "scene": "licao",
+          "atSec": 4.53
+        }
+      }
+    }
+  ]
+}

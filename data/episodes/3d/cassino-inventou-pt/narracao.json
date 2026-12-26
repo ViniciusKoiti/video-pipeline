@@ -1,0 +1,13 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "<empolgacao>E se você abrisse um hotel onde ninguém pudesse ir embora?</empolgacao>", "delivery": "hook"},
+    {"scene": "f2", "text": "<empolgacao>Só que as pessoas olham a hora e lembram que têm vida lá fora.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f3", "text": "<empolgacao>Então você tira os relógios. E as janelas também.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f4", "text": "<empolgacao>Mas elas ainda acham a saída fácil demais.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f5", "text": "<empolgacao>Então você transforma o salão num labirinto.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f6", "text": "<empolgacao>Só que ver nota de cem saindo da carteira dói. Então você troca o dinheiro por fichas de plástico, que parecem de brinquedo.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f7", "text": "<empolgacao>E quando elas cansam de jogar? Você serve bebida de graça.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f8", "text": "Parabéns: você acabou de inventar o <empolgacao>cassino de Las Vegas.</empolgacao>", "delivery": "neutral"}
+  ]
+}

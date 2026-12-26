@@ -1,0 +1,20 @@
+2026-12-10T06:00:24-03:00 cpu_probe 0.044
+2026-12-10T06:01:28-03:00 parada no passo 5: CLI do kit sem permissão (dist) e src falha com .ts; ver 2026-12-10.md
+2026-12-10T06:01:33-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.4995310999999999 | turnos 19 | modelos ['claude-sonnet-5-5'] | duracao_s 66
+A rotina de hoje parou no passo 5 e **não produziu nada**. É a 19ª vez seguida nesse ponto: o Short do garbage collector em Java tem pauta, medição, roteiro, plano de animação e narração, mas não tenho como rodar o motion-kit.
+
+**Causa:** a permissão que existe aponta para um caminho do kit que não funciona (`motion-kit/.../src/video.mjs` quebra no Node 22 por causa de um arquivo `.ts`). O caminho que a rotina usa, no `motion-kit-rebase`, não está liberado.
+
+**Para destravar**, acrescente esta linha em `permissions.allow` no `.claude/settings.local.json`:
+
+```json
+"Bash(node /home/viniciusk/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs *)",
+```
+
+Não pude testar se esse caminho roda, porque fui barrado antes de executá-lo.
+
+Se não pretende retomar essa série agora, vale desligar o timer para ele parar de rodar à toa todo dia.
+
+Não chamei o Modal, não enviei nada ao Postiz e não fiz commit. O registro está em `data/rotina/2026-12-10.md`.
+2026-12-10T06:01:33-03:00 fim

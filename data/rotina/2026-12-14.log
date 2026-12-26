@@ -1,0 +1,19 @@
+2026-12-14T06:00:24-03:00 cpu_probe 0.045
+2026-12-14T06:01:13-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.4133044999999999 | turnos 10 | modelos ['claude-sonnet-5-5'] | duracao_s 41
+**A rotina de hoje parou no passo 5, no kit de vídeo, e nada foi produzido.** O Short do garbage collector em Java continua sem voz e sem render. O `motion-video` liberado para a rotina falha ao iniciar (`ERR_UNKNOWN_FILE_EXTENSION` em `content.schema.ts`), e o MCP `motion-kit` não conectou. A rotina de 12/12 já contava 21 paradas neste passo.
+
+**Para destravar**, adicione esta linha em `permissions.allow` no `.claude/settings.local.json`:
+
+```json
+"Bash(node /home/viniciusk/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs *)",
+```
+
+A rotina nunca testou esse `dist/`, então rode-o uma vez com `--help` numa sessão interativa. Se a série estiver em pausa, desligue o timer para não repetir a mesma parada.
+
+**Também precisa da sua decisão:** a data de publicação do GC na fila (25/11) já passou.
+
+As regras `uv run *` e `python3 -` permitiriam chamar o `dist/` por fora da lista; não usei, e vale pensar em restringi-las.
+
+O registro está em `data/rotina/2026-12-14.md`. Não há quadros para olhar nem comandos de aprovação a rodar.
+2026-12-14T06:01:14-03:00 fim

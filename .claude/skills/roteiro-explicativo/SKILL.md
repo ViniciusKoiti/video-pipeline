@@ -36,6 +36,11 @@ próxima. Cada minuto entrega conteúdo de verdade (um fato, uma ideia, uma vira
 - **Público** (decisão do dono, 2026-11-14): jovens de 20 a 30 anos com um desânimo profundo. Fale como quem está do
   lado: acolhedor e firme. Nada de energia de coach, promessa de cura ou bronca. Se o tema tocar em depressão, não
   diagnostique e, quando couber, cite o CVV (188).
+- **Para quem, neste episódio** (aprovado pelo dono, 2026-12-09): no `outline.md`, logo depois do objetivo, uma linha
+  "Para quem" com uma pessoa e uma situação concreta, tiradas da pauta ou da cena de abertura ("alguém na véspera do
+  prazo, com o arquivo aberto"). É critério de corte, não fato: cena que não serve a essa pessoa nessa situação sai. A
+  linha não libera afirmar nada sobre quem assiste ("você" segue preso às fichas e às formas do ensaio). Você propõe; o
+  dono confirma no gate 2.
 - **O que a curva de retenção mostra** (Idade Média e Montaigne, com cerca de 57 e 86 pessoas): no mesmo relógio, as
   duas curvas são quase iguais, embora formato, abertura e duração sejam diferentes:
   - cerca de 40% saem nos primeiros 30 s;
@@ -70,6 +75,12 @@ próxima. Cada minuto entrega conteúdo de verdade (um fato, uma ideia, uma vira
   testar um deles, se for a mudança declarada. A promessa até 0:30 é regra do dono, mesmo sem prova nas curvas.
   Também não são regra: abrir com cena concreta de ~15 s, cortar recap e contexto, tirar definição antes de 2:00 e
   mexer no ritmo de corte. O editor pode sugerir os três primeiros por episódio.
+  - **Candidata a mudança declarada: o obstáculo dito cedo** (2026-12-09). A promessa diz o resultado e também o que
+    atrapalha: um limite ou uma contradição que uma ficha traz ("…inclusive da meta dos dois minutos, que pode
+    atrapalhar o sono"), até 0:30 ou, no mais tardar, até ~1:15. Prazo só quando o tema tem prazo (a resposta "Tempo"
+    de `promessa-e-titulo.md`, na skill `pauta`), nunca como promessa sobre o próprio vídeo. Uma hipótese nova por
+    vídeo: se esta for a mudança declarada, não declare outra. A leitura do D7 compara a retenção aos 30 s e a perda
+    entre 30 e 75 s com as medianas de `docs/pesquisa/retencao-vidiq-2026-12-02.md`.
 - **A primeira cena entrega o que o título e a capa prometem.** O clique pesa mais que tudo isso: com a mesma
   retenção, o vídeo de CTR 4,2% teve 2,6 vezes mais cliques por impressão.
 
@@ -102,35 +113,7 @@ próxima. Cada minuto entrega conteúdo de verdade (um fato, uma ideia, uma vira
 
 ## Estrutura do perfil de poder
 
-Episódio sobre uma pessoa ou família e o seu dinheiro (modelo em `docs/pesquisa/modelo-perfil-de-poder.md`).
-Os blocos são funções, não capítulos obrigatórios: bloco sem ficha fica de fora e vira lacuna no outline.
-
-| Bloco | Fatia | Pergunta que responde para quem assiste |
-|---|---|---|
-| Gancho de impacto | 0–10% | O que isso tem a ver comigo? (algo que eu uso ou pago, ou um número que assusta) |
-| Ponte com o espectador | até 0:30 (ADR 061) | Por que eu deveria ver até o fim? (a pergunta central, dita em voz alta) |
-| Origem e vantagem | 10–20% | De onde veio o primeiro dinheiro, e que acesso os outros não tinham? |
-| Virada | 20–30% | Que decisão ou evento os separou dos concorrentes? |
-| Mecanismo | 30–50% | Como o dinheiro de um negócio virou o próximo? |
-| Regras e Estado | 50–65% | Que lei, tarifa, crédito ou decisão pública mudou o jogo? |
-| Custo e controvérsia | 65–80% | Quem perdeu? O que foi decidido contra ou a favor deles, por quem e quando? |
-| Presente e fecho | 80–100% | O que eles são hoje, e qual a resposta à pergunta central? |
-
-- **A espinha é a cadeia "como virou elite", não a cronologia.** Cada elo diz o tipo de vantagem
-  (capital, rede, informação, regra, timing, risco, escala) e se liga ao anterior por causa que a ficha
-  sustenta ("por isso", "graças a", "mas").
-- **Ponte com o espectador:** "você" só com fato de `impact_today` que o sustente, com escala e data ("o
-  produto X que você compra" exige ficha dizendo quanto do mercado de X é deles, e quando).
-- **Controvérsia atribuída:** "segundo o órgão X", "o órgão X acusou a empresa Y em [ano]; a empresa
-  recorreu". Nunca afirme crime, intenção ou caráter. Se houver contraponto documentado, dê a ele o
-  mesmo peso; não invente um "vamos ser justos" sem fato.
-- **Tom:** crítico e documentado, sem rótulo de herói nem de vilão, sem gíria de canal.
-
-### Abertura de 60–90 s
-
-Gancho de impacto → ponte (a pergunta central em voz alta, fechada até 0:30, na cena com `beat: promise`) →
-origem comprimida em 2 ou 3 viradas → o que o episódio vai mostrar, sem responder ainda. A retenção dos
-primeiros 30 s é a que o dono mede no Studio (CLAUDE.md §4).
+Só em episódio sobre uma pessoa ou família e o seu dinheiro: leia [`.claude/skills/roteiro-explicativo/perfil-de-poder.md`](perfil-de-poder.md) antes do outline (blocos, ponte, controvérsia atribuída e abertura de 60–90 s).
 
 ## Método
 
@@ -142,6 +125,12 @@ primeiros 30 s é a que o dono mede no Studio (CLAUDE.md §4).
 3. **Espinha de viradas.** Três a cinco `turning_point` em ordem. Entre elas, ligue por causa: "mas"
    (um obstáculo) ou "por isso" / "então" (uma consequência). Se só couber "e depois", falta um fato de
    causa ou a cena sobra. Só escreva causa que a ficha sustenta.
+   **"Só que" não é "por isso"** (aprovado pelo dono, 2026-12-09). No `outline.md`, a tabela das pontes diz o tipo de
+   cada ligação entre blocos: `só que` (um obstáculo, com o id da ficha que o traz: o limite de um estudo, duas fontes
+   que se contradizem, uma objeção documentada, um resultado contrário), `por isso` (consequência que a ficha
+   sustenta) ou `e` (soma). Bloco cujas cenas só se somam ("E…", "E…", "Anos depois…") é uma lista: procure nas fichas
+   o "só que" que cabe ali, ou corte. Sem ficha não há obstáculo; oposição que as fontes não trazem não passa na
+   checagem. O atrito não tem posição nem cadência obrigatória: o relógio continua sendo só o da ADR 061.
 4. **Mecanismo.** Onde o público perguntaria "como?", use uma ficha `mechanism`. Contexto só o mínimo.
 5. **Fecho com fato.** Responda à pergunta central com um fato, sem moral nem frase de efeito.
 6. **Cenas.** Uma cena = um bloco de narração de 1 a 3 frases (5 a 12 s, cerca de 65 a 160 caracteres;
@@ -277,63 +266,11 @@ primeiros 30 s é a que o dono mede no Studio (CLAUDE.md §4).
 
 ## Montagem com o editor (decisão do dono, 2026-11-11)
 
-O `editor-de-roteiro` entra duas vezes: na montagem, antes das cenas, e na edição, depois delas (Fechamento).
-Na montagem:
-
-1. Escreva só o `outline.md`: objetivo, pergunta central, gancho, a espinha com os ids das fichas e **a
-   abertura (primeiros 30 s) já em texto de narração**. Pare aí e entregue; ainda sem `scenes.json`.
-2. A sessão principal chama o editor e retoma este roteirista com a seção "Montagem" do `edicao.md`. Responda
-   a cada nota no arquivo (`aceita`, `adaptada`, `recusada` com motivo) e ajuste o outline.
-3. Escreva o `scenes.json` a partir do outline ajustado.
-
-Pronto quando toda nota da montagem tem resposta e a ordem do `scenes.json` é a do outline. Em Short ou Reel
-e em correção pontual de roteiro já aprovado, a montagem é dispensada e vale só a edição.
+Só em vídeo longo escrito do zero (Short, Reel e correção pontual de roteiro aprovado dispensam): leia [`.claude/skills/roteiro-explicativo/montagem-com-editor.md`](montagem-com-editor.md) antes de escrever qualquer arquivo do episódio.
 
 ## Ensaio com obra de ficção (anime e filosofia)
 
-Vale para o ensaio de filosofia com uma obra de ficção (Death Note, Cowboy Bebop…). Nele, estas regras tomam o
-lugar dos itens 2 (gancho) e 5 (fecho) do método. A base é a análise dos canais de referência
-(`docs/pesquisa/roteiro-referencias-2026-10-20.md`); um roteiro feito assim está em
-`docs/pesquisa/exemplo-roteiro-ensaio-voce-2026-10-20.md`.
-
-- **O assunto é quem assiste (decisão do dono, 2026-10-20).** A obra é um caso entre outros: um pensador, um
-  experimento, uma história de época. A pergunta do vídeo é sobre quem assiste ("quando você julga alguém,
-  julga o que ele fez ou quem ganhou?").
-- **"Você" sem afirmar nada sobre quem assiste.** Nenhuma ficha diz o que o espectador faz. "Você" entra de
-  três jeitos: pergunta ("Você se inclui?"), hipótese marcada ("Pensa num nome que você admira…") ou frase do
-  dono. Marque cada uma no `outline.md` como [PERGUNTA], [HIPÓTESE] ou [DONO].
-- **Abertura sem dado nem mapa das partes.** Abra com uma cena com lugar e objeto, uma confissão do dono ou
-  uma provocação, e feche a promessa, como pergunta ou paradoxo, até 0:30: o relógio da ADR 061 nasceu de um
-  ensaio (`vazio-de-ter-tudo`) e vale aqui. A cena da abertura pode seguir depois da promessa, até ~1 min; nos
-  canais de referência ela dura de 1 a 3 min, mas o relógio do canal manda.
-- **Blocos com título dito.** Cada bloco começa pelo título na fala (um `keyword` na âncora). Dentro dele, o
-  caso contado como cena, devagar (de 1 a 2,5 min, quando as fichas dão detalhe para isso), o conceito com o
-  pensador como personagem, a volta a quem assiste e uma ponte para o próximo bloco.
-- **A voz do dono ao longo do vídeo.** Nos 10 vídeos mais vistos do Filosofatos, opinião e confissão ocupam
-  cerca de 20% do tempo, espalhadas pelo vídeo, e não só na abertura e no fecho. Só o dono escreve essas
-  frases (ADR 019), mas o roteirista pode propor: de 2 a 3 opções por posição, na forma do canal (uma
-  confissão pequena e cotidiana ligada ao tema; o roteiro que muda, "eu ia abrir dizendo… e não está lá"; a
-  tese virada contra o narrador no fecho), sem copiar frase de ninguém. O dono escolhe e confirma que é
-  verdade. A frase aprovada entra palavra por palavra, sem humanizer e sem claim, marcada no `outline.md` como
-  [DONO, aprovada em <data>]. Sem aprovação, a cena fica como lacuna.
-- **Gancho plantado e pago.** "Essa frase volta no fim" só quando ela volta, com o pagamento numa cena.
-- **Fecho.** Volte à cena ou à frase da abertura (9 dos 10 mais vistos fazem isso). A tese virada contra o
-  narrador é opção, do dono.
-- **Fecho do longo:** a pergunta dos comentários (`funnel.engagement`) e, depois dela, a chamada do estágio
-  (emenda de 2026-11-16 da ADR 026); nada além disso, nem pedido de membro ou de "coquinha".
-- **Sem buraco de som.** No máximo uma `<short pause>` de ênfase por minuto, nenhuma no fim de cena. A pausa
-  depois dos dois-pontos que abrem uma fala ou pergunta (item 6) fica fora dessa conta, porque só impede a voz
-  de colar as palavras; o teto de uma a cada ~15 palavras vale para todas. Junte frases curtas seguidas numa
-  cena só.
-- **Imagem.** Da obra, duas formas de citação (`Citacao`):
-  - quadro oficial parado (`media: still`): até 10 por vídeo, 8 s cada;
-  - clipe em movimento (`media: clip`, emenda de 2026-11-03 da ADR 007), sem teto de quantidade: só como B-roll,
-    **sem o áudio da obra**, e só enquanto a narração comenta aquele trecho.
-
-  O clipe entra por decisão do dono, a cada vídeo e franquia (Toei e ShoPro continuam fora). Se um vídeo anterior
-  com clipe recebeu reivindicação ou aviso, o próximo espera a revisão da emenda. Para escrever, a obra continua
-  sendo um caso dentro do argumento, nunca pano de fundo sem comentário. O resto é B-roll de textura (ADR 031),
-  `keyword` e citação curta.
+Só em ensaio de filosofia com uma obra de ficção (Death Note, Cowboy Bebop…): leia [`.claude/skills/roteiro-explicativo/ensaio-com-obra.md`](ensaio-com-obra.md) antes do outline. Troca os itens 2 (gancho) e 5 (fecho) do Método.
 
 ## Objetivo do vídeo (ADR 019)
 
@@ -367,6 +304,11 @@ depois de assistir. Toda cena serve à promessa; cena que não serve sai.
 - **Tipos combinados.** Num vídeo que noticia e depois opina, a parte de notícia termina antes de a opinião
   começar, e o `outline.md` diz em que cena a opinião entra. Não misture as duas na mesma frase.
 - **No `outline.md`**, logo no começo: os tipos, a promessa e, para cada cena, a que parte ela pertence.
+- **Onde a pergunta fecha** (aprovado pelo dono, 2026-12-09). Em `explicar`, o outline diz o bloco e, com as cenas
+  escritas, a cena em que cada metade da `question` é respondida ("resposta: S31"). Fechar cedo não é erro: a primeira
+  cena entrega o que o título promete, e a primeira metade de uma pergunta dupla pode fechar no meio do vídeo, desde
+  que a outra metade ou um gancho plantado siga em pé. Depois da última resposta cabem a pausa de aviso, o fecho que
+  recolhe as peças e o funil; bloco a mais ali, sem nada aberto, o editor marca na montagem.
 - Se as fichas não sustentam a promessa, pare e devolva ao dono: trocar a promessa é decisão dele.
 
 ## Estágio do funil (ADR 026)
@@ -409,63 +351,11 @@ O estágio vem da pauta ou do dono, como o objetivo; se não veio, pergunte. Ele
 
 ## Partitura do episódio: o molde do nicho no tamanho do vídeo (ADR 031)
 
-Se a pasta do episódio tem `partitura.md` (e a cópia `molde.json`), leia a partitura **antes** do outline. Ela
-vem da skill `analise-de-formato` (passo 4c): o canal de referência medido em mediana, quartis e prevalência,
-escalado para a duração pedida. Sem o arquivo, este bloco não se aplica e o método segue como está.
-
-- **A linha do tempo é o esqueleto.** As casas (abertura, blocos, gancho, confissão, fecho) entram na ordem e
-  na proporção da partitura; o que é `padrao` (8 ou mais vídeos e 80% ou mais) só sai com motivo escrito; o
-  que é `indicio` é escolha sua. "Dentro de cada bloco" diz como o bloco abre e quando o conceito entra.
-- **Curvas e alvos.** As curvas por décimo dizem onde "você" e "eu" sobem e onde a imagem troca mais; os alvos
-  (q1–q3) são para medir o rascunho depois, com as batidas cegas e o `narrativa.py`, não para forçar número
-  na escrita.
-- **Título provisório.** Copie o título planejado na pauta para `title` no `scenes.json` (opcional no schema;
-  emenda de 2026-10-23 da ADR 031). A seção "Título do vídeo" da partitura diz o tamanho e a forma que o nicho
-  usa e em que segundo a fala costuma dizer o assunto do título; o `vp check` avisa quando o título foge dos
-  quartis do molde e quando a narração demora a dizer o assunto (metade das palavras de conteúdo do título). Se a
-  pauta não tem título, deixe `title` fora e diga isso na seção "Formato". O título publicado é decisão do gate 4.
-- **Ritmo da fala.** A partitura traz `palavras_min` do nicho (130 no topo, 184 no Filosofatos). A voz clonada
-  lê o que está escrito: frase curta vira pausa, e a nossa narração saiu a 176 palavras por minuto com 17 a 20
-  pausas por minuto (medição de 2026-10-23, `data/benchmarks/voz-ritmo-2026-10-23/`). Escreva frases de 12 a 18
-  palavras, ligadas por "e", "que", "porque" ou vírgula, e deixe a frase curta para a palavra que pesa (item 9).
-  O alvo da voz final é 130 a 150 palavras por minuto; o `humanizer-narracao` repete a regra.
-- **No `outline.md`**, uma seção "Formato" com uma linha por casa da partitura: seguida, ou não seguida e por
-  quê. O `vp check` avisa onde o roteiro foge do molde (duração, planos por minuto, "você", fecho, confissão,
-  fim que retoma a abertura, tamanho do título e assunto do título dito tarde); trate cada alerta `molde` como os
-  de ritmo: corrija ou justifique na seção.
-- **Forma, nunca fato.** Nenhuma frase, número ou imagem dos vídeos medidos entra no roteiro. "Você" continua
-  preso às fichas e às três formas do ensaio (pergunta, hipótese marcada, frase do dono); a confissão só o dono
-  escreve (ADR 019). Quando a partitura e as fichas brigam, as fichas vencem, e a seção "Formato" diz isso.
+Só se a pasta do episódio tem `partitura.md`: leia [`.claude/skills/roteiro-explicativo/molde-partitura.md`](molde-partitura.md) antes do outline.
 
 ## Resumo do radar: forma, nunca fato (ADR 018)
 
-Se a pasta do episódio tem `radar-brief.json`, leia-o **antes** de escrever. É o resumo do reels-radar: o que
-anda com mais ou menos na medida do nicho (`measure`: compartilhamentos por visualização no Instagram; curtidas
-por visualização no YouTube Shorts, que não mostra compartilhamentos). Resumo sem `measure` é antigo, e a medida
-fica desconhecida: não a chame de compartilhamento. Sem o arquivo, este bloco não se aplica.
-
-- **O que ele é.** Observação de amostra pequena, sem causa: cada item traz `n_with`, `n_without` e `chance`.
-  `strength: "pattern"` é o que tem base (5+ Reels de cada lado, acaso até 10%); `hint` é hipótese a testar;
-  o que está em `no_basis` não diz nada; corte nulo em `thresholds` é "sem base", não zero. Com menos de 30
-  Reels lidos (`analysed`), tudo é hipótese. Leia também `caveats`.
-- **Para que serve.** Decidir a **forma**: tipo e tamanho da abertura, se ela fala com quem assiste, duração,
-  título na tela nos primeiros segundos, pedido de comentário e tamanho da legenda do post. Os cortes estão em
-  `thresholds` e o perfil dos melhores em `top`.
-- **Para que não serve.** Nenhuma afirmação sai dele. As palavras de `themes` são temas que andaram bem nas
-  legendas, não fatos: só entram no roteiro se uma ficha sustentar a frase que as usa. Não invente a cena
-  concreta ("o seu celular…") para caber num tema. Não copie frase, título nem imagem dos Reels citados em
-  `evidence` e `top.watch`.
-- **"Você" continua preso às fichas.** O resumo pode dizer que falar com quem assiste anda melhor; isso não
-  libera afirmar algo sobre o espectador. Sem ficha de `impact_today`, a abertura fala com ele em forma de
-  pergunta.
-- **Quando a forma e as fichas brigam, as fichas vencem.** Se seguir um padrão exigiria um fato que não existe,
-  não siga, e diga isso.
-- **No `outline.md`**, uma seção "Radar" com uma linha por padrão do resumo: seguido, ou não seguido e por quê,
-  e **uma hipótese de forma** para o episódio: a característica escolhida, a medida (`measure`), o corte usado
-  e `resultado: pendente` até existir métrica própria (AP-10). É o que a publicação testa, não promessa de
-  alcance.
-  O `vp check` compara o roteiro e a legenda com os padrões que dá para medir no texto e avisa; trate cada
-  alerta `radar` como os de ritmo: corrija ou justifique na seção.
+Só se a pasta do episódio tem `radar-brief.json`: leia [`.claude/skills/roteiro-explicativo/resumo-do-radar.md`](resumo-do-radar.md) antes de escrever.
 
 ## Fechamento
 

@@ -1,0 +1,23 @@
+2026-12-16T06:00:24-03:00 cpu_probe 0.044
+2026-12-16T06:01:05-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.42688609999999994 | turnos 11 | modelos ['claude-sonnet-5-5'] | duracao_s 37
+A rotina de hoje parou no passo 5, o do motion-kit, e não produziu nenhum Short. Pela contagem do registro de ontem, é a 24ª parada no mesmo ponto.
+
+- **O erro:** o único comando do kit liberado (`motion-kit/.../src/video.mjs`) falha com `ERR_UNKNOWN_FILE_EXTENSION` no Node v22.22.1, e o MCP `motion-kit` também não conectou. Não rodei a versão do `motion-kit-rebase`, que não está liberada.
+- **Pauta:** o Short do Garbage collector em Java tem roteiro, plano de animação e narrações, mas não tem voz nem render.
+- **O que foi feito:** não chamei o Modal, não enviei nada ao Postiz e só escrevi o registro `data/rotina/2026-12-16.md`.
+
+**Decisão sua:**
+
+1. **Religar a série:** em `.claude/settings.local.json`, adicionar a `permissions.allow`:
+   ```json
+   "Bash(node /home/viniciusk/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs *)",
+   ```
+   Depois, testar o `--help` numa sessão interativa, porque a rotina nunca rodou essa versão. O Garbage collector também precisa de data nova.
+2. **Pausar o timer:**
+   ```bash
+   systemctl --user disable --now short-diario.timer
+   ```
+
+Recomendo a opção 2 se você não tiver tempo para a 1 agora, para não repetir essa parada todo dia.
+2026-12-16T06:01:05-03:00 fim

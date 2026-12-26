@@ -1,0 +1,9 @@
+2026-12-18T06:00:25-03:00 cpu_probe 0.044
+2026-12-18T06:00:31-03:00 claude saiu com código 1 (tentativa 1/3)
+2026-12-18T06:00:31-03:00 a API não respondeu; repete em 5 min
+2026-12-18T06:05:35-03:00 claude saiu com código 1 (tentativa 2/3)
+2026-12-18T06:05:35-03:00 a API não respondeu; repete em 5 min
+2026-12-18T06:10:39-03:00 claude saiu com código 1 (tentativa 3/3)
+2026-12-18T06:10:39-03:00 a API não respondeu; repete em 5 min
+custo_usd_equivalente 0 | turnos 1 | modelos [] | duracao_s 1
+You've hit your weekly limit · resets 7pm (America/Sao_Paulo)

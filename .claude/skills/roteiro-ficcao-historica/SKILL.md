@@ -50,6 +50,9 @@ os pontos que mais pesam aqui:
 1. **Abertura:** uma cena do degrau, sem apresentação. A fala diz o recorte e que a vida do "você" é reconstrução. A pergunta do título fica clara nos primeiros ~30 s.
 2. **Corpo:** responde, em ordem escolhida por você (diferente da do modelo), a perguntas concretas do degrau: o que se ganhava ou possuía, quem trabalhava para você ou para quem você trabalhava,
    a casa, a comida, a roupa, o que se temia, o que não se podia fazer. Uma ideia por bloco, uma virada a cada ~1,5 a 2 min, e a cena concreta antes da explicação.
+   **A virada é um "só que"** (aprovado pelo dono, 2026-12-09): algo que atrapalha a vida do "você" naquele degrau (o que a riqueza não compra, o que o frio cobra, quem manda em você), dito em
+   forma geral, como o resto do formato. Bloco que só descreve ("a casa…", "a comida…", "a roupa…") é lista: dê a ele o seu "só que" ou junte-o ao vizinho. Sem drama inventado: o obstáculo é
+   do tipo que você sustentaria, como qualquer afirmação daqui.
 3. **Virada de fim:** o que a vida naquele degrau custava (o lado de baixo), dita com cuidado e sem carregar na tinta.
 4. **Fecho:** na última cena, a pergunta dos comentários (`funnel.engagement`) e, depois dela, a chamada do estágio
    (`funnel.cta`; no topo, seguir o canal ou ver o próximo vídeo), com as mesmas palavras da fala (emenda de

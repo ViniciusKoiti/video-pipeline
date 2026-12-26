@@ -1,0 +1,14 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "Imagina que você abre um bar e cada drinque sai no capricho. A conta não fecha.", "delivery": "hook"},
+    {"scene": "f2", "text": "O preço é fixo, e o cliente tende a notar quando o drinque vem diferente.", "delivery": "neutral"},
+    {"scene": "f3", "text": "Então você escreve a receita, com a quantidade de cada ingrediente.", "delivery": "neutral"},
+    {"scene": "f4", "text": "Isso se chama ficha técnica: o documento que descreve o preparo de cada bebida.", "delivery": "neutral"},
+    {"scene": "f5", "text": "Primeiro, o drinque sai igual. Depois, dá para calcular o valor de cada porção.", "delivery": "neutral"},
+    {"scene": "f6", "text": "Por fim, dá para acompanhar o consumo e ajudar a gerir o estoque.", "delivery": "neutral"},
+    {"scene": "f7", "text": "Somados, esses passos tendem a deixar a conta no azul.", "delivery": "neutral"},
+    {"scene": "f8", "text": "O capricho muda a cada copo. A receita escrita, não.", "delivery": "neutral"},
+    {"scene": "f9", "text": "Você prefere o drinque sempre igual, ou o que o barman inventa na hora? Comenta aí.", "delivery": "invite"}
+  ]
+}

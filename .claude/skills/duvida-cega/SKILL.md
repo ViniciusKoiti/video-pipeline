@@ -15,14 +15,22 @@ recebe só caminhos de arquivo; o que vier além disso (opinião, resumo, "já e
 ## Entrada
 
 - O JSON do agendamento (`post.json`), indicado no pedido.
-- `data/publicacoes/registro.jsonl`: a **última** linha com `"event": "pacote"` é o pacote deste JSON
-  (o mesmo `o_que.data` e as mesmas legendas). As linhas `upload` dizem de que arquivo veio cada mídia.
+- `data/publicacoes/registro.jsonl`: o pacote deste JSON e os envios, pela busca abaixo.
 - Os arquivos que o pacote cita (`midia[].arquivo`) e, se existir, a agenda escrita ao lado deles
   (`agenda*.md` na mesma pasta).
 - Se o pacote traz `evidencia.episodio`, o `data/episodes/<episodio>/publicacao.md`: formato, links e plano do
   teste A/B, escritos pela `vp-metadados-youtube`.
 
 Não rode comandos e não acesse a rede.
+
+## Busca no registro
+
+O registro passa de 1 MB, uma linha JSON por evento: use Grep (`-n`), nunca a leitura inteira. Linha longa
+aparece como `[Omitted long matching line]`: `Read` com `offset` no número dela e `limit` 1.
+
+- **Pacote:** `"event": "pacote".*<id da mídia>` (post sem mídia: `.*<canal_id>`). O deste JSON é o último com o
+  mesmo canal, data (`o_que.data`, em UTC) e legenda. Sem nenhum: "não segue".
+- **Envio:** `"event": "upload".*<id da mídia>` dá `arquivo` e `sha256`.
 
 ## O que conferir
 
@@ -37,8 +45,16 @@ Não rode comandos e não acesse a rede.
    gerada, a legenda ou a rede precisa de divulgação (o pacote lembra que a API não marca isso).
 5. **Gate 4.** `evidencia.gate_4` diferente de "aprovado" é risco; "sem episódio" quer dizer que só o dono
    viu o vídeo, e o parecer precisa dizer isso.
-6. **Repetição.** Há linha `agendado` anterior no registro com o mesmo canal e o mesmo dia, ou com a mesma
-   mídia? A defesa do código só olha a mesma legenda num intervalo de um dia.
+6. **Repetição.** Há agendamento anterior do mesmo vídeo, ou no mesmo canal e dia? A defesa do código só olha a
+   mesma legenda num intervalo de um dia. Faça todas as buscas, mesmo que a primeira já ache algo:
+   - **Envios do vídeo** (pule se não há mídia): `"event": "upload".*<pasta>/` e `"event": "upload".*<hex do
+     sha256>`. A pasta é `data/episodes/<id>/` ou `data/episodes/<3d|motion|flow>/<id>/`; fora de `episodes`, a
+     do arquivo. Pega outras versões do corte.
+   - **Pacotes desses envios:** `"event": "pacote".*(<id1>|<id2>)`; de cada um, o `payload`, o canal e a data.
+   - **Cada `payload`:** `"event": "(agendado|falha)", "payload": "<payload>"` (falha de envio pode ter saído).
+   - **Canal e dia:** `"event": "agendado".*"data": "(<D>|<D+1>)T.*<canal_id>`, D o dia de Brasília; vale a data
+     que cai em D nesse fuso.
+   - **Apagados:** `"event": "apagado"`; esse `postId` não conta.
 7. **Tempo para desfazer.** Falta menos de uma hora para o horário? Diga que sobra pouco tempo para apagar
    o post no Postiz se algo estiver errado.
 8. **Embalagem do YouTube** (só com `settings.__type` igual a `youtube`; o formato está no `publicacao.md`):

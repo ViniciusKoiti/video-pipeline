@@ -1,0 +1,14 @@
+2026-12-17T06:00:24-03:00 cpu_probe 0.044
+2026-12-17T06:00:58-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.3829256000000001 | turnos 7 | modelos ['claude-sonnet-5-5'] | duracao_s 28
+Registrei a parada de hoje em `data/rotina/2026-12-17.md`: o motion-kit segue falhando no passo 5, e agora só encerro a rotina com o resumo.
+
+**Nada foi produzido hoje.** A pauta continua sendo o Short de garbage collector em Java, e esta é a 25ª parada no mesmo ponto (pela contagem de ontem). O comando do kit liberado falhou de novo com `ERR_UNKNOWN_FILE_EXTENSION` (Node v22.22.1). Não houve voz, render, chamada ao Modal, envio ao Postiz nem commit.
+
+Você precisa escolher uma das duas:
+
+1. **Pausar a rotina:** `systemctl --user disable --now short-diario.timer`.
+2. **Religar a série:** liberar em `.claude/settings.local.json` o `dist/video.mjs` do `motion-kit-rebase`, testar o `--help` numa sessão interativa e dar uma data nova ao Short. A linha exata está no registro de hoje.
+
+Recomendo a 1 se não der para fazer a 2 agora. Não há quadro para olhar nem aprovação para rodar.
+2026-12-17T06:00:58-03:00 fim

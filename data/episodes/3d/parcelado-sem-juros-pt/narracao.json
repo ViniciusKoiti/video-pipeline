@@ -1,0 +1,12 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "Isso aqui é uma geladeira de três mil reais. Quase ninguém tem três mil na mão. Então como é que você, dono da loja, vende?", "delivery": "hook"},
+    {"scene": "f2", "text": "Então você divide em dez vezes de trezentos, sem cobrar nada a mais. Esse é o parcelado sem juros.", "delivery": "neutral"},
+    {"scene": "f3", "text": "Só que agora você recebe trezentos por mês, e a fábrica quer os três mil hoje. Então você pede o dinheiro adiantado para a empresa da maquininha. Ela adianta, mas fica com um pedaço. Essa é a antecipação de recebíveis.", "delivery": "neutral"},
+    {"scene": "f4", "text": "Só que toda venda no cartão já deixa outro pedaço com ela. Essa é a taxa de desconto.", "delivery": "neutral"},
+    {"scene": "f5", "text": "Só que alguém precisa pagar esses dois pedaços. Então você coloca os dois dentro do preço.", "delivery": "neutral"},
+    {"scene": "f6", "text": "Só que aí chega um cliente com o dinheiro na mão. Ele não te custa nenhum pedaço. Então você tira os pedaços do preço para ele. Esse é o desconto à vista.", "delivery": "neutral"},
+    {"scene": "f7", "text": "Parabéns: você descobriu quem paga o sem juros. É o cliente, dentro do preço, até o que paga à vista e não pede desconto. E da próxima vez, você pede o desconto, ou parcela e deixa o seu dinheiro rendendo?", "delivery": "invite"}
+  ]
+}

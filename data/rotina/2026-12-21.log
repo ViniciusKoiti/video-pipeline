@@ -1,0 +1,15 @@
+2026-12-21T06:00:36-03:00 cpu_probe 0.044
+2026-12-21T06:01:17-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.41911819999999994 | turnos 12 | modelos ['claude-sonnet-5-5'] | duracao_s 36
+A rotina de hoje parou no passo 5 e não produziu nada. O kit de animação continua quebrado: `node .../motion-kit/packages/motion-video/src/video.mjs --help` falha com `ERR_UNKNOWN_FILE_EXTENSION` em `content.schema.ts` (Node v22.22.1). É o mesmo erro de 17/12, 19/12 e 20/12. O MCP `motion-kit` também não conectou nesta sessão. Sem o kit não há `validate`, tempos nem render do Short do garbage collector.
+
+`cpu_probe` deu 0,044, normal. Não chamei o Modal, não aprovei nem agendei nada, não enviei nada ao Postiz e não fiz commit. O registro do dia está em `data/rotina/2026-12-21.md`. O `.json` e o `.log` do dia são do wrapper da rotina, então não toquei neles.
+
+Não consegui listar `motion-kit-rebase` (fora da pasta do projeto, sem regra de permissão). Por isso não sei se o `dist/video.mjs` sugerido ontem existe.
+
+O garbage collector já tem roteiro, plano de animação, narrações e medição, mas as datas da fila (25/11 e 14/12) passaram e não há outra.
+
+A decisão que pedi ontem continua em aberto:
+1. **Pausar (recomendo):** `systemctl --user disable --now short-diario.timer`. Enquanto o kit não abrir, cada execução só gasta a cota do plano e para no mesmo ponto.
+2. **Religar a série:** acrescentar `"Bash(node /home/viniciusk/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs *)"` em `permissions.allow` do `.claude/settings.local.json`. Depois testar o `--help` numa sessão interativa e dar uma data nova ao vídeo.
+2026-12-21T06:01:17-03:00 fim

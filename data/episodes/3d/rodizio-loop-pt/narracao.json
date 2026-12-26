@@ -1,0 +1,11 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "<empolgacao>que o garçom NUNCA traz a picanha primeiro no rodízio.</empolgacao>", "delivery": "hook"},
+    {"scene": "f2", "text": "<empolgacao>Se a casa liberasse carne nobre logo de cara, o lucro zerava em minutos.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f3", "text": "<empolgacao>Por isso existe a engenharia de cardápio: primeiro passam os cortes mais baratos pra encher o seu prato.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f4", "text": "<empolgacao>Quando a picanha finalmente chega, você já tá quase sem espaço e come muito menos.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f5", "text": "<empolgacao>E o golpe final vem fora do preço fixo: bebida e sobremesa fecham a conta com folga.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f6", "text": "<empolgacao>No rodízio o preço é fixo mas o seu apetite não, é por isso</empolgacao>", "delivery": "neutral"}
+  ]
+}

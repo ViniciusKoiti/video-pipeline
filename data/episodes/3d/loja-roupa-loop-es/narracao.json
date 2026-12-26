@@ -1,0 +1,13 @@
+{
+  "language": "es-MX",
+  "lines": [
+    {"scene": "f1", "text": "<empolgacao>las tiendas de ropa ponen la música a todo volumen a propósito.</empolgacao>", "delivery": "hook"},
+    {"scene": "f2", "text": "<empolgacao>Si el lugar estuviera vacío y en silencio, mirarías el precio y te irías.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f3", "text": "<empolgacao>Así que combinan prueba social y escasez artificial.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f4", "text": "<empolgacao>Pocas prendas en el perchero y gente esperando dan la sensación de que todos quieren esa ropa.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f5", "text": "<empolgacao>Y la música alta y acelerada tiende a quitarte el foco de la cuenta.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f6", "text": "<empolgacao>Dejas de comparar precios y decides por impulso.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f7", "text": "<empolgacao>Y en la fila lenta de la caja, el golpe final: accesorios baratos al alcance de la mano.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f8", "text": "<empolgacao>Entraste solo a mirar, y saliste con la bolsa llena. Por eso</empolgacao>", "delivery": "neutral"}
+  ]
+}

@@ -1,0 +1,19 @@
+2026-12-15T06:00:24-03:00 cpu_probe 0.045
+2026-12-15T06:01:00-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.386967 | turnos 9 | modelos ['claude-sonnet-5-5'] | duracao_s 32
+A rotina de hoje (15/12) parou no passo 5, a preparação do `content.*.json` no motion-kit. Não produzi nada.
+
+- **Sonda de CPU:** 0,045, abaixo do limite de 0,3. A máquina estava livre.
+- **Pauta:** é o garbage collector em Java, que segue aprovada. Os passos 1 a 4 já existem em `renders/short-garbage-collector-java/`: demo, fontes, roteiro, plano de animação e narrações pt/en.
+- **Bloqueio:** o único caminho do kit liberado nas permissões é `motion-kit/packages/motion-video/src/video.mjs`. Ele falha com `ERR_UNKNOWN_FILE_EXTENSION` em `content.schema.ts`, porque o Node v22 não lê `.ts`. O MCP `motion-kit` também está com `CONNECTION_CLOSED`. É a 23ª rotina parada neste ponto.
+- **Não contornei a lista de permissões** com `uv run`, `python3 -` ou `npx`.
+- **Não toquei em nada fora do registro:** zero chamada ao Modal, nada aprovado, agendado, enviado ao Postiz, baixado ou commitado. O registro está em `data/rotina/2026-12-15.md`.
+
+**Para destravar (decisão sua):** em `.claude/settings.local.json`, adicione à lista `permissions.allow`:
+`"Bash(node /home/viniciusk/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs *)"`.
+O `dist/` nunca foi testado pela rotina, então vale rodar `--help` uma vez numa sessão interativa. A alternativa é um Node com suporte a `.ts` para o `src/`.
+
+**Duas decisões suas pendentes:**
+- Dar uma data nova ao GC, porque as datas da fila (25/11 e 14/12) já passaram.
+- Se a série estiver em pausa, desligar o timer evita novas paradas iguais.
+2026-12-15T06:01:00-03:00 fim

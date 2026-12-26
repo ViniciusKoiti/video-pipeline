@@ -1,0 +1,11 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "Choveram dez mil conchas na ilha, e todo mundo achou que ficou rico. Até a manhã seguinte.", "delivery": "hook"},
+    {"scene": "f2", "text": "O pescador encheu um balde de conchas e correu para comprar o sapato que antes custava dez.", "delivery": "neutral"},
+    {"scene": "f3", "text": "Só que o sapateiro também tinha um balde cheio. Por que ele trabalharia o dia inteiro por dez conchas que agora estão jogadas na areia?", "delivery": "neutral"},
+    {"scene": "f4", "text": "O sapato pulou para quinhentas conchas. A lenha foi para oitocentas. E o peixe? Mil conchas.", "delivery": "neutral"},
+    {"scene": "f5", "text": "No fim do dia, todo mundo tinha um balde cheio, e os mesmos dez peixes de ontem. Porque imprimir dinheiro não cria mais comida.", "delivery": "neutral"},
+    {"scene": "f6", "text": "Se o governo dobrasse o salário de todo mundo amanhã, você ficaria mais rico, ou tudo só ficaria mais caro?", "delivery": "invite"}
+  ]
+}

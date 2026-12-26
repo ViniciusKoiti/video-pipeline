@@ -1,0 +1,20 @@
+2026-12-19T11:24:37-03:00 cpu_probe 0.109
+2026-12-19T11:25:50-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.46706410000000004 | turnos 18 | modelos ['claude-sonnet-5-5'] | duracao_s 55
+A rotina parou no passo 5 e nenhum Short foi produzido. O comando do `motion-kit` continua falhando com `ERR_UNKNOWN_FILE_EXTENSION` em `content.schema.ts`, o mesmo erro registrado em 17/12, e o MCP do kit também não conectou.
+
+A pauta pendente é a do **garbage collector em Java**, e a data prevista para ela (25/11) já passou. Não houve chamada ao Modal, aprovação, envio ao Postiz nem commit. Só registrei o bloqueio em `data/rotina/2026-12-19.md`.
+
+Você precisa escolher uma das duas:
+
+1. **Religar a série:** acrescente esta linha em `permissions.allow`, no `.claude/settings.local.json`, teste o `--help` numa sessão interativa e dê uma data nova ao Short. Não conferi se esse `dist/` funciona.
+   ```
+   "Bash(node /home/viniciusk/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs *)",
+   ```
+2. **Pausar o timer:**
+   ```
+   systemctl --user disable --now short-diario.timer
+   ```
+
+Recomendo pausar até você ter tempo para a primeira opção: enquanto o kit não abrir, cada execução gasta cota do plano e para no mesmo ponto.
+2026-12-19T11:25:50-03:00 fim

@@ -1,0 +1,13 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "gancho", "text": "Me perguntam como estou, e só sai: tô mal. Não sei por onde começar.", "delivery": "hook"},
+    {"scene": "interocepcao", "text": "Então eu reparo: aperto no peito, peso nos ombros. Isso se chama interocepção: perceber o estado interno do corpo.", "delivery": "neutral"},
+    {"scene": "rotulacao", "text": "Só que o aperto não diz nada. Então eu digo: estou triste. Isso se chama rotulação de emoções.", "delivery": "neutral"},
+    {"scene": "granularidade", "text": "Só que triste é vago. Então eu separo: <short pause> é cansaço, decepção ou solidão? Isso se chama granularidade emocional: distinguir estados parecidos.", "delivery": "neutral"},
+    {"scene": "reavaliacao", "text": "Só que nomear não muda o fato. Então eu olho de outro ângulo. Isso se chama reavaliação cognitiva: reinterpretar a situação e mudar o impacto emocional.", "delivery": "neutral"},
+    {"scene": "conta", "text": "Degrau a degrau, meu tô mal ficou mais preciso. Não sei se alivia. Hoje ele descreve melhor.", "delivery": "neutral"},
+    {"scene": "licao", "text": "Tô mal cabe em qualquer dia. Tô cansada fala de hoje.", "delivery": "neutral"},
+    {"scene": "pergunta", "text": "E você? Quando dói, nomeia o que sente, ou deixa passar? Comenta aí.", "delivery": "invite"}
+  ]
+}

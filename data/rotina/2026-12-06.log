@@ -1,0 +1,18 @@
+2026-12-06T06:00:02-03:00 cpu_probe 0.047
+2026-12-06T06:00:35-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.3326729 | turnos 7 | modelos ['claude-sonnet-5-5'] | duracao_s 27
+A rotina de hoje parou no passo 5 e não produziu nenhum Short. Já escrevi o registro em `data/rotina/2026-12-06.md`.
+
+- **Pauta:** continua sendo o garbage collector em Java, e nada na fila ou nas pastas dele mudou desde ontem.
+- **`cpu_probe`:** 0,047, abaixo do limite de 0,3.
+- **Bloqueio:** o `node` do `nvm` que roda o `motion-kit-rebase` ainda está sem regra de permissão, e a chamada voltou "requer aprovação". O MCP `motion-kit` também não conectou.
+- **Passo 5 sem caminho:** sem `content.*.json`, não há voz, render, áudio nem pacote do Postiz. Não aprovei, agendei, enviei nem commitei nada.
+- **Contagem:** é a 15ª rotina seguida parada nesse ponto.
+
+**O que falta de você** (a decisão de ontem continua aberta):
+1. Recomendo desligar o timer, porque cada execução gasta o plano só para repetir esse registro: `systemctl --user disable --now short-diario.timer`.
+2. Para destravar o kit, testar no seu terminal o `node` do `nvm` com `video.mjs --help`. Se mostrar a ajuda, o registro do dia lista as duas regras para colocar em `permissions.allow` do `.claude/settings.local.json`.
+3. Fazer o passo 5 em sessão interativa, como no HashMap e no Cache.
+
+Pelas datas da série "lousa", segunda 07/12 (compressão) está sem pauta e o piloto do Bloom filter segue sem aprovação na fila. Ainda falta decidir se o garbage collector fica no formato atual ou vai para a série "lousa" (14/12).
+2026-12-06T06:00:35-03:00 fim

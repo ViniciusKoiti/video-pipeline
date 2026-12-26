@@ -1,0 +1,110 @@
+Short pensar-demais-pt no Google Flow. Pedido do dono em 2026-12-10: "Faça no flow diretamente ele nos permite ser
+mais criativo em cada cena variando de forma expressiva o foco", depois de ouvir o custo (7 clipes de 10 s em 360p,
+70 créditos com uma tentativa cada, 140 no pior caso).
+Ativo Generated; se for publicado, rótulo de conteúdo sintético no Studio e na descrição. Nada publicado.
+
+Projeto no Flow: https://flow.google.com/project/401db75c-9623-4cb6-92e3-d1895da49a2a (o mesmo do "nomear", onde a
+ficha já está na biblioteca; conta PRO do dono).
+Ingrediente em todos: ficha-rapaz.png (a do "nomear"). Script: gerar_com_ficha.py (anexa, confere o custo antes de
+aprovar, baixa "360p Tamanho original"); fila: gerar_fila.sh. Pedidos: pedido-cN.txt, montados do roteiro.md por
+pedidos.py.
+Saldo antes: 520 créditos (lido no menu da conta em 2026-12-10 ~23:35; redefinição em 11/12 às 21:44).
+Uma tentativa de envio do C1 parou antes de mandar o pedido (o menu da conta, aberto para ler o saldo, ficou por cima
+da tela): nenhum crédito gasto nela.
+
+c1.mp4 — 2026-12-10 ~23:47, Omni 1.2 Flash (padrão), 9:16, 10,0 s, 360x640, 24 fps, 1 tentativa, 10 créditos
+  (confirmação do agente: "que custa 10 créditos"). Pronto 40 s depois de aprovar. sha256 d141a54acac35e4f…
+  Item: https://flow.google.com/project/401db75c-9623-4cb6-92e3-d1895da49a2a/edit/25762e26-c4b6-46c3-bf9a-6653dec4da05
+  Conferido nos quadros (folha-c1.jpg, um a cada 0,5 s): cortes em ~3 e ~6 s. Plano 1 do alto, ele deitado, o anel da
+  ideia se formando em volta da cabeça; plano 2 perfil em close, nuvem grande desfocada passando na frente, olho
+  nítido; plano 3 sentado na beira da cama com a nuvem e o anel da centelha girando. Mesmo rapaz e mesmo quarto da
+  ficha, noite clara (abajur, lua). Nenhum texto. Não pedido: celular na mão no plano 3.
+
+c2.mp4 — 2026-12-10 ~23:51, mesmo modelo e formato, 1 tentativa, 10 créditos. Pronto 39 s depois de aprovar.
+  sha256 e46b598765d991ec…
+  Item: https://flow.google.com/project/401db75c-9623-4cb6-92e3-d1895da49a2a/edit/e77a0ae8-37f7-489b-b40e-795259513f52
+  Conferido nos quadros (folha-c2.jpg): cortes em ~3 e ~6 s. Plano 1 de lado na mesinha, a nuvem aparece em volta da
+  cabeça (não está no primeiro meio segundo); plano 2 close na ponta da caneta, rosto desfocado, fio de névoa com a
+  centelha descendo até a caneta; plano 3 de cima, emaranhado de linha no caderno com a centelha acesa no meio.
+  Nenhuma letra. Diferenças: a janela mostra azul de fim de tarde, não índigo; a caneta é tinteiro.
+
+c3.mp4 — 2026-12-10 ~23:52, mesmo modelo e formato, 1 tentativa, 10 créditos. sha256 6ab4170626b9c8b0…
+  Conferido nos quadros (folha-c3.jpg): cortes em 2,96 e 6,00 s. Plano 1 de cima, o emaranhado com a centelha e névoa
+  subindo dele; plano 2 de frente na mesinha, amanhecer rosado na janela, ele escreve com a ponta da língua de fora;
+  plano 3 de cima, o emaranhado se desfaz em névoa e ficam três linhas retas com a centelha na terceira. Nenhuma
+  letra. Diferença: o emaranhado some em vez de ficar desfocado na página da esquerda.
+
+c4.mp4 — 2026-12-10 ~23:54, mesmo modelo e formato, 1 tentativa, 10 créditos. sha256 dfa9768d7d5bbd6d…
+  Item: https://flow.google.com/project/401db75c-9623-4cb6-92e3-d1895da49a2a/edit/43e99e21-f7ce-4350-ad9b-4d293a96584b
+  O primeiro envio parou sem aprovar (o script leu a tela antes de o agente responder; o histórico da conversa
+  carregando fez a contagem de botões subir). Nenhum crédito gasto na parada; a confirmação ficou pendente e foi
+  aprovada com --pendente. O gerar_com_ficha.py passou a esperar a resposta do agente, e não a contagem.
+  Conferido nos quadros (folha-c4.jpg): cortes em 3,00 e 6,00 s. Plano 1 ele destaca a folha com três linhas e a
+  estende para a câmera, rosto desfocado; plano 2 por cima do ombro, a amiga (coque cacheado, suéter mostarda) com a
+  folha, nuvem pequena com a centelha entre os dois; plano 3 close na nuvem, ela toca e a nuvem ganha um redemoinho
+  coral. Nenhum texto (as três linhas são traços).
+
+c5.mp4 — 2026-12-10 ~23:56, mesmo modelo e formato, 1 tentativa, 10 créditos. sha256 7573789a46e14b64…
+  Conferido nos quadros (folha-c5.jpg): cortes em 2,96 e 6,00 s. Plano 1 em pé com a folha, nuvem azul e rosada com a
+  centelha, luz de tarde; plano 2 de cima, as mãos dobram a folha; plano 3 a lanterna cúbica na mesinha, a nuvem entra
+  e ela acende, ele desfocado atrás.
+
+c6.mp4 — 2026-12-10 ~23:57, mesmo modelo e formato, 1 tentativa, 10 créditos. sha256 7ab613a79ddc305a…
+  Conferido nos quadros (folha-c6.jpg): cortes em 3,08 e 5,96 s. Plano 1 ele atravessa o quarto com a lanterna acesa;
+  plano 2 pousa a lanterna no parapeito; plano 3 de fora da janela, a lanterna nítida e ele atrás.
+  DEFEITO: a névoa com a centelha aparece nos três planos (um fio atrás dele, uma nuvem ao lado da lanterna, um
+  redemoinho na janela), e o pedido dizia "não há névoa em volta dele". No C5 a nuvem tinha virado a luz. Não refeito:
+  o dono decide se vale a segunda tentativa (10 créditos).
+
+c7.mp4 — 2026-12-10/11 ~23:59, mesmo modelo e formato, 1 tentativa, 10 créditos. sha256 ad3c1f45ba6ecc7c…
+  Conferido nos quadros (folha-c7.jpg): corte em 5,00 s. Plano 1 a rua à noite, prédios baixos, céu índigo na metade
+  de cima, janelas acendendo uma a uma; nenhuma placa. Plano 2 ele na beira da cama, quarto claro, a câmera se
+  aproxima, cabeça inclinada no fim. Não pedido: celular na mão, uma nuvem pequena com a centelha ao lado da cabeça,
+  e a lanterna saiu redonda (no C5 e no C6 é um cubo).
+
+Total: 70 créditos, 7 clipes, uma tentativa cada, nada refeito. Saldo conferido no menu da conta ao fim: 520 -> 450
+(redefinição em 11/12 às 21:44). Tempo de geração depois do "Aprovar": ~40 s por clipe.
+
+--- Montagem (montar.py, 2026-12-11) ---
+Voz de RASCUNHO: Kokoro local (vp short voz --voz kokoro), vp short palavras, vp short ritmo com pausas.json
+(velocidade 1,0) em saida/rascunho/: 44,7 s, 140 palavras, 3,15 palavras por segundo. A voz final (Caio, Azure) espera
+o "pode" do dono; os trechos estão presos a palavras, então a troca de voz só pede conferir os fatores
+("montar.py final trechos").
+Trechos em TRECHOS (velocidade de 0,87x a 1,03x). Ampliação de 360x640 para 1080x1920 por lanczos + unsharp.
+Cartões: "1 · ESCREVER" a "4 · FAZER" a partir do verbo de cada degrau, e a frase de Mises (F1, tradução nossa) sobre
+o C6 plano 3 e o céu do C7. Voz, legenda em blocos, trilha e loudness pela montar_final.py do "nomear" (trilha
+"Spirit of Fire", Biblioteca de Áudio do YouTube, de rascunho: o gate 3 da trilha deste vídeo não foi pedido). Sem
+rodapé de ressalva.
+- mudo-v1.mp4 / rascunho-v1.mp4: 44,93 s, 1080x1920, -14,1 LUFS, pico -1,4 dBFS. Quadros conferidos
+  (folha-mudo-v1.jpg e folha-rascunho-v1.jpg): legenda presente e fora dos cartões; o cartão de Mises encosta no topo
+  do cabelo dele no C6 plano 3.
+Não conferido: nada foi ouvido por mim; o vídeo em movimento, a sincronia da legenda e a pronúncia de "Mises" esperam
+o dono. A citação de Mises foi lida só na Capitalism Magazine (fontes.md).
+Nada publicado nem agendado.
+
+--- Voz final e remontagem (2026-12-11) ---
+O dono respondeu "1 - sim" à pergunta "Posso gerar a voz do Caio pelo Azure e remontar?". Sobre refazer o C6 ele não
+respondeu: o clipe ficou como está.
+Voz: Caio (pt-BR-Caio:MAI-Voice-2.1, Azure, `vp short voz --voz azure_speech`), 60,0 s de fala bruta; `vp short
+palavras` (o reconhecedor local ouviu as oito falas como no texto; "como a um amigo" saiu "como um amigo") e
+`vp short ritmo` com pausas.json em velocidade 1,10, em saida/final/: 52,05 s, 140 palavras, 2,71 palavras por
+segundo (faixa do canal: 2,6 a 3,3). A voz de rascunho (Kokoro) segue em saida/rascunho/.
+Trechos reajustados para a voz final (0,93x a 1,27x): só o C6 plano 3 passa de 1,25x (1,27x, plano lento de câmera
+recuando); a rua do C7 entra 0,6 s antes de "Ele falava".
+- mudo-v2.mp4 / final-v1.mp4: 52,30 s, -14,2 LUFS, pico -1,3 dBFS. A legenda mostrava as aspas da citação coladas na
+  palavra (ESCURIDÃO."). Substituído.
+- final-v2.mp4 (o que vale): o mesmo mudo-v2, legenda sem as aspas (montar.py limpa antes da montar_final). 52,30 s,
+  -14,2 LUFS, pico -1,3 dBFS. Quadros conferidos (folha-final-v1.jpg, quadro-citacao-v2.jpg).
+Não conferido: nada foi ouvido por mim (pronúncia de "Mises", entonação da citação, sincronia fina da legenda).
+Exige aviso de voz sintética e de imagem gerada na descrição e no Studio. Nada publicado nem agendado.
+
+--- Envio privado (2026-12-11) ---
+O dono respondeu "PODE Postar em privado" depois de receber o caminho do final-v2. Ele não disse se assistiu nem se
+ouviu. Gate 3 registrado para flow-c1 a c7 e para a trilha (ytal-spirit-of-fire), gate 4 (preview) para
+renders/final.mp4 (= saida/final-v2.mp4, sha256 ee73eda1…), todos com a frase dele na nota.
+Postiz: upload e67a1aeb-4c22-455e-b787-dda78ed0b500; pacote sha256:c0216e12…; dúvida cega "segue"
+(parecer-youtube.json); agendado privado no Cena e Conceito para 2026-12-11 08h30 de Brasília, post
+cmxisnk8p005un16trscp3ipi. O primeiro horário (06h30) já tinha passado quando o pacote foi pedido.
+metrics.json aberto (d7 em 18/12/2026, d28 em 08/01/2027), com hipótese escrita por mim.
+Falta, à mão, no Studio: conferir que saiu (ERROR do Postiz não prova falha), marcar conteúdo sintético/alterado,
+assistir e ouvir (pronúncia de "Mises", C6). Tornar público pede nova decisão do dono.

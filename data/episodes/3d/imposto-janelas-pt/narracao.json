@@ -1,0 +1,10 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "<empolgacao>Sua casa tem sete janelas, e uma delas precisa sumir hoje.</empolgacao>", "delivery": "hook"},
+    {"scene": "f2", "text": "<empolgacao>Inglaterra, mil setecentos e sessenta e seis: imposto por janela, e a sétima já te joga na conta.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f3", "text": "<empolgacao>Pagar? Que nada. Tijolo nela. Com seis janelas, você sai da conta.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f4", "text": "<empolgacao>E muita gente fez igual: as casas com sete janelas caíram quase dois terços.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f5", "text": "<empolgacao>Tem janela de tijolo de pé até hoje: o imposto sai, a marca fica.</empolgacao>", "delivery": "neutral"}
+  ]
+}

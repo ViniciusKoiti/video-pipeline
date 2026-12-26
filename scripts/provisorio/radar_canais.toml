@@ -1,0 +1,39 @@
+# Canais lidos pelo radar (scripts/provisorio/radar_canais.py). Só leitura pública.
+# Origem: canais de referência do docs/pesquisa/banco-de-ideias-cena-e-economia.md, mais o Finanças Ilustradas
+# (ficha em docs/pesquisa/research_notes/Canal Financas Ilustradas/).
+
+[[canal]]
+nome = "Finanças Ilustradas"
+handle = "@Finlustra"
+
+[[canal]]
+nome = "Lucro Disfarçado"
+handle = "@LucroDisfarçado"
+
+[[canal]]
+nome = "Economia Oculta"
+handle = "@EconomiaOculta-b4k"
+
+[[canal]]
+nome = "Jovens de Negócios"
+handle = "@jovensdenegocios"
+
+[[canal]]
+nome = "Investidor Sardinha"
+handle = "@investidorsardinha"
+
+[[canal]]
+nome = "Primo Pobre"
+handle = "@PrimoPobre"
+
+[[canal]]
+nome = "Nerds de Negócios"
+handle = "@nerdsdenegocios"
+
+[[canal]]
+nome = "Samuel Baum"
+handle = "@osamuelbaum"
+
+[[canal]]
+nome = "Sobreviva ao Brasil"
+handle = "@sobrevivaaobrasil"

@@ -1,0 +1,13 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "gancho", "text": "Imagina que são duas da manhã e a mesma ideia dá a décima volta na sua cabeça.", "delivery": "hook"},
+    {"scene": "escrever", "text": "Só que na cabeça ela não para. Então você escreve, sem capricho. No papel, ela tende a sossegar.", "delivery": "neutral"},
+    {"scene": "explicar", "text": "Só que assim só quem escreveu entende. Então você explica em três linhas, como a um amigo.", "delivery": "neutral"},
+    {"scene": "mostrar", "text": "Só que papel não responde. Então você mostra para outra pessoa.", "delivery": "neutral"},
+    {"scene": "fazer", "text": "Só que conversa acaba, e o mundo segue igual. Então você faz hoje a menor parte.", "delivery": "neutral"},
+    {"scene": "licao", "text": "Na minha leitura, pensar demais não faz mal, se for só girar numa ideia. O que pesa é a ideia que nunca sai da cabeça.", "delivery": "neutral"},
+    {"scene": "mises", "text": "Mises disse: \"Ideias, e somente ideias, podem iluminar a escuridão.\" Ele falava de ideias numa sociedade. Aplicar isso a uma cabeça é leitura minha.", "delivery": "neutral"},
+    {"scene": "pergunta", "text": "Quando a cabeça não para, você escreve ou espera passar? Comenta aí.", "delivery": "invite"}
+  ]
+}
