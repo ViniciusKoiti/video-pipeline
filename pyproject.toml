@@ -60,7 +60,12 @@ line-length = 110
 target-version = "py311"
 # scripts/arquivo: cópia datada dos scripts de episódio, guardada como estava; force-exclude vale também
 # para os caminhos que o pré-commit passa um a um
-extend-exclude = ["scripts/arquivo"]
+# Item 74 (dono, 2026-12-26): estes dois scripts de episódio ficam fora do ruff, por linhas longas.
+extend-exclude = [
+    "scripts/arquivo",
+    "data/episodes/flow/leite-no-fundo-pt/montar.py",
+    "data/episodes/3d/cassino-inventou-pt/short-v1/render.py",
+]
 force-exclude = true
 
 [tool.ruff.lint]

@@ -237,10 +237,10 @@ O `vp check` separa erro, alerta e `atenção` (o que o dono decide no gate 2). 
   cada PR que muda o visual (template ou motion-kit), com a sonda de CPU antes (`scripts/provisorio/evolucao.py`,
   vídeos em `renders/evolucao/`, registro em `data/benchmarks/evolucao-template.md`).
 - **Agentes criativos (`.claude/agents/` e `.claude/skills/`):** escrevem apenas arquivos de dados em
-  `data/episodes/<id>/` (`pesquisador`, `roteirista`, `roteirista-ficcao-historica`, `editor-de-roteiro`,
-  `diretor-musical`, `diretor-animacao`); `verificador`, `duvida-cega` e `validador-de-tema` só leem (este, também
-  páginas públicas). Um piloto visual pedido ao
-  `diretor-animacao` pode ter código em `video/src/previews/<id>/` e saídas em `renders/<id>/`.
+  `data/episodes/<id>/` (`pesquisador`, `roteirista`, `roteirista-ficcao-historica`, `roteirista-shorts` (Shorts de
+  molde fixo, modelo leve), `editor-de-roteiro`, `diretor-musical`, `diretor-animacao`); `verificador`, `duvida-cega`
+  e `validador-de-tema` só leem (este, também páginas públicas). Um piloto visual pedido ao `diretor-animacao` pode ter
+  código em `video/src/previews/<id>/` e saídas em `renders/<id>/`.
   - Nunca passar fatos ou enquadramentos não fichados no prompt de um agente; citar por ID (`F08`, `source-02#E46`).
 - **Template Remotion (`video/`):** consultar o MCP `motion-kit` (`componentes-do-kit`) e cruzar com `video/vendor/`
   antes de escolher componente/prop.
