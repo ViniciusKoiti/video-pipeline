@@ -1,0 +1,16 @@
+2026-12-25T06:00:27-03:00 cpu_probe 0.1
+2026-12-25T06:01:06-03:00 fim: sem pauta aprovada nova; kit bloqueado (.ts); nada produzido
+2026-12-25T06:01:11-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.4243645 | turnos 12 | modelos ['claude-sonnet-5-5'] | duracao_s 38
+Hoje não produzi nenhum Short. A fila não tem pauta nova aprovada e o kit do Remotion continua quebrado.
+
+- **Pauta:** `fila.md` não muda desde 03/12. O único item Java em andamento é o garbage collector, que tem medição, narrações e `medicao.json`. Faltam `plano-animacao.md` com a seção "Música", `content.*.json`, voz e render. As datas 25/11 e 14/12 já passaram e não há data nova. Não escolhi nada do lote antigo nem da série "lousa".
+- **Máquina:** `cpu_probe` deu 0,1, abaixo do limite de 0,3.
+- **Kit:** `video.mjs --help` falha com `ERR_UNKNOWN_FILE_EXTENSION` (`.ts`) em `composition/content.schema.ts`, e o MCP `motion-kit` está fechado. É o mesmo bloqueio desde 17/12. Sem o kit não há `validate`, `inspect`, `review`, `tempos` nem `render`, então não gastei voz do Modal.
+- **Registro:** escrevi `data/rotina/2026-12-25.md` e uma linha no log. Não aprovei, não agendei, não enviei ao Postiz, não baixei nada e não fiz commit.
+
+Falta o senhor decidir, e a decisão está pendente desde 20/12:
+
+1. **Pausar o timer (recomendo):** `systemctl --user disable --now short-diario.timer`. Enquanto não houver pauta nem kit, cada execução só gasta a cota do plano.
+2. **Religar a série:** corrigir o carregamento de `.ts` no kit, ou apontar para o `dist/video.mjs` do worktree `motion-kit-rebase`. Depois, aprovar uma pauta nova e dar data ao garbage collector.
+2026-12-25T06:01:11-03:00 fim

@@ -1,0 +1,18 @@
+2026-12-09T06:00:39-03:00 cpu_probe 0.045
+2026-12-09T06:05:00-03:00 pauta: garbage-collector-java (fila.md inalterada); passo 1-4 ja existem (roteiro, plano, narracoes, glossary)
+2026-12-09T06:05:30-03:00 passo 5 BLOQUEADO: node .../motion-kit-rebase/packages/motion-video/dist/video.mjs --help = 'requires approval'; MCP motion-kit CONNECTION_CLOSED; ToolSearch motion-kit nao expos ferramenta do kit. Sem voz, sem Modal, sem render.
+2026-12-09T06:01:13-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.38927310000000004 | turnos 10 | modelos ['claude-sonnet-5-5'] | duracao_s 29
+A rotina de 09/12 parou no passo 5 e não produziu nada. O kit continua inacessível nesta sessão.
+
+- **Pauta:** garbage collector em Java. A fila não mudou, e os passos 1 a 4 (roteiro, plano de animação, narrações) já existiam. Não escolhi pauta nova. O Bloom filter da série "lousa" está só proposto e o pool de conexões está só na lista, sem pauta aprovada.
+- **Máquina:** o `cpu_probe` deu 0,045, abaixo do limite de 0,3.
+- **Bloqueio:** o `video.mjs` do motion-kit pede aprovação em sessão não interativa e o MCP `motion-kit` segue com `CONNECTION_CLOSED`. A busca de ferramentas por `motion-kit` também não achou nenhuma. Não tentei contornar.
+- **O que não rodou:** voz, Modal, render, SFX, post, gates e Postiz. A versão não está pronta, e a mistura da música `ytal-spirit-of-fire` segue pendente.
+
+Esta é a 18ª rotina seguida parada no passo 5.
+
+Para destravar, o dono precisa liberar o CLI do kit na sessão ou religar o MCP `motion-kit`. Também precisa decidir se aprova outra pauta (Bloom filter ou pool de conexões), porque a rotina não escolhe sozinha.
+
+Escrevi `data/rotina/2026-12-09.md` e acrescentei duas linhas ao `2026-12-09.log`. O `.json` vazio veio do timer e não toquei nele.
+2026-12-09T06:01:13-03:00 fim

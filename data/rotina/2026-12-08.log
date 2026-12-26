@@ -1,0 +1,17 @@
+2026-12-08T08:59:38-03:00 cpu_probe 0.099
+2026-12-08T09:00:31-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.42513540000000005 | turnos 16 | modelos ['claude-sonnet-5-5'] | duracao_s 41
+A rotina de hoje parou no passo 5 e não produzi nada. Foi a 17ª vez seguida que isso aconteceu.
+
+- **Pauta:** o garbage collector em Java, a mesma de 26/11. A fila não mudou, então não escolhi pauta nova. A pasta `renders/short-garbage-collector-java/` tem roteiro, plano de animação, narração em pt e en, fontes e a demonstração.
+- **Máquina:** `cpu_probe` deu 0,099, abaixo do limite de 0,3.
+- **Bloqueio:** a sessão não interativa recusa `node …/motion-kit-rebase/packages/motion-video/dist/video.mjs`, que pede aprovação. Até `ls` nessa pasta é recusado, porque fica fora do diretório de trabalho. O servidor MCP `motion-kit` também não conectou (`CONNECTION_CLOSED`). Não tentei contornar nada disso.
+- **O que não rodou:** não gerei `content.*.json`, voz, tempos, render, SFX, `vp audio`, post nem Postiz. Não houve aprovação, agendamento, commit nem chamada ao Modal. A versão não está pronta e não há quadros para olhar.
+- **Registro:** escrevi `data/rotina/2026-12-08.md`. A linha final que eu queria acrescentar ao `2026-12-08.log` foi recusada pela checagem do Bash, então o log só tem a linha do `cpu_probe`. O `2026-12-08.json` já veio vazio do timer e não toquei nele.
+
+O que falta do seu lado:
+1. Desligar o timer enquanto o bloqueio durar, porque cada execução só repete este registro: `systemctl --user disable --now short-diario.timer`.
+2. Liberar o kit. Rode o `node` do nvm com `video.mjs --help` no seu terminal. Se mostrar a ajuda, ponha a regra do `node` em `permissions.allow` e o diretório `motion-kit-rebase` em `additionalDirectories` do `.claude/settings.local.json`.
+3. Ou faça o passo 5 numa sessão interativa, como no HashMap e no Cache.
+4. Decidir se o garbage collector fica no formato atual ou vai para a série "lousa" (14/12), e se o piloto do Bloom filter segue.
+2026-12-08T09:00:31-03:00 fim

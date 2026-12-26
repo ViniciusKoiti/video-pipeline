@@ -1,0 +1,19 @@
+2026-12-12T06:00:25-03:00 cpu_probe 0.046
+2026-12-12T06:01:17-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.42862219999999995 | turnos 10 | modelos ['claude-sonnet-5-5'] | duracao_s 47
+A rotina de hoje parou no passo 5 e não produziu nada: o motion-kit continua sem poder ser executado. É a 21ª parada no mesmo ponto.
+
+- **Comando liberado:** o do `motion-kit` principal foi testado hoje e falha com `ERR_UNKNOWN_FILE_EXTENSION`, porque o Node não carrega o `.ts`.
+- **Versão que a rotina usa:** o `dist/` do `motion-kit-rebase` segue fora da lista de permissões, e o MCP `motion-kit` não conectou.
+- **Garbage collector em Java:** demo, medição, roteiro, plano de animação e narrações pt/en estão em `renders/short-garbage-collector-java/`. Não gerei voz, render nem pacote do Postiz. A data prevista na fila, 25/11, já passou.
+
+**Para destravar**, acrescente em `permissions.allow` no `.claude/settings.local.json`:
+
+```json
+"Bash(node /home/viniciusk/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs *)",
+```
+
+A rotina nunca chegou a executar esse `dist/`, então ainda pode aparecer outro erro depois da liberação. Se a série estiver em pausa, recomendo desligar o timer.
+
+Registrei a parada em `data/rotina/2026-12-12.md`.
+2026-12-12T06:01:17-03:00 fim

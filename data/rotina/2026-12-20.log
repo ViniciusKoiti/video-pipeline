@@ -1,0 +1,12 @@
+2026-12-20T06:00:36-03:00 cpu_probe 0.044
+2026-12-20T06:01:08-03:00 claude saiu com código 0 (tentativa 1/3)
+custo_usd_equivalente 0.4204909 | turnos 10 | modelos ['claude-sonnet-5-5'] | duracao_s 30
+A rotina de hoje parou no passo 5, sem produzir nada. A sonda de CPU estava normal (0,044), mas o comando do motion-kit continua falhando com `ERR_UNKNOWN_FILE_EXTENSION` em `content.schema.ts`, o mesmo erro de 17/12 e 19/12. O servidor MCP `motion-kit` também não conectou. Sem o kit não há validação, tempos nem render do Short do garbage collector.
+
+Não chamei o Modal, não enviei nada ao Postiz e não fiz commit. O registro do dia está em `data/rotina/2026-12-20.md`.
+
+Você precisa escolher uma das duas:
+
+1. **Pausar (recomendo):** `systemctl --user disable --now short-diario.timer`. Enquanto o kit não abrir, cada execução só gasta a cota do plano.
+2. **Religar a série:** acrescente em `permissions.allow`, no `.claude/settings.local.json`, a linha `"Bash(node /home/viniciusk/projetos/motion-kit-rebase/packages/motion-video/dist/video.mjs *)",`. Depois teste o `--help` numa sessão interativa e dê uma data nova ao vídeo, porque 25/11 e 14/12 já passaram. Não consegui conferir se esse arquivo existe, porque está fora da pasta do projeto.
+2026-12-20T06:01:08-03:00 fim
