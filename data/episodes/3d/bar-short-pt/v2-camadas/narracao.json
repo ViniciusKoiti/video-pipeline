@@ -1,0 +1,12 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "Imagina que você abre um bar e a conta não fecha, porque cada drinque sai no capricho de quem serve.", "delivery": "hook"},
+    {"scene": "f2", "text": "Só que cada um mede de um jeito. Então você escreve a receita de cada bebida, com a quantidade de cada ingrediente. Isso se chama ficha técnica.", "delivery": "neutral"},
+    {"scene": "f3", "text": "Só que a conta para na bebida. Então você oferece uma porção que complementa o drinque. Isso se chama venda cruzada.", "delivery": "neutral"},
+    {"scene": "f4", "text": "Só que cada item sai separado. Então você junta drinque e porção num pacote, com um pequeno desconto. Isso se chama combo.", "delivery": "neutral"},
+    {"scene": "f5", "text": "Só que você não sabe quanto cada pedido rende. Então você divide o total vendido pelos pedidos. Isso se chama ticket médio.", "delivery": "neutral"},
+    {"scene": "f6", "text": "Com receita escrita e ticket médio medido, a conta tende a fechar.", "delivery": "neutral"},
+    {"scene": "f7", "text": "Você prefere o drinque sempre igual, ou o que o barman inventa? Comenta aí.", "delivery": "invite"}
+  ]
+}

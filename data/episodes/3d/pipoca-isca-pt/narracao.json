@@ -1,0 +1,35 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {
+      "scene": "f1",
+      "text": "<empolgacao>Pipoca pequena, vinte e dois reais. Gigante, trinta e oito. Qual você leva?</empolgacao>",
+      "delivery": "hook"
+    },
+    {
+      "scene": "f2",
+      "text": "<empolgacao>Agora entra a média: trinta e seis. Só dois reais a menos que a gigante.</empolgacao>",
+      "delivery": "neutral"
+    },
+    {
+      "scene": "f3",
+      "text": "<empolgacao>A gigante ficou mais tentadora? Uma média dessas pode funcionar como isca.</empolgacao>",
+      "delivery": "neutral"
+    },
+    {
+      "scene": "f4",
+      "text": "<empolgacao>E por que pipoca?</empolgacao>",
+      "delivery": "neutral"
+    },
+    {
+      "scene": "f4b",
+      "text": "<empolgacao>Do ingresso, perto da metade vai pro filme. No balcão, a maior parte fica com o cinema.</empolgacao>",
+      "delivery": "neutral"
+    },
+    {
+      "scene": "f5",
+      "text": "<empolgacao>Esquece a média: da pequena pra gigante, são dezesseis reais a mais. Escolhe pela fome, antes de ouvir o preço:</empolgacao>",
+      "delivery": "neutral"
+    }
+  ]
+}

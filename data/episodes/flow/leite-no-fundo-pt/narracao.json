@@ -1,0 +1,12 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "<empolgacao>que o pão e o leite nunca ficam na entrada do mercado.</empolgacao>", "delivery": "hook"},
+    {"scene": "f2", "text": "<empolgacao>Se o básico ficasse logo na porta, você entrava, pegava e saía em um minuto.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f3", "text": "<empolgacao>Por isso existe o layout de varejo. O mercado empurra os itens essenciais lá pro fundo pra te obrigar a atravessar a loja inteira.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f4", "text": "<empolgacao>No caminho, os produtos mais caros ficam exatamente na altura dos seus olhos.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f5", "text": "<empolgacao>Quando você chega no pão, o carrinho já tá cheio do que nem tava na lista.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f6", "text": "<empolgacao>E na fila do caixa, o golpe final: doces e salgadinhos enquanto você espera.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f7", "text": "<empolgacao>Você foi comprar um pão, mas levou a compra do mês. É por isso</empolgacao>", "delivery": "neutral"}
+  ]
+}

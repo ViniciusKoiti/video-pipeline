@@ -1,0 +1,12 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "<empolgacao>que a academia torce pra você não ir treinar.</empolgacao>", "delivery": "hook"},
+    {"scene": "f2", "text": "<empolgacao>Se todo mundo que paga mensalidade aparecesse no mesmo dia, o lugar simplesmente travava.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f3", "text": "<empolgacao>Por isso o modelo funciona no overbooking: eles vendem planos pra muito mais gente do que cabe lá dentro.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f4", "text": "<empolgacao>A conta só fecha porque a maioria se matricula em janeiro, treina duas semanas, e some.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f5", "text": "<empolgacao>Mas o débito automático continua firme.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f6", "text": "<empolgacao>Sem você lá, não gasta luz, não desgasta aparelho e não ocupa espaço.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f7", "text": "<empolgacao>Na academia, o melhor cliente é o que paga, e fica no sofá. É por isso</empolgacao>", "delivery": "neutral"}
+  ]
+}

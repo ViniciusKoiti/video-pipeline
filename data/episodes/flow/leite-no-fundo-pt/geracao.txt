@@ -1,0 +1,142 @@
+Short leite-no-fundo-pt no Google Flow (Cena e Economia). Pedido do dono em 2026-12-15: "Vamos tentar shorts fazer
+algo no mesmo estilo com flow", com o roteiro dele (roteiro-dono.md); estilo C (3D semi-realista com rosto caricato,
+câmera colada) escolhido por ele; "Pode sim por favor" para o C1 em 720p, 30 créditos.
+Ativo Generated; se for publicado, rótulo de conteúdo sintético no Studio e na descrição. Nada publicado.
+
+Projeto no Flow: https://flow.google.com/project/401db75c-9623-4cb6-92e3-d1895da49a2a (o mesmo do "nomear" e do
+"pensar demais"; a página inicial nova do Flow não foi usada). Conta PRO do dono.
+Saldo antes: 1.050 créditos (menu da conta, 2026-12-15 ~23:00; redefinição em 11/01 às 21:44).
+Script: gerar_clipe.py (cópia do gerar_com_ficha.py do pensar-demais com ficha opcional e download 720p).
+Pedidos: pedido-cN.txt, montados do roteiro.md por pedidos.py.
+
+Primeira tentativa de envio do C1 (2026-12-15 ~22:59) parou antes de mandar o pedido: o menu da conta, aberto para
+ler o saldo, ficou por cima da caixa de texto. Nenhum crédito gasto; página recarregada.
+
+c1.mp4 — 2026-12-15 ~23:00, Omni 1.2 Flash (padrão), 9:16, 720p (720x1280), 24 fps, 10,0 s, 1 tentativa, 30 créditos
+  (confirmação do agente: "Quer que eu inicie essa 1 geração de vídeo, que custa 30 créditos?"). Só texto, sem
+  ingrediente. Pronto 101 s depois de aprovar. sha256 40d631e99043e945…
+  Item: https://flow.google.com/project/401db75c-9623-4cb6-92e3-d1895da49a2a/edit/208b8c2c-a136-4651-9515-b777e817981d
+  Pedido: pedido-c1.txt. Telas em telas/c1/.
+  Conferido nos quadros (folha-c1.jpg, um a cada 0,5 s): cortes em 2,50, 4,96 e 7,54 s (pedidos: 2,5, 5 e 7,5).
+  Plano 1: a porta automática abre e ele entra; cesto de pão e geladeira de leite ao lado da porta. Plano 2: as mãos
+  pegam o pão (num saco de papel) e uma caixinha de leite. Plano 3: close no rosto, sorriso largo. Plano 4: câmera
+  baixa, ele sai pela porta com o pão e o leite. Quadro 0 claro.
+  Diferenças: o estilo saiu mais "Pixar" (olhos grandes, pele lisa) do que semi-realista; ele ficou gordinho (não
+  pedido); o pão é baguete/bisnaga grande, não pão francês; as placas do fundo têm rabisco borrado, sem letra legível;
+  caixinhas de leite sem marca. O clipe traz som ambiente do Flow (−27,3 LUFS), que a montagem descarta.
+  ficha-cliente.png (720x1280): rosto do quadro de 6,6 s em cima e corpo do quadro de 2,0 s embaixo, para ingrediente
+  de C2 a C4. Ainda não enviada ao Flow.
+Saldo depois do C1 (esperado): 1.020 créditos.
+
+Depois do C1 o dono escolheu seguir no visual dele ("A) nesse caso por favor pode continuar", 2026-12-15): C2 a C4 em
+720p, 90 créditos, uma tentativa cada. Bloco fixo acertado antes do C2: "corpo gordinho" e pão francês descrito (o C1
+desenhou baguete). ficha-cliente.png enviada pelo "Fazer upload de mídia" do seletor do chat do agente (~23:08);
+apareceu na biblioteca como Imagem. A sessão do agente ganhou o título "Pão e Leite na Porta".
+
+c2.mp4 — 2026-12-15 ~23:11, Omni 1.2 Flash, 9:16, 720p, 24 fps, 10,0 s, 1 tentativa, 30 créditos (confirmação do
+  agente: "utilizando a imagem anexa como referência ... custa 30 créditos?"). Ingrediente: ficha-cliente.png. Pronto
+  58 s depois de aprovar. sha256 a6f525cffee53c0a…
+  Item: https://flow.google.com/project/401db75c-9623-4cb6-92e3-d1895da49a2a/edit/3323bf65-23e5-4b0f-b07c-fa200073aa1f
+  Conferido nos quadros (folha-c2.jpg): cortes em 2,46, 4,96 e 7,42 s. Rosto, cabelo e roupa iguais aos do C1.
+  Plano 1: câmera baixa junto ao cesto e à geladeira, mas **nada desliza** (a câmera anda de leve e um pão pula do
+  cesto; o tênis dele entra no canto). Plano 2: close de reação, queixo caído. Plano 3: vista alta e parada da loja
+  inteira, padaria iluminada no fundo, ele pequeno na entrada com o carrinho; **placa "Bakery" legível** na parede do
+  fundo e plaquinhas com pseudo-letra (borrar na edição). Plano 4: ele empurra o carrinho corredor adentro, visto de
+  lado e de trás (a câmera não está baixa).
+  Decisão minha: defeitos não graves, sem segunda tentativa; seguir com C3 e C4.
+
+c3.mp4 — 2026-12-15 ~23:15, Omni 1.2 Flash, 9:16, 720p, 10,0 s, 1 tentativa, 30 créditos (confirmação do agente com
+  "imagem anexa como referência ... 30 créditos"). Ingrediente: ficha-cliente.png. Pronto 97 s depois de aprovar.
+  sha256 f550b47527d419ed…
+  Item: https://flow.google.com/project/401db75c-9623-4cb6-92e3-d1895da49a2a/edit/8c7eace6-e1d4-4793-ba56-ef8c3883ea69
+  Conferido (folha-c3.jpg): cortes em 2,50, 4,96 e 7,42 s; personagem igual. Plano 1: de frente, câmera na frente
+  do carrinho, ele sorri. Plano 2: prateleira cheia, pacotes e garrafas pulam sozinhos. Plano 3: de cima, o carrinho
+  enche até a borda. Plano 4: na padaria (pãezinhos redondos), saco de pão na mão, carrinho cheio, testa franzida.
+  **Defeito grave: marca real legível ("SNICKERS", com o logotipo) nos planos 2 e 3**, além de etiquetas de preço
+  ("13,90") e palavras como "Biscuit". O rodapé já pedia "sem logos e sem marcas" e foi ignorado. Não publicável
+  assim (CLAUDE.md §5: imagem gerada sem marca nem logo).
+
+c4.mp4 — 2026-12-15 ~23:18, Omni 1.2 Flash, 9:16, 720p, 10,0 s, 1 tentativa, 30 créditos. Ingrediente:
+  ficha-cliente.png. Pronto 103 s depois de aprovar. sha256 43f520e408ab9a07…
+  Item: https://flow.google.com/project/401db75c-9623-4cb6-92e3-d1895da49a2a/edit/99aeaa43-a9c6-4c0d-bd94-cd2700b1968b
+  Conferido (folha-c4.jpg): cortes em 2,50, 5,00 e 7,42 s; personagem igual. Plano 1: na fila com o carrinho cheio,
+  cara preocupada, prateleira de doces ao lado (não bate o pé); placa "pão francês" legível no alto. Plano 2: a mão
+  pega um doce da prateleira baixa e põe no carrinho; pseudo-marcas ("Oaks", "Rira"), nenhuma real reconhecível.
+  Plano 3: impressora solta um cupom enorme que se amontoa no chão (só linhas). Plano 4: close com o cupom, começa em
+  choque e termina **sorrindo** (usar só ~1,2 s do começo).
+Total gasto: 120 créditos (C1 a C4, uma tentativa cada), o valor aprovado. Saldo esperado: ~930.
+
+O dono disse "Sim por favor" (2026-12-15) para refazer o C3 com embalagens lisas (30 créditos) e gerar a voz do Caio.
+
+c3b.mp4 — 2026-12-15 ~23:32, Omni 1.2 Flash, 9:16, 720p, 10,0 s, 2ª tentativa do C3, 30 créditos. Ingrediente:
+  ficha-cliente.png. Pedido: pedido-c3b.txt (seção C3b do roteiro.md: regra das embalagens lisas no miolo). Pronto
+  58 s depois de aprovar. sha256 a96b77512c289378…
+  Item: https://flow.google.com/project/401db75c-9623-4cb6-92e3-d1895da49a2a/edit/eda7a59a-cc74-4cf0-b58c-a01eb9aa3600
+  Conferido (folha-c3b.jpg): cortes em 2,42, 4,92 e 7,42 s. **Nenhuma marca nem palavra**: caixas e garrafas lisas,
+  com desenho de biscoito ou de gota; etiquetas de preço amarelas só com código de barras. Plano 1: de frente com o
+  carrinho; plano 2: pacotes e garrafas pulam da prateleira; plano 3: o carrinho enche visto de cima; plano 4: na
+  padaria, saco de pão, carrinho cheio, ele coça a cabeça confuso. c3.mp4 (com SNICKERS) fica fora da montagem.
+Total gasto no episódio: 150 créditos. Saldo esperado: ~900.
+
+Voz: Caio (azure_speech, F0), narracao.json com a fala do dono sem mudar palavra (sem as reticências do começo e do
+fim, que o loop dispensa), <empolgacao> na fala inteira (como no rodízio em loop), glossário "layout" → "lêiáute".
+7 falas, 35,7 s de fala bruta (registro em narracao.voz.json).
+Palavras (vp short palavras, Whisper local, cpu_probe 0,208 s com carga média ~10; 14 min 45 s): o reconhecedor
+ouviu o texto (diferenças só de grafia: "para"/"pra", "está"/"tá"); "layout" ouvido como "layout".
+Ritmo (vp short ritmo, pausas.json: velocidade 1,20, pausas de 120–150 ms, 60 ms antes do loop): 30,82 s,
+3,53 palavras/s (atenção: acima da faixa 2,6–3,3; mantido porque o roteiro do dono pede 29 s). saida/final/.
+
+--- Montagem v1 (2026-12-16 ~00:20) ---
+montar.py (python3 do sistema, Pillow): 18 trechos presos às palavras (fatores 0,83 a 1,23); c3.mp4 fora (SNICKERS),
+c3b no lugar. A geladeira e os cestos deslizam para o fundo no plano do alto do C2 (não no plano 1): esse trecho
+cobre "O mercado empurra os itens essenciais lá pro fundo", com a linha vermelha pontilhada em zigue-zague e a faixa
+de cima borrada (placa "Bakery"). C4 plano 4 só no choque (7,45–8,25 s), antes de ele sorrir.
+HUD: barra CARRINHO (R$) no alto, abaixo dos 288 px; 0 → 14 (verde, "pegava") → 0 piscando ("layout" a "mercado")
+→ 14, 45, 89, 118 (laranja) → 127 → 135 (vermelho piscando, "compra"). Placas amarelas LAYOUT DE VAREJO, ALTURA DOS
+OLHOS, COMPRA POR IMPULSO. Legenda em blocos de até 3 palavras, só as expressões-chave em amarelo (decisão do dono).
+Rodapé: "EXEMPLO ILUSTRATIVO · O FRIO TAMBÉM PESA: O LEITE CHEGA REFRIGERADO PELOS FUNDOS · FONTES: NPR (2014),
+SEBRAE (2016)".
+Som: voz do Caio; trilha "Champion" (Telecasted, YouTube Audio Library: só YouTube) desde 17,89 s com −11,5 dB
+(~−22 LUFS) e ducking leve; SFX Kit (CC0): whoosh-slow-hard no "layout", pop-small-bubble + money-coin-stack a cada
+subida da barra, money-card-tap (bipe) em "Você foi comprar" e money-register em "pão" (o kit não tem impressora).
+Mistura em −14 LUFS (medida antes do ajuste: −16,1).
+Saída: saida/v1.mp4 (30,90 s, 1080x1920, 30 fps, −14,0 LUFS, pico −1,3 dBFS) e saida/v1-leve.mp4; folha-v1.jpg.
+Não ouvi o resultado: falta a escuta do dono (voz, trilha, efeitos, loop). O HUD cobre a cabeça dele em alguns
+planos médios (fila do caixa, 22–25 s).
+Nada publicado nem agendado; exige rótulo de conteúdo sintético (voz e imagem) na descrição e no Studio.
+
+--- v2 (2026-12-16 ~00:39) ---
+Pedido do dono: "Retire essa frase falando que é meramente ilustrativo é inutil isso". Saiu "EXEMPLO ILUSTRATIVO" do
+rodapé do vídeo e "Exemplo ilustrativo; os valores do carrinho são inventados." da descrição (post.md). Avisado uma
+vez que os valores da barra são inventados e ficam sem aviso; decisão do dono. Rodapé agora: "O FRIO TAMBÉM PESA: O
+LEITE CHEGA REFRIGERADO PELOS FUNDOS / FONTES: NPR (2014), SEBRAE (2016)".
+montar.py render v2 v1 (reaproveita mudo-v1.mp4 e hud-v1/): saida/v2.mp4 e v2-leve.mp4, 30,90 s, mesma mistura.
+
+--- Envio privado (2026-12-16 ~01:10) ---
+O dono respondeu "pode sim por favor" à pergunta "Depois de assistir, posso agendar a v2 como privada no YouTube do
+Cena e Economia pelo Postiz?". Ele não disse se assistiu.
+Gate 3 registrado para flow-c1, flow-c2, flow-c3b, flow-c4 e ytal-champion (assets/, com a frase dele na nota); gate 4
+(preview) para renders/final.mp4 (= saida/v2.mp4) e legenda-post.txt, montados por `vp short gate`.
+Postiz: upload 18c8690a-095b-46bc-90bf-81300180e9f3; pacote sha256:015cdf3f…; dúvida cega "segue"
+(parecer-youtube.json, gravado sem edição); agendado privado no Cena e Economia (YouTube) para 2026-12-16 12h00 de
+Brasília, post cmxpm0paa006gn16t89tsrr87, estado QUEUE conferido em `vp postiz posts`. Título "PÃO E LEITE SEMPRE
+FICAM NO FUNDO DO MERCADO"; a descrição enviada (post-youtube.json) traz também a pergunta do comentário fixado.
+Riscos leves apontados pela dúvida cega: título generaliza ("sempre"); "leite e pão são produtos de destino" é
+leitura nossa da definição do Sebrae; a cadeia do frio vem de reportagem sobre os EUA, sem dizer isso na legenda.
+Falta, à mão, no Studio: conferir que saiu (ERROR do Postiz não prova falha), marcar conteúdo sintético/alterado,
+fixar o comentário, assistir e ouvir. Tornar público pede nova decisão do dono.
+
+== 2026-12-16 Reel do Instagram (pedido do dono: "pode postar no instagram por favor")
+- montar.py ganhou o verbo `reel`: saida/v2-reel.mp4 = imagem da v2 copiada sem recodificar (md5 do vídeo igual:
+  b2e740c2…) e som refeito sem "Champion" (só voz e SFX Kit CC0). −14,0 LUFS, pico −1,4 dBFS, 30,90 s, sem silêncio
+  acima de 0,6 s. sha256 2e03a4f8…48c8260.
+- Postiz: upload e7ee2584-1de3-44fe-9780-686e0f051dcd; post-instagram.json (legenda da v2 sem o crédito da música,
+  #reels no lugar de #shorts); pacote sha256:3a3ea3ea…; dúvida cega "segue" (parecer-instagram.json, gravado como veio).
+- Agendado PÚBLICO no Instagram do Cena e Economia (integração cmxo5t5nn0066n16tzoodpq8q) para 16/12 12h de Brasília:
+  post cmxq4zqej006mn16twx6qkbs5, QUEUE.
+- Achado na mesma consulta (09h58): o Postiz mostra como PUBLISHED às 08h15 de 16/12 três posts que estavam para mais
+  tarde: YouTube deste Short (cmxpm0paa…, era 12h de hoje), YouTube da academia (cmxpouqia…, era 17/12 12h) e o Reel
+  da academia (cmxq108rw…, Instagram público, era 17/12 12h). Os comandos desta sessão nesse horário foram um upload e
+  consultas (pacote = só GET); a causa não foi conferida (logs da VM não lidos).
+- 10h00, vidIQ (perfil público @cenaeconomia, 5 créditos): o Reel da academia está no ar desde 16/12
+  (instagram.com/reel/DhAeWbmhiXD, 2 mil plays, 22 curtidas); o Reel do leite ainda não, segue QUEUE para 12h.

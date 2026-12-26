@@ -1,0 +1,14 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "Imagina que você abre um bar só de bebida. Não sobra nada.", "delivery": "hook"},
+    {"scene": "f2", "text": "Nesse bar, o cliente pede um drinque e para aí.", "delivery": "neutral"},
+    {"scene": "f3", "text": "Então você oferece uma porção que complementa o drinque. Isso se chama venda cruzada.", "delivery": "neutral"},
+    {"scene": "f4", "text": "Só que o cliente pode recusar. Então você junta drinque e porção num pacote, com um pequeno desconto. É o combo.", "delivery": "neutral"},
+    {"scene": "f5", "text": "Só que você não sabe quanto custa o combo. Então você escreve a receita, com a quantidade de cada ingrediente. O nome disso é ficha técnica.", "delivery": "neutral"},
+    {"scene": "f6", "text": "Só que a ficha não diz se o pedido cresceu. Então você divide o total vendido pelos pedidos. Isso é o ticket médio.", "delivery": "neutral"},
+    {"scene": "f7", "text": "Degrau a degrau, a conta tende a fechar.", "delivery": "neutral"},
+    {"scene": "f8", "text": "Capricho fica na cabeça. Receita fica escrita. Quem fecha a conta é quem mede o pedido.", "delivery": "neutral"},
+    {"scene": "f9", "text": "Você pede a porção quando oferecem, ou fica só no drinque? Comenta aí.", "delivery": "invite"}
+  ]
+}

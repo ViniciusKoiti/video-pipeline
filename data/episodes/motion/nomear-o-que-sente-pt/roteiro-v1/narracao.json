@@ -1,0 +1,13 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "Imagina que perguntam como você está, e só sai tô mal. Não dá para saber por onde começar.", "delivery": "hook"},
+    {"scene": "f2", "text": "Então você repara no corpo: aperto no peito, peso nos ombros. Perceber o estado interno do corpo se chama interocepção.", "delivery": "neutral"},
+    {"scene": "f3", "text": "Só que o aperto não diz o que é. Então você põe em palavras: estou triste. É a rotulação de emoções.", "delivery": "neutral"},
+    {"scene": "f4", "text": "Só que triste cobre coisa demais. Então você separa: é cansaço, decepção ou solidão? O nome disso é granularidade emocional.", "delivery": "neutral"},
+    {"scene": "f5", "text": "Só que saber o nome não muda o que aconteceu. Então você vê a situação de outro ângulo. Isso é reavaliação cognitiva.", "delivery": "neutral"},
+    {"scene": "f6", "text": "Degrau a degrau, o tô mal tende a virar uma descrição mais precisa.", "delivery": "neutral"},
+    {"scene": "f7", "text": "Tô mal não aponta nada. Um nome preciso mostra o que está acontecendo.", "delivery": "neutral"},
+    {"scene": "f8", "text": "Quando dói, você nomeia o que sente, ou deixa passar? Comenta aí.", "delivery": "invite"}
+  ]
+}

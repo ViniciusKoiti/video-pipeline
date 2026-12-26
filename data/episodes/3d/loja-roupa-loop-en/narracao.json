@@ -1,0 +1,13 @@
+{
+  "language": "en-US",
+  "lines": [
+    {"scene": "f1", "text": "<empolgacao>clothing stores blast their music on purpose.</empolgacao>", "delivery": "hook"},
+    {"scene": "f2", "text": "<empolgacao>If the place were empty and quiet, you'd check the price and walk out.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f3", "text": "<empolgacao>So they combine social proof with artificial scarcity.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f4", "text": "<empolgacao>A few pieces on the rack and people waiting make it feel like everyone wants that outfit.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f5", "text": "<empolgacao>Loud, fast music tends to pull your focus off the math.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f6", "text": "<empolgacao>You stop comparing prices and buy on impulse.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f7", "text": "<empolgacao>And in the slow checkout line, the final blow: cheap accessories right within reach.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f8", "text": "<empolgacao>You walked in just to look, and left with a full bag. That's why</empolgacao>", "delivery": "neutral"}
+  ]
+}

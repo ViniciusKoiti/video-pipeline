@@ -1,0 +1,12 @@
+{
+  "language": "pt-BR",
+  "lines": [
+    {"scene": "f1", "text": "<empolgacao>E se você criasse uma passagem aérea de noventa e nove reais?</empolgacao>", "delivery": "hook"},
+    {"scene": "f2", "text": "<empolgacao>Só que, nesse preço, cada voo dá prejuízo.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f3", "text": "<empolgacao>Então você aperta os assentos, e cabe mais gente no mesmo avião.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f4", "text": "<empolgacao>Mas mala pesa, e peso gasta combustível. Então você cobra pela mala.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f5", "text": "<empolgacao>A taxa do aeroporto central é cara? Você pousa na cidade vizinha.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f6", "text": "<empolgacao>E o lanche ainda come a sua margem. Então você para de dar lanche e vende a água a quinze reais.</empolgacao>", "delivery": "neutral"},
+    {"scene": "f7", "text": "Parabéns: você acabou de inventar a <empolgacao>companhia aérea low-cost.</empolgacao>", "delivery": "neutral"}
+  ]
+}
